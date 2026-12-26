@@ -1,30 +1,48 @@
-"""Checks index.html before it goes live. Usage: python3 tools/check.py  (needs playwright and chromium)"""
-import json, pathlib, sys
+"""Checks the built site before it goes live. Usage: python3 tools/check.py  (run tools/build_pages.py first)"""
+import functools, http.server, pathlib, re, sys, threading
 from playwright.sync_api import sync_playwright
-root = pathlib.Path(__file__).resolve().parent.parent
-U = (root / 'index.html').as_uri()
-VIEWS = 'home grants deadlines government section-106 tax-relief guides new-kit claim-section-106 lottery pta-ready prepare about privacy'.split()
+R = pathlib.Path(__file__).resolve().parent.parent
+class H(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *x): pass
+srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(H, directory=str(R)))
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+B = f'http://127.0.0.1:{srv.server_port}'
+PAGES = [u.replace('https://fundingclock.com', '') for u in re.findall(r'<loc>(.*?)</loc>', (R / 'sitemap.xml').read_text())] + ['/privacy/']
 bad = []
+def need(ok, msg):
+    if not ok: bad.append(msg)
+need(len(PAGES) >= 20, 'pages missing from the site map')
 with sync_playwright() as p:
     b = p.chromium.launch()
+    off = b.new_context(java_script_enabled=False).new_page(); titles = set()
+    for u in PAGES:  # what a search engine reads without running the script
+        off.goto(B + u); t = off.inner_text('main'); titles.add(off.title())
+        need(len(t) > 300, f'{u}: almost no text without the script'); need(off.locator('h1').count() == 1, f'{u}: needs exactly one main heading')
+    need(len(titles) == len(PAGES), 'two pages share a title')
     for w in (390, 1300):
-        g = b.new_page(viewport={'width': w, 'height': 900})
-        g.on('pageerror', lambda e: bad.append('page error: ' + str(e)))
-        for v in VIEWS:
-            g.goto(f'{U}#{v}'); g.wait_for_timeout(200)
-            t = g.inner_text('main')
-            if len(t) < 200: bad.append(f'{v} {w}: page looks empty')
-            if 'undefined' in t or 'NaN' in t or 'Invalid Date' in t: bad.append(f'{v} {w}: broken text')
-            if g.evaluate('document.documentElement.scrollWidth') > w: bad.append(f'{v} {w}: scrolls sideways')
-        g.goto(f'{U}#grants'); g.wait_for_timeout(200)
+        c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.on('pageerror', lambda e: bad.append('page error: ' + str(e)))
+        for u in PAGES:
+            g.goto(B + u); g.wait_for_timeout(150); t = g.inner_text('main')
+            need(len(t) > 200, f'{u} {w}: looks empty'); need(not re.search(r'undefined|NaN|Invalid Date', t), f'{u} {w}: broken text')
+            need(g.evaluate('document.documentElement.scrollWidth') <= w, f'{u} {w}: scrolls sideways')
+            need(g.locator('main h1:visible').count() == 1, f'{u} {w}: wrong number of headings on show')
+            for h in g.eval_on_selector_all('main a[href^="/"], header a[href^="/"]', 'e=>e.map(a=>a.getAttribute("href"))'): need(h in PAGES, f'{u}: link to missing page {h}')
+        g.goto(B + '/grants/'); g.wait_for_timeout(150)
         for who in ('primary', 'secondary', 'pta', 'club', 'other', 'group'):
             g.fill('#pc', 'HR8'); g.select_option('#who', who); g.select_option('#need', 'community' if who != 'club' else 'sport')
-            g.click('#find button'); g.wait_for_timeout(100)
-            n = g.locator('#list article').count()
-            if not n: bad.append(f'{who}: no grants found')
+            g.click('#find button'); g.wait_for_timeout(80); n = g.locator('#list article').count(); need(n, f'{who}: no grants found')
             if w == 390: print(who, n, 'grants')
-        n = g.inner_text('#fc'); print(w, 'funds listed:', n)
-        g.goto(f'{U}#deadlines'); g.wait_for_timeout(200)
-        if g.locator('main article:visible').count() < 5: bad.append('deadlines: fewer than 5 dates')
+        print(w, 'funds listed:', g.inner_text('#fc'))
+        g.goto(B + '/deadlines/'); g.wait_for_timeout(150); need(g.locator('main article:visible').count() >= 5, 'deadlines: fewer than 5 dates')
+        # moving around, going back, old links, finding a club, saved answers
+        g.goto(B + '/'); g.wait_for_timeout(150); g.locator('.tabs a:visible, header a:visible').filter(has_text='Guides').first.click(); g.wait_for_timeout(100); need(g.url == B + '/guides/', 'menu link went to ' + g.url)
+        g.go_back(); g.wait_for_timeout(100); need(g.locator('#qf').is_visible(), 'back button did not return home')
+        g.goto(B + '/privacy/'); g.goto(B + '/#section-106'); g.wait_for_timeout(150); need(g.url == B + '/section-106/' and g.locator('#s6f').is_visible(), 'old link did not work: ' + g.url)
+        g.goto(B + '/prepare/'); g.locator('textarea[data-q]').first.fill('Test answer'); g.goto(B + '/'); g.wait_for_timeout(100)
+        g.fill('#mq', 'Ledbury Primary'); g.click('#mf button'); g.wait_for_selector('#mr li', timeout=8000); g.locator('#mr button').first.click(); g.wait_for_timeout(200)
+        need(g.url == B + '/primary-school/', 'choosing a school went to ' + g.url); need('Ledbury' in g.inner_text('main'), 'saved school not shown')
+        g.goto(B + '/prepare/'); g.wait_for_timeout(100); need(g.locator('textarea[data-q]').first.input_value() == 'Test answer', 'saved answer was lost')
+        c.close()
     b.close()
-print('FAILED\n' + '\n'.join(bad) if bad else 'ALL CHECKS PASSED'); sys.exit(bool(bad))
+srv.shutdown()
+print('FAILED\n' + '\n'.join(dict.fromkeys(bad)) if bad else 'ALL CHECKS PASSED'); sys.exit(bool(bad))
