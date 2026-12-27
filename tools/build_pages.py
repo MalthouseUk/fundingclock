@@ -63,7 +63,7 @@ CLEAN = '''()=>{const m=document.querySelector('main').cloneNode(true),q=s=>[...
 q('.dn,#tl,#dwk,#mecard,dialog,#dt').forEach(e=>e.innerHTML='');q('.ug,.dw b,.sb').forEach(e=>e.remove());
 const w=document.createTreeWalker(m,4),l=[];while(w.nextNode())l.push(w.currentNode);
 l.forEach(n=>{n.data=n.data.replace(/\\b\\d+ days? (left|away)\\b|^\\s*(Today|Tomorrow)\\s*$/g,'')});
-q('.view[hidden]').forEach(e=>e.remove());return m.innerHTML}'''
+q('.view[hidden],#hb-d2,#hb-s6').forEach(e=>e.remove());return m.innerHTML}'''
 bad = []
 with sync_playwright() as p:
     b = p.chromium.launch()
@@ -76,6 +76,26 @@ with sync_playwright() as p:
         page(i, ti, de, body); g.context.close()
     b.close()
 srv.shutdown()
+# One small file per school and club, so a link pasted into WhatsApp or Facebook shows its name. It sends people on to the real page.
+# Keep out anything that changes week to week, or every file changes with it.
+D = R / 's'; shutil.rmtree(D, ignore_errors=True); D.mkdir()
+def stub(f, name, where, to, pta=''):
+    n = esc(name); ti = f'Grants for {n}'; de = f'Open grants and closing dates for {n}{esc(where)}. Free, from Funding Clock, an independent guide.'
+    go = f"location.replace(/pta/.test(location.search)?'{pta}':'{to}')" if pta else f"location.replace('{to}')"
+    (D / f'{f}.html').write_text(f'<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>{ti} | Funding Clock</title><meta name="description" content="{de}"><meta property="og:type" content="website"><meta property="og:site_name" content="Funding Clock"><meta property="og:url" content="{S}s/{f}"><meta property="og:title" content="{ti}"><meta property="og:description" content="{de}"><meta property="og:image" content="{S}share.png"><meta name="twitter:card" content="summary_large_image"><script>{go}</script></head><body><p><a href="{to}">{ti}</a></p></body></html>', encoding='utf-8')
+SEC = set('sbcXA'); n = 0
+for l in facts.split('\n'):
+    if not l: continue
+    x = l.split('~'); town = x[5].title() if x[5].isupper() else x[5]
+    stub(x[0], x[1], f' in {town} and its PTA' if town else ' and its PTA', f'/{"secondary" if x[4] in SEC else "primary"}-school/?school={x[0]}', f'/pta/?school={x[0]}&as=pta'); n += 1
+seen = set()
+for l in clubs.split('\n'):
+    o, _, x = l.rstrip('\r').partition('\t')
+    for c in x.split('|') if o and x else []:
+        g = re.sub(r'[^a-z0-9]+', '-', re.sub(r"[’'.]", '', c.lower())).strip('-') + '-' + o.lower()
+        if g in seen: continue
+        seen.add(g); stub('c-' + g, c, f' in the {o} area', f'/sports-club/?club={g}'); n += 1
+if n < 20000: bad.append(f'only {n} share links')
 today = datetime.date.today().isoformat()
 (R / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{S}{"" if i == "home" else i + "/"}</loc><lastmod>{today}</lastmod></url>\n' for i in IDS if i != 'privacy') + '</urlset>\n')
 (R / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /tools/\n\nSitemap: {S}sitemap.xml\n')

@@ -43,6 +43,9 @@ with sync_playwright() as p:
         need(g.url == B + '/primary-school/?school=116702', 'choosing a school went to ' + g.url); need('Ledbury' in g.inner_text('main'), 'saved school not shown')
         g.goto(B + '/prepare/'); g.wait_for_timeout(100); need(g.locator('textarea[data-q]').first.input_value() == 'Test answer', 'saved answer was lost')
         c.close()
+        # short links: the name is in the preview, and each one lands on the right page
+        for f, q, name, to in (('116702', '', 'Ledbury Primary School', '/primary-school/?school=116702'), ('116702', '?pta', 'Ledbury Primary School', '/pta/?school=116702&as=pta'), ('136803', '', 'John Masefield', '/secondary-school/?school=136803')):
+            need(name in (R / f's/{f}.html').read_text(), f'short link {f}: no name'); c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(f'{B}/s/{f}.html{q}'); g.wait_for_timeout(500); need(g.url == B + to and name in g.inner_text('#hb-t'), f'short link {f}{q} went to {g.url}'); c.close()
         # a shared link opens one school for someone new, and doesn't replace what someone else has saved
         c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.on('pageerror', lambda e: bad.append('page error: ' + str(e)))
         g.goto(B + '/pta/?school=116702&as=pta'); g.wait_for_timeout(500); need(g.inner_text('#hb-t') == 'PTA at Ledbury Primary School', 'shared link did not open the school')
