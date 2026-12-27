@@ -48,6 +48,9 @@ with sync_playwright() as p:
         g.goto(B + '/primary-school/?school=116702'); g.wait_for_timeout(500); g.goto(B + '/sports-club/'); g.wait_for_timeout(200); g.fill('#mq', 'Ledbury Cricket'); g.click('#mf button'); g.wait_for_selector('#mr li', timeout=8000); g.locator('#mr button').first.click(); g.wait_for_timeout(200)
         need('Ledbury Cricket' in g.inner_text('#hb-t'), 'two places: club not set'); need('Ledbury Primary' not in g.locator('#q-org').input_value() if g.locator('#q-org').count() else True, 'two places: answers mixed up')
         g.locator('[data-sw]:visible').first.click(); g.wait_for_timeout(200); need(g.inner_text('#hb-t') == 'Ledbury Primary School', 'two places: could not switch back'); c.close()
+        # a typed-in club: its link carries the name, and nonsense names are dropped
+        for nm, want in (('Ledbury+FC+Youth', 'Ledbury FC Youth'), ('Call+07700900123', 'Your sports club')):
+            c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(f'{B}/sports-club/?postcode=HR8#name={nm}'); g.wait_for_timeout(500); need(g.inner_text('#hb-t') == want, f'typed-in link {nm}: ' + g.inner_text('#hb-t')); c.close()
         # short links: the name is in the preview, and each one lands on the right page
         for f, q, name, to in (('116702', '', 'Ledbury Primary School', '/primary-school/?school=116702'), ('116702', '?pta', 'Ledbury Primary School', '/pta/?school=116702&as=pta'), ('136803', '', 'John Masefield', '/secondary-school/?school=136803')):
             need(name in (R / f's/{f}.html').read_text(), f'short link {f}: no name'); c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(f'{B}/s/{f}.html{q}'); g.wait_for_timeout(500); need(g.url == B + to and name in g.inner_text('#hb-t'), f'short link {f}{q} went to {g.url}'); c.close()
