@@ -1,0 +1,308 @@
+107000~Marlcliffe Community Primary School~S6~4AJ~p~Sheffield~Community school~5~11~Sheffield~373/2079
+107001~Ecclesfield Primary School~S35~9UD~p~Sheffield~Community school~4~11~Sheffield~373/2080
+107002~Meersbrook Bank Primary School~S8~9EH~p~Sheffield~Community school~3~11~Sheffield~373/2081
+107004~Nether Green Junior School~S10~3QA~p~Sheffield~Community school~7~11~Sheffield~373/2087
+107026~Holt House Infant School~S7~2EW~p~Sheffield~Community school~4~7~Sheffield~373/2213
+107029~Nether Green Infant School~S10~3QP~p~Sheffield~Community school~3~7~Sheffield~373/2221
+107033~Bradway Primary School~S17~4PD~p~Sheffield~Community school~4~11~Sheffield~373/2233
+107036~Beighton Nursery Infant School~S20~1EG~p~Sheffield~Community school~2~7~Sheffield~373/2241
+107038~Halfway Nursery Infant School~S20~3GU~p~Sheffield~Community school~3~7~Sheffield~373/2252
+107039~Mosborough Primary School~S20~5ES~p~Sheffield~Community school~4~11~Sheffield~373/2257
+107043~Netherthorpe Primary School~S3~7JA~p~Sheffield~Community school~3~11~Sheffield~373/2272
+107046~Halfway Junior School~S20~4TA~p~Sheffield~Community school~7~11~Sheffield~373/2279
+107047~Ballifield Primary School~S13~9HH~p~Sheffield~Foundation school~3~11~Sheffield~373/2281
+107052~High Green Primary School~S35~4LU~p~Sheffield~Community school~4~11~Sheffield~373/2297
+107057~Royd Nursery and Infant School~S36~2PR~p~Sheffield~Community school~2~7~Sheffield~373/2306
+107060~Coit Primary School~S35~1WH~p~Sheffield~Community school~4~11~Sheffield~373/2312
+107064~Waterthorpe Infant School~S20~7JU~p~Sheffield~Community school~3~7~Sheffield~373/2319
+107069~Brunswick Community Primary School~S13~7RB~p~Sheffield~Foundation school~3~11~Sheffield~373/2325
+107073~Springfield Primary School~S3~7RZ~p~Sheffield~Community school~4~11~Sheffield~373/2329
+107077~Reignhead Primary School~S20~1FD~p~Sheffield~Community school~3~11~Sheffield~373/2334
+107081~Rivelin Primary School~S6~2PL~p~Sheffield~Community school~3~11~Sheffield~373/2338
+107083~Athelstan Primary School~S13~8HH~p~Sheffield~Foundation school~4~11~Sheffield~373/2340
+107085~Angram Bank Primary School~S35~4HN~p~Sheffield~Community school~3~11~Sheffield~373/2342
+107087~Carfield Primary School~S8~9HJ~p~Sheffield~Community school~3~11~Sheffield~373/2344
+107090~Prince Edward Primary School~S2~1EE~p~Sheffield~Community school~3~11~Sheffield~373/2347
+107093~Stradbroke Primary School~S13~8LT~p~Sheffield~Foundation school~2~11~Sheffield~373/2350
+107094~Walkley Primary School~S6~2RZ~p~Sheffield~Community school~3~11~Sheffield~373/2351
+107095~Westways Primary School~S10~1NE~p~Sheffield~Community school~3~11~Sheffield~373/2352
+107102~Shortbrook Primary School~S20~8FB~p~Sheffield~Community school~2~11~Sheffield~373/2360
+107106~Norton Free Church of England Primary School~S8~8JS~p~Sheffield~Voluntary controlled school~4~11~Sheffield~373/3010
+107107~Parson Cross Church of England Primary School~S6~1LB~p~Sheffield~Voluntary aided school~4~11~Sheffield~373/3428
+107117~Deepcar St John's Church of England Junior School~S36~2TE~p~Sheffield~Voluntary aided school~7~11~Sheffield~373/3422
+107140~King Edward VII School~S10~2PW~s~Sheffield~Community school~11~18~Sheffield~373/4259
+107154~Broomhill Infant School~S10~2SA~p~Sheffield~Foundation school~4~7~Sheffield~373/5204
+107158~St Theresa's Catholic Primary School~S2~1EY~p~Sheffield~Voluntary aided school~4~11~Sheffield~373/5208
+107171~The Rowan School~S17~3PT~x~Sheffield~Community special school~4~11~Sheffield~373/7013
+107177~Archdale School~S2~1PL~x~Sheffield~Community special school~3~11~Sheffield~373/7023
+107178~Talbot Specialist School~S8~9JP~X~Sheffield~Community special school~11~19~Sheffield~373/7024
+107180~Woolley Wood School~S5~9QN~x~Sheffield~Community special school~3~11~Sheffield~373/7026
+107182~Mossbrook School~S8~8JR~x~Sheffield~Community special school~4~11~Sheffield~373/7036
+107185~Strong Close Nursery School~BD21~4LW~n~Keighley~Local authority nursery school~2~5~Bradford~380/1000
+107186~Hirst Wood Nursery School~BD18~4NJ~n~Shipley~Local authority nursery school~2~5~Bradford~380/1001
+107187~Lilycroft Nursery School~BD9~5AD~n~Bradford~Local authority nursery school~2~5~Bradford~380/1002
+107188~Abbey Green Nursery School~BD8~8HT~n~Bradford~Local authority nursery school~2~4~Bradford~380/1008
+107189~Midland Road Nursery School~BD8~7DJ~n~Bradford~Local authority nursery school~2~5~Bradford~380/1009
+107190~St Edmund's Nursery School & Children's Centre~BD8~9QW~n~Bradford~Local authority nursery school~0~5~Bradford~380/1010
+107204~Frizinghall Primary School~BD9~4HP~p~Bradford~Community school~3~11~Bradford~380/2027
+107218~Newby Primary School~BD5~7DQ~p~Bradford~Community school~3~11~Bradford~380/2054
+107219~Sandy Lane Primary School~BD15~9JU~p~Bradford~Community school~2~11~Bradford~380/2055
+107220~Swain House Primary School~BD2~1JL~p~Bradford~Community school~2~11~Bradford~380/2057
+107221~Thackley Primary School~BD10~8PJ~p~Bradford~Community school~3~11~Bradford~380/2058
+107224~Blakehill Primary School~BD10~8QN~p~Bradford~Community school~4~11~Bradford~380/2062
+107230~Wellington Primary School~BD2~3DE~p~Bradford~Community school~3~11~Bradford~380/2071
+107233~Wibsey Primary School~BD6~1RL~p~Bradford~Community school~3~11~Bradford~380/2074
+107237~Stocks Lane Primary School~BD13~2RH~p~Bradford~Community school~4~11~Bradford~380/2081
+107238~Farfield Primary and Nursery School~BD6~2BS~p~Bradford~Community school~3~11~Bradford~380/2084
+107241~Ley Top Primary School~BD15~7PQ~p~Bradford~Community school~3~11~Bradford~380/2090
+107246~Worthinghead Primary School~BD12~9EL~p~Bradford~Community school~5~11~Bradford~380/2100
+107247~Poplars Farm Primary School~BD2~1LQ~p~Bradford~Community school~3~11~Bradford~380/2101
+107248~Bankfoot Primary School~BD5~9NR~p~Bradford~Community school~3~11~Bradford~380/2102
+107249~Fagley Primary School~BD2~3PU~p~Bradford~Community school~2~11~Bradford~380/2103
+107250~Brackenhill Primary School~BD7~4HA~p~Bradford~Community school~3~11~Bradford~380/2107
+107253~Crossflatts Primary School~BD16~2EP~p~Bingley~Community school~3~11~Bradford~380/2111
+107255~Eldwick Primary School~BD16~3LE~p~Bingley~Community school~3~11~Bradford~380/2113
+107262~Ingrow Primary School~BD21~1BW~p~Keighley~Community school~3~11~Bradford~380/2124
+107265~Long Lee Primary School~BD21~4RU~p~Keighley~Community school~3~11~Bradford~380/2128
+107268~Stanbury Village School~BD22~0HA~p~Keighley~Community school~3~11~Bradford~380/2134
+107270~Saltaire Primary School~BD18~4NR~p~Shipley~Community school~4~11~Bradford~380/2140
+107272~Low Ash Primary School~BD18~1AA~p~Shipley~Community school~3~11~Bradford~380/2145
+107273~Silsden Primary School~BD20~0JJ~p~Keighley~Community school~3~11~Bradford~380/2146
+107275~Steeton Primary School~BD20~6NN~p~Keighley~Community school~4~11~Bradford~380/2148
+107283~Hoyle Court Primary School~BD17~6DN~p~Shipley~Community school~2~11~Bradford~380/2168
+107286~Addingham Primary School~LS29~0NR~p~Ilkley~Community school~4~11~Bradford~380/2173
+107287~Sandal Primary School~BD17~5DH~p~Shipley~Community school~3~11~Bradford~380/2174
+107293~Girlington Primary School~BD8~9NR~p~Bradford~Community school~2~11~Bradford~380/2182
+107305~St Luke's CofE Primary School~BD2~3NS~p~Bradford~Voluntary controlled school~4~11~Bradford~380/3021
+107307~Low Moor CofE Primary School~BD12~0NN~p~Bradford~Voluntary controlled school~4~11~Bradford~380/3023
+107309~All Saints' CofE Primary School~LS29~9BE~p~Ilkley~Voluntary controlled school~4~11~Bradford~380/3026
+107313~Burley and Woodhead CofE Primary School~LS29~7RQ~p~Ilkley~Voluntary controlled school~4~11~Bradford~380/3031
+107319~St Paul's CofE Primary School~BD6~1ST~p~Bradford~Voluntary aided school~4~11~Bradford~380/3301
+107320~Idle CofE Primary School~BD10~8LU~p~Bradford~Voluntary aided school~4~11~Bradford~380/3304
+107321~Heaton St Barnabas' CofE Aided Primary School~BD9~4DA~p~Bradford~Voluntary aided school~5~11~Bradford~380/3308
+107323~St Stephen's CofE Primary School~BD5~7HU~p~Bradford~Voluntary aided school~3~11~Bradford~380/3313
+107339~Keighley St Andrew's CofE Primary School and Nursery~BD21~2ND~p~Keighley~Voluntary aided school~3~11~Bradford~380/3363
+107340~Riddlesden St Mary's CofE Primary School~BD20~5AB~p~Keighley~Voluntary aided school~2~11~Bradford~380/3365
+107395~Titus Salt School~BD17~5RH~s~Bradford~Community school~11~18~Bradford~380/4074
+107431~Killinghall Primary School~BD3~7JF~p~Bradford~Foundation school~2~11~Bradford~380/5200
+107432~Foxhill Primary School~BD13~1LN~p~Bradford~Foundation school~3~11~Bradford~380/5201
+107433~Russell Hall Primary School~BD13~2AW~p~Bradford~Foundation school~3~11~Bradford~380/5202
+107434~Hill Top CofE Primary School~BD12~0TL~p~Bradford~Foundation school~4~11~Bradford~380/5203
+107437~Myrtle Park Primary~BD16~1HB~p~Bingley~Foundation school~3~11~Bradford~380/5206
+107438~Keelham Primary School~BD13~4HH~p~Bradford~Foundation school~3~11~Bradford~380/5207
+107439~Bingley Grammar School~BD16~2RS~s~Bingley~Voluntary aided school~11~18~Bradford~380/5400
+107478~Ferney Lee Primary School~OL14~5NR~p~Todmorden~Community school~3~11~Calderdale~381/2003
+107480~Copley Primary School~HX3~0TP~p~Halifax~Community school~4~11~Calderdale~381/2006
+107482~Savile Park Primary School~HX1~3ER~p~Halifax~Community school~4~11~Calderdale~381/2009
+107486~Northowram Primary School~HX3~7EF~p~Halifax~Community school~3~11~Calderdale~381/2015
+107487~Parkinson Lane Community Primary School~HX1~3XL~p~Halifax~Community school~3~11~Calderdale~381/2017
+107490~Salterhebble Junior and Infant School~HX3~0AU~p~Halifax~Community school~4~11~Calderdale~381/2021
+107495~Warley Town School~HX2~7QD~p~Halifax~Community school~4~11~Calderdale~381/2030
+107497~Ling Bob Junior, Infant and Nursery School~HX2~0QD~p~Halifax~Community school~2~11~Calderdale~381/2033
+107499~Bailiffe Bridge Junior and Infant School~HD6~4DY~p~Brighouse~Community school~4~11~Calderdale~381/2040
+107500~Carr Green Primary School~HD6~3LT~p~Brighouse~Community school~3~11~Calderdale~381/2042
+107501~Longroyde Primary School~HD6~3AS~p~Brighouse~Foundation school~2~11~Calderdale~381/5207
+107502~Withinfields Primary School~HX3~9QJ~p~Halifax~Community school~3~11~Calderdale~381/2046
+107505~Holywell Green Primary School~HX4~9AE~p~Halifax~Community school~4~11~Calderdale~381/2050
+107507~Central Street Infant and Nursery School~HX7~6HB~p~Hebden Bridge~Community school~3~7~Calderdale~381/2054
+107510~Stubbings Infant School~HX7~8BP~p~Hebden Bridge~Community school~3~7~Calderdale~381/2057
+107512~Colden Junior and Infant School~HX7~7HW~p~Hebden Bridge~Community school~4~11~Calderdale~381/2059
+107513~Shelf Junior and Infant School~HX3~7LT~p~Halifax~Community school~4~11~Calderdale~381/2060
+107514~Ripponden Junior and Infant School~HX6~4AH~p~Sowerby Bridge~Community school~4~11~Calderdale~381/2061
+107518~New Road Primary School~HX6~1DY~p~Sowerby Bridge~Community school~4~11~Calderdale~381/2066
+107520~Castle Hill Primary School~OL14~7DF~p~Todmorden~Community school~3~11~Calderdale~381/2068
+107521~Cornholme Junior, Infant and Nursery School~OL14~8PL~p~Todmorden~Community school~3~11~Calderdale~381/2069
+107522~Shade Primary School~OL14~7PD~p~Todmorden~Community school~3~11~Calderdale~381/2073
+107525~Cliffe Hill Community Primary School~HX3~8TW~p~Halifax~Community school~3~11~Calderdale~381/2076
+107528~Woodhouse Primary School~HD6~3SX~p~Brighouse~Community school~4~11~Calderdale~381/2081
+107529~Riverside Junior School~HX7~8EE~p~Hebden Bridge~Community school~7~11~Calderdale~381/2082
+107533~Cross Lane Primary and Nursery School~HX5~0LP~p~Elland~Community school~3~11~Calderdale~381/2087
+107534~Ash Green Community Primary School~HX2~8QD~p~Halifax~Community school~2~11~Calderdale~381/2093
+107535~Christ Church Pellon CofE VC Primary School~HX2~0QQ~p~Halifax~Voluntary controlled school~4~11~Calderdale~381/3001
+107537~Norland CE School~HX6~3RN~p~Sowerby Bridge~Voluntary controlled school~4~11~Calderdale~381/3010
+107538~St Mary's CofE (VC) J and I School~HX6~3EJ~p~Halifax~Voluntary controlled school~4~11~Calderdale~381/3011
+107540~Triangle CofE VC Primary School~HX6~3NJ~p~Sowerby Bridge~Voluntary controlled school~4~11~Calderdale~381/3013
+107547~St Andrew's CofE (VA) Junior School~HD6~2AN~p~Brighouse~Voluntary aided school~7~11~Calderdale~381/3314
+107548~St Andrew's Church of England (VA) Infant School~HD6~2HH~p~Brighouse~Voluntary aided school~5~7~Calderdale~381/3315
+107550~Elland Church of England (Voluntary Aided) Junior, Infant and Nursery School~HX5~0BB~p~Elland~Voluntary aided school~3~11~Calderdale~381/3318
+107552~Barkisland CofE VA Primary School~HX4~0BD~p~Halifax~Voluntary aided school~4~11~Calderdale~381/3321
+107554~Christ Church Sowerby Bridge CofE (VA) Primary School~HX6~2BJ~p~Sowerby Bridge~Voluntary aided school~3~11~Calderdale~381/3323
+107556~Todmorden CofE J, I & N School~OL14~7BS~p~Todmorden~Voluntary aided school~2~11~Calderdale~381/3326
+107569~All Saints' CofE Primary School~HX3~0SD~p~Halifax~Voluntary aided school~4~11~Calderdale~381/5201
+107570~St Michael and All Angels CofE Primary & Pre School~HX3~7QU~p~Halifax~Foundation school~4~11~Calderdale~381/5202
+107588~Ravenscliffe High School~HX3~0RZ~X~Halifax~Community special school~11~19~Calderdale~381/7009
+107590~Wood Bank School~HX2~6PB~x~Halifax~Community special school~4~11~Calderdale~381/7008
+107591~Highbury School~HD6~3LD~x~Brighouse~Community special school~4~11~Calderdale~381/7010
+107592~Flatts Nursery School~WF13~2SU~n~Dewsbury~Local authority nursery school~2~4~Kirklees~382/1005
+107600~Carlton Junior and Infant School~WF13~2DQ~p~Dewsbury~Community school~4~11~Kirklees~382/2005
+107601~Birkby Infant and Nursery School~HD1~5HQ~p~Huddersfield~Community school~3~7~Kirklees~382/2006
+107608~Shaw Cross Infant and Nursery School~WF12~7HP~p~Dewsbury~Community school~3~7~Kirklees~382/2014
+107613~Westmoor Primary School~WF13~4EW~p~Dewsbury~Community school~3~11~Kirklees~382/2023
+107615~Paddock Junior Infant and Nursery School~HD1~4JJ~p~Huddersfield~Foundation school~2~11~Kirklees~382/2025
+107620~Netherhall Learning Campus Junior School~HD5~9NT~p~Huddersfield~Community school~7~11~Kirklees~382/2035
+107623~Crow Lane Primary and Foundation Stage School~HD3~4QT~p~Huddersfield~Foundation school~4~11~Kirklees~382/2038
+107626~Birkby Junior School~HD1~6HE~p~Huddersfield~Community school~7~11~Kirklees~382/2041
+107628~Ashbrow School~HD2~1EX~p~Huddersfield~Community school~3~11~Kirklees~382/2043
+107639~Mill Lane Primary School~WF17~6EG~p~Batley~Community school~3~11~Kirklees~382/2065
+107640~Park Road Junior Infant and Nursery School~WF17~5LP~p~Batley~Community school~3~11~Kirklees~382/2066
+107642~Warwick Road Primary School~WF17~6BS~p~Batley~Community school~3~11~Kirklees~382/2068
+107643~Clough Head Junior and Infant School~HD7~4NW~p~Huddersfield~Community school~4~11~Kirklees~382/2069
+107644~Marsden Infant and Nursery School~HD7~6BN~p~Huddersfield~Community school~3~7~Kirklees~382/2073
+107645~Scapegoat Hill Junior and Infant School~HD7~4NU~p~Huddersfield~Community school~4~11~Kirklees~382/2074
+107647~Wellhouse Junior and Infant School~HD7~4ES~p~Huddersfield~Community school~4~11~Kirklees~382/2076
+107648~Wilberlee Junior and Infant School~HD7~5UX~p~Slaithwaite~Community school~4~11~Kirklees~382/2077
+107651~Emley First School~HD8~9RT~p~Huddersfield~Community school~4~10~Kirklees~382/2081
+107655~Holmfirth Junior Infant and Nursery School~HD9~2RG~p~Holmfirth~Community school~3~11~Kirklees~382/2085
+107656~Hade Edge Junior, Infant and Nursery School~HD9~2DF~p~Holmfirth~Community school~3~11~Kirklees~382/2086
+107658~Hinchliffe Mill Junior and Infant School~HD9~2PF~p~Holmfirth~Community school~4~11~Kirklees~382/2088
+107659~Holme Junior and Infant School~HD9~2QQ~p~Holmfirth~Community school~4~11~Kirklees~382/2089
+107660~Netherthong Primary School~HD9~3EB~p~Holmfirth~Community school~4~11~Kirklees~382/2090
+107663~Shepley First School~HD8~8DD~p~Huddersfield~Community school~4~10~Kirklees~382/2095
+107665~Hopton Primary School~WF14~8PR~p~Mirfield~Community school~3~11~Kirklees~382/2097
+107666~Gomersal Primary School~BD19~4PX~p~Cleckheaton~Community school~4~11~Kirklees~382/2099
+107667~Hartshead Junior and Infant School~WF15~8AW~p~Liversedge~Community school~4~11~Kirklees~382/2100
+107670~Littletown Junior Infant and Nursery School~WF15~6LP~p~Liversedge~Foundation school~3~11~Kirklees~382/2103
+107671~Howard Park Community School~BD19~3SA~p~Cleckheaton~Community school~3~11~Kirklees~382/2108
+107674~Scholes Village Primary School~BD19~6DN~p~Cleckheaton~Community school~3~11~Kirklees~382/2114
+107677~Rowley Lane Junior Infant and Nursery School~HD8~0JD~p~Huddersfield~Community school~3~11~Kirklees~382/2120
+107678~Lydgate Junior and Infant School~WF17~6EY~p~Batley~Community school~4~11~Kirklees~382/2122
+107680~Upperthong Junior and Infant School~HD9~2LE~p~Holmfirth~Community school~4~11~Kirklees~382/2125
+107684~High Bank Junior Infant and Nursery School~WF15~8LD~p~Liversedge~Community school~3~11~Kirklees~382/2134
+107685~Norristhorpe Junior and Infant School~WF15~7AW~p~Liversedge~Community school~4~11~Kirklees~382/2135
+107688~Denby Dale First and Nursery School~HD8~8SG~p~Huddersfield~Community school~2~10~Kirklees~382/2139
+107690~Pentland Infant and Nursery School~WF12~9JR~p~Dewsbury~Community school~2~7~Kirklees~382/2144
+107691~Moldgreen Community Primary School~HD5~8AE~p~Huddersfield~Community school~2~11~Kirklees~382/2145
+107697~Crossley Fields Junior and Infant School~WF14~0BE~p~Mirfield~Community school~4~11~Kirklees~382/2152
+107699~Ravensthorpe Church of England Voluntary Controlled Junior School~WF13~3AS~p~Dewsbury~Voluntary controlled school~7~11~Kirklees~382/3001
+107700~Netherhall St James CofE (VC) Infant and Nursery School~HD5~9NT~p~Huddersfield~Voluntary controlled school~3~7~Kirklees~382/3002
+107702~Savile Town Church of England Voluntary Controlled Infant and Nursery School~WF12~9LY~p~Dewsbury~Voluntary controlled school~2~7~Kirklees~382/3004
+107705~Thornhill Lees Church of England Voluntary Controlled Infant and Nursery School~WF12~9DL~p~Dewsbury~Voluntary controlled school~2~7~Kirklees~382/3008
+107706~Bywell Church of England Voluntary Controlled Junior School~WF12~7LX~p~Dewsbury~Voluntary controlled school~7~11~Kirklees~382/3009
+107707~Headfield Church of England Voluntary Controlled Junior School~WF12~9PD~p~Dewsbury~Voluntary controlled school~7~11~Kirklees~382/3010
+107709~Hanging Heaton Church of England Voluntary Controlled Junior and Infant School~WF17~6DW~p~Batley~Voluntary controlled school~4~11~Kirklees~382/3014
+107710~Staincliffe Church of England Voluntary Controlled Junior School~WF17~7QX~p~Batley~Voluntary controlled school~7~11~Kirklees~382/3015
+107711~Slaithwaite Church of England Voluntary Controlled Junior and Infant School~HD7~5UG~p~Huddersfield~Voluntary controlled school~4~11~Kirklees~382/3016
+107713~Brockholes Church of England Voluntary Controlled Junior and Infant School~HD9~7EB~p~Holmfirth~Voluntary controlled school~4~11~Kirklees~382/3021
+107714~Flockton CofE (C) First School~WF4~4DH~p~Wakefield~Voluntary controlled school~4~10~Kirklees~382/3022
+107717~Thurstonland Endowed Voluntary Controlled First School~HD4~6XD~p~Huddersfield~Voluntary controlled school~4~10~Kirklees~382/3027
+107718~Meltham CofE (VC) Primary School~HD9~4DA~p~Holmfirth~Voluntary controlled school~4~11~Kirklees~382/3028
+107719~East Bierley Church of England Voluntary Controlled Primary School~BD4~6PH~p~Bradford~Voluntary controlled school~4~11~Kirklees~382/3032
+107722~Farnley Tyas Church of England Voluntary Controlled First School~HD4~6TZ~p~Huddersfield~Voluntary controlled school~4~10~Kirklees~382/3036
+107723~Headlands Church of England Voluntary Controlled Junior, Infant and Nursery School~WF15~6PR~p~Liversedge~Voluntary controlled school~3~11~Kirklees~382/3037
+107725~Crowlees Church of England Voluntary Controlled Junior and Infant School~WF14~9PD~p~Mirfield~Voluntary controlled school~4~11~Kirklees~382/3041
+107727~All Hallows' CofE (VA) Primary School~HD5~8XW~p~Huddersfield~Voluntary aided school~4~11~Kirklees~382/3045
+107728~Battyeford CofE (VC) Primary School~WF14~9QH~p~Mirfield~Voluntary controlled school~3~11~Kirklees~382/3046
+107730~Birkenshaw Church of England Voluntary Controlled Primary School~BD11~2JE~p~Bradford~Voluntary controlled school~3~11~Kirklees~382/3048
+107734~South Crosland Church of England Voluntary Aided Junior School~HD4~7HF~p~Huddersfield~Voluntary aided school~7~11~Kirklees~382/3314
+107737~St Peter's Church of England Voluntary Aided Junior, Infant and Early Years School~WF17~9HN~p~Batley~Voluntary aided school~3~11~Kirklees~382/3321
+107739~St John's Church of England Voluntary Aided Junior and Infant School~HD7~4QQ~p~Huddersfield~Voluntary aided school~4~11~Kirklees~382/3323
+107740~Linthwaite Ardron CofE (Voluntary Aided) Junior and Infant School~HD7~5TA~p~Huddersfield~Voluntary aided school~4~11~Kirklees~382/3324
+107742~Denby Church of England Voluntary Aided First School~HD8~8UN~p~Huddersfield~Voluntary aided school~4~10~Kirklees~382/3326
+107745~Kirkburton CofE (VA) First School~HD8~0SG~p~Kirkburton~Voluntary aided school~4~10~Kirklees~382/3329
+107747~Gomersal St Mary's Church of England Voluntary Controlled Primary School~BD19~4NA~p~Cleckheaton~Voluntary controlled school~3~11~Kirklees~382/3332
+107756~Netherhall Learning Campus High School~HD5~9PG~s~Huddersfield~Community school~11~19~Kirklees~382/4009
+107769~Holmfirth High School~HD9~7SE~s~Holmfirth~Community school~11~16~Kirklees~382/4046
+107775~Westborough High School~WF13~2JE~s~Dewsbury~Foundation school~11~16~Kirklees~382/4057
+107778~Spen Valley High School~WF15~7LX~s~Liversedge~Foundation school~11~16~Kirklees~382/4061
+107782~All Saints Catholic College~HD2~2JT~s~Huddersfield~Voluntary aided school~11~16~Kirklees~382/4613
+107797~Woodley School and College~HD5~8JE~X~Huddersfield~Community special school~5~19~Kirklees~382/7001
+107799~Ravenshall School~WF12~9EE~X~Dewsbury~Community special school~5~19~Kirklees~382/7005
+107801~Southgate School~HD5~8TG~X~Huddersfield~Community special school~4~16~Kirklees~382/7010
+107802~Fairfield School~WF17~8AS~X~Batley~Foundation special school~3~19~Kirklees~382/7011
+107809~Guiseley Primary School~LS20~9DA~p~Leeds~Foundation school~2~11~Leeds~383/2270
+107810~Rawdon Littlemoor Primary School~LS19~6DD~p~Leeds~Foundation school~4~11~Leeds~383/2271
+107813~Scholes (Elmet) Primary School~LS15~4BJ~p~Leeds~Community school~3~11~Leeds~383/2275
+107817~Horsforth Featherbank Primary School~LS18~4QP~p~Leeds~Community school~4~11~Leeds~383/2283
+107824~Seven Hills Primary School~LS27~8LA~p~Leeds~Community school~3~11~Leeds~383/2293
+107827~Farsley Westroyd Primary School and Nursery~LS28~5BH~p~Leeds~Community school~3~11~Leeds~383/2302
+107828~Greenside Primary School~LS28~8NZ~p~Pudsey~Community school~4~11~Leeds~383/2303
+107830~Carlton Primary School~WF3~3RE~p~Wakefield~Community school~3~11~Leeds~383/2308
+107831~Robin Hood Primary School~WF3~3BG~p~Wakefield~Community school~3~11~Leeds~383/2309
+107832~Thorpe Primary School~WF3~3DG~p~Wakefield~Community school~3~11~Leeds~383/2312
+107834~Woodlesford Primary School~LS26~8RD~p~Leeds~Community school~3~11~Leeds~383/2314
+107842~Oulton Primary School~LS26~8NT~p~Leeds~Community school~3~11~Leeds~383/2327
+107844~Bramham Primary School~LS23~6JQ~p~Wetherby~Community school~5~11~Leeds~383/2329
+107845~Pudsey Bolton Royd Primary School~LS28~8EP~p~Leeds~Community school~3~11~Leeds~383/2331
+107846~West End Primary School~LS18~5JP~p~Leeds~Community school~3~11~Leeds~383/2334
+107847~Southroyd Primary and Nursery School~LS28~8AT~p~Pudsey~Foundation school~2~11~Leeds~383/2335
+107848~Gildersome Primary School~LS27~7AB~p~Leeds~Community school~3~11~Leeds~383/2336
+107849~Farsley Springbank Primary School~LS28~5LE~p~Pudsey~Community school~4~11~Leeds~383/2338
+107851~Victoria Junior School~LS26~0RA~p~Leeds~Community school~7~11~Leeds~383/2342
+107854~Crossley Street Primary School~LS22~6RT~p~Wetherby~Foundation school~3~11~Leeds~383/2347
+107855~Tranmere Park Primary School~LS20~8JJ~p~Leeds~Foundation school~3~11~Leeds~383/2348
+107858~Queensway Primary School~LS19~7LF~p~Leeds~Foundation school~4~11~Leeds~383/2356
+107859~Yeadon Primary School~LS19~7NQ~p~Leeds~Foundation school~3~11~Leeds~383/2358
+107860~Horsforth Newlaithes Primary School~LS18~4PT~p~Leeds~Community school~4~11~Leeds~383/2363
+107861~Westbrook Lane Primary School~LS18~5AH~p~Leeds~Community school~4~11~Leeds~383/2364
+107862~Lowtown Primary School~LS28~9BB~p~Pudsey~Community school~5~11~Leeds~383/2365
+107863~Birchfield Primary School~LS27~7HU~p~Leeds~Community school~3~11~Leeds~383/2369
+107869~Primrose Lane Primary School~LS23~6DX~p~Wetherby~Foundation school~3~11~Leeds~383/2389
+107870~Wigton Moor Primary School~LS17~8RU~p~Leeds~Community school~4~11~Leeds~383/2390
+107873~Ninelands Primary School~LS25~1NT~p~Leeds~Foundation school~3~11~Leeds~383/2397
+107874~Broadgate Primary School~LS18~5AF~p~Leeds~Community school~3~11~Leeds~383/2398
+107876~Deighton Gates Primary School~LS22~7XL~p~Wetherby~Foundation school~4~11~Leeds~383/2400
+107879~Westgate Primary School~LS21~3JS~p~Otley~Community school~3~11~Leeds~383/2403
+107883~Beecroft Primary School~LS4~2TF~p~Leeds~Community school~3~11~Leeds~383/2407
+107884~Blenheim Primary School~LS2~9EX~p~Leeds~Foundation school~3~11~Leeds~383/2408
+107885~Brudenell Primary School~LS6~1EN~p~Leeds~Foundation school~3~11~Leeds~383/2409
+107886~Iveson Primary School~LS16~6LW~p~Leeds~Foundation school~3~11~Leeds~383/2410
+107887~Kirkstall Valley Primary School~LS4~2QZ~p~Leeds~Community school~3~11~Leeds~383/2411
+107889~Quarry Mount Primary School~LS6~2JP~p~Leeds~Foundation school~4~11~Leeds~383/2413
+107891~Rosebank Primary School~LS3~1JP~p~Leeds~Foundation school~2~11~Leeds~383/2415
+107892~Adel Primary School~LS16~8DY~p~Leeds~Community school~3~11~Leeds~383/2416
+107893~Hawksworth Wood Primary School~LS5~3QE~p~Leeds~Community school~5~11~Leeds~383/2417
+107894~Cookridge Primary School~LS16~7DH~p~Leeds~Foundation school~5~11~Leeds~383/2418
+107896~Ireland Wood Primary School~LS16~6BW~p~Leeds~Foundation school~5~11~Leeds~383/2420
+107897~Weetwood Primary School~LS16~5NW~p~Leeds~Community school~3~11~Leeds~383/2421
+107901~Bankside Primary School~LS8~5AW~p~Leeds~Foundation school~2~11~Leeds~383/2425
+107903~Chapel Allerton Primary School~LS7~3PD~p~Leeds~Community school~3~11~Leeds~383/2427
+107904~Gledhow Primary School~LS8~1PL~p~Leeds~Community school~3~11~Leeds~383/2428
+107909~Bracken Edge Primary School~LS7~4HE~p~Leeds~Community school~3~11~Leeds~383/2433
+107910~Kerr Mackie Primary School~LS8~1NE~p~Leeds~Community school~3~11~Leeds~383/2434
+107912~Alwoodley Primary School~LS17~5HX~p~Leeds~Community school~3~11~Leeds~383/2436
+107914~Highfield Primary School~LS17~8DJ~p~Leeds~Community school~4~11~Leeds~383/2438
+107915~Moor Allerton Hall Primary School~LS17~6QP~p~Select~Community school~4~11~Leeds~383/2439
+107916~Moortown Primary School~LS17~6DR~p~Leeds~Community school~4~11~Leeds~383/2440
+107917~Shadwell Primary School~LS17~8JF~p~Leeds~Community school~5~11~Leeds~383/2441
+107920~Beechwood Primary School~LS14~6QB~p~Leeds~Foundation school~3~11~Leeds~383/2444
+107923~Grange Farm Primary School~LS14~1AX~p~Leeds~Foundation school~3~11~Leeds~383/2447
+107924~Grimes Dyke Primary School~LS14~5BY~p~Leeds~Community school~3~11~Leeds~383/2448
+107925~Harehills Primary School~LS8~5DQ~p~Leeds~Community school~3~11~Leeds~383/2449
+107928~Seacroft Grange Primary School~LS14~6JR~p~Leeds~Foundation school~4~11~Leeds~383/2452
+107932~White Laith Primary School~LS14~2BL~p~Leeds~Foundation school~3~11~Leeds~383/2456
+107933~Wykebeck Primary School~LS9~6QH~p~Leeds~Community school~2~11~Leeds~383/2457
+107934~Cross Gates Primary School~LS15~7NB~p~Leeds~Foundation school~2~11~Leeds~383/2458
+107938~Shakespeare Primary School~LS9~7NP~p~Leeds~Community school~2~11~Leeds~383/2462
+107940~Manston Primary~LS15~8SD~p~Leeds~Community school~5~11~Leeds~383/2464
+107943~Parklands Primary School~LS14~6ED~p~Leeds~Community school~4~11~Leeds~383/2467
+107944~Swarcliffe Primary School~LS14~5JW~p~Leeds~Community school~3~11~Leeds~383/2468
+107945~Fieldhead Carr Primary School~LS14~2EG~p~Leeds~Community school~3~11~Leeds~383/2469
+107946~Beeston Primary School~LS11~8PN~p~Leeds~Foundation school~3~11~Leeds~383/2470
+107947~Windmill Primary School~LS10~3HQ~p~Leeds~Community school~4~11~Leeds~383/2471
+107949~Greenmount Primary School~LS11~6BA~p~Leeds~Community school~3~11~Leeds~383/2473
+107950~Hunslet Carr Primary School~LS10~2DN~p~Leeds~Community school~3~11~Leeds~383/2474
+107951~Hunslet Moor Primary School~LS11~5EL~p~Leeds~Community school~3~11~Leeds~383/2475
+107954~Westwood Primary School~LS10~4NU~p~Leeds~Foundation school~3~11~Leeds~383/2478
+107957~Low Road Primary School~LS10~2PS~p~Leeds~Community school~3~11~Leeds~383/2481
+107958~Clapgate Primary School~LS10~4AW~p~Leeds~Foundation school~3~11~Leeds~383/2482
+107959~Hugh Gaitskell Primary School~LS11~8AB~p~Leeds~Foundation school~3~11~Leeds~383/2483
+107962~Castleton Primary School~LS12~1JZ~p~Leeds~Community school~2~11~Leeds~383/2486
+107964~Park Spring Primary School~LS13~4QT~p~Leeds~Community school~3~11~Leeds~383/2488
+107966~Stanningley Primary School~LS28~6PE~p~Pudsey~Community school~3~11~Leeds~383/2490
+107967~Summerfield Primary School~LS13~1DQ~p~Leeds~Community school~3~11~Leeds~383/2491
+107968~Five Lanes Primary School~LS12~4NB~p~Leeds~Community school~3~11~Leeds~383/2492
+107969~Whingate Primary School~LS12~3DS~p~Leeds~Community school~3~11~Leeds~383/2493
+107970~Whitecote Primary School~LS13~2LQ~p~Leeds~Community school~2~11~Leeds~383/2494
+107972~Lower Wortley Primary School~LS12~4PX~p~Leeds~Community school~3~11~Leeds~383/2496
+107973~Lawns Park Primary School~LS12~5EX~p~Leeds~Community school~3~11~Leeds~383/2497
+107975~Greenhill Primary School~LS13~4JJ~p~Leeds~Community school~3~11~Leeds~383/2499
+107979~Swinnow Primary School~LS13~4PG~p~Leeds~Community school~2~11~Leeds~383/2503
+107981~Farsley Farfield Primary School~LS28~5ED~p~Pudsey~Community school~3~11~Leeds~383/2505
+107982~Rothwell Primary School~LS26~0DJ~p~Leeds~Community school~3~11~Leeds~383/2506
+107984~Sharp Lane Primary School~LS10~4QE~p~Leeds~Community school~3~11~Leeds~383/2510
+107986~Rawdon St Peter's Church of England Voluntary Controlled Primary School~LS19~6PP~p~Leeds~Voluntary controlled school~4~11~Leeds~383/3031
+107989~Harewood Church of England Voluntary Controlled Primary School~LS17~9LH~p~Leeds~Voluntary controlled school~5~11~Leeds~383/3037
+107990~St Margaret's Church of England Voluntary Controlled Primary School~LS18~5BL~p~Leeds~Voluntary controlled school~4~11~Leeds~383/3038
+107995~St James' Church of England Voluntary Controlled Primary School~LS22~6JS~p~Wetherby~Voluntary controlled school~4~11~Leeds~383/3045
+107996~Calverley Church of England Voluntary Aided Primary School~LS28~5NF~p~Calverley~Voluntary aided school~4~11~Leeds~383/3046
+107997~St Mary's Church of England Controlled Primary School Boston Spa~LS23~6DB~p~Select~Voluntary controlled school~4~11~Leeds~383/3047

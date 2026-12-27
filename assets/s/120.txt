@@ -1,0 +1,303 @@
+120002~Catherine Infant School~LE4~6BY~p~Leicester~Community school~3~7~Leicester~856/2213
+120003~Catherine Junior School~LE4~6AZ~p~Leicester~Community school~7~11~Leicester~856/2214
+120005~Evington Valley Primary School~LE5~5LL~p~Leicester~Community school~3~11~Leicester~856/2222
+120006~Granby Primary School~LE2~8LP~p~Leicester~Community school~3~11~Leicester~856/2228
+120009~Rushey Mead Primary School~LE4~6RB~p~Leicester~Community school~3~11~Leicester~856/2231
+120014~Imperial Avenue Infant School~LE3~1AH~p~Leicester~Community school~3~7~Leicester~856/2238
+120016~Inglehurst Junior School~LE3~9FS~p~Leicester~Community school~7~11~Leicester~856/2240
+120017~King Richard III Infant and Nursery School~LE3~5PA~p~Leicester~Community school~3~7~Leicester~856/2241
+120018~Mayflower Primary School~LE5~5NA~p~Leicester~Community school~3~11~Leicester~856/2250
+120023~Merrydale Infant School~LE5~0PL~p~Leicester~Community school~3~7~Leicester~856/2264
+120026~Shaftesbury Junior School~LE3~0QE~p~Leicester~Community school~7~11~Leicester~856/2268
+120028~Wyvern Primary School~LE4~7HH~p~Leicester~Community school~3~11~Leicester~856/2282
+120029~Montrose School~LE2~8TN~p~Leicester~Community school~3~11~Leicester~856/2283
+120034~Folville Junior School~LE3~1EE~p~Leicester~Community school~7~11~Leicester~856/2297
+120038~Stokes Wood Primary School~LE3~9BX~p~Leicester~Community school~3~11~Leicester~856/2304
+120039~Wolsey House Primary School~LE4~2BB~p~Leicester~Community school~3~11~Leicester~856/2305
+120047~Sandfield Close Primary School~LE4~7RE~p~Leicester~Community school~4~11~Leicester~856/2317
+120050~Barley Croft Primary School~LE4~0UT~p~Leicester~Community school~3~11~Leicester~856/2320
+120068~Linden Primary School~LE5~6AD~p~Leicester~Community school~3~11~Leicester~856/2343
+120069~Eyres Monsell Primary School~LE2~9AH~p~Leicester~Community school~3~11~Leicester~856/2344
+120071~Hazel Community Primary School~LE2~7JN~p~Leicester~Community school~4~11~Leicester~856/2346
+120073~Mellor Community Primary School~LE4~5EQ~p~LEICESTER~Community school~3~11~Leicester~856/2348
+120077~Marriott Primary School~LE2~6NE~p~Leicester~Community school~3~11~Leicester~856/2352
+120079~Water Leys Primary School~LE18~1HG~p~Wigston~Community school~4~11~Leicestershire~855/2354
+120081~Whitehall Primary School~LE5~6GJ~p~Leicester~Community school~3~11~Leicester~856/2356
+120084~Spinney Hill Primary School~LE5~5EZ~p~Leicester~Community school~3~11~Leicester~856/2359
+120086~Scraptoft Valley Primary School~LE5~1NG~p~Leicester~Community school~3~11~Leicester~856/2361
+120087~Beaumont Lodge Primary School~LE4~1DT~p~Leicester~Community school~3~11~Leicester~856/2363
+120088~Parks Primary School~LE3~9NS~p~Leicester~Community school~3~11~Leicester~856/2364
+120095~Coleman Primary School~LE5~5FS~p~Leicester~Community school~3~11~Leicester~856/2371
+120096~Woodcote Primary School~LE65~1JX~p~Ashby-de-la-Zouch~Community school~5~11~Leicestershire~855/2373
+120100~Herrick Primary School~LE4~7NJ~p~Leicester~Community school~4~11~Leicester~856/2377
+120101~Slater Primary School~LE3~5AS~p~Leicester~Community school~3~11~Leicester~856/2378
+120107~Alderman Richard Hallam Primary School~LE4~0FQ~p~Leicester~Community school~3~11~Leicester~856/2385
+120108~Medway Community Primary School~LE2~1GH~p~Leicester~Community school~3~11~Leicester~856/2386
+120114~Belton Church of England Primary School~LE12~9TS~p~Loughborough~Voluntary controlled school~4~11~Leicestershire~855/3010
+120115~Billesdon Church of England Primary School~LE7~9AG~p~Leicester~Voluntary controlled school~4~11~Leicestershire~855/3011
+120119~St Hardulph's Church of England Primary School~DE73~8AN~p~Derby~Voluntary controlled school~4~11~Leicestershire~855/3016
+120120~Orchard Church of England Primary School, Broughton Astley~LE9~6QX~p~Broughton Astley~Voluntary controlled school~4~11~Leicestershire~855/3017
+120121~Burbage Church of England Infant School~LE10~2AE~p~Hinckley~Voluntary controlled school~5~7~Leicestershire~855/3018
+120122~St Edward's Church of England Primary School~DE74~2LH~p~Derby~Voluntary controlled school~4~11~Leicestershire~855/3021
+120123~All Saints Church of England Primary School, Coalville~LE67~3LB~p~Coalville~Voluntary controlled school~4~11~Leicestershire~855/3022
+120124~Cossington Church of England Primary School~LE7~4UU~p~LEICESTER~Voluntary controlled school~4~11~Leicestershire~855/3024
+120127~Diseworth Church of England Primary School~DE74~2QD~p~Derby~Voluntary controlled school~4~11~Leicestershire~855/3029
+120129~Fleckney Church of England Primary School~LE8~8BE~p~Leicester~Voluntary controlled school~4~11~Leicestershire~855/3034
+120131~Great Glen St Cuthbert's Church of England Primary School~LE8~9EQ~p~Leicester~Voluntary controlled school~2~11~Leicestershire~855/3037
+120132~Harby Church of England Primary School~LE14~4BZ~p~Melton Mowbray~Voluntary controlled school~4~11~Leicestershire~855/3039
+120134~St Mary's Church of England Primary School, Hinckley~LE10~1AW~p~Hinckley~Voluntary controlled school~4~11~Leicestershire~855/3042
+120135~Hose Church of England Primary School~LE14~4JE~p~Melton Mowbray~Voluntary controlled school~4~11~Leicestershire~855/3043
+120138~St Denys Church of England Infant School, Ibstock~LE67~6NL~p~Ibstock~Voluntary controlled school~4~7~Leicestershire~855/3047
+120141~Long Clawson Church of England Primary School~LE14~4PB~p~Melton Mowbray~Voluntary controlled school~4~11~Leicestershire~855/3053
+120142~Long Whatton Church of England Primary School and Community Centre~LE12~5DB~p~Loughborough~Voluntary controlled school~4~11~Leicestershire~855/3054
+120149~Newbold Church of England Primary School~LE67~8PF~p~Coalville~Voluntary controlled school~4~11~Leicestershire~855/3066
+120151~Packington Church of England Primary School~LE65~1WL~p~Ashby-de-la-Zouch~Voluntary controlled school~4~11~Leicestershire~855/3068
+120153~St Bartholomew's Church of England Primary School~LE12~8HQ~p~Loughborough~Voluntary controlled school~4~11~Leicestershire~855/3070
+120158~Sheepy Magna Church of England Primary School~CV9~3QR~p~Atherstone~Voluntary controlled school~4~11~Leicestershire~855/3080
+120159~St Botolph's Church of England Primary School~LE12~9DA~p~Shepshed~Voluntary controlled school~4~11~Leicestershire~855/3082
+120163~Swithland St Leonard's Church of England Primary School~LE12~8TQ~p~Loughborough~Voluntary controlled school~4~11~Leicestershire~855/3090
+120171~Whitwick St John The Baptist Church of England Primary School~LE67~5AT~p~Coalville~Voluntary controlled school~2~11~Leicestershire~855/3101
+120172~Witherley Church of England Primary School~CV9~3NA~p~Atherstone~Voluntary controlled school~5~11~Leicestershire~855/3102
+120174~Wymeswold Church of England Primary School~LE12~6TU~p~Loughborough~Voluntary controlled school~4~11~Leicestershire~855/3104
+120175~Hathern Church of England Primary School~LE12~5LJ~p~Loughborough~Voluntary controlled school~5~11~Leicestershire~855/3106
+120176~Hallaton Church of England Primary School~LE16~8TY~p~Market Harborough~Voluntary controlled school~4~11~Leicestershire~855/3107
+120187~St Barnabas CofE Primary School~LE5~4BD~p~Leicester~Voluntary controlled school~3~11~Leicester~856/3208
+120190~Ashby-de-la-Zouch Church of England Primary School~LE65~2LL~p~Ashby-de-la-Zouch~Voluntary controlled school~5~11~Leicestershire~855/3212
+120192~Sir John Moore Church of England Primary School~DE12~7AH~p~Swadlincote~Voluntary aided school~4~11~Leicestershire~855/3300
+120195~Kilby St Mary's Church of England Primary School~LE18~3TD~p~Wigston~Voluntary aided school~3~11~Leicestershire~855/3307
+120201~Thurlaston Church of England Primary School~LE9~7TE~p~Leicester~Voluntary aided school~4~11~Leicestershire~855/3320
+120229~St Mary and St John CofE VA Primary School~LE15~8JR~p~Oakham, Rutland~Voluntary aided school~3~11~Rutland~857/3430
+120230~St John the Baptist CofE Primary School~LE2~1TE~p~Leicester~Voluntary aided school~4~11~Leicester~856/3431
+120277~Crown Hills Community College~LE5~5FT~s~Leicester~Community school~11~16~Leicester~856/4205
+120281~Beaumont Leys School~LE4~0FL~s~Leicester~Community school~11~16~Leicester~856/4242
+120292~Moat Community College~LE2~0TU~s~Leicester~Community school~11~16~Leicester~856/4267
+120298~Fullhurst Community College~LE3~1AH~s~Leicester~Foundation school~11~16~Leicester~856/4274
+120348~Maplewell Hall School~LE12~8QY~X~Loughborough~Community special school~11~19~Leicestershire~855/7002
+120352~Ashmount School~LE11~4SQ~X~Loughborough~Community special school~4~19~Leicestershire~855/7006
+120363~The Children's Hospital School~LE1~5WW~X~Leicester~Foundation special school~2~19~Leicester~856/5951
+120364~Wyndham Park Nursery School~NG31~9BB~n~Grantham~Local authority nursery school~2~5~Lincolnshire~925/1001
+120365~The Lincoln St Giles Nursery School~LN2~4LQ~n~Lincoln~Local authority nursery school~0~5~Lincolnshire~925/1005
+120374~Corby Glen Community Primary School~NG33~4NW~p~Grantham~Community school~4~11~Lincolnshire~925/2013
+120375~Digby the Tedder Primary School~LN4~3JY~p~Lincoln~Community school~4~11~Lincolnshire~925/2017
+120376~Eagle Community Primary School~LN6~9EJ~p~Lincoln~Community school~2~11~Lincolnshire~925/2019
+120381~Langtoft Primary School~PE6~9NB~p~Peterborough~Community school~4~11~Lincolnshire~925/2028
+120382~The Metheringham Primary School~LN4~3BX~p~Lincoln~Community school~5~11~Lincolnshire~925/2030
+120383~Nocton Community Primary School~LN4~2BJ~p~Lincoln~Community school~3~11~Lincolnshire~925/2031
+120385~North Scarle Primary School~LN6~9EY~p~Lincoln~Community school~3~11~Lincolnshire~925/2033
+120387~Church Lane Primary School & Nursery~NG34~7DF~p~Sleaford~Community school~3~11~Lincolnshire~925/2038
+120388~The South Hykeham Community Primary School~LN6~9PG~p~Lincoln~Community school~4~11~Lincolnshire~925/2039
+120391~Walcott Primary School~LN4~3SX~p~Lincoln~Community school~4~11~Lincolnshire~925/2050
+120392~Belton Lane Community Primary School~NG31~9PP~p~Grantham~Community school~4~11~Lincolnshire~925/2054
+120393~Cliffedale Primary School~NG31~8DP~p~Grantham~Community school~4~11~Lincolnshire~925/2055
+120396~Deeping St James Community Primary School~PE6~8PZ~p~Peterborough~Community school~4~11~Lincolnshire~925/2062
+120398~Market Deeping Community Primary School~PE6~8JE~p~Market Deeping~Community school~4~11~Lincolnshire~925/2065
+120400~Skellingthorpe the Holt Primary School~LN6~5XJ~p~Lincoln~Community school~4~11~Lincolnshire~925/2067
+120401~Belmont Community Primary School~NG31~9LR~p~Grantham~Community school~5~11~Lincolnshire~925/2070
+120406~South View Community Primary School~PE6~0JA~p~Peterborough~Community school~2~11~Lincolnshire~925/2084
+120407~Deeping St Nicholas Primary School~PE11~3DG~p~Spalding~Community school~4~11~Lincolnshire~925/2085
+120408~Fleet Wood Lane School~PE12~8NN~p~Spalding~Community school~4~11~Lincolnshire~925/2087
+120410~Gedney Drove End Primary School~PE12~9PD~p~Spalding~Community school~4~11~Lincolnshire~925/2089
+120412~Clough and Risegate Community Primary School~PE11~4JP~p~Spalding~Community school~4~11~Lincolnshire~925/2091
+120415~Kirton Primary School~PE20~1HY~p~Boston~Community school~3~11~Lincolnshire~925/2094
+120417~Moulton Chapel Primary School~PE12~0XJ~p~Spalding~Community school~4~11~Lincolnshire~925/2096
+120418~The John Harrox Primary School, Moulton~PE12~6PN~p~Spalding~Community school~5~11~Lincolnshire~925/2097
+120420~Sutton St James Community Primary School~PE12~0JG~p~Spalding~Community school~4~11~Lincolnshire~925/2104
+120422~Shepeau Stow Primary School~PE12~0TX~p~Spalding~Community school~5~11~Lincolnshire~925/2107
+120424~Hawthorn Tree School~PE21~0PT~p~Boston~Community school~4~11~Lincolnshire~925/2113
+120427~Sir Francis Hill Community Primary School~LN6~7UE~p~Lincoln~Community school~3~11~Lincolnshire~925/2120
+120429~Lincoln Monks Abbey Primary School~LN2~5PF~p~Lincoln~Community school~2~11~Lincolnshire~925/2124
+120436~Woodlands Infant and Nursery School~LN6~0PF~p~Lincoln~Community school~3~7~Lincolnshire~925/2135
+120440~Alford Primary School~LN13~9BJ~p~Alford~Community school~4~11~Lincolnshire~925/2142
+120443~Bucknall Primary School~LN10~5DT~p~Bardney~Community school~3~11~Lincolnshire~925/2146
+120444~The Donington-on-Bain School~LN11~9TJ~p~Louth~Community school~4~11~Lincolnshire~925/2149
+120445~Faldingworth Community Primary School~LN8~3SF~p~Market Rasen~Community school~4~11~Lincolnshire~925/2151
+120450~Grainthorpe Junior School~LN11~7JY~p~Louth~Community school~7~11~Lincolnshire~925/2158
+120451~Great Steeping Primary School~PE23~5PT~p~Spilsby~Community school~3~11~Lincolnshire~925/2159
+120453~Holton Le Clay Infant School~DN36~5AQ~p~Nr Grimsby~Community school~5~7~Lincolnshire~925/2162
+120454~Ingham Primary School~LN1~2XT~p~Lincoln~Community school~4~11~Lincolnshire~925/2166
+120457~Legsby Primary School~LN8~3QW~p~Market Rasen~Community school~4~11~Lincolnshire~925/2169
+120461~Marshchapel Infant School~DN36~5SX~p~Grimsby~Community school~2~7~Lincolnshire~925/2174
+120463~The Middle Rasen Primary School~LN8~3TS~p~Market Rasen~Community school~4~11~Lincolnshire~925/2176
+120464~Morton Trentside Primary School~DN21~3AH~p~GAINSBOROUGH~Community school~3~11~Lincolnshire~925/2177
+120465~Nettleton Community Primary School~LN7~6AA~p~Market Rasen~Community school~4~11~Lincolnshire~925/2178
+120466~The New Leake Primary School~PE22~8JB~p~Boston~Community school~4~11~Lincolnshire~925/2179
+120468~Normanby Primary School~LN8~2HE~p~Market Rasen~Community school~4~11~Lincolnshire~925/2181
+120469~Kelsey Primary School~LN7~6EJ~p~Market Rasen~Community school~3~11~Lincolnshire~925/2182
+120471~Osgodby Primary School~LN8~3TA~p~Market Rasen~Community school~4~11~Lincolnshire~925/2185
+120473~Scotter Primary School~DN21~3RY~p~Gainsborough~Community school~4~11~Lincolnshire~925/2188
+120478~Sturton by Stow Primary School~LN1~2BY~p~Lincoln~Community school~4~11~Lincolnshire~925/2195
+120479~Sutton-on-Sea Community Primary School~LN12~2HU~p~Mablethorpe~Community school~5~11~Lincolnshire~925/2196
+120480~Tealby School~LN8~3XU~p~Market Rasen~Community school~4~11~Lincolnshire~925/2197
+120481~The Edward Richardson Primary School, Tetford~LN9~6QQ~p~Horncastle~Community school~4~11~Lincolnshire~925/2198
+120482~Tetney Primary School~DN36~5NG~p~Grimsby~Community school~4~11~Lincolnshire~925/2199
+120483~Toynton All Saints Primary School~PE23~5AQ~p~Spilsby~Community school~3~11~Lincolnshire~925/2201
+120485~Waddingham Primary School~DN21~4SX~p~Gainsborough~Community school~2~11~Lincolnshire~925/2203
+120487~Willoughton Primary School~DN21~5RT~p~Gainsborough~Community school~4~11~Lincolnshire~925/2205
+120488~Wragby Primary School~LN8~5PJ~p~Market Rasen~Community school~4~11~Lincolnshire~925/2206
+120491~Hemswell Cliff Primary School~DN21~5XS~p~Gainsborough~Community school~3~11~Lincolnshire~925/2210
+120492~The Gainsborough Charles Baines Community Primary School~DN21~1TE~p~Gainsborough~Community school~4~11~Lincolnshire~925/2214
+120493~Tattershall Primary School~LN4~4QZ~p~Lincoln~Community school~4~11~Lincolnshire~925/2215
+120496~Winchelsea Primary School Ruskington~NG34~9BY~p~Sleaford~Community school~3~11~Lincolnshire~925/2224
+120497~Holton-le-Clay Junior School~DN36~5DR~p~Grimsby~Community school~7~11~Lincolnshire~925/2229
+120502~Sutton Bridge Westmere Community Primary School~PE12~9TB~p~Spalding~Community school~4~11~Lincolnshire~925/2238
+120506~Bythams Primary School~NG33~4PX~p~Grantham~Community school~4~11~Lincolnshire~925/2243
+120508~Lincoln Birchwood Junior School~LN6~0NL~p~Lincoln~Community school~7~11~Lincolnshire~925/2245
+120509~Leslie Manser Primary School~LN6~0FB~p~Lincoln~Community school~4~11~Lincolnshire~925/2246
+120511~Allington with Sedgebrook Church of England Primary School~NG32~2DY~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3000
+120512~Ancaster CofE Primary School~NG32~3QQ~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3001
+120513~Barrowby Church of England Primary School~NG32~1BX~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3004
+120514~Baston CE Primary School~PE6~9PB~p~Peterborough~Voluntary controlled school~4~11~Lincolnshire~925/3005
+120515~The Billinghay Church of England Primary School~LN4~4HU~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3007
+120518~Denton CofE School~NG32~1LG~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3017
+120519~Digby Church of England School~LN4~3LZ~p~Lincoln~Voluntary controlled school~2~11~Lincolnshire~925/3018
+120520~Dunston St Peter's Church of England Primary School~LN4~2EH~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3021
+120522~St Anne's Church of England Primary School, Grantham~NG31~9ED~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3026
+120524~The Gonerby Hill Foot Church of England Primary School~NG31~8HQ~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3029
+120525~The Harlaxton Church of England Primary School~NG32~1HT~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3031
+120526~Heckington St Andrew's Church of England School~NG34~9RX~p~Sleaford~Voluntary controlled school~4~11~Lincolnshire~925/3033
+120528~The Leasingham St Andrew's Church of England Primary School~NG34~8JS~p~Sleaford~Voluntary controlled school~4~11~Lincolnshire~925/3037
+120530~Mrs Mary King's CofE (Controlled) Primary School~LN4~3RB~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3041
+120532~Navenby Church of England Primary School~LN5~0EP~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3045
+120533~The North Hykeham All Saints Church of England Primary School~LN6~9AB~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3047
+120534~The Potterhanworth Church of England Primary School~LN4~2DT~p~Lincoln~Voluntary controlled school~2~11~Lincolnshire~925/3050
+120536~The Ropsley Church of England Primary School~NG33~4BT~p~Grantham~Voluntary controlled school~4~11~Lincolnshire~925/3052
+120537~St Lawrence Church of England Primary School~LN6~5UZ~p~LINCOLN~Voluntary controlled school~4~11~Lincolnshire~925/3056
+120539~Swinderby All Saints Church of England Primary School~LN6~9LU~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3066
+120540~The St Michael's Church of England Primary School, Thorpe on the Hill~LN6~9BN~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3068
+120541~The Uffington Church of England Primary School~PE9~4SU~p~Stamford~Voluntary controlled school~4~11~Lincolnshire~925/3070
+120542~The Welbourn Church of England Primary School~LN5~0NH~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3071
+120544~The Claypole Church of England Primary School~NG23~5BQ~p~Newark~Voluntary controlled school~4~11~Lincolnshire~925/3078
+120548~The Gedney Hill Church of England VC Primary School~PE12~0NL~p~Spalding~Voluntary controlled school~4~11~Lincolnshire~925/3088
+120549~The Holbeach St Mark's Church of England Primary School~PE12~8DZ~p~Spalding~Voluntary controlled school~3~11~Lincolnshire~925/3089
+120551~St Bartholomews CofE Primary School~PE11~3QJ~p~Spalding~Voluntary controlled school~4~11~Lincolnshire~925/3092
+120552~Quadring Cowley & Brown's Primary School~PE11~4SQ~p~Spalding~Voluntary controlled school~4~11~Lincolnshire~925/3093
+120554~Weston Hills CofE Primary School~PE12~6DL~p~Spalding~Voluntary controlled school~4~11~Lincolnshire~925/3096
+120556~The Donington Cowley Endowed Primary School~PE11~4TR~p~Spalding~Voluntary controlled school~4~11~Lincolnshire~925/3098
+120561~The St Faith and St Martin Church of England Junior School, Lincoln~LN1~1LW~p~Lincoln~Voluntary controlled school~7~11~Lincolnshire~925/3107
+120562~The St Faith's Church of England Infant and Nursery School, Lincoln~LN1~1QS~p~Lincoln~Voluntary controlled school~3~7~Lincolnshire~925/3108
+120563~The Lincoln St Peter at Gowts Church of England Primary School~LN5~7TA~p~LINCOLN~Voluntary controlled school~2~11~Lincolnshire~925/3111
+120565~Binbrook CofE Primary School~LN8~6DU~p~Market Rasen~Voluntary controlled school~4~11~Lincolnshire~925/3116
+120566~The St Peter and St Paul C of E Primary School~PE24~5ED~p~Skegness~Voluntary controlled school~4~11~Lincolnshire~925/3118
+120568~Corringham CofE VC Primary School~DN21~5QS~p~Gainsborough~Voluntary controlled school~4~11~Lincolnshire~925/3120
+120569~Dunholme St Chad's Church of England Primary School~LN2~3NE~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3121
+120570~Fiskerton Church of England Primary School~LN3~4HU~p~Lincoln~Voluntary controlled school~3~11~Lincolnshire~925/3122
+120571~Grasby All Saints Church of England Primary School~DN38~6AU~p~Barnetby~Voluntary controlled school~3~11~Lincolnshire~925/3123
+120572~The Hackthorn Church of England Primary School~LN2~3PF~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3124
+120573~Halton Holegate CofE Primary School~PE23~5PB~p~SPILSBY~Voluntary controlled school~3~11~Lincolnshire~925/3125
+120574~St Michael's Church of England School, Louth~LN11~9AR~p~Louth~Voluntary controlled school~4~11~Lincolnshire~925/3128
+120576~The Mareham-le-Fen Church of England Primary School~PE22~7QB~p~Boston~Voluntary controlled school~5~11~Lincolnshire~925/3130
+120577~The Market Rasen Church of England Primary School~LN8~3BL~p~Market Rasen~Voluntary controlled school~4~11~Lincolnshire~925/3131
+120578~Newton-on-Trent CofE Primary School~LN1~2JS~p~Lincoln~Voluntary controlled school~2~11~Lincolnshire~925/3132
+120579~The North Cotes Church of England Primary School~DN36~5UZ~p~North Cotes~Voluntary controlled school~4~11~Lincolnshire~925/3133
+120580~North Cockerington Church of England Primary School~LN11~7EP~p~Louth~Voluntary controlled school~4~11~Lincolnshire~925/3134
+120581~Reepham Church of England Primary School~LN3~4DP~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3136
+120583~Saxilby Church of England Primary School~LN1~2QJ~p~Lincoln~Voluntary controlled school~3~11~Lincolnshire~925/3139
+120584~Scamblesby Church of England Primary School~LN11~9XG~p~Louth~Voluntary controlled school~4~11~Lincolnshire~925/3140
+120585~Scampton Church of England Primary School~LN1~2SD~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3141
+120588~The St Margaret's Church of England School, Withern~LN13~0NB~p~Alford~Voluntary controlled school~4~11~Lincolnshire~925/3152
+120589~Bardney Church of England and Methodist Primary School~LN3~5XJ~p~Lincoln~Voluntary controlled school~2~11~Lincolnshire~925/3154
+120590~Caistor CofE and Methodist Primary School~LN7~6LY~p~Market Rasen~Voluntary controlled school~3~11~Lincolnshire~925/3156
+120594~Brant Broughton Church of England and Methodist Primary School~LN5~0RP~p~Lincoln~Voluntary controlled school~4~11~Lincolnshire~925/3163
+120596~The Holbeach William Stukeley Church of England Voluntary Aided Primary School~PE12~7HG~p~Spalding~Voluntary aided school~4~11~Lincolnshire~925/3167
+120597~East Wold Church of England Primary School~LN11~8LD~p~Louth~Voluntary controlled school~4~11~Lincolnshire~925/3168
+120601~The St Sebastian's Church of England Primary School, Great Gonerby~NG31~8LB~p~Grantham~Voluntary aided school~4~11~Lincolnshire~925/3313
+120602~Great Ponton Church of England School~NG33~5DT~p~Grantham~Voluntary aided school~4~11~Lincolnshire~925/3314
+120605~The Marston Thorold's Charity Church of England School~NG32~2HQ~p~Grantham~Voluntary aided school~4~11~Lincolnshire~925/3321
+120606~The St Gilbert of Sempringham Church of England Primary School, Pointon~NG34~0NA~p~Sleaford~Voluntary aided school~2~11~Lincolnshire~925/3322
+120607~St George's Church of England Aided Primary School~PE9~1SX~p~Stamford~Voluntary aided school~4~11~Lincolnshire~925/3325
+120613~The Spalding St John the Baptist Church of England Primary School~PE11~1JQ~p~Spalding~Voluntary aided school~4~11~Lincolnshire~925/3339
+120614~The Tydd St Mary Church of England Primary School~PE13~5QY~p~Wisbech~Voluntary aided school~4~11~Lincolnshire~925/3340
+120619~Blyton Cum Laughton Church of England School~DN21~3JX~p~Gainsborough~Voluntary aided school~4~11~Lincolnshire~925/3350
+120623~The Kirkby-on-Bain Church of England Primary School~LN10~6YW~p~Woodhall Spa~Voluntary aided school~4~11~Lincolnshire~925/3359
+120625~Frances Olive Anderson Church of England (Aided) Primary School~DN21~5EP~p~Gainsborough~Voluntary aided school~4~11~Lincolnshire~925/3361
+120626~The Nettleham Church of England Voluntary Aided Junior School~LN2~2PE~p~NETTLEHAM, LINCOLN~Voluntary aided school~7~11~Lincolnshire~925/3364
+120627~Partney Church of England Aided Primary School~PE23~4PX~p~Spilsby~Voluntary aided school~3~11~Lincolnshire~925/3366
+120628~The Sibsey Free Primary School~PE22~0RR~p~Boston~Voluntary controlled school~4~11~Lincolnshire~925/3170
+120629~Stickney Church of England Primary School~PE22~8AX~p~Boston~Voluntary controlled school~2~11~Lincolnshire~925/3171
+120630~The Lincoln Bishop King Church of England Primary School~LN5~8EU~p~Lincoln~Voluntary aided school~3~11~Lincolnshire~925/3505
+120642~Spalding High School~PE11~2PJ~s~Spalding~Community school~11~18~Lincolnshire~925/4027
+120655~The Queen Elizabeth's High School, Gainsborough~DN21~2ST~s~Gainsborough~Community school~11~18~Lincolnshire~925/4065
+120674~Cranwell Primary School (Foundation)~NG34~8HH~p~Sleaford~Foundation school~4~11~Lincolnshire~925/5207
+120683~The Butterwick Pinchbeck's Endowed CofE Primary School~PE22~0HU~p~Boston~Voluntary aided school~5~11~Lincolnshire~925/5216
+120684~Grimoldby Primary School~LN11~8SW~p~Louth~Foundation school~3~11~Lincolnshire~925/5217
+120686~The Lancaster School~LN6~0QQ~p~LINCOLN~Foundation school~3~7~Lincolnshire~925/5219
+120689~Barkston and Syston CofE Primary School~NG32~2NB~p~Grantham~Voluntary aided school~4~11~Lincolnshire~925/5222
+120692~North Somercotes CofE Primary School~LN11~7QB~p~Louth~Foundation school~4~11~Lincolnshire~925/5225
+120695~William Hildyard Church of England Primary and Nursery School~PE6~8HZ~p~Market Deeping~Voluntary aided school~4~11~Lincolnshire~925/5228
+120753~The Pilgrim School~PE20~3RQ~X~Boston~Community special school~4~16~Lincolnshire~925/7012
+120754~The Lincoln St Christopher's School~LN6~8AR~X~Lincoln~Community special school~3~19~Lincolnshire~925/7015
+120755~The St Francis Special School, Lincoln~LN1~3TJ~X~Lincoln~Community special school~2~19~Lincolnshire~925/7016
+120765~Emneth Nursery School~PE14~8AY~n~Wisbech~Local authority nursery school~0~5~Norfolk~926/1001
+120766~King's Lynn Nursery School~PE30~5PT~n~King's Lynn~Local authority nursery school~2~5~Norfolk~926/1002
+120767~Earlham Nursery School~NR5~8DB~n~Norwich~Local authority nursery school~2~5~Norfolk~926/1005
+120777~Aldborough Primary School~NR11~7PH~p~Norwich~Foundation school~4~11~Norfolk~926/2000
+120781~Bacton Primary School~NR12~0EY~p~Norwich~Community school~2~11~Norfolk~926/2007
+120783~Barford Primary School~NR9~4AB~p~Norwich~Community school~4~11~Norfolk~926/2010
+120784~The Bawburgh School~NR9~3LR~p~Norwich~Community school~4~11~Norfolk~926/2012
+120788~Blofield Primary School~NR13~4PL~p~Blofield~Community school~4~11~Norfolk~926/2017
+120789~Bressingham Primary School~IP22~2AR~p~Diss~Foundation school~5~11~Norfolk~926/2021
+120794~Buxton Primary School~NR10~5EZ~p~Norwich~Foundation school~4~11~Norfolk~926/2032
+120795~Caister Junior School~NR30~5ET~p~Great Yarmouth~Community school~7~11~Norfolk~926/2033
+120796~Caister Infant With Nursery School~NR30~5ET~p~Great Yarmouth~Community school~2~7~Norfolk~926/2034
+120798~Colby Primary School~NR11~7EA~p~Norwich~Community school~4~11~Norfolk~926/2038
+120808~Freethorpe Community Primary and Nursery School~NR13~3NZ~p~Norwich~Community school~2~11~Norfolk~926/2064
+120809~Frettenham Primary School~NR12~7LL~p~Norwich~Community school~5~11~Norfolk~926/2065
+120812~Great Ellingham Primary School~NR17~1HX~p~Attleborough~Community school~4~11~Norfolk~926/2070
+120815~Hempnall Primary School~NR15~2AD~p~Norwich~Community school~5~11~Norfolk~926/2078
+120816~Hemsby Primary School~NR29~4LH~p~Great Yarmouth~Community school~2~11~Norfolk~926/2079
+120817~Hevingham Primary School~NR10~5NH~p~Norwich~Foundation school~2~11~Norfolk~926/2081
+120818~Hingham Primary School~NR9~4JB~p~Norwich~Community school~5~11~Norfolk~926/2083
+120821~Holt Community Primary School~NR25~6SG~p~Holt~Community school~4~11~Norfolk~926/2087
+120822~Horning Community Primary School~NR12~8PX~p~Norwich~Community school~2~11~Norfolk~926/2089
+120825~Langham Village School~NR25~7DG~p~Holt~Community school~4~11~Norfolk~926/2096
+120827~Little Melton Primary School~NR9~3AD~p~Norwich~Community school~5~11~Norfolk~926/2101
+120835~Mundesley Infant School~NR11~8LE~p~Norwich~Community school~4~7~Norfolk~926/2115
+120836~Northrepps Primary School~NR27~0LG~p~Cromer~Community school~2~11~Norfolk~926/2119
+120840~Ormesby Village Infant School~NR29~3RY~p~Great Yarmouth~Community school~5~7~Norfolk~926/2124
+120841~Poringland Primary School~NR14~7RF~p~Norwich~Community school~3~11~Norfolk~926/2127
+120843~Rackheath Primary School~NR13~6SL~p~Norwich~Community school~4~11~Norfolk~926/2130
+120847~Rocklands Community Primary School~NR17~1TP~p~Attleborough~Community school~4~11~Norfolk~926/2135
+120848~Roydon Primary School~IP22~5QU~p~Diss~Community school~4~11~Norfolk~926/2138
+120851~Sheringham Community Primary School~NR26~8UH~p~Sheringham~Community school~3~11~Norfolk~926/2142
+120852~Sprowston Junior School~NR7~8EW~p~Norwich~Community school~7~11~Norfolk~926/2146
+120853~Sprowston Infant School~NR7~8EW~p~Norwich~Community school~4~7~Norfolk~926/2147
+120856~Swanton Abbott Community Primary School~NR10~5DZ~p~Norwich~Community school~4~11~Norfolk~926/2153
+120859~St William's Primary School~NR7~0AJ~p~Norwich~Community school~3~11~Norfolk~926/2161
+120862~Trowse Primary School~NR14~8TU~p~Trowse~Community school~4~11~Norfolk~926/2167
+120863~Tunstead Primary School~NR12~8AH~p~Norwich~Community school~4~11~Norfolk~926/2168
+120866~Woodton Primary School~NR35~2LL~p~Bungay~Community school~5~11~Norfolk~926/2180
+120867~Browick Road Primary and Nursery School~NR18~0QW~p~Wymondham~Community school~4~11~Norfolk~926/2184
+120883~Terrington St John Primary School~PE14~7SG~p~Wisbech~Community school~4~11~Norfolk~926/2220
+120884~Tilney St Lawrence Community Primary School~PE34~4QZ~p~King's Lynn~Community school~4~11~Norfolk~926/2223
+120887~Walpole Highway Primary School~PE14~7QQ~p~Wisbech~Community school~4~11~Norfolk~926/2228
+120888~Watlington Community Primary School~PE33~0HU~p~King's Lynn~Community school~4~11~Norfolk~926/2229
+120890~West Walton Community Primary School~PE14~7HA~p~Wisbech~Community school~4~11~Norfolk~926/2233
+120896~Spixworth Infant School~NR10~3PX~p~Norwich~Community school~5~7~Norfolk~926/2240
+120899~West Winch Primary School~PE33~0LA~p~King's Lynn~Community school~4~11~Norfolk~926/2245
+120903~South Wootton Infant School~PE30~3LJ~p~King's Lynn~Community school~4~7~Norfolk~926/2249
+120904~Cecil Gowing Infant School~NR7~8NZ~p~Norwich~Community school~2~7~Norfolk~926/2251
+120905~Redcastle Family School~IP24~3PU~p~Thetford~Community school~2~11~Norfolk~926/2252
+120906~Fairstead Community Primary and Nursery School~PE30~4RR~p~King's Lynn~Community school~3~11~Norfolk~926/2253
+120908~Suffield Park Infant and Nursery School, Cromer~NR27~0AD~p~Cromer~Community school~4~7~Norfolk~926/2259
+120909~Brundall Primary School~NR13~5JX~p~Norwich~Community school~4~11~Norfolk~926/2261
+120910~Stoke Holy Cross Primary School~NR14~8LY~p~Norwich~Community school~4~11~Norfolk~926/2263
+120911~Bure Valley School~NR11~6JZ~p~Norwich~Foundation school~7~11~Norfolk~926/2264
+120912~Woodland View Junior School~NR10~3PY~p~Norwich~Community school~7~11~Norfolk~926/2265
+120913~Falcon Junior School~NR7~8NT~p~Norwich~Community school~7~11~Norfolk~926/2266
+120914~White Woman Lane Junior School~NR6~7JA~p~Norwich~Community school~7~11~Norfolk~926/2267
+120917~Ormesby Village Junior School~NR29~3LA~p~Great Yarmouth~Community school~7~11~Norfolk~926/2272
+120918~Hethersett Woodside Primary & Nursery School~NR9~3GN~p~Norwich~Community school~4~11~Norfolk~926/2274
+120920~St John's Community Primary School and Nursery~NR12~8NX~p~Norwich~Community school~4~11~Norfolk~926/2279
+120922~Ashleigh Primary School and Nursery, Wymondham~NR18~0HL~p~Wymondham~Community school~4~11~Norfolk~926/2281
+120928~Avenue Junior School~NR2~3HP~p~Norwich~Community school~7~11~Norfolk~926/2291
+120932~Magdalen Gates Primary School~NR3~1NG~p~Norwich~Community school~4~11~Norfolk~926/2295
+120954~West Earlham Infant and Nursery School~NR5~8HT~p~Norwich~Community school~2~7~Norfolk~926/2317
+120958~West Earlham Junior School~NR5~8HT~p~Norwich~Community school~7~11~Norfolk~926/2321
+120972~St. George's Primary School & St. George's Nursery School, Great Yarmouth~NR30~3BQ~p~Great Yarmouth~Community school~3~11~Norfolk~926/2344
+120973~North Denes Primary School and Nursery~NR30~4HF~p~Great Yarmouth~Community school~2~11~Norfolk~926/2346
+120982~Hillside Primary School~NR31~8PA~p~Great Yarmouth~Community school~4~11~Norfolk~926/2357
+120987~Dereham, Toftwood Community Junior School~NR19~1JB~p~Dereham~Community school~7~11~Norfolk~926/2367
+120988~John of Gaunt Infant and Nursery School~NR11~6JZ~p~Norwich~Foundation school~2~7~Norfolk~926/2368
+120990~Mulbarton Primary School~NR14~8JG~p~Norwich~Community school~4~11~Norfolk~926/2371
+120995~Drake Primary School~IP24~1JW~p~Thetford~Community school~4~11~Norfolk~926/2377
+120999~Sparhawk Infant School & Nursery~NR7~8BU~p~Norwich~Community school~3~7~Norfolk~926/2382

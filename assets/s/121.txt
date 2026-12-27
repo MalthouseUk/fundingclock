@@ -1,0 +1,314 @@
+121000~Mundesley Junior School~NR11~8LE~p~Norwich~Community school~7~11~Norfolk~926/2383
+121011~St Mary's Community Primary School, Beetley~NR20~4BW~p~Dereham~Community school~4~11~Norfolk~926/2409
+121013~Downham Market, Hillcrest Primary School~PE38~9ND~p~Downham Market~Community school~5~11~Norfolk~926/2411
+121017~Coltishall Primary School~NR12~7HA~p~Norwich~Community school~5~11~Norfolk~926/2415
+121018~Chapel Break Infant School~NR5~9LU~p~Norwich~Community school~4~7~Norfolk~926/2416
+121019~East Harling Primary School and Nursery~NR16~2NQ~p~Norwich~Foundation school~3~11~Norfolk~926/2417
+121022~Terrington St Clement Community School~PE34~4LZ~p~Kings Lynn~Community school~3~11~Norfolk~926/2420
+121026~Ashill Voluntary Controlled Primary School~IP25~7AP~p~Thetford~Voluntary controlled school~4~11~Norfolk~926/3003
+121027~St Michael's Church of England VA Primary and Nursery School~NR11~6EX~p~Norwich~Voluntary aided school~3~11~Norfolk~926/3004
+121035~Ellingham VC Primary School~NR35~2PZ~p~Bungay~Voluntary controlled school~5~11~Norfolk~926/3027
+121036~Erpingham Voluntary Controlled Church of England Primary School~NR11~7QY~p~Norwich~Voluntary controlled school~2~11~Norfolk~926/3028
+121037~Edmund de Moundeford VC Primary School, Feltwell~IP26~4DB~p~Thetford~Voluntary controlled school~5~11~Norfolk~926/3030
+121040~Hapton Church of England Voluntary Aided Primary School~NR15~1AD~p~Norwich~Voluntary aided school~4~11~Norfolk~926/3038
+121041~Hainford VC Primary School~NR10~3BQ~p~Norwich~Voluntary controlled school~5~11~Norfolk~926/3041
+121042~Hethersett VC Primary School~NR9~3DB~p~Norwich~Voluntary controlled school~4~11~Norfolk~926/3043
+121050~Old Catton CofE VC Junior School~NR6~7DS~p~Norwich~Voluntary controlled school~7~11~Norfolk~926/3060
+121053~Salhouse CofE Primary School~NR13~6RJ~p~Salhouse~Voluntary controlled school~2~11~Norfolk~926/3066
+121054~Saxlingham Nethergate CofE VC Primary School~NR15~1TD~p~Norwich~Voluntary controlled school~4~11~Norfolk~926/3067
+121059~Heartwood CofE VC Primary & Nursery School~PE37~7RF~p~Swaffham~Voluntary controlled school~3~11~Norfolk~926/3081
+121061~Tasburgh Church of England Voluntary Controlled Primary School~NR15~1NU~p~Norwich~Voluntary controlled school~5~11~Norfolk~926/3084
+121062~Taverham VC CE Junior School~NR8~6SX~p~Norwich~Voluntary controlled school~7~11~Norfolk~926/3085
+121063~Thurton Primary School~NR14~6AT~p~Norwich~Voluntary controlled school~4~11~Norfolk~926/3088
+121066~Worstead Church of England Primary School~NR28~9RQ~p~North Walsham~Voluntary aided school~4~11~Norfolk~926/3094
+121067~Scarning Voluntary Controlled Primary School~NR19~2PW~p~Dereham~Voluntary controlled school~4~11~Norfolk~926/3096
+121069~Denver Voluntary Controlled Primary School~PE38~0DP~p~Downham Market~Voluntary controlled school~4~11~Norfolk~926/3100
+121081~Fleggburgh CofE Primary School~NR29~3AG~p~Great Yarmouth~Voluntary controlled school~4~11~Norfolk~926/3119
+121082~St Faiths CofE Primary School~NR10~3LF~p~Norwich.~Voluntary controlled school~5~11~Norfolk~926/3120
+121083~Swanton Morley VC Primary School~NR20~4PX~p~Dereham~Voluntary controlled school~4~11~Norfolk~926/3121
+121086~Hindringham Church of England Primary School~NR21~0PL~p~Fakenham~Voluntary aided school~5~11~Norfolk~926/3126
+121087~Great Massingham CofE Primary School~PE32~2EY~p~King's Lynn~Voluntary controlled school~4~11~Norfolk~926/3127
+121090~Neatishead Church of England Primary School~NR12~8XN~p~Norwich~Voluntary controlled school~5~11~Norfolk~926/3131
+121092~Harpley CofE VC Primary School~PE31~6DY~p~King's Lynn~Voluntary controlled school~4~11~Norfolk~926/3133
+121093~St Nicholas Priory CofE VA Primary School and Nursery~NR30~1NL~p~Great Yarmouth~Voluntary aided school~3~11~Norfolk~926/3136
+121095~Wreningham VC Primary School~NR16~1AW~p~Norwich~Voluntary controlled school~4~11~Norfolk~926/3138
+121096~Brooke Voluntary Controlled Church of England Primary School~NR15~1HP~p~Norwich~Voluntary controlled school~4~11~Norfolk~926/3139
+121097~Homefield VC CofE Primary School~NR31~8NS~p~Great Yarmouth~Voluntary controlled school~3~11~Norfolk~926/3140
+121108~Blakeney Church of England Voluntary Aided Primary School~NR25~7NJ~p~Holt~Voluntary aided school~4~11~Norfolk~926/3306
+121110~Carleton Rode Church of England Voluntary Aided Primary School~NR16~1RW~p~Norwich~Voluntary aided school~4~11~Norfolk~926/3309
+121113~Cringleford CE VA Primary School~NR4~7JR~p~Norwich~Voluntary aided school~5~11~Norfolk~926/3313
+121117~Forncett St Peter Church of England Voluntary Aided Primary School~NR16~1LT~p~Norwich~Voluntary aided school~4~11~Norfolk~926/3322
+121123~Overstrand, the Belfry, Church of England Voluntary Aided Primary School~NR27~0NT~p~Cromer~Voluntary aided school~4~11~Norfolk~926/3349
+121128~All Saints Church of England Voluntary Aided Primary School, Winfarthing~IP22~2DZ~p~Diss~Voluntary aided school~4~11~Norfolk~926/3369
+121134~Ingoldisthorpe Church of England Voluntary Aided Primary School~PE31~6PE~p~King's Lynn~Voluntary aided school~3~11~Norfolk~926/3383
+121135~Ashwicken Church of England Voluntary Aided Primary School~PE32~1LY~p~King's Lynn~Voluntary aided school~5~11~Norfolk~926/3385
+121146~St Michael's VA Junior School~NR5~9LA~p~Norwich~Voluntary aided school~7~11~Norfolk~926/3405
+121147~Alpington and Bergh Apton Church of England Voluntary Aided Primary School~NR14~7NH~p~Norwich~Voluntary aided school~4~11~Norfolk~926/3406
+121149~St Andrew's CofE VA Primary School, Lopham~IP22~2LR~p~Diss~Voluntary aided school~4~11~Norfolk~926/3408
+121150~Fairhaven Church of England Voluntary Aided Primary School~NR13~6DZ~p~Norwich~Voluntary aided school~4~11~Norfolk~926/3409
+121164~Aylsham High School~NR11~6AN~s~Norwich~Foundation school~11~16~Norfolk~926/4046
+121190~Hunstanton Primary School~PE36~5DY~p~Hunstanton~Foundation school~4~11~Norfolk~926/5200
+121197~South Wootton Junior School~PE30~3JZ~p~King's Lynn~Foundation school~7~11~Norfolk~926/5207
+121199~Barnham Broom Church of England Voluntary Aided Primary School~NR9~4BU~p~Norwich~Voluntary aided school~4~11~Norfolk~926/5209
+121202~Rollesby Primary School~NR29~5EH~p~Great Yarmouth~Foundation school~2~11~Norfolk~926/5212
+121205~Wicklewood Primary School and Nursery~NR18~9QJ~p~Wymondham~Foundation school~2~11~Norfolk~926/5215
+121206~Toftwood Infant School~NR19~1LS~p~Dereham~Foundation school~3~7~Norfolk~926/5216
+121254~Sidestrand Hall School~NR27~0NH~X~Cromer~Foundation special school~7~19~Norfolk~926/7001
+121256~Fred Nicholson School~PE37~7BB~X~Swaffham~Foundation special school~3~19~Norfolk~926/7004
+121257~Hall School~NR6~7AD~X~Norwich~Foundation special school~3~19~Norfolk~926/7006
+121258~Sheringham Woodfields School~NR26~8ND~X~Sheringham~Foundation special school~3~19~Norfolk~926/7007
+121260~Chapel Green School~NR17~1RF~X~Old Buckenham~Foundation special school~3~19~Norfolk~926/7010
+121261~The Clare School~NR4~7AU~X~Norwich~Foundation special school~3~19~Norfolk~926/7013
+121262~The Parkside School, Norwich~NR2~3JA~X~Norwich~Foundation special school~7~18~Norfolk~926/7014
+121264~Harford Manor School, Norwich~NR2~2LN~X~Norwich~Foundation special school~4~19~Norfolk~926/7016
+121265~John Grant School, Caister-on-Sea~NR30~5QW~X~Great Yarmouth~Foundation special school~4~19~Norfolk~926/7020
+121266~St Paul's Nursery School~YO24~4BD~n~York~Local authority nursery school~2~5~York~816/1000
+121267~Childhaven Community Nursery School~YO11~1UB~n~Scarborough~Local authority nursery school~2~5~North Yorkshire~815/1001
+121268~Brougham Street Nursery School~BD23~2ES~n~Skipton~Local authority nursery school~0~5~North Yorkshire~815/1002
+121269~Otley Street Community Nursery School~BD23~1ET~n~Skipton~Local authority nursery school~2~5~North Yorkshire~815/1003
+121270~Danesgate Community~YO10~4PB~A~York~Pupil referral unit~5~16~York~816/1100
+121276~Dringhouses Primary School~YO24~1HW~p~York~Community school~4~11~York~816/2007
+121277~Fishergate Primary School~YO10~4AP~p~York~Community school~3~11~York~816/2008
+121283~Clifton Green Primary School~YO30~6JA~p~York~Community school~3~11~York~816/2018
+121296~Goathland Primary School~YO22~5ND~p~Whitby~Community school~3~11~North Yorkshire~815/2043
+121299~Ralph Butterfield Primary School~YO32~3LS~p~York~Community school~4~11~York~816/2058
+121301~Staithes, Seton Community Primary School~TS13~5AU~p~Saltburn-by-the-Sea~Community school~2~11~North Yorkshire~815/2061
+121302~Hunton and Arrathorne Community Primary School~DL8~1QB~p~Bedale~Community school~4~11~North Yorkshire~815/2063
+121306~Nawton Community Primary School~YO62~7SF~p~York~Community school~3~11~North Yorkshire~815/2075
+121308~Applegarth Primary School~DL7~8QF~p~Northallerton~Community school~4~11~North Yorkshire~815/2080
+121309~North and South Cowton Community Primary School~DL7~0HF~p~Northallerton~Community school~4~11~North Yorkshire~815/2081
+121311~Reeth Community Infant School~DL11~6SP~p~Richmond~Community school~3~7~North Yorkshire~815/2096
+121312~Romanby Primary School~DL7~8BL~p~Northallerton~Community school~4~11~North Yorkshire~815/2097
+121313~Rosedale Abbey Community Primary School~YO18~8SA~p~Pickering~Community school~3~11~North Yorkshire~815/2098
+121314~Barrowcliff School~YO12~6NQ~p~Scarborough~Community school~5~11~North Yorkshire~815/2108
+121319~Gladstone Road Primary School~YO12~7DD~p~Scarborough~Community school~4~11~North Yorkshire~815/2117
+121321~Scarborough, Northstead Community Primary School~YO12~6LP~p~Scarborough~Community school~4~11~North Yorkshire~815/2120
+121322~Slingsby Community Primary School~YO62~4AA~p~York~Community school~4~11~North Yorkshire~815/2132
+121323~Snape Community Primary School~DL8~2TF~p~Bedale~Community school~3~11~North Yorkshire~815/2133
+121324~Stillington Primary School~YO61~1LA~p~York~Community school~3~11~North Yorkshire~815/2138
+121331~Easingwold Community Primary School~YO61~3HJ~p~York~Community school~4~11~North Yorkshire~815/2164
+121332~Dishforth Airfield Community Primary School~YO7~3DL~p~Thirsk~Community school~3~11~North Yorkshire~815/2165
+121333~Leeming RAF Community Primary School~DL7~9NQ~p~Northallerton~Community school~4~11~North Yorkshire~815/2166
+121334~Colburn Community Primary School~DL9~4LS~p~Catterick Garrison~Community school~3~11~North Yorkshire~815/2167
+121336~Scarborough, Overdale Community Primary School~YO11~3XJ~p~Scarborough~Community school~2~11~North Yorkshire~815/2170
+121337~Linton-on-Ouse Primary School~YO30~2BD~p~York~Community school~3~11~North Yorkshire~815/2171
+121338~Catterick Garrison, Le Cateau Community Primary School~DL9~4ED~p~Catterick Garrison~Community school~3~11~North Yorkshire~815/2173
+121342~Sheriff Hutton Primary School~YO60~6SH~p~York~Community school~2~11~North Yorkshire~815/2186
+121344~Wavell Community Primary School~DL9~3BJ~p~Catterick Garrison~Community school~3~11~North Yorkshire~815/2189
+121349~Wheatcroft Community Primary School~YO11~3BW~p~Scarborough~Community school~4~11~North Yorkshire~815/2206
+121356~Pickering Community Junior School~YO18~8AJ~p~Pickering~Community school~7~11~North Yorkshire~815/2222
+121357~Seamer and Irton Community Primary School~YO12~4QX~p~Scarborough~Community school~4~11~North Yorkshire~815/2223
+121358~Cayton Community Primary School~YO11~3NN~p~Scarborough~Community school~4~11~North Yorkshire~815/2224
+121360~Stockton-on-the-Forest Primary School~YO32~9UP~p~York~Community school~4~11~York~816/2227
+121361~Hutton Rudby Primary School~TS15~0EQ~p~Yarm~Community school~4~11~North Yorkshire~815/2228
+121362~Lindhead School~YO13~0DG~p~Scarborough~Community school~4~11~North Yorkshire~815/2233
+121363~Pickering Community Infant School~YO18~7AT~p~Pickering~Community school~3~7~North Yorkshire~815/2235
+121365~Thirsk Community Primary School~YO7~1SL~p~Thirsk~Community school~2~11~North Yorkshire~815/2237
+121366~Wigginton Primary School~YO32~2FZ~p~York~Community school~4~11~York~816/2240
+121367~Headlands Primary School~YO32~2YH~p~York~Community school~4~11~York~816/2241
+121368~Alverton Primary School~DL6~1RB~p~Northallerton~Community school~3~11~North Yorkshire~815/2242
+121370~Amotherby Community Primary School~YO17~6TG~p~Malton~Community school~5~11~North Yorkshire~815/2246
+121371~Appleton Wiske Community Primary School~DL6~2AA~p~Northallerton~Community school~4~11~North Yorkshire~815/2247
+121372~Brompton Community Primary School~DL6~2RE~p~Northallerton~Community school~3~11~North Yorkshire~815/2249
+121373~Brompton and Sawdon Community Primary School~YO13~9DL~p~Scarborough~Community school~3~11~North Yorkshire~815/2250
+121377~East Ayton Community Primary School~YO13~9EW~p~Scarborough~Community school~3~11~North Yorkshire~815/2257
+121380~Bentham Community Primary School~LA2~7BP~p~LANCASTER~Community school~4~11~North Yorkshire~815/2305
+121382~Boroughbridge Primary School~YO51~9EB~p~York~Community school~3~11~North Yorkshire~815/2309
+121388~Cowling Community Primary School~BD22~0DF~p~Keighley~Community school~4~11~North Yorkshire~815/2317
+121391~Kettlesing Felliscliffe Community Primary School~HG3~2LB~p~Harrogate~Community school~4~11~North Yorkshire~815/2321
+121392~Giggleswick Primary School~BD24~0BJ~p~Settle~Community school~4~11~North Yorkshire~815/2324
+121395~Harrogate, Grove Road Community Primary School~HG1~5EP~p~Harrogate~Community school~3~11~North Yorkshire~815/2329
+121402~Hellifield Community Primary School~BD23~4HA~p~Skipton~Community school~4~11~North Yorkshire~815/2336
+121404~Glasshouses Community Primary School~HG3~5QH~p~Harrogate~Community school~4~11~North Yorkshire~815/2338
+121406~Kettlewell Primary School~BD23~5HX~p~Skipton~Community school~4~11~North Yorkshire~815/2343
+121411~Beckwithshaw Community Primary School~HG3~1QW~p~Harrogate~Community school~4~11~North Yorkshire~815/2348
+121413~Scotton Lingerfield Primary School~HG5~9JA~p~Knaresborough~Community school~4~11~North Yorkshire~815/2350
+121415~Sicklinghall Community Primary School~LS22~4BD~p~Wetherby~Community school~4~11~North Yorkshire~815/2354
+121417~Skipton, Water Street Community Primary School~BD23~1PE~p~Skipton~Community school~4~11~North Yorkshire~815/2356
+121419~Staveley Community Primary School~HG5~9LQ~p~Knaresborough~Community school~3~11~North Yorkshire~815/2358
+121420~Sutton-in-Craven Community Primary School~BD20~7ES~p~Keighley~Community school~4~11~North Yorkshire~815/2359
+121421~Thornton in Craven Community Primary School~BD23~3SX~p~Thornton-in-Craven~Community school~3~11~North Yorkshire~815/2360
+121423~Whitley and Eggborough Community Primary School~DN14~0WE~p~Goole~Community school~4~11~North Yorkshire~815/2363
+121427~Moorside Primary School & Nursery~HG4~1SU~p~Ripon~Community school~4~11~North Yorkshire~815/2367
+121436~Thorpe Willoughby Community Primary School~YO8~9NX~p~Selby~Community school~3~11~North Yorkshire~815/2381
+121444~Barwic Parade Community Primary School, Selby~YO8~8DJ~p~Selby~Community school~2~11~North Yorkshire~815/2390
+121445~Ingleton Primary School~LA6~3DY~p~Carnforth~Community school~3~11~North Yorkshire~815/2391
+121447~Glusburn Community Primary School~BD20~8PJ~p~Keighley~Community school~3~11~North Yorkshire~815/2393
+121448~Barlby Bridge Community Primary School~YO8~5AA~p~York~Community school~3~11~North Yorkshire~815/2400
+121449~Barlby Community Primary School~YO8~5JQ~p~Selby~Community school~3~11~North Yorkshire~815/2401
+121450~Hemingbrough Community Primary School~YO8~6QS~p~Selby~Community school~5~11~North Yorkshire~815/2402
+121451~Hunmanby Primary School~YO14~0QH~p~Filey~Community school~2~11~North Yorkshire~815/2403
+121452~Langton Primary School~YO17~9QP~p~Malton~Community school~4~11~North Yorkshire~815/2404
+121453~Leavening Community Primary School~YO17~9SW~p~Malton~Community school~2~11~North Yorkshire~815/2405
+121455~North Duffield Community Primary School~YO8~5RZ~p~Selby~Community school~4~11~North Yorkshire~815/2407
+121456~Norton Community Primary School~YO17~9BG~p~Malton~Community school~3~11~North Yorkshire~815/2408
+121457~Riccall Community Primary School~YO19~6PF~p~York~Community school~2~11~North Yorkshire~815/2410
+121459~Filey Junior School~YO14~9LU~p~Filey~Community school~7~11~North Yorkshire~815/2413
+121460~Selby, Longman's Hill Community Primary School~YO8~9BG~p~Selby~Community school~4~11~North Yorkshire~815/2418
+121461~Sherburn in Elmet, Athelstan Community Primary School~LS25~6QN~p~Leeds~Community school~2~11~North Yorkshire~815/2421
+121472~Leeming St. John's Church of England Primary School~DL7~9AU~p~Northallerton~Voluntary controlled school~2~11~North Yorkshire~815/3001
+121474~St Paul's Church of England Voluntary Controlled Primary School~YO24~4BJ~p~York~Voluntary controlled school~4~11~York~816/3003
+121477~Bainbridge Church of England Infant and Nursery School~DL8~3EL~p~Leyburn~Voluntary controlled school~3~7~North Yorkshire~815/3008
+121479~Bedale Church of England Primary School~DL8~2AT~p~Bedale~Voluntary controlled school~4~11~North Yorkshire~815/3010
+121480~Bilsdale Midcable Chop Gate Church of England Voluntary Controlled Primary School~TS9~7JL~p~Middlesbrough~Voluntary controlled school~4~11~North Yorkshire~815/3012
+121481~Brompton-on-Swale Church of England Primary School~DL10~7JW~p~Richmond~Voluntary controlled school~4~11~North Yorkshire~815/3015
+121483~Crakehall Church of England Primary School~DL8~1HP~p~Bedale~Voluntary controlled school~4~11~North Yorkshire~815/3020
+121484~Crayke Church of England Voluntary Controlled Primary School~YO61~4TZ~p~YORK~Voluntary controlled school~4~11~North Yorkshire~815/3021
+121486~Danby Church of England Voluntary Aided School~YO21~2NG~p~Whitby~Voluntary aided school~5~11~North Yorkshire~815/3025
+121487~Dishforth Church of England Voluntary Controlled Primary School~YO7~3LN~p~Thirsk~Voluntary controlled school~3~11~North Yorkshire~815/3027
+121491~Sleights Church of England Voluntary Controlled Primary School~YO22~5DN~p~Whitby~Voluntary controlled school~2~11~North Yorkshire~815/3035
+121492~Foston Church of England Voluntary Controlled Primary School~YO60~7QB~p~York~Voluntary controlled school~3~11~North Yorkshire~815/3039
+121493~Gillamoor Church of England Voluntary Controlled Primary School~YO62~7HX~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3040
+121495~Marwood Church of England Voluntary Controlled Infant School, Great Ayton~TS9~6NN~p~Middlesbrough~Voluntary controlled school~4~7~North Yorkshire~815/3042
+121498~Hawsker Cum Stainsacre Church of England Voluntary Controlled Primary School~YO22~4LA~p~Whitby~Voluntary controlled school~5~11~North Yorkshire~815/3050
+121499~Hipswell Church of England Primary School~DL9~4BB~p~Catterick Garrison~Voluntary controlled school~4~11~North Yorkshire~815/3053
+121501~Huby Church of England Primary School~YO61~1HX~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3055
+121503~Ingleby Greenhow Church of England Voluntary Controlled Primary School~TS9~6LL~p~MIDDLESBROUGH~Voluntary controlled school~3~11~North Yorkshire~815/3060
+121504~Kirby Hill Church of England (VC) Primary School~YO51~9DS~p~York~Voluntary controlled school~2~11~North Yorkshire~815/3062
+121507~Lythe Church of England Voluntary Controlled Primary School~YO21~3RT~p~Whitby~Voluntary controlled school~3~11~North Yorkshire~815/3069
+121510~Pickhill Church of England Primary School~YO7~4JL~p~Thirsk~Voluntary controlled school~2~11~North Yorkshire~815/3088
+121513~Sand Hutton Church of England Voluntary Controlled Primary School~YO41~1LB~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3099
+121515~Snainton Church of England Voluntary Controlled Primary School~YO13~9AF~p~Scarborough~Voluntary controlled school~4~11~North Yorkshire~815/3108
+121517~Spennithorne Church of England VA Infant School~DL8~5PR~p~Leyburn~Voluntary aided school~4~7~North Yorkshire~815/3110
+121518~Sutton on the Forest Church of England Voluntary Controlled Primary School~YO61~1DW~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3113
+121521~Thornton Watlass Church of England Primary School~HG4~4AH~p~Ripon~Voluntary controlled school~3~11~North Yorkshire~815/3119
+121523~Warthill Church of England Voluntary Controlled Primary School~YO19~5XL~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3122
+121524~St Nicholas Church of England Primary School, West Tanfield~HG4~5JN~p~Ripon~Voluntary controlled school~3~11~North Yorkshire~815/3124
+121525~Ruswarp Church of England Voluntary Controlled Primary School~YO21~1NJ~p~Whitby~Voluntary controlled school~3~11~North Yorkshire~815/3126
+121528~Fylingdales Church of England Voluntary Controlled Primary School~YO22~4TH~p~Whitby~Voluntary controlled school~4~11~North Yorkshire~815/3139
+121531~Elvington Church of England Voluntary Controlled Primary School~YO41~4HP~p~York~Voluntary controlled school~4~11~York~816/3152
+121534~Hertford Vale Church of England Voluntary Controlled Primary School, Staxton~YO12~4SS~p~Scarborough~Voluntary controlled school~4~11~North Yorkshire~815/3155
+121535~St Oswald's Church of England Voluntary Controlled Primary School~YO10~4LX~p~York~Voluntary controlled school~4~11~York~816/3156
+121536~Lord Deramore's Primary School~YO10~5EE~p~York~Voluntary controlled school~4~11~York~816/3158
+121538~Settrington All Saints' Church of England Voluntary Controlled Primary School~YO17~8NP~p~Malton~Voluntary controlled school~3~11~North Yorkshire~815/3160
+121541~West Heslerton Church of England Voluntary Controlled Primary School~YO17~8RD~p~Malton~Voluntary controlled school~4~11~North Yorkshire~815/3165
+121542~Gunnerside Methodist Junior School~DL11~6LE~p~Richmond~Voluntary controlled school~7~11~North Yorkshire~815/3207
+121543~Melsonby Methodist Primary School~DL10~5ND~p~Richmond~Voluntary controlled school~4~11~North Yorkshire~815/3208
+121544~Richmond Methodist Primary School~DL10~7BH~p~Richmond~Voluntary controlled school~2~11~North Yorkshire~815/3210
+121547~St Mary's Church of England Voluntary Controlled Primary School~YO23~3PD~p~York~Voluntary controlled school~4~11~York~816/3222
+121549~St Cuthbert's Church of England Primary School, Pateley Bridge~HG3~5LE~p~Harrogate~Voluntary controlled school~3~11~North Yorkshire~815/3225
+121550~Birstwith Church of England Primary School~HG3~2NJ~p~Harrogate~Voluntary controlled school~4~11~North Yorkshire~815/3226
+121551~Bishop Monkton Church of England Primary School~HG3~3QW~p~Harrogate~Voluntary controlled school~2~11~North Yorkshire~815/3227
+121552~Admiral Long Church of England Primary School~HG3~3EJ~p~Harrogate~Voluntary controlled school~4~11~North Yorkshire~815/3228
+121555~Burton Leonard Church of England Primary School~HG3~3RW~p~Harrogate~Voluntary controlled school~4~11~North Yorkshire~815/3232
+121558~Cracoe and Rylstone Voluntary Controlled Church of England Primary School~BD23~6LQ~p~Skipton~Voluntary controlled school~4~11~North Yorkshire~815/3235
+121560~Follifoot Church of England Primary School~HG3~1DU~p~Harrogate~Voluntary controlled school~5~11~North Yorkshire~815/3237
+121562~Goldsborough Church of England Primary School~HG5~8NJ~p~Knaresborough~Voluntary controlled school~5~11~North Yorkshire~815/3240
+121563~Grassington Church of England Voluntary Controlled Primary School~BD23~5LB~p~Skipton~Voluntary controlled school~3~11~North Yorkshire~815/3241
+121564~Green Hammerton Church of England Primary School~YO26~8BN~p~York~Voluntary controlled school~3~11~North Yorkshire~815/3242
+121566~Hambleton Church of England Voluntary Controlled Primary School~YO8~9HP~p~Selby~Voluntary controlled school~4~11~North Yorkshire~815/3244
+121569~Killinghall Church of England Primary School~HG3~2DW~p~Harrogate~Voluntary controlled school~4~11~North Yorkshire~815/3248
+121570~Kirkby Malzeard Church of England Primary School~HG4~3RT~p~Ripon~Voluntary controlled school~5~11~North Yorkshire~815/3249
+121572~Kirk Hammerton Church of England Primary School~YO26~8DE~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3252
+121573~Kirk Smeaton Church of England Voluntary Controlled Primary School~WF8~3JY~p~Pontefract~Voluntary controlled school~3~11~North Yorkshire~815/3253
+121575~Long Marston Church of England Voluntary Controlled Primary School~YO26~7LR~p~York~Voluntary controlled school~4~11~North Yorkshire~815/3255
+121576~Markington Church of England Primary & Nursery School~HG3~3NR~p~Harrogate~Voluntary controlled school~3~11~North Yorkshire~815/3256
+121580~Ripley Endowed Church of England School~HG3~3AY~p~HARROGATE~Voluntary controlled school~4~11~North Yorkshire~815/3261
+121581~Ripon Cathedral Church of England Primary School~HG4~1LT~p~Ripon~Voluntary aided school~4~11~North Yorkshire~815/3262
+121586~Selby Abbey Church of England Voluntary Controlled Primary School~YO8~4QB~p~Selby~Voluntary controlled school~2~11~North Yorkshire~815/3268
+121587~Settle Church of England Voluntary Controlled Primary School~BD24~9BW~p~Settle~Voluntary controlled school~3~11~North Yorkshire~815/3270
+121592~Spofforth Church of England Controlled Primary School~HG3~1BA~p~Harrogate~Voluntary controlled school~3~11~North Yorkshire~815/3275
+121596~Wistow Parochial Church of England Voluntary Controlled Primary School~YO8~3UU~p~Selby~Voluntary controlled school~4~11~North Yorkshire~815/3282
+121600~Kildwick Church of England Voluntary Controlled Primary School~BD20~9BH~p~Keighley~Voluntary controlled school~4~11~North Yorkshire~815/3287
+121602~Askrigg Voluntary Controlled Junior School~DL8~3BJ~p~Leyburn~Voluntary controlled school~7~11~North Yorkshire~815/3289
+121604~Bolton-On-Swale St Mary's CofE Primary School~DL10~6AQ~p~Richmond~Voluntary aided school~4~11~North Yorkshire~815/3301
+121606~St Peter's Brafferton Church of England Voluntary Aided Primary School~YO61~2PA~p~York~Voluntary aided school~2~11~North Yorkshire~815/3304
+121608~Carlton and Faceby Church of England Voluntary Aided Primary School~TS9~7BB~p~Middlesbrough~Voluntary aided school~3~11~North Yorkshire~815/3306
+121609~Michael Syddall Church of England Aided Primary School~DL10~7LH~p~Richmond~Voluntary aided school~4~11~North Yorkshire~815/3307
+121610~Egton Church of England Voluntary Aided Primary School~YO21~1UT~p~Whitby~Voluntary aided school~4~11~North Yorkshire~815/3308
+121611~Kirkby and Great Broughton Church of England Voluntary Aided Primary School~TS9~7AL~p~Middlesbrough~Voluntary aided school~4~11~North Yorkshire~815/3315
+121614~Middleham Church of England Aided Junior School~DL8~4QX~p~Leyburn~Voluntary aided school~7~11~North Yorkshire~815/3320
+121615~St Martin's Church of England Voluntary Aided Primary School, Scarborough~YO11~3BW~p~Scarborough~Voluntary aided school~4~11~North Yorkshire~815/3326
+121616~Terrington Church of England Voluntary Aided Primary School~YO60~6NS~p~York~Voluntary aided school~3~11~North Yorkshire~815/3331
+121619~Burneston Church of England Voluntary Aided Primary School~DL8~2HX~p~Bedale~Voluntary aided school~5~11~North Yorkshire~815/3337
+121620~Austwick Church of England VA Primary School~LA2~8BN~p~Lancaster~Voluntary aided school~4~11~North Yorkshire~815/3350
+121621~The Boyle and Petyt Primary School~BD23~6HE~p~Skipton~Voluntary aided school~3~11~North Yorkshire~815/3351
+121622~Burnsall Voluntary Aided Primary School~BD23~6BP~p~Skipton~Voluntary aided school~4~11~North Yorkshire~815/3352
+121625~Cawood Church of England Voluntary Aided Primary School~YO8~3SQ~p~Selby/York~Voluntary aided school~3~11~North Yorkshire~815/3355
+121629~Kirkby in Malhamdale United Voluntary Aided Primary School~BD23~4BY~p~Skipton~Voluntary aided school~3~11~North Yorkshire~815/3360
+121631~Long Preston Endowed Voluntary Aided Primary School~BD23~4PN~p~Skipton~Voluntary aided school~3~11~North Yorkshire~815/3362
+121663~Risedale School~DL9~4BD~s~Catterick Garrison~Community school~11~16~North Yorkshire~815/4004
+121666~Thirsk School & Sixth Form College~YO7~1RZ~s~Thirsk~Community school~11~18~North Yorkshire~815/4035
+121667~Whitby School~YO21~1LA~s~Whitby~Community school~11~19~North Yorkshire~815/4039
+121670~Bedale High School~DL8~2EQ~s~Bedale~Community school~11~16~North Yorkshire~815/4052
+121673~Huntington School~YO32~9WT~s~York~Community school~11~18~York~816/4063
+121679~Wensleydale School~DL8~5HY~s~Leyburn~Community school~11~16~North Yorkshire~815/4075
+121687~King James's School~HG5~8EB~s~Knaresborough~Community school~11~18~North Yorkshire~815/4202
+121689~Settle College~BD24~0AU~s~Settle~Community school~11~18~North Yorkshire~815/4205
+121690~Upper Wharfedale School~BD23~5BS~s~Skipton~Community school~11~16~North Yorkshire~815/4206
+121694~Ripon Grammar School~HG4~2DG~s~Ripon~Community school~11~18~North Yorkshire~815/4215
+121699~Boroughbridge High School~YO51~9JX~s~York~Community school~11~16~North Yorkshire~815/4221
+121702~Selby High School Specialist School for the Arts and Science~YO8~4HT~s~Selby~Community school~11~16~North Yorkshire~815/4225
+121711~Joseph Rowntree School~YO32~4BZ~s~York~Voluntary controlled school~11~18~York~816/4508
+121716~Ermysted's Grammar School~BD23~1PL~s~Skipton~Voluntary aided school~11~18~North Yorkshire~815/4608
+121721~Nun Monkton Primary Foundation School~YO26~8ER~p~York~Foundation school~3~11~North Yorkshire~815/5200
+121766~Welburn Hall School~YO62~7HQ~X~York~Community special school~8~19~North Yorkshire~815/7004
+121771~The Dales School~DL7~9QW~X~Northallerton~Community special school~2~19~North Yorkshire~815/7015
+121772~Springhead School~YO12~4HA~X~Scarborough~Community special school~2~19~North Yorkshire~815/7017
+121778~Brooklands School~BD23~2DB~X~Skipton~Community special school~4~19~North Yorkshire~815/7027
+121782~Ronald Tree Nursery School~NN16~9PH~n~Kettering~Local authority nursery school~2~4~North Northamptonshire~940/1000
+121783~Croyland Nursery School & Day Nursery~NN8~2AX~n~WELLINGBOROUGH~Local authority nursery school~0~4~North Northamptonshire~940/1001
+121784~Highfield Nursery School~NN8~4AB~n~Wellingborough~Local authority nursery school~2~5~North Northamptonshire~940/1003
+121785~Gloucester Nursery School~NN4~8PH~n~Northampton~Local authority nursery school~2~5~West Northamptonshire~941/1005
+121786~Wallace Road Nursery School~NN2~7EE~n~Northampton~Local authority nursery school~3~5~West Northamptonshire~941/1007
+121787~Whitehills Nursery School~NN2~8DF~n~Northampton~Local authority nursery school~3~5~West Northamptonshire~941/1008
+121788~Parklands Nursery School~NN3~6DW~n~Northampton~Local authority nursery school~2~5~West Northamptonshire~941/1009
+121791~New Bewerley Community School~LS11~6TB~p~Leeds~Community school~4~11~Leeds~383/3927
+121792~Springfield Community Primary School~N16~6DH~p~London~Community school~3~11~Hackney~204/3666
+121794~Blisworth Community Primary School~NN7~3DD~p~Northampton~Community school~4~11~West Northamptonshire~941/2002
+121798~Brington Primary School~NN7~4HX~p~Northampton~Community school~4~11~West Northamptonshire~941/2006
+121799~Broughton Primary School~NN14~1NB~p~Kettering~Community school~4~11~North Northamptonshire~940/2007
+121800~Bugbrooke Community Primary School~NN7~3PA~p~Northampton~Community school~4~11~West Northamptonshire~941/2008
+121803~The Bramptons Primary School~NN6~8AW~p~Northampton~Community school~4~11~West Northamptonshire~941/2012
+121808~Corby Old Village Primary School~NN17~1UU~p~Corby~Community school~4~11~North Northamptonshire~940/2019
+121811~Cosgrove Village Primary School~MK19~7JH~p~Cosgrove~Community school~4~11~West Northamptonshire~941/2023
+121812~Crick Primary School~NN6~7TU~p~Northampton~Community school~4~11~West Northamptonshire~941/2024
+121814~Denton Primary School~NN7~1DT~p~Northampton~Community school~3~11~West Northamptonshire~941/2026
+121821~Great Doddington Primary~NN29~7TR~p~Wellingborough~Community school~4~11~North Northamptonshire~940/2041
+121822~Greatworth Primary School~OX17~2DR~p~Banbury~Community school~4~11~West Northamptonshire~941/2042
+121826~Harlestone Primary School~NN7~4EN~p~Northampton~Community school~4~11~West Northamptonshire~941/2046
+121827~Helmdon Primary School~NN13~5QT~p~Brackley~Community school~4~11~West Northamptonshire~941/2047
+121843~Long Buckby Junior School~NN6~7PX~p~Northampton~Community school~7~11~West Northamptonshire~941/2067
+121844~Long Buckby Infant School~NN6~7RE~p~Northampton~Community school~4~7~West Northamptonshire~941/2068
+121845~Maidwell Primary School~NN6~9JF~p~Northampton~Community school~4~11~West Northamptonshire~941/2069
+121847~Nassington Primary School~PE8~6QG~p~Peterborough~Community school~4~11~North Northamptonshire~940/2072
+121849~Overstone Primary School~NN6~0AG~p~Northampton~Community school~4~11~West Northamptonshire~941/2074
+121850~Pitsford Primary School~NN6~9AU~p~Northampton~Community school~4~11~West Northamptonshire~941/2075
+121851~John Hellins Primary School~NN12~7PG~p~Towcester~Community school~4~11~West Northamptonshire~941/2076
+121854~Roade Primary School~NN7~2NT~p~Northampton~Community school~3~11~West Northamptonshire~941/2079
+121857~Alfred Lord Tennyson School~NN10~9YS~p~Rushden~Community school~3~11~North Northamptonshire~940/2082
+121861~South End Infant School~NN10~9JU~p~Rushden~Community school~4~7~North Northamptonshire~940/2086
+121864~Walgrave Primary School~NN6~9PH~p~Northampton~Community school~4~11~West Northamptonshire~941/2090
+121865~Warmington School~PE8~6TA~p~Peterborough~Community school~4~11~North Northamptonshire~940/2091
+121871~The Avenue Infant School~NN8~4ET~p~Wellingborough~Community school~4~7~North Northamptonshire~940/2100
+121876~Yardley Hastings Primary School~NN7~1EL~p~Northampton~Community school~3~11~West Northamptonshire~941/2107
+121877~Yelvertoft Primary School~NN6~6LH~p~Northampton~Community school~4~11~West Northamptonshire~941/2108
+121891~South End Junior School~NN10~9JU~p~Rushden~Community school~7~11~North Northamptonshire~940/2130
+121901~Meadowside Primary School~NN15~5QY~p~Kettering~Community school~4~11~North Northamptonshire~940/2144
+121912~Earl Spencer Primary School~NN5~7DE~p~Northampton~Community school~4~11~West Northamptonshire~941/2160
+121920~Vernon Terrace Primary School~NN1~5HE~p~Northampton~Community school~3~11~West Northamptonshire~941/2174
+121922~Lyncrest Primary School~NN5~5PE~p~Northampton~Community school~3~11~West Northamptonshire~941/2176
+121924~Chiltern Primary School~NN5~6BW~p~Northampton~Community school~3~11~West Northamptonshire~941/2181
+121926~Whitehills Primary School~NN2~8DF~p~Northampton~Community school~4~11~West Northamptonshire~941/2183
+121927~Hopping Hill Primary School~NN5~6DT~p~Northampton~Community school~3~11~West Northamptonshire~941/2184
+121931~Boothville Primary School~NN3~6JG~p~Northampton~Community school~3~11~West Northamptonshire~941/2188
+121939~Barry Primary School~NN1~5JS~p~Northampton~Community school~3~11~West Northamptonshire~941/2197
+121942~Denfield Park Primary School~NN10~0DA~p~Rushden~Community school~3~11~North Northamptonshire~940/2206
+121943~Kingsthorpe Grove Primary School~NN2~7QL~p~Northampton~Community school~3~11~West Northamptonshire~941/2208
+121945~Duston Eldean Primary School~NN5~6PP~p~Northampton~Community school~4~11~West Northamptonshire~941/2210
+121951~Barton Seagrave Primary School~NN15~6QY~p~Kettering~Community school~4~11~North Northamptonshire~940/2217
+121957~Ashton CofE Primary School~NN7~2JH~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3002
+121961~Brackley Church of England Junior School~NN13~6EE~p~BRACKLEY~Voluntary controlled school~7~11~West Northamptonshire~941/3008
+121964~Brixworth CofE VC Primary School~NN6~9BG~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3012
+121967~Croughton All Saints CofE Primary School~NN13~5LT~p~Brackley~Voluntary controlled school~3~11~West Northamptonshire~941/3019
+121969~East Haddon Church of England Primary School~NN6~8DB~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3026
+121970~Flore Church of England Primary School~NN7~4LZ~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3028
+121971~Gayton Church of England Primary School~NN7~3EU~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3029
+121972~Geddington Church of England Primary School~NN14~1BG~p~Kettering~Voluntary controlled school~4~11~North Northamptonshire~940/3030
+121975~Grendon Church of England Primary School~NN7~1JW~p~Northampton~Voluntary controlled school~3~11~North Northamptonshire~940/3033
+121976~Harpole Primary School~NN7~4DP~p~Northampton~Voluntary controlled school~4~11~West Northamptonshire~941/3034
+121985~Pattishall Church of England Primary School~NN12~8NE~p~Towcester~Voluntary controlled school~4~11~West Northamptonshire~941/3049
+121992~Stoke Bruerne Church of England Primary School~NN12~7SD~p~Towcester~Voluntary controlled school~4~11~West Northamptonshire~941/3060
+121993~Syresham St James CofE Primary School and Nursery~NN13~5HL~p~Brackley~Voluntary controlled school~2~11~West Northamptonshire~941/3062
+121994~Titchmarsh Church of England Primary School~NN14~3DR~p~Kettering~Voluntary controlled school~4~11~North Northamptonshire~940/3066
+121998~All Saints CEVA Primary School and Nursery~NN8~1LS~p~Wellingborough~Voluntary aided school~3~11~North Northamptonshire~940/3070

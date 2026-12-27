@@ -1,0 +1,468 @@
+112002~Mawnan CofE VA Primary School~TR11~5HQ~p~Falmouth~Voluntary aided school~4~11~Cornwall~908/3385
+112034~Bishop Cornish CofE VA Primary School~PL12~4PA~p~Saltash~Voluntary aided school~4~11~Cornwall~908/3888
+112041~Torpoint Community College~PL11~2NH~s~Torpoint~Foundation school~11~18~Cornwall~908/4144
+112045~Budehaven Community School~EX23~8DQ~s~Bude~Foundation school~11~18~Cornwall~908/4150
+112054~Redruth School~TR15~1TA~s~Redruth~Foundation school~11~16~Cornwall~908/4159
+112055~Richard Lander School~TR3~6LT~s~Truro~Community school~11~16~Cornwall~908/4160
+112067~Humphry Davy School~TR18~2TG~s~Penzance~Foundation school~11~16~Cornwall~908/4173
+112088~Cleator Moor Nursery School~CA25~5LW~n~Cleator Moor~Local authority nursery school~2~4~Cumberland~942/1001
+112089~Parkview Nursery School~LA18~4LE~n~Millom~Local authority nursery school~3~4~Cumberland~942/1002
+112090~Frizington Nursery School~CA26~3PF~n~Frizington~Local authority nursery school~3~5~Cumberland~942/1003
+112091~Kendal Nursery School~LA9~4PH~n~Kendal~Local authority nursery school~2~4~Westmorland and Furness~943/1005
+112093~Hindpool Nursery School~LA14~5TS~n~Barrow-in-Furness~Local authority nursery school~2~4~Westmorland and Furness~943/1011
+112095~Gillford Centre~CA2~4JE~A~Carlisle~Pupil referral unit~5~16~Cumberland~942/1100
+112096~West Cumbria Learning Centre~CA14~4PJ~A~Workington~Pupil referral unit~7~16~Cumberland~942/1103
+112098~South Cumbria Pupil Referral Service~LA13~9HU~A~Barrow-in-Furness~Pupil referral unit~7~16~Westmorland and Furness~943/1105
+112100~Allonby Primary School~CA15~6QG~p~Maryport~Community school~3~11~Cumberland~942/2001
+112101~Alston Primary School~CA9~3QU~p~Alston~Community school~4~11~Westmorland and Furness~943/2004
+112102~Armathwaite School~CA4~9PW~p~Carlisle~Community school~3~11~Westmorland and Furness~943/2005
+112103~Bewcastle School~CA6~6PF~p~Carlisle~Community school~3~11~Cumberland~942/2008
+112104~Blennerhasset School~CA7~3RL~p~Wigton~Community school~3~11~Cumberland~942/2010
+112106~Burgh by Sands School~CA5~6AP~p~Carlisle~Community school~3~11~Cumberland~942/2014
+112107~Cummersdale School~CA2~6BD~p~Carlisle~Community school~4~11~Cumberland~942/2019
+112108~Cumwhinton School~CA4~8DU~p~Carlisle~Community school~4~11~Cumberland~942/2020
+112110~Great Orton Primary School~CA5~6NA~p~Carlisle~Community school~4~11~Cumberland~942/2027
+112111~Greystoke Primary School~CA11~0TP~p~Penrith~Community school~3~11~Westmorland and Furness~943/2028
+112112~Holme St Cuthbert School~CA15~6QZ~p~Maryport~Community school~2~11~Cumberland~942/2032
+112113~Irthington Village School~CA6~4NJ~p~Carlisle~Community school~3~11~Cumberland~942/2033
+112114~Kirkbride Primary School~CA7~5JR~p~Wigton~Community school~3~11~Cumberland~942/2035
+112116~Nenthead Primary School~CA9~3LS~p~Alston~Community school~4~11~Westmorland and Furness~943/2040
+112117~Brunswick School~CA11~7LX~p~Penrith~Community school~3~7~Westmorland and Furness~943/2045
+112118~North Lakes School~CA11~8NU~p~Penrith~Community school~7~11~Westmorland and Furness~943/2046
+112119~Penruddock Primary School~CA11~0QU~p~Penrith~Foundation school~3~11~Westmorland and Furness~943/5225
+112120~Plumpton School~CA11~9PA~p~PENRITH~Community school~3~11~Westmorland and Furness~943/2054
+112121~Skelton School~CA11~9SE~p~Penrith~Community school~3~11~Westmorland and Furness~943/2058
+112122~Stoneraise School~CA5~7AT~p~Carlisle~Community school~4~11~Cumberland~942/2059
+112123~Thursby Primary School~CA5~6PN~p~Carlisle~Community school~3~11~Cumberland~942/2060
+112125~Thomlinson Junior School~CA7~9PG~p~Wigton~Community school~7~11~Cumberland~942/2069
+112126~Wigton Nursery and Infant School~CA7~9JR~p~Wigton~Community school~3~7~Cumberland~942/2070
+112127~Richmond Hill School~CA7~3BQ~p~Wigton~Community school~2~11~Cumberland~942/2071
+112132~Grasslot Infant School~CA15~8BT~p~Maryport~Community school~2~7~Cumberland~942/2117
+112136~Ewanrigg Junior School~CA15~8HN~p~Maryport~Community school~7~11~Cumberland~942/2126
+112137~Netherton Infant School~CA15~7LT~p~Maryport~Community school~2~7~Cumberland~942/2127
+112138~Oughterside Primary School~CA7~2PY~p~Wigton~Foundation school~2~11~Cumberland~942/5226
+112143~St Michael's Nursery and Infant School~CA14~2UY~p~Workington~Community school~2~7~Cumberland~942/2143
+112144~Victoria Infant and Nursery School~CA14~3XB~p~Workington~Community school~2~7~Cumberland~942/2144
+112145~Victoria Junior School~CA14~2RE~p~Workington~Community school~7~11~Cumberland~942/2146
+112146~Ashfield Infant & Nursery School~CA14~3JG~p~Workington~Community school~3~7~Cumberland~942/2147
+112147~Ashfield Junior School~CA14~4ES~p~Workington~Community school~7~11~Cumberland~942/2148
+112155~Bookwell Primary School~CA22~2LT~p~Egremont~Community school~4~11~Cumberland~942/2207
+112156~Frizington Community Primary School~CA26~3PF~p~Frizington~Community school~4~11~Cumberland~942/2211
+112157~Haverigg Primary School~LA18~4HA~p~Millom~Community school~4~11~Cumberland~942/2212
+112158~Lowca Community School~CA28~6QS~p~Whitehaven~Community school~3~11~Cumberland~942/2216
+112160~Black Combe Junior School~LA18~5DT~p~Millom~Community school~7~11~Cumberland~942/2220
+112161~Moor Row Community Primary School~CA24~3JW~p~Moor Row~Community school~3~11~Cumberland~942/2222
+112162~Moresby Primary School~CA28~8UX~p~Whitehaven~Community school~3~11~Cumberland~942/2223
+112163~Seascale Primary School~CA20~1LZ~p~Seascale~Community school~4~11~Cumberland~942/2224
+112166~Thwaites School~LA18~5HP~p~Millom~Community school~3~11~Cumberland~942/2227
+112167~Bransty Primary School~CA28~6EG~p~Whitehaven~Community school~3~11~Cumberland~942/2228
+112169~Kells Infant School~CA28~9PQ~p~Whitehaven~Community school~3~7~Cumberland~942/2230
+112170~Monkwray Junior School~CA28~9DT~p~Whitehaven~Community school~7~11~Cumberland~942/2231
+112175~Jericho Primary School~CA28~6UX~p~Whitehaven~Community school~4~11~Cumberland~942/2237
+112176~Bolton Primary School~CA16~6AW~p~Appleby-in-Westmorland~Community school~3~11~Westmorland and Furness~943/2301
+112177~Brough Community Primary School~CA17~4EW~p~Brough~Community school~4~11~Westmorland and Furness~943/2302
+112178~Clifton Primary School~CA10~2EG~p~Penrith~Community school~3~11~Westmorland and Furness~943/2305
+112179~Holme Primary School~LA6~1QA~p~Carnforth~Community school~3~11~Westmorland and Furness~943/2308
+112180~Kirkby Stephen Primary School~CA17~4AE~p~Kirkby Stephen~Community school~3~11~Westmorland and Furness~943/2310
+112182~Long Marton School~CA16~6BT~p~Appleby-in-Westmorland~Community school~3~11~Westmorland and Furness~943/2313
+112183~Milburn School~CA10~1TN~p~Penrith~Community school~3~11~Westmorland and Furness~943/2314
+112184~Milnthorpe Primary School~LA7~7QF~p~Milnthorpe~Community school~3~11~Westmorland and Furness~943/2315
+112190~Heron Hill Primary School~LA9~7JH~p~Kendal~Community school~3~11~Westmorland and Furness~943/2321
+112191~Goodly Dale Primary School~LA23~2JX~p~Windermere~Community school~3~11~Westmorland and Furness~943/2322
+112192~Chapel Street Infants and Nursery School~LA15~8RX~p~Dalton-in-Furness~Community school~2~7~Westmorland and Furness~943/2403
+112195~Hawkshead Esthwaite Primary School~LA22~0NT~p~Hawkshead~Community school~4~11~Westmorland and Furness~943/2407
+112197~Croftlands Infant School~LA12~9JU~p~Ulverston~Community school~2~7~Westmorland and Furness~943/2413
+112198~Croftlands Junior School~LA12~9JU~p~Ulverston~Community school~7~11~Westmorland and Furness~943/2414
+112199~Brisbane Park Infant School~LA14~1NY~p~Barrow-in-Furness~Community school~4~7~Westmorland and Furness~943/2502
+112206~Greengate Junior School~LA14~1BG~p~Barrow-in-Furness~Community school~7~11~Westmorland and Furness~943/2509
+112207~Roose School~LA13~0HF~p~Barrow-in-Furness~Community school~4~11~Westmorland and Furness~943/2511
+112208~Ramsden Infant School~LA14~1AN~p~Barrow-in-Furness~Community school~3~7~Westmorland and Furness~943/2512
+112210~Victoria Infant and Nursery School~LA14~5QN~p~Barrow-in-Furness~Community school~2~7~Westmorland and Furness~943/2514
+112212~South Walney Infant and Nursery School~LA14~3BZ~p~Barrow-in-Furness~Community school~3~7~Westmorland and Furness~943/2518
+112213~Dane Ghyll Community Primary School and Nursery~LA14~4PG~p~Barrow in Furness~Community school~2~11~Westmorland and Furness~943/2521
+112216~Inglewood Junior School~CA1~3QA~p~Carlisle~Community school~7~11~Cumberland~942/2606
+112217~Inglewood Infant School~CA1~3LX~p~Carlisle~Community school~2~7~Cumberland~942/2607
+112219~Norman Street Primary School~CA1~2BQ~p~Carlisle~Community school~4~11~Cumberland~942/2609
+112224~Newlaithes Junior School~CA2~6DX~p~Carlisle~Community school~7~11~Cumberland~942/2618
+112226~Newlaithes Infant School~CA2~6DX~p~Carlisle~Community school~3~7~Cumberland~942/2620
+112228~Belle Vue Primary School~CA2~7PT~p~Carlisle~Community school~4~11~Cumberland~942/2622
+112229~Kingmoor Junior School~CA3~0DU~p~Carlisle~Community school~7~11~Cumberland~942/2623
+112230~Kingmoor Nursery and Infant School~CA3~0ES~p~Carlisle~Community school~3~7~Cumberland~942/2625
+112231~Brook Street Primary School~CA1~2JB~p~Carlisle~Community school~3~11~Cumberland~942/2626
+112232~Sir John Barrow School~LA12~0BD~p~Ulverston~Community school~3~11~Westmorland and Furness~943/2627
+112233~Sedbergh Primary School~LA10~5AL~p~Sedbergh~Community school~3~11~Westmorland and Furness~943/2700
+112234~George Romney Junior School~LA15~8SE~p~Dalton-in-Furness~Community school~7~11~Westmorland and Furness~943/2701
+112235~Silloth Primary School~CA7~4DR~p~Wigton~Community school~3~11~Cumberland~942/2703
+112236~Barrow Island Community Primary School~LA14~2SJ~p~Barrow-in-Furness~Community school~4~11~Westmorland and Furness~943/2704
+112238~Fellview Primary School~CA7~8HF~p~Wigton~Community school~2~11~Cumberland~942/2706
+112239~Derwent Vale Primary and Nursery School~CA14~1WA~p~Workington~Community school~3~11~Cumberland~942/2707
+112242~Robert Ferguson Primary School~CA2~5LA~p~Carlisle~Community school~3~11~Cumberland~942/2710
+112243~Upperby Primary School~CA2~4JT~p~Carlisle~Community school~3~11~Cumberland~942/2711
+112245~Boltons CofE School~CA7~8PA~p~Wigton~Voluntary controlled school~4~11~Cumberland~942/3002
+112246~St Michael's CofE Primary School~CA5~7LN~p~Carlisle~Voluntary controlled school~4~11~Cumberland~942/3007
+112248~High Hesket CofE School~CA4~0HU~p~Carlisle~Voluntary controlled school~3~11~Westmorland and Furness~943/3013
+112249~Holm Cultram Abbey CofE Primary School~CA7~4RU~p~Wigton~Voluntary controlled school~4~11~Cumberland~942/3014
+112250~Houghton CofE School~CA3~0PA~p~Carlisle~Voluntary controlled school~4~11~Cumberland~942/3015
+112251~Ireby CofE School~CA7~1DS~p~Wigton~Voluntary controlled school~3~11~Cumberland~942/3017
+112252~Kirkbampton CofE School~CA5~6HX~p~Carlisle~Voluntary controlled school~3~11~Cumberland~942/3018
+112253~Kirkoswald CofE School~CA10~1EN~p~Penrith~Voluntary controlled school~3~11~Westmorland and Furness~943/3019
+112254~Lanercost CofE Primary School~CA8~2HL~p~Brampton~Voluntary controlled school~3~11~Cumberland~942/3020
+112255~Langwathby CofE Primary School~CA10~1ND~p~Penrith~Voluntary controlled school~3~11~Westmorland and Furness~943/3021
+112256~Walton & Lees Hill CofE School~CA8~2BB~p~Brampton~Voluntary controlled school~2~11~Cumberland~942/3023
+112257~Raughton Head CofE School & Nursery~CA5~7DD~p~Carlisle~Voluntary controlled school~3~11~Cumberland~942/3030
+112258~Rockcliffe CofE School~CA6~4AA~p~Carlisle~Voluntary controlled school~3~11~Cumberland~942/3031
+112259~Shankhill CofE Primary School~CA6~6JA~p~CARLISLE~Voluntary controlled school~3~11~Cumberland~942/3032
+112262~Levens CofE School~LA8~8PU~p~Kendal~Voluntary controlled school~3~11~Westmorland and Furness~943/3054
+112263~Old Hutton CofE School~LA8~0NQ~p~Kendal~Voluntary controlled school~3~11~Westmorland and Furness~943/3056
+112264~Staveley CofE School~LA8~9PH~p~Kendal~Voluntary controlled school~4~11~Westmorland and Furness~943/3057
+112265~Storth CofE School~LA7~7JA~p~Milnthorpe~Voluntary controlled school~2~11~Westmorland and Furness~943/3058
+112266~Temple Sowerby CofE Primary School~CA10~1RZ~p~Penrith~Voluntary controlled school~3~11~Westmorland and Furness~943/3059
+112267~Asby Endowed School~CA16~6EX~p~Appleby-in-Westmorland~Voluntary controlled school~4~11~Westmorland and Furness~943/3061
+112269~Vicarage Park CofE Primary School~LA9~5BP~p~Kendal~Voluntary controlled school~4~11~Westmorland and Furness~943/3064
+112270~Bridekirk Dovenby CofE Primary School~CA13~0PG~p~Cockermouth~Voluntary controlled school~4~11~Cumberland~942/3100
+112271~St Bridget's CofE School~CA13~0TU~p~Cockermouth~Voluntary controlled school~3~11~Cumberland~942/3101
+112273~Crosscanonby St John's CofE School~CA15~6RX~p~Maryport~Voluntary controlled school~3~11~Cumberland~942/3103
+112274~Maryport CofE Primary School~CA15~6JN~p~Maryport~Voluntary controlled school~2~11~Cumberland~942/3112
+112275~Plumbland CofE School~CA7~2DQ~p~Wigton~Voluntary controlled school~4~11~Cumberland~942/3114
+112277~Seaton St. Paul's CofE Junior School~CA14~1HA~p~Workington~Voluntary controlled school~7~11~Cumberland~942/3116
+112279~Coniston CofE Primary School~LA21~8AL~p~Coniston~Voluntary controlled school~3~11~Westmorland and Furness~943/3122
+112280~Grange CofE Primary School~LA11~7JF~p~Grange-over-Sands~Voluntary controlled school~3~11~Westmorland and Furness~943/3123
+112281~Burlington CofE School~LA17~7UH~p~Kirkby-in-Furness~Voluntary controlled school~3~11~Westmorland and Furness~943/3124
+112282~Allithwaite CofE Primary School~LA11~7RD~p~Grange-over-Sands~Voluntary controlled school~3~11~Westmorland and Furness~943/3125
+112283~Cartmel CofE Primary School~LA11~6PR~p~Grange-over-Sands~Voluntary controlled school~4~11~Westmorland and Furness~943/3126
+112284~Pennington CofE School~LA12~0RR~p~Ulverston~Voluntary controlled school~4~11~Westmorland and Furness~943/3128
+112286~Lindale CofE Primary School~LA11~6LE~p~Grange Over Sands~Voluntary controlled school~3~11~Westmorland and Furness~943/3130
+112287~Broughton CofE Primary and Nursery School~LA20~6BJ~p~Broughton-in-Furness~Voluntary controlled school~2~11~Westmorland and Furness~943/3132
+112289~St George's CofE School~LA14~2JN~p~Barrow-in-Furness~Voluntary controlled school~2~11~Westmorland and Furness~943/3150
+112290~Captain Shaw's CofE School~LA19~5TG~p~Millom~Voluntary controlled school~4~11~Cumberland~942/3200
+112293~Ennerdale and Kinniside CofE Primary School~CA23~3AR~p~Cleator~Voluntary controlled school~3~11~Cumberland~942/3204
+112294~Gosforth CofE Primary School and Nursery~CA20~1AZ~p~Seascale~Voluntary controlled school~2~11~Cumberland~942/3206
+112296~St Bridget's CofE School~CA28~6NY~p~Whitehaven~Voluntary controlled school~3~11~Cumberland~942/3209
+112297~St James' CofE Infant and Nursery School~CA28~7PZ~p~Whitehaven~Voluntary controlled school~3~7~Cumberland~942/3210
+112298~St James' CofE Junior School~CA28~7HG~p~Whitehaven~Voluntary controlled school~7~11~Cumberland~942/3211
+112299~Low Furness CofE Primary School~LA12~0TA~p~Ulverston~Voluntary controlled school~3~11~Westmorland and Furness~943/3212
+112300~Blackford CofE Primary School~CA6~4ES~p~Carlisle~Voluntary aided school~3~11~Cumberland~942/3301
+112301~Calthwaite CofE School~CA11~9QT~p~Penrith~Voluntary aided school~4~11~Westmorland and Furness~943/3304
+112302~Culgaith CofE School~CA10~1QL~p~Penrith~Voluntary aided school~2~11~Westmorland and Furness~943/3305
+112303~Ivegill CofE School~CA4~0PA~p~Carlisle~Voluntary aided school~4~11~Westmorland and Furness~943/3309
+112306~Rosley CofE School~CA7~8AU~p~Wigton~Voluntary aided school~4~11~Cumberland~942/3316
+112307~Stainton CofE Primary School~CA11~0ET~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/3319
+112308~St Matthew's CofE School~CA7~3NT~p~Wigton~Voluntary aided school~4~11~Cumberland~942/3322
+112309~Wiggonby CofE School~CA7~0JR~p~Wigton~Voluntary aided school~3~11~Cumberland~942/3324
+112313~Beetham CofE Primary School~LA7~7AS~p~Milnthorpe~Voluntary aided school~2~11~Westmorland and Furness~943/3354
+112314~St Oswald's CofE Primary School~LA9~6QR~p~Kendal~Voluntary aided school~2~11~Westmorland and Furness~943/3355
+112315~Crosby Ravensworth CofE School~CA10~3JJ~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/3356
+112316~Crosscrake CofE Primary School~LA8~0LB~p~Kendal~Voluntary aided school~2~11~Westmorland and Furness~943/3357
+112317~Crosthwaite CofE School~LA8~8HT~p~Kendal~Voluntary aided school~3~11~Westmorland and Furness~943/3358
+112318~St Patrick's CofE School~LA8~0HH~p~Kendal~Voluntary aided school~2~11~Westmorland and Furness~943/3359
+112319~Grasmere CofE Primary School~LA22~9SJ~p~Ambleside~Voluntary aided school~3~11~Westmorland and Furness~943/3360
+112320~Grayrigg CofE School~LA8~9BU~p~Kendal~Voluntary aided school~4~11~Westmorland and Furness~943/3361
+112321~Langdale CofE School~LA22~9JE~p~Ambleside~Voluntary aided school~3~11~Westmorland and Furness~943/3362
+112322~St Thomas's CofE Primary School~LA9~5PP~p~Kendal~Voluntary aided school~3~11~Westmorland and Furness~943/3365
+112323~St Mary's CofE Primary School~LA6~2DN~p~Carnforth~Voluntary aided school~3~11~Westmorland and Furness~943/3367
+112324~Morland Area CofE Primary School~CA10~3AT~p~Penrith~Voluntary aided school~2~11~Westmorland and Furness~943/3368
+112325~St Mark's CofE Primary School~LA9~7QH~p~Natland, Kendal~Voluntary aided school~4~11~Westmorland and Furness~943/3370
+112326~Patterdale CofE Primary School~CA11~0NL~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/3372
+112327~Selside Endowed CofE Primary School~LA8~9LB~p~Kendal~Voluntary aided school~4~11~Westmorland and Furness~943/3373
+112328~Shap Endowed CofE Primary School~CA10~3NL~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/3374
+112331~Dent CofE Voluntary Aided Primary School~LA10~5QJ~p~Sedbergh~Voluntary aided school~3~11~Westmorland and Furness~943/3381
+112332~St Michael's CofE Primary School~CA7~2HN~p~Wigton~Voluntary aided school~3~11~Cumberland~942/3400
+112333~Borrowdale CofE Primary School~CA12~5XG~p~Keswick~Voluntary aided school~3~11~Cumberland~942/3401
+112338~St Mary's Catholic Primary School~CA14~5LN~p~Workington~Voluntary aided school~2~11~Cumberland~942/3414
+112340~St Patrick's Catholic Primary School~CA14~2DW~p~Workington~Voluntary aided school~4~11~Cumberland~942/3416
+112342~Lowther Endowed School~CA10~2HT~p~Penrith~Voluntary aided school~5~11~Westmorland and Furness~943/3451
+112343~Dean Barwick Primary School~LA11~6RS~p~Grange-over-Sands~Voluntary aided school~3~11~Westmorland and Furness~943/3452
+112345~Beckermet CofE School~CA21~2YD~p~Beckermet~Voluntary aided school~4~11~Cumberland~942/3500
+112348~St Bridget's Catholic Primary School~CA22~2BD~p~Egremont~Voluntary aided school~2~11~Cumberland~942/3506
+112349~St Bega's CofE Primary School~CA19~1TW~p~Holmrook~Voluntary aided school~2~11~Cumberland~942/3508
+112350~St Joseph's Catholic Primary School~CA26~3PX~p~Frizington~Voluntary aided school~4~11~Cumberland~942/3510
+112351~St James' Catholic Primary School~LA18~4AS~p~Millom~Voluntary aided school~4~11~Cumberland~942/3514
+112352~Waberthwaite CofE School~LA19~5YJ~p~Millom~Voluntary aided school~3~11~Cumberland~942/3516
+112353~St Mary's Catholic Primary School~CA28~9PG~p~Whitehaven~Voluntary aided school~3~11~Cumberland~942/3519
+112354~St Begh's Catholic Junior School~CA28~7TE~p~Whitehaven~Voluntary aided school~7~11~Cumberland~942/3520
+112355~St Gregory and St Patrick's Catholic Infant School~CA28~8AJ~p~Whitehaven~Voluntary aided school~3~7~Cumberland~942/3521
+112356~Leven Valley CofE Primary School~LA12~8QF~p~ULVERSTON~Voluntary aided school~4~11~Westmorland and Furness~943/3550
+112361~Church Walk CofE Primary School~LA12~7EN~p~Ulverston~Voluntary aided school~4~11~Westmorland and Furness~943/3557
+112362~St James' CofE Junior School~LA14~1NY~p~Barrow-in-Furness~Voluntary aided school~7~11~Westmorland and Furness~943/3601
+112364~St Columba's School~LA14~3AD~p~Barrow-in-Furness~Voluntary aided school~3~11~Westmorland and Furness~943/3603
+112366~Holy Family Catholic Primary School~LA13~9LR~p~Barrow-in-Furness~Voluntary aided school~3~11~Westmorland and Furness~943/3607
+112369~St Bede's Catholic Primary School~CA2~7DS~p~Carlisle~Voluntary aided school~3~11~Cumberland~942/3652
+112372~Warcop CofE Primary School~CA16~6NX~p~Appleby-in-Westmorland~Voluntary aided school~3~11~Westmorland and Furness~943/3656
+112375~Beacon Hill Community School~CA7~3EZ~s~Wigton~Community school~11~16~Cumberland~942/4001
+112377~Solway Community School~CA7~4DD~s~Wigton~Community school~11~16~Cumberland~942/4008
+112378~Samuel King's School~CA9~3QU~s~Alston~Foundation school~11~16~Westmorland and Furness~943/4011
+112379~The Lakes School~LA23~1HW~s~Windermere~Community school~11~18~Westmorland and Furness~943/4056
+112382~Netherhall School~CA15~6NT~s~Maryport~Community school~11~18~Cumberland~942/4104
+112383~Dowdales School~LA15~8AH~s~Dalton-in-Furness~Community school~11~16~Westmorland and Furness~943/4150
+112384~John Ruskin School~LA21~8EW~s~Coniston~Community school~11~16~Westmorland and Furness~943/4151
+112385~Ulverston Victoria High School~LA12~0EB~s~Ulverston~Community school~11~18~Westmorland and Furness~943/4152
+112388~Millom School~LA18~5AB~s~Millom~Community school~11~18~Cumberland~942/4204
+112393~Ullswater Community College~CA11~8NG~s~Penrith~Foundation school~11~18~Westmorland and Furness~943/4310
+112397~The Nelson Thomlinson School~CA7~9PX~s~Wigton~Voluntary controlled school~11~18~Cumberland~942/4501
+112398~St Benedict's Catholic High School~CA28~8UG~s~Whitehaven~Voluntary aided school~11~18~Cumberland~942/4622
+112399~St John Henry Newman Catholic School~CA2~4NL~s~Carlisle~Voluntary aided school~11~18~Cumberland~942/4630
+112402~Hayton CofE Primary School~CA8~9HR~p~Brampton~Foundation school~3~11~Cumberland~942/5200
+112403~Scotby CofE Primary School~CA4~8AT~p~Carlisle~Foundation school~5~11~Cumberland~942/5201
+112404~Warwick Bridge Primary School~CA4~8RE~p~Carlisle~Foundation school~3~11~Cumberland~942/5202
+112405~Brampton Primary School~CA8~1BZ~p~Brampton~Foundation school~3~11~Cumberland~942/5203
+112406~St Paul's CofE Junior School~LA14~4HF~p~Barrow-in-Furness~Voluntary aided school~7~11~Westmorland and Furness~943/5204
+112408~Appleby Primary School~CA16~6TX~p~Appleby-in-Westmorland~Foundation school~3~11~Westmorland and Furness~943/5206
+112409~Askam Village School~LA16~7DA~p~Askam-in-furness~Foundation school~3~11~Westmorland and Furness~943/5207
+112410~Flookburgh CofE Primary School~LA11~7LE~p~Grange-Over-Sands~Foundation school~3~11~Westmorland and Furness~943/5208
+112412~Dalton St Mary's CofE Primary School~LA15~8QR~p~Dalton-in-Furness~Voluntary aided school~3~11~Westmorland and Furness~943/5210
+112414~Bowness-on-Solway Primary School~CA7~5AF~p~Wigton~Foundation school~3~11~Cumberland~942/5212
+112415~Ireleth St Peter's CofE Primary School~LA16~7EY~p~Askam-in-Furness~Voluntary aided school~3~11~Westmorland and Furness~943/5213
+112417~Hallbankgate Village School~CA8~2NJ~p~Brampton~Foundation school~3~11~Cumberland~942/5215
+112419~Orton CofE School~CA10~3RG~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/5217
+112420~Fir Ends Primary School~CA6~6AY~p~Brampton~Foundation school~3~11~Cumberland~942/5218
+112423~Beaconside CofE Primary School~CA11~8EN~p~Penrith~Voluntary aided school~3~11~Westmorland and Furness~943/5221
+112464~Mayfield School~CA28~8UG~X~Whitehaven~Community special school~3~19~Cumberland~942/7002
+112465~Sandgate School~LA9~6JG~X~Kendal~Community special school~3~19~Westmorland and Furness~943/7006
+112466~Sandside Lodge School~LA12~0DZ~X~Ulverston~Community special school~4~19~Westmorland and Furness~943/7013
+112469~Hadfield Nursery School~SK13~2DW~n~Glossop~Local authority nursery school~2~5~Derbyshire~830/1001
+112471~Lord Street Nursery School~DE24~9AX~n~Derby~Local authority nursery school~2~5~Derby~831/1005
+112472~Central Community Nursery School~DE1~3LR~n~Derby~Local authority nursery school~0~5~Derby~831/1006
+112474~Harrington Nursery School~DE23~8PE~n~Derby~Local authority nursery school~2~5~Derby~831/1008
+112476~Stonehill Nursery School~DE23~6TJ~n~Derby~Local authority nursery school~2~5~Derby~831/1010
+112477~New Mills Nursery School~SK22~4AQ~n~High Peak~Local authority nursery school~3~5~Derbyshire~830/1012
+112478~Ripley Nursery School~DE5~3HE~n~Ripley~Local authority nursery school~3~5~Derbyshire~830/1013
+112479~Ashgate Nursery School~DE1~1GJ~n~Derby~Local authority nursery school~2~5~Derby~831/1014
+112480~Whitecross Nursery School~DE1~3PJ~n~Derby~Local authority nursery school~2~4~Derby~831/1015
+112481~Flagg Nursery School~SK17~9QT~n~Near Buxton~Local authority nursery school~2~5~Derbyshire~830/1016
+112483~Pinxton Nursery School~NG16~6NA~n~Nottingham~Local authority nursery school~3~4~Derbyshire~830/1018
+112484~South Normanton Nursery School~DE55~2JB~n~Alfreton~Local authority nursery school~3~5~Derbyshire~830/1019
+112485~Alfreton Nursery School~DE55~7SH~n~Alfreton~Local authority nursery school~2~5~Derbyshire~830/1020
+112492~Leys Junior School~DE55~7HA~p~Alfreton~Community school~7~11~Derbyshire~830/2000
+112493~Croft Infant School~DE55~7BW~p~Alfreton~Community school~5~7~Derbyshire~830/2002
+112494~Woodbridge Junior School~DE55~7JA~p~Alfreton~Community school~7~11~Derbyshire~830/2003
+112496~Riddings Infant and Nursery School~DE55~4EW~p~Alfreton~Community school~3~7~Derbyshire~830/2006
+112500~Swanwick Primary School~DE55~1BZ~p~Alfreton~Community school~3~11~Derbyshire~830/2010
+112501~Ashover Primary School~S45~0AU~p~Chesterfield~Community school~3~11~Derbyshire~830/2017
+112502~Aston-on-Trent Primary School~DE72~2UH~p~Derby~Community school~4~11~Derbyshire~830/2018
+112503~Bramley Vale Primary & Nursery School~S44~5PF~p~Chesterfield~Community school~3~11~Derbyshire~830/2019
+112504~Bamford Primary School~S33~0AR~p~Hope Valley~Community school~4~11~Derbyshire~830/2021
+112505~Barlborough Primary School~S43~4ET~p~Chesterfield~Community school~4~11~Derbyshire~830/2022
+112506~Blackwell Community Primary and Nursery School~DE55~5JG~p~Alfreton~Community school~3~11~Derbyshire~830/2041
+112507~Newton Primary School~DE55~5TL~p~Alfreton~Community school~4~11~Derbyshire~830/2043
+112508~Westhouses Primary School~DE55~5AF~p~Alfreton~Community school~3~11~Derbyshire~830/2044
+112509~New Bolsover Primary and Nursery School~S44~6PY~p~Chesterfield~Community school~3~11~Derbyshire~830/2045
+112510~Brockley Primary School~S44~6AF~p~Chesterfield~Community school~3~11~Derbyshire~830/2046
+112511~Bolsover Infant School~S44~6DE~p~Chesterfield~Community school~3~7~Derbyshire~830/2048
+112513~Cutthorpe Primary School~S42~7AS~p~Chesterfield~Community school~3~11~Derbyshire~830/2050
+112514~Wigley Primary School~S42~7JJ~p~Chesterfield~Community school~5~11~Derbyshire~830/2051
+112515~Brassington Primary School~DE4~4HB~p~Matlock~Community school~4~11~Derbyshire~830/2052
+112516~Firfield Primary School~DE72~3EG~p~Derby~Community school~5~11~Derbyshire~830/2053
+112519~Henry Bradley Infant School~S43~1HR~p~Chesterfield~Community school~3~7~Derbyshire~830/2057
+112525~Combs Infant School~SK23~9UZ~p~Combs High Peak~Community school~2~7~Derbyshire~830/2068
+112526~Buxworth Primary School~SK23~7NJ~p~High Peak~Community school~4~11~Derbyshire~830/2072
+112527~Chinley Primary School~SK23~6DR~p~Chinley~Foundation school~3~11~Derbyshire~830/5211
+112530~Holmgate Primary School and Nursery~S45~9QD~p~Chesterfield~Community school~3~11~Derbyshire~830/2076
+112532~Clowne Junior School~S43~4BS~p~Chesterfield~Community school~7~11~Derbyshire~830/2079
+112533~Clowne Infant and Nursery School~S43~4DB~p~Chesterfield~Community school~3~7~Derbyshire~830/2080
+112534~Crich Junior School~DE4~5DF~p~Matlock~Community school~7~11~Derbyshire~830/2082
+112535~Curbar Primary School~S32~3XA~p~Hope Valley~Community school~4~11~Derbyshire~830/2083
+112536~Lea Primary School~DE4~5JP~p~Matlock~Community school~3~11~Derbyshire~830/2084
+112537~Doveridge Primary School~DE6~5JY~p~Ashbourne~Community school~4~11~Derbyshire~830/2085
+112539~Dronfield Junior School~S18~1RY~p~Dronfield~Community school~7~11~Derbyshire~830/2089
+112540~Dronfield Infant School~S18~1RY~p~Dronfield~Community school~4~7~Derbyshire~830/2091
+112541~William Levick Primary School~S18~8YB~p~Dronfield~Community school~4~11~Derbyshire~830/2092
+112544~Marsh Lane Primary School~S21~5RS~p~Sheffield~Community school~4~11~Derbyshire~830/2097
+112545~Renishaw Primary School~S21~3UR~p~Sheffield~Community school~3~11~Derbyshire~830/2101
+112547~Egginton Primary School~DE65~6HP~p~Derby~Community school~4~11~Derbyshire~830/2103
+112548~Creswell Junior School~S80~4JD~p~Worksop~Community school~7~11~Derbyshire~830/2104
+112549~Etwall Primary School~DE65~6NB~p~Derby~Community school~4~11~Derbyshire~830/2105
+112550~Grindleford Primary School~S32~2HS~p~Hope Valley~Community school~2~11~Derbyshire~830/2106
+112551~Findern Primary School~DE65~6AR~p~Derby~Community school~3~11~Derbyshire~830/2107
+112552~Padfield Community Primary School~SK13~1EQ~p~Glossop~Community school~3~11~Derbyshire~830/2109
+112553~Grassmoor Primary School~S42~5EP~p~Chesterfield~Community school~3~11~Derbyshire~830/2113
+112554~Hayfield Primary School~SK22~2HB~p~High Peak~Community school~4~11~Derbyshire~830/2115
+112561~Marlpool Junior School~DE75~7HS~p~Heanor~Community school~7~11~Derbyshire~830/2124
+112562~Marlpool Infant School~DE75~7NF~p~Heanor~Community school~4~7~Derbyshire~830/2125
+112563~Coppice Primary School~DE75~7BZ~p~Heanor~Community school~3~11~Derbyshire~830/2126
+112565~Penny Acres Primary School~S18~7WP~p~Dronfield~Community school~4~11~Derbyshire~830/2131
+112566~Hope Primary School~S33~6ZF~p~Hope Valley~Community school~4~11~Derbyshire~830/2132
+112569~Cotmanhay Junior School~DE7~8RR~p~Ilkeston~Community school~7~11~Derbyshire~830/2138
+112570~Cotmanhay Infant and Nursery School~DE7~8RR~p~Ilkeston~Community school~2~7~Derbyshire~830/2139
+112571~Granby Junior School~DE7~8DX~p~Ilkeston~Community school~7~11~Derbyshire~830/2141
+112572~Hallam Fields Junior School~DE7~4DB~p~Ilkeston~Community school~7~11~Derbyshire~830/2142
+112575~Charlotte Nursery and Infant School~DE7~8LQ~p~Ilkeston~Community school~3~7~Derbyshire~830/2146
+112577~Kilburn Infant and Nursery School~DE56~0LA~p~Derby~Community school~3~7~Derbyshire~830/2149
+112578~Killamarsh Junior School~S21~2EA~p~Sheffield~Community school~7~11~Derbyshire~830/2150
+112579~Killamarsh Infant School~S21~2DX~p~Sheffield~Community school~3~7~Derbyshire~830/2151
+112580~Little Eaton Primary School~DE21~5AB~p~Derby~Community school~5~11~Derbyshire~830/2153
+112582~Harrington Junior School~NG10~4BJ~p~Nottingham~Community school~7~11~Derbyshire~830/2157
+112583~Parklands Infant and Nursery School~NG10~4BJ~p~Nottingham~Community school~3~7~Derbyshire~830/2159
+112584~Grange Primary School~NG10~2DU~p~Nottingham~Community school~3~11~Derbyshire~830/2160
+112585~Longmoor Primary School~NG10~4JG~p~Nottingham~Community school~3~11~Derbyshire~830/2161
+112591~Darley Dale Primary School~DE4~2QB~p~Matlock~Community school~3~11~Derbyshire~830/2172
+112592~Tansley Primary School~DE4~5FG~p~Matlock~Community school~2~11~Derbyshire~830/2173
+112593~Melbourne Junior School~DE73~8JE~p~Derby~Community school~7~11~Derbyshire~830/2174
+112594~Melbourne Infant & Nursery School~DE73~8JE~p~Derby~Community school~3~7~Derbyshire~830/2175
+112597~New Mills Primary School~SK22~4AY~p~High Peak~Community school~4~11~Derbyshire~830/2179
+112599~Newtown Primary School (High Peak Federation)~SK22~3JS~p~New Mills~Community school~4~11~Derbyshire~830/2181
+112600~Thornsett Primary School (High Peak Federation)~SK22~1AT~p~High Peak~Community school~4~11~Derbyshire~830/2182
+112603~Overseal Primary School~DE12~6LU~p~Swadlincote~Community school~4~11~Derbyshire~830/2186
+112604~Parwich Primary School~DE6~1QJ~p~Parwich, Ashbourne~Community school~4~11~Derbyshire~830/2187
+112605~Pilsley Primary School~S45~8EU~p~Chesterfield~Community school~3~11~Derbyshire~830/2190
+112606~Park House Primary School~S45~8DB~p~Chesterfield~Community school~5~11~Derbyshire~830/2191
+112610~Anthony Bek Community Primary School~NG19~7PG~p~Mansfield~Community school~3~11~Derbyshire~830/2196
+112612~Ripley Infant School~DE5~3RY~p~Ripley~Community school~4~7~Derbyshire~830/2202
+112614~Ladycross Infant School~NG10~5JD~p~Nottingham~Community school~3~7~Derbyshire~830/2210
+112619~Brookfield Primary School~NG20~9AD~p~Mansfield~Community school~4~11~Derbyshire~830/2219
+112625~South Wingfield Primary School~DE55~7NJ~p~Alfreton~Community school~5~11~Derbyshire~830/2229
+112627~Staveley Junior School~S43~3XE~p~Chesterfield~Community school~7~11~Derbyshire~830/2239
+112629~Speedwell Infant School~S43~3JJ~p~Chesterfield~Community school~3~7~Derbyshire~830/2242
+112636~Newhall Infant School~DE11~0TJ~p~Swadlincote~Community school~3~7~Derbyshire~830/2254
+112637~Stanton Primary School~DE15~9TJ~p~Burton-on-Trent~Community school~4~11~Derbyshire~830/2255
+112639~Town End Junior School~DE55~5PB~p~Alfreton~Community school~7~11~Derbyshire~830/2257
+112640~Tibshelf Infant School~DE55~5PP~p~Alfreton~Community school~3~7~Derbyshire~830/2258
+112642~Unstone Junior School~S18~4AB~p~Dronfield~Community school~7~11~Derbyshire~830/2260
+112643~Unstone St Mary's Nursery & Infant School~S18~4AL~p~Dronfield~Community school~3~7~Derbyshire~830/2262
+112646~Wessington Primary School~DE55~6DQ~p~Alfreton~Community school~3~11~Derbyshire~830/2266
+112647~Whaley Bridge Primary School~SK23~7HX~p~High Peak~Community school~2~11~Derbyshire~830/2268
+112648~Furness Vale Primary and Nursery School~SK23~7PQ~p~High Peak~Community school~3~11~Derbyshire~830/2269
+112649~Whitwell Primary School~S80~4NR~p~Worksop~Community school~3~11~Derbyshire~830/2270
+112651~Deer Park Primary School~S42~6TD~p~Chesterfield~Community school~5~11~Derbyshire~830/2274
+112652~Wirksworth Junior School~DE4~4FD~p~Matlock~Community school~7~11~Derbyshire~830/2275
+112654~Middleton Community Primary School~DE4~4LQ~p~Matlock~Community school~4~11~Derbyshire~830/2277
+112656~Peak Dale Primary School~SK17~8AJ~p~Buxton~Community school~4~11~Derbyshire~830/2279
+112659~Cavendish Junior School~S41~8TD~p~Chesterfield~Community school~7~11~Derbyshire~830/2283
+112660~Spire Nursery and Infant School~S40~2EU~p~Chesterfield~Community school~2~7~Derbyshire~830/2285
+112661~Spire Junior School~S40~2EN~p~Chesterfield~Community school~7~11~Derbyshire~830/2286
+112663~Hasland Junior School~S41~0LY~p~Chesterfield~Community school~7~11~Derbyshire~830/2288
+112664~Hasland Infant School~S41~0PE~p~Chesterfield~Community school~3~7~Derbyshire~830/2289
+112667~Highfield Hall Primary School~S41~8AZ~p~Chesterfield~Community school~3~11~Derbyshire~830/2293
+112670~Abercrombie Primary School~S41~7QE~p~Chesterfield~Community school~3~11~Derbyshire~830/2296
+112672~The Park Infant & Nursery School~NG20~8JX~p~Mansfield~Community school~3~7~Derbyshire~830/2306
+112673~Brockwell Nursery and Infant School~S40~4NP~p~Chesterfield~Community school~3~7~Derbyshire~830/2307
+112675~Dallimore Primary & Nursery School~DE7~4GZ~p~Ilkeston~Community school~2~11~Derbyshire~830/2310
+112677~Eureka Primary School~DE11~7LA~p~Swadlincote~Community school~5~11~Derbyshire~830/2315
+112679~Heath Fields Primary School~DE65~5EQ~p~Derby~Community school~4~11~Derbyshire~830/2321
+112680~Holmesdale Infant School~S18~2LR~p~Dronfield~Community school~5~7~Derbyshire~830/2326
+112682~The Park Junior School~NG20~8JX~p~Mansfield~Community school~7~11~Derbyshire~830/2329
+112685~Northfield Junior School~S18~2ED~p~Dronfield~Community school~7~11~Derbyshire~830/2332
+112687~Copthorne Community Infant School~DE55~7FF~p~Alfreton~Community school~5~7~Derbyshire~830/2336
+112688~Ashbrook Infant School~DE72~3HF~p~Derby~Community school~3~7~Derbyshire~830/2338
+112690~Duffield the Meadows Primary School~DE56~4GT~p~Belper~Community school~4~11~Derbyshire~830/2344
+112691~Brockwell Junior School~S40~4NP~p~Chesterfield~Community school~7~11~Derbyshire~830/2349
+112692~Hadfield Infant School~SK13~1PN~p~Glossop~Community school~5~7~Derbyshire~830/2351
+112696~Lenthall Infant and Nursery School~S18~2HB~p~Dronfield~Community school~2~7~Derbyshire~830/2358
+112698~Dronfield Stonelow Junior School~S18~2EP~p~Dronfield~Community school~7~11~Derbyshire~830/2361
+112701~Willington Primary School~DE65~6DN~p~Derby~Community school~4~11~Derbyshire~830/2368
+112705~Norbriggs Primary School~S43~3BW~p~Chesterfield~Community school~3~11~Derbyshire~830/2372
+112708~Larklands Infant School~DE7~5DR~p~Ilkeston~Community school~3~7~Derbyshire~830/2375
+112710~Lons Infant School~DE5~3SE~p~Ripley~Community school~4~7~Derbyshire~830/2377
+112717~Becket Primary School~DE22~3WR~p~Derby~Community school~3~11~Derby~831/2405
+112720~Dale Community Primary School~DE23~6NL~p~Derby~Community school~5~11~Derby~831/2409
+112728~Pear Tree Infant and Nursery School~DE23~8NT~p~Derby~Community school~2~7~Derby~831/2424
+112733~Rosehill Infant and Nursery School~DE23~8FQ~p~Derby~Community school~3~7~Derby~831/2429
+112739~Markeaton Primary School~DE22~1HL~p~Derby~Community school~4~11~Derby~831/2436
+112740~Portway Infant School~DE22~2HE~p~Derby~Community school~5~7~Derby~831/2439
+112744~Alvaston Infant and Nursery School~DE24~0PU~p~Derby~Community school~2~7~Derby~831/2443
+112745~Shelton Infant School~DE24~9EJ~p~Derby~Community school~3~7~Derby~831/2444
+112749~Cavendish Close Infant School~DE21~4LY~p~Derby~Community school~3~7~Derby~831/2449
+112752~Meadow Farm Community Primary School~DE21~6TZ~p~Derby~Community school~2~11~Derby~831/2452
+112756~Gayton Junior School~DE23~1GA~p~Derby~Community school~7~11~Derby~831/2457
+112757~Ridgeway Infant School~DE23~1GG~p~Derby~Community school~4~7~Derby~831/2458
+112758~Wren Park Primary School~DE3~9AY~p~Derby~Community school~4~11~Derby~831/2459
+112759~Ravensdale Infant and Nursery School~DE3~9HE~p~Derby~Community school~3~7~Derby~831/2462
+112765~Silverhill Primary School~DE3~0QE~p~Derby~Community school~4~11~Derby~831/2469
+112767~Oakwood Infant and Nursery School~DE24~0GZ~p~Derby~Community school~3~7~Derby~831/2473
+112770~Redwood Primary School~DE24~9PG~p~Derby~Community school~3~11~Derby~831/2505
+112781~Stenson Fields Primary Community School~DE24~3BW~p~Derby~Community school~3~11~Derbyshire~830/2618
+112785~Long Row Primary School~DE56~1DR~p~Belper~Community school~2~11~Derbyshire~830/2622
+112786~Ambergate Primary School~DE56~2GN~p~Belper~Community school~4~11~Derbyshire~830/2623
+112787~Pottery Primary School~DE56~1HA~p~Belper~Community school~4~11~Derbyshire~830/2624
+112788~Milford Primary School~DE56~0QH~p~Belper~Community school~4~11~Derbyshire~830/2625
+112789~Herbert Strutt Primary School~DE56~1SH~p~Belper~Community school~4~11~Derbyshire~830/2626
+112790~Mickleover Primary School~DE3~0EY~p~Derby~Community school~4~11~Derby~831/2627
+112796~St Oswald's CofE Primary School~DE6~1AS~p~Ashbourne~Voluntary controlled school~5~11~Derbyshire~830/3002
+112798~Barlow CofE Primary School~S18~7TA~p~Dronfield~Voluntary controlled school~4~11~Derbyshire~830/3007
+112800~St Anne's CofE Primary School~DE45~1RZ~p~Bakewell~Voluntary controlled school~4~11~Derbyshire~830/3009
+112803~Bradwell CofE (Controlled) Infant School & Nursery~S33~9HJ~p~Hope Valley~Voluntary controlled school~2~7~Derbyshire~830/3016
+112805~Breadsall CofE VC Primary School~DE21~5LF~p~Breadsall~Voluntary controlled school~4~11~Derbyshire~830/3018
+112806~St Peter's Church of England (VC) Junior School~SK17~7NA~p~Buxton~Voluntary controlled school~7~11~Derbyshire~830/3019
+112807~Castleton CofE Primary School~S33~8WE~p~Hope Valley~Voluntary controlled school~3~11~Derbyshire~830/3022
+112809~Dove Holes CofE Primary School~SK17~8BJ~p~Buxton~Voluntary controlled school~3~11~Derbyshire~830/3024
+112811~Clifton CofE Primary School~DE6~2GJ~p~Ashbourne~Voluntary controlled school~5~11~Derbyshire~830/3026
+112812~Coton-in-the-Elms Cof E Primary School~DE12~8HE~p~Swadlincote~Voluntary controlled school~2~11~Derbyshire~830/3027
+112813~Edale CofE Primary School~S33~7ZD~p~Hope Valley~Voluntary controlled school~5~11~Derbyshire~830/3030
+112814~Creswell CofE Controlled Infant and Nursery~S80~4HY~p~Worksop~Voluntary controlled school~3~7~Derbyshire~830/3032
+112815~Elton CofE Primary School~DE4~2BW~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3033
+112816~Eyam CofE Primary School~S32~5QH~p~Hope Valley~Voluntary controlled school~4~11~Derbyshire~830/3034
+112817~St Luke's CofE Primary School~SK13~7BS~p~Glossop~Voluntary controlled school~4~11~Derbyshire~830/3035
+112818~Whitfield St James' CofE (VC) Primary School~SK13~8EF~p~Glossop~Voluntary controlled school~3~11~Derbyshire~830/3036
+112819~Great Hucklow CE Primary~SK17~8RG~p~Buxton~Voluntary controlled school~3~11~Derbyshire~830/3037
+112820~Rowsley CofE (Controlled) Primary School~DE4~2ED~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3038
+112821~Earl Sterndale CofE Primary School~SK17~0BS~p~Buxton~Voluntary controlled school~4~11~Derbyshire~830/3039
+112822~Biggin CofE Primary School~SK17~0DQ~p~Buxton~Voluntary controlled school~4~11~Derbyshire~830/3040
+112823~Hartington CofE Primary School~SK17~0AS~p~Buxton~Voluntary controlled school~4~11~Derbyshire~830/3041
+112824~Hartshorne CofE Primary School~DE11~7ES~p~Swadlincote~Voluntary controlled school~3~11~Derbyshire~830/3042
+112826~Corfield CofE Infant School~DE75~7GQ~p~Heanor~Voluntary controlled school~4~7~Derbyshire~830/3046
+112829~Mundy CofE Junior School~DE75~7EQ~p~Heanor~Voluntary controlled school~7~11~Derbyshire~830/3050
+112830~Horsley CofE (Controlled) Primary School~DE21~5BR~p~DERBY~Voluntary controlled school~5~11~Derbyshire~830/3055
+112832~Kirk Ireton C of E Primary School~DE6~3LD~p~Ashbourne~Voluntary controlled school~4~11~Derbyshire~830/3060
+112833~Kirk Langley CofE Primary School~DE6~4LQ~p~Ashbourne~Voluntary controlled school~4~11~Derbyshire~830/3061
+112834~Kniveton CofE Primary School~DE6~1JJ~p~Ashbourne~Voluntary controlled school~4~11~Derbyshire~830/3062
+112836~Mapperley CofE Controlled Primary School~DE7~6BT~p~Ilkeston~Voluntary controlled school~5~11~Derbyshire~830/3065
+112840~Cromford Church of England Primary School~DE4~3RG~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3069
+112841~Matlock Bath Holy Trinity CofE Controlled Primary School~DE4~3PW~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3070
+112842~South Darley CofE Primary School~DE4~2JT~p~Matlock~Voluntary controlled school~5~11~Derbyshire~830/3071
+112843~Monyash CofE Primary School~DE45~1JH~p~Bakewell~Voluntary controlled school~4~11~Derbyshire~830/3073
+112844~Netherseal St Peter's CofE (C) Primary School~DE12~8BZ~p~Swadlincote~Voluntary controlled school~4~11~Derbyshire~830/3074
+112847~Osmaston CofE (VC) Primary School~DE6~1LW~p~Ashbourne~Voluntary controlled school~4~11~Derbyshire~830/3077
+112848~Peak Forest Church of England Voluntary Controlled Primary School~SK17~8EJ~p~Buxton~Voluntary controlled school~4~11~Derbyshire~830/3079
+112849~Ripley St John's Church of England Primary School and Nursery~DE5~3BD~p~Ripley~Voluntary controlled school~3~11~Derbyshire~830/3080
+112850~Risley Lower Grammar CE (VC) Primary School~DE72~3SU~p~Derby~Voluntary controlled school~5~11~Derbyshire~830/3082
+112851~Rosliston CofE Primary School~DE12~8JW~p~Swadlincote~Voluntary controlled school~4~11~Derbyshire~830/3083
+112854~St Andrew's CofE Primary School~DE7~6FB~p~Ilkeston~Voluntary controlled school~4~11~Derbyshire~830/3087
+112856~Stanton-in-Peak CofE Primary School~DE4~2LX~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3090
+112858~Stoney Middleton CofE (C) Primary School~S32~4TL~p~Hope Valley~Voluntary controlled school~3~11~Derbyshire~830/3093
+112859~Stretton Handley Church of England Primary School~DE55~6FH~p~Alfreton~Voluntary controlled school~4~11~Derbyshire~830/3094
+112862~Mugginton CofE Primary School~DE6~4PL~p~Ashbourne~Voluntary controlled school~4~11~Derbyshire~830/3098
+112863~Winster CofE Primary School~DE4~2DH~p~Matlock~Voluntary controlled school~4~11~Derbyshire~830/3099
+112864~Wirksworth CofE Infant School~DE4~4FG~p~Matlock~Voluntary controlled school~5~7~Derbyshire~830/3100
+112866~Crich Carr CofE Primary School~DE4~5EF~p~Matlock~Voluntary controlled school~3~11~Derbyshire~830/3105
+112867~Crich Church of England Infant School~DE4~5DG~p~Matlock~Voluntary controlled school~4~7~Derbyshire~830/3106
+112868~Duke of Norfolk CofE Primary School~SK13~7RD~p~Glossop~Voluntary controlled school~3~11~Derbyshire~830/3107
+112869~St Andrew's CofE Junior School~SK13~2DR~p~Glossop~Voluntary controlled school~7~11~Derbyshire~830/3110
+112871~Church Broughton CofE Primary School~DE65~5AS~p~Derby~Voluntary controlled school~4~11~Derbyshire~830/3156
+112872~Taxal and Fernilee CofE Primary School~SK23~7DL~p~High Peak~Voluntary controlled school~4~11~Derbyshire~830/3157
+112875~St John's CofE Primary School and Nursery~DE56~1GY~p~Belper~Voluntary controlled school~3~11~Derbyshire~830/3161
+112876~Calow CofE VC Primary School~S44~5BD~p~Chesterfield~Voluntary controlled school~3~11~Derbyshire~830/3162
+112877~Charlesworth Voluntary Controlled Primary School~SK13~5ET~p~Glossop~Voluntary controlled school~4~11~Derbyshire~830/3163
+112878~Carsington and Hopton Primary School~DE4~4DE~p~Matlock~Voluntary aided school~5~11~Derbyshire~830/3306
+112880~Fritchley CofE (Aided) Primary & Nursery School~DE56~2FQ~p~Belper~Voluntary aided school~3~11~Derbyshire~830/3312
+112881~Denby Free CofE VA Primary School~DE5~8PH~p~Ripley~Voluntary aided school~4~11~Derbyshire~830/3315
+112882~Camms CofE (Aided) Primary School~S21~4AU~p~Chesterfield~Voluntary aided school~3~11~Derbyshire~830/3316
+112883~Fitzherbert CofE (Aided) Primary School~DE6~1LD~p~Ashbourne~Voluntary aided school~5~11~Derbyshire~830/3317
+112884~Dinting Church of England Voluntary Aided Primary School~SK13~6NX~p~Glossop~Voluntary aided school~4~11~Derbyshire~830/3319
+112885~Hathersage St Michael's CofE (Aided) Primary School~S32~1BZ~p~Hope Valley~Voluntary aided school~3~11~Derbyshire~830/3321
+112886~Litton CofE Primary School~SK17~8QU~p~Buxton~Voluntary aided school~3~11~Derbyshire~830/3324
+112887~Longstone CofE Primary School~DE45~1TZ~p~Great Longstone~Voluntary aided school~4~11~Derbyshire~830/3325
+112888~Bonsall CofE (A) Primary School~DE4~2AE~p~Matlock~Voluntary aided school~4~11~Derbyshire~830/3326
+112890~Newton Solney CofE (Aided) Infant School~DE15~0SF~p~Burton-on-Trent~Voluntary aided school~5~7~Derbyshire~830/3330
+112891~Pilsley CofE Primary School~DE45~1UF~p~Bakewell~Voluntary aided school~3~11~Derbyshire~830/3331
+112892~Taddington and Priestcliffe School~SK17~9TW~p~Buxton~Voluntary aided school~4~11~Derbyshire~830/3337
+112896~Weston-on-Trent CofE (VA) Primary School~DE72~2HX~p~Derby~Voluntary aided school~3~11~Derbyshire~830/3342
+112898~St Mary's Catholic Primary~S40~4ST~p~Chesterfield~Voluntary aided school~4~11~Derbyshire~830/3502
+112913~St Andrew's CofE Methodist (Aided) Primary School~S18~8ZQ~p~Dronfield~Voluntary aided school~4~11~Derbyshire~830/3523
+112915~St James' Church of England Aided Infant School~DE23~8EG~p~Derby~Voluntary aided school~2~7~Derby~831/3526
+112923~Tintwistle CofE (Aided) Primary School~SK13~1LY~p~Glossop~Voluntary aided school~3~11~Derbyshire~830/3538
+112924~Youlgrave, All Saints' CofE (VA) Primary School~DE45~1WN~p~Bakewell~Voluntary aided school~4~11~Derbyshire~830/3540
+112932~Chapel-en-le-Frith High School~SK23~0TQ~s~High Peak~Community school~11~16~Derbyshire~830/4019
+112936~New Mills School~SK22~4NR~s~High Peak~Community school~11~16~Derbyshire~830/4057
+112949~Tibshelf Community School~DE55~5LZ~s~Alfreton~Community school~11~16~Derbyshire~830/4173
+112951~The Bemrose School~DE22~3HU~b~Derby~Foundation school~3~19~Derby~831/4177
+112956~Littleover Community School~DE23~4BZ~s~Derby~Community school~11~18~Derby~831/4182
+112958~Whittington Green School~S41~9LG~s~Chesterfield~Community school~11~16~Derbyshire~830/4192
+112969~Dronfield Henry Fanshawe School~S18~2FZ~s~Dronfield~Voluntary controlled school~11~18~Derbyshire~830/4509
+112974~Belmont Primary School~DE11~8JZ~p~~Foundation school~4~11~Derbyshire~830/5200
+112976~Repton Primary School~DE65~6GN~p~Derby~Community school~4~11~Derbyshire~830/5202
+112978~Linton Primary School~DE12~6QA~p~Swadlincote~Foundation school~3~11~Derbyshire~830/5204
+112981~The Curzon CofE Primary School~DE22~5JA~p~Derby~Voluntary aided school~4~11~Derbyshire~830/5207
+112982~Fairmeadows Foundation Primary School~DE11~0SW~p~Swadlincote~Foundation school~3~11~Derbyshire~830/5208
+112983~Shelton Junior School~DE24~9EJ~p~Derby~Foundation school~7~11~Derby~831/5209
+112989~Belper School and Sixth Form Centre~DE56~0DA~s~Belper~Foundation school~11~18~Derbyshire~830/5404
+112991~Murray Park Community School~DE3~9LL~s~Derby~Foundation school~11~16~Derby~831/5406
+112996~Lady Manners School~DE45~1JA~s~Bakewell~Foundation school~11~18~Derbyshire~830/5411

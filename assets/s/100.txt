@@ -1,0 +1,470 @@
+100000~The Aldgate School~EC3A~5DE~p~London~Voluntary aided school~3~11~City of London~201/3614
+100005~Thomas Coram Centre~WC1N~2NY~n~London~Local authority nursery school~2~5~Camden~202/1048
+100006~Heath School~NW3~2NY~A~London~Pupil referral unit~11~16~Camden~202/1100
+100007~Camden Primary Pupil Referral Unit~NW1~3EX~a~London~Pupil referral unit~5~11~Camden~202/1101
+100008~Argyle Primary School~WC1H~9EG~p~London~Community school~3~11~Camden~202/2019
+100009~West Hampstead Primary School~NW6~1QL~p~London~Community school~3~11~Camden~202/2036
+100010~Brecknock Primary School~NW1~9AL~p~London~Community school~2~11~Camden~202/2065
+100011~Brookfield Primary School~N19~5DH~p~London~Community school~2~11~Camden~202/2078
+100013~Edith Neville Primary School~NW1~1HQ~p~London~Community school~3~11~Camden~202/2184
+100014~Fleet Primary School~NW3~2QT~p~London~Community school~3~11~Camden~202/2219
+100015~Hawley Primary School~NW1~8RP~p~London~Community school~3~11~Camden~202/2290
+100018~Netley Primary School~NW1~3EX~p~London~Community school~2~11~Camden~202/2436
+100019~New End Primary School~NW3~1HU~p~London~Community school~3~11~Camden~202/2438
+100020~Primrose Hill School~NW1~8JL~p~London~Community school~2~11~Camden~202/2475
+100021~Rhyl Community Primary School~NW5~3HB~p~London~Community school~2~11~Camden~202/2502
+100022~Richard Cobden Primary School~NW1~0LL~p~London~Community school~3~11~Camden~202/2507
+100023~Torriano Primary School~NW5~2SJ~p~London~Community school~3~11~Camden~202/2603
+100025~Gospel Oak Primary School~NW3~2JB~p~London~Community school~3~11~Camden~202/2775
+100026~Fitzjohn's Primary School~NW3~6NP~p~London~Community school~3~11~Camden~202/2797
+100027~Eleanor Palmer Primary School~NW5~2JA~p~London~Community school~3~11~Camden~202/2841
+100028~Christ Church Primary School, Hampstead~NW3~1JH~p~London~Voluntary aided school~4~11~Camden~202/3323
+100029~Christ Church School~NW1~4BD~p~London~Voluntary aided school~3~11~Camden~202/3327
+100030~Emmanuel Church of England Primary School~NW6~1TF~p~London~Voluntary aided school~3~11~Camden~202/3340
+100031~Hampstead Parochial Church of England Primary School~NW3~6TX~p~London~Voluntary aided school~4~11~Camden~202/3352
+100032~Holy Trinity CofE Primary School, NW3~NW3~5SQ~p~London~Voluntary aided school~4~11~Camden~202/3359
+100033~Holy Trinity and Saint Silas CofE Primary School, NW1~NW1~8DE~p~London~Voluntary aided school~4~11~Camden~202/3361
+100034~Kentish Town Church of England Primary School~NW5~2TU~p~London~Voluntary aided school~3~11~Camden~202/3370
+100035~Rosary Catholic Primary School~NW3~2AE~p~London~Voluntary aided school~3~11~Camden~202/3391
+100036~St Alban's Church of England Primary School~EC1N~7SD~p~London~Voluntary aided school~3~11~Camden~202/3398
+100040~St George the Martyr Church of England Primary School~WC1N~2NX~p~London~Voluntary aided school~3~11~Camden~202/3441
+100041~St Josephs Catholic Primary School~WC2B~5NA~p~London~Voluntary aided school~3~11~Camden~202/3482
+100042~St Mary's Kilburn Church of England Primary School~NW6~4PG~p~London~Voluntary aided school~3~11~Camden~202/3517
+100043~St Mary and St Pancras Church of England Primary School~NW1~1QP~p~London~Voluntary aided school~3~11~Camden~202/3521
+100045~St Patrick's Catholic Primary School~NW5~3AH~p~London~Voluntary aided school~3~11~Camden~202/3560
+100046~St Paul's Church of England Primary School~NW3~3DS~p~London~Voluntary aided school~4~11~Camden~202/3568
+100047~St Eugene de Mazenod Roman Catholic Primary School~NW6~4LS~p~London~Voluntary aided school~4~11~Camden~202/3649
+100048~Our Lady Roman Catholic Primary School~NW1~0DP~p~London~Voluntary aided school~3~11~Camden~202/3655
+100049~Haverstock School~NW3~2BQ~s~London~Community school~11~18~Camden~202/4104
+100050~Parliament Hill School~NW5~1RL~s~London~Community school~11~18~Camden~202/4166
+100051~Regent High School~NW1~1RX~s~London~Community school~11~18~Camden~202/4196
+100052~Hampstead School~NW2~3RT~s~London~Community school~11~18~Camden~202/4275
+100053~Acland Burghley School~NW5~1UJ~s~London~Community school~11~18~Camden~202/4285
+100054~The Camden School for Girls~NW5~2DB~s~London~Voluntary aided school~11~18~Camden~202/4611
+100055~Maria Fidelis Catholic School FCJ~NW1~1LY~s~London~Voluntary aided school~11~18~Camden~202/4652
+100056~William Ellis School~NW5~1RN~s~London~Voluntary aided school~11~18~Camden~202/4688
+100059~La Sainte Union Catholic Secondary School~NW5~1RP~s~London~Voluntary aided school~11~18~Camden~202/5401
+100060~Children's Hospital School at Gt Ormond Street and UCH~WC1N~3JH~X~London~Foundation special school~4~18~Camden~202/5950
+100091~Frank Barnes School for Deaf Children~N1C~4BT~x~London~Community special school~2~11~Camden~202/7008
+100092~Harmood School~NW1~8DP~X~London~Community special school~11~16~Camden~202/7137
+100094~Royal Free Hospital Children's School~NW3~2QG~X~London~Community special school~5~16~Camden~202/7201
+100096~Swiss Cottage School - Development & Research Centre~NW8~6HX~X~London~Community special school~4~19~Camden~202/7205
+100097~Rachel McMillan Nursery School and Children's Centre~SE8~3EH~n~London~Local authority nursery school~2~5~Greenwich~203/1001
+100098~Pound Park Nursery School~SE7~8AF~n~London~Local authority nursery school~2~4~Greenwich~203/1006
+100099~Abbey Wood Nursery School~SE2~0SX~n~London~Local authority nursery school~2~5~Greenwich~203/1016
+100102~Robert Owen Nursery School~SE10~0EA~n~London~Local authority nursery school~2~4~Greenwich~203/1022
+100103~Newhaven Pupil Referral Unit~SE9~6HR~A~London~Pupil referral unit~11~19~Greenwich~203/1101
+100114~Morden Mount Primary School~SE13~7QP~p~London~Community school~3~11~Greenwich~203/2071
+100115~Cherry Orchard Primary School~SE7~7DG~p~London~Community school~4~11~Greenwich~203/2106
+100120~Ealdham Primary School~SE9~6BP~p~London~Community school~3~11~Greenwich~203/2174
+100125~Fossdene Primary School~SE7~7NQ~p~London~Community school~4~11~Greenwich~203/2228
+100127~Gordon Primary School~SE9~1QG~p~London~Community school~3~11~Greenwich~203/2258
+100129~Haimo Primary School~SE9~6DY~p~London~Community school~3~11~Greenwich~203/2271
+100131~Henwick Primary School~SE9~6NZ~p~London~Community school~3~11~Greenwich~203/2299
+100134~Invicta Primary School~SE3~7HE~p~London~Community school~3~11~Greenwich~203/2325
+100137~Meridian Primary School~SE10~9NY~p~London~Community school~3~11~Greenwich~203/2410
+100140~Plumcroft Primary School~SE18~3HW~p~London~Community school~3~11~Greenwich~203/2471
+100141~Sherington Primary School~SE7~7JP~p~London~Community school~3~11~Greenwich~203/2552
+100142~Thorntree Primary School~SE7~8AE~p~London~Community school~4~11~Greenwich~203/2598
+100146~Wyborne Primary School~SE9~2EH~p~London~Community school~3~11~Greenwich~203/2662
+100149~Montbelle Primary School~SE9~3EY~p~London~Community school~3~11~Greenwich~203/2798
+100152~De Lucy Primary School~SE2~9PD~p~London~Community school~3~11~Greenwich~203/2813
+100155~Cardwell Primary School~SE18~5LP~p~London~Community school~3~11~Greenwich~203/2877
+100158~Heronsgate Primary School~SE28~0EA~p~London~Community school~3~11~Greenwich~203/2900
+100159~Linton Mead Primary School~SE28~8DT~p~London~Community school~3~11~Greenwich~203/2901
+100162~Greenslade Primary School~SE18~2QQ~p~London~Community school~4~11~Greenwich~203/2915
+100163~Mulgrave Primary School~SE18~5DL~p~London~Community school~2~11~Greenwich~203/2916
+100164~Charlton Manor Primary School~SE7~7EF~p~London~Community school~3~11~Greenwich~203/2917
+100165~Christ Church Church of England Primary School~SE10~0DZ~p~London~Voluntary aided school~4~11~Greenwich~203/3322
+100166~Christ Church Church of England Primary School, Shooters Hill~SE18~3RS~p~London~Voluntary aided school~5~11~Greenwich~203/3331
+100167~Eltham Church of England Primary School~SE9~1TR~p~London~Voluntary aided school~3~11~Greenwich~203/3338
+100168~Our Lady of Grace Catholic Primary School~SE7~7HR~p~London~Voluntary aided school~4~11~Greenwich~203/3382
+100169~St Joseph's Catholic Primary School~SE10~9AN~p~London~Voluntary aided school~4~11~Greenwich~203/3481
+100170~St Margaret's Church of England Primary School~SE18~7RL~p~London~Voluntary aided school~3~11~Greenwich~203/3500
+100171~Saint Mary Magdalene Church of England All Through School~SE18~5PW~b~London~Voluntary aided school~3~18~Greenwich~203/3526
+100173~St Patrick's Catholic Primary School~SE18~7QG~p~London~Voluntary aided school~3~11~Greenwich~203/3561
+100174~St Alfege with St Peter's Church of England Primary School~SE10~9RB~p~London~Voluntary aided school~3~11~Greenwich~203/3577
+100175~St Peter's Catholic Primary School~SE18~7BN~p~London~Voluntary aided school~5~11~Greenwich~203/3585
+100176~St Thomas More Catholic Primary School~SE9~6NS~p~London~Voluntary aided school~4~11~Greenwich~203/3604
+100177~St Thomas A Becket Roman Catholic Primary School~SE2~9LY~p~London~Voluntary aided school~3~11~Greenwich~203/3632
+100180~St Margaret Clitherow Catholic Primary School~SE28~8GB~p~London~Voluntary aided school~3~11~Greenwich~203/3666
+100181~Bishop John Robinson Church of England Primary School~SE28~8LW~p~London~Voluntary aided school~3~11~Greenwich~203/3668
+100182~Eltham Hill School~SE9~5EE~s~London~Community school~11~19~Greenwich~203/4077
+100183~Plumstead Manor School~SE18~1QF~s~London~Community school~11~19~Greenwich~203/4130
+100190~Thomas Tallis School~SE3~9PX~s~London~Community school~11~19~Greenwich~203/4294
+100193~St Ursula's Convent School~SE10~8HN~s~London~Voluntary aided school~11~16~Greenwich~203/4682
+100204~King's Oak School~SE9~5LX~X~London~Community special school~11~16~Greenwich~203/7118
+100212~Wentworth Nursery School and Children's Centre~E9~5BY~n~London~Local authority nursery school~2~5~Hackney~204/1008
+100213~Comet Nursery School and Children's Centre~N1~5RF~n~London~Local authority nursery school~2~5~Hackney~204/1051
+100218~Berger Primary School~E9~6HB~p~London~Community school~2~11~Hackney~204/2048
+100223~Daubeney Primary School~E5~0EG~p~London~Community school~2~11~Hackney~204/2150
+100225~Gainsborough Primary School~E9~5ND~p~London~Community school~0~11~Hackney~204/2238
+100229~Lauriston School~E9~7JS~p~London~Community school~3~11~Hackney~204/2376
+100230~London Fields Primary School~E8~3RL~p~London~Community school~3~11~Hackney~204/2388
+100231~Millfields Community School~E5~0SH~p~London~Community school~3~11~Hackney~204/2421
+100232~Morningside Primary School~E9~6LL~p~London~Community school~2~11~Hackney~204/2431
+100234~Orchard Primary School~E9~7BB~p~London~Community school~3~11~Hackney~204/2450
+100235~Queensbridge Primary School~E8~4ET~p~London~Community school~4~11~Hackney~204/2487
+100239~Princess May Primary School~N16~8DF~p~London~Community school~3~11~Hackney~204/2532
+100240~Sebright School~E2~8QH~p~London~Community school~3~11~Hackney~204/2539
+100241~Shacklewell Primary School~E8~2EA~p~London~Community school~2~11~Hackney~204/2545
+100242~Southwold Primary School~E5~9NL~p~Hackney~Community school~3~11~Hackney~204/2564
+100243~Thomas Fairchild Community School~N1~7HA~p~London~Community school~3~11~Hackney~204/2592
+100245~Shoreditch Park Primary School~N1~5JN~p~London~Community school~3~11~Hackney~204/2636
+100248~Woodberry Down Community Primary School~N4~1SY~p~London~Community school~2~11~Hackney~204/2654
+100250~Kingsmead Primary School~E9~5PP~p~London~Community school~2~11~Hackney~204/2779
+100252~Grasmere Primary School~N16~9PD~p~London~Community school~3~11~Hackney~204/2856
+100253~Jubilee Primary School~N16~6NR~p~London~Community school~3~11~Hackney~204/2859
+100254~Nightingale Primary School~E5~8NA~p~London~Community school~3~11~Hackney~204/2860
+100256~Harrington Hill Primary School~E5~9JG~p~London~Community school~3~11~Hackney~204/2862
+100257~Holmleigh Primary School~N16~5ED~p~London~Community school~3~11~Hackney~204/2863
+100258~Grazebrook Primary School~N16~0QP~p~London~Community school~3~11~Hackney~204/2864
+100259~Parkwood Primary School~N4~2HQ~p~LONDON~Community school~2~11~Hackney~204/2865
+100260~Benthal Primary School~N16~7AU~p~London~Community school~3~11~Hackney~204/2872
+100261~Mandeville Primary School~E5~0BT~p~London~Community school~2~11~Hackney~204/2896
+100263~Holy Trinity Church of England Primary School~E8~3DY~p~London~Voluntary aided school~3~11~Hackney~204/3358
+100264~Our Lady and St Joseph Catholic Primary School~N1~4JB~p~London~Voluntary aided school~4~11~Hackney~204/3371
+100266~St John the Baptist Voluntary Aided Church of England Primary School~N1~6JG~p~London~Voluntary aided school~2~11~Hackney~204/3458
+100267~St Matthias Church of England Primary School~N16~8DD~p~London~Voluntary aided school~3~11~Hackney~204/3543
+100269~St. Paul's With St. Michael's CofE Primary School~E8~4PB~p~Hackney~Voluntary aided school~3~11~Hackney~204/3572
+100270~St John of Jerusalem Church of England Primary School~E9~7JF~p~London~Voluntary aided school~3~11~Hackney~204/3616
+100274~St Scholastica's Catholic Primary School~E5~8BS~p~London~Voluntary aided school~3~11~Hackney~204/3659
+100275~Simon Marks Jewish Primary School~N16~6PD~p~London~Voluntary aided school~3~11~Hackney~204/3663
+100279~Stoke Newington School and Sixth Form~N16~9EX~s~London~Community school~11~19~Hackney~204/4310
+100282~All Saints Catholic High School~N16~5AF~s~London~Voluntary aided school~11~18~Hackney~204/4641
+100284~The Urswick School - A Church of England Secondary School~E9~6NR~s~London~Voluntary aided school~11~19~Hackney~204/4697
+100307~Stormont House School~E5~8NP~X~London~Community special school~11~17~Hackney~204/7097
+100311~The Garden School~N16~8BZ~X~London~Community special school~4~18~Hackney~204/7161
+100312~Ickburgh School~E9~5RB~X~London~Community special school~3~19~Hackney~204/7171
+100315~Randolph Beresford Early Years Centre~W12~7PH~n~London~Local authority nursery school~1~5~Hammersmith and Fulham~205/1034
+100316~Vanessa Nursery School~W12~9JA~n~London~Local authority nursery school~2~5~Hammersmith and Fulham~205/1039
+100317~James Lee Nursery School~W14~9BH~n~London~Local authority nursery school~2~5~Hammersmith and Fulham~205/1056
+100318~Bayonne Nursery School~W6~8PF~n~London~Local authority nursery school~2~4~Hammersmith and Fulham~205/1059
+100321~Addison Primary School~W14~0DT~p~London~Community school~3~11~Hammersmith and Fulham~205/2002
+100322~Avonmore Primary School~W14~9LY~p~London~Community school~3~11~Hammersmith and Fulham~205/2026
+100324~Brackenbury Primary School~W6~0BA~p~London~Community school~3~11~Hammersmith and Fulham~205/2061
+100326~Miles Coverdale Primary School~W12~8JJ~p~London~Community school~4~11~Hammersmith and Fulham~205/2134
+100328~Flora Gardens Primary School~W6~7PZ~p~London~Community school~3~11~Hammersmith and Fulham~205/2223
+100331~Kenmont Primary School~NW10~6AL~p~London~Community school~3~11~Hammersmith and Fulham~205/2350
+100334~Melcombe Primary School~W6~9ER~p~London~Community school~4~11~Hammersmith and Fulham~205/2408
+100335~Old Oak Primary School~W12~0AS~p~London~Community school~3~11~Hammersmith and Fulham~205/2444
+100338~Sir John Lillie Primary School~SW6~7LN~p~Fulham~Community school~3~11~Hammersmith and Fulham~205/2555
+100340~Wendell Park Primary School~W12~9LB~p~London~Community school~3~11~Hammersmith and Fulham~205/2632
+100341~Wormholt Park Primary School~W12~0SR~p~London~Community school~3~11~Hammersmith and Fulham~205/2660
+100344~All Saints CofE Primary School~SW6~6ED~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3300
+100345~Holy Cross RC School~SW6~4BL~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3354
+100346~John Betts Primary School~W6~0UA~p~London~Voluntary aided school~5~11~Hammersmith and Fulham~205/3368
+100349~St John's Walham Green Church of England Primary School~SW6~6AS~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3463
+100350~St Mary's Catholic Primary School~W14~0LT~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3529
+100351~St Paul's CofE Primary School~W6~9BP~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3566
+100352~St Peter's Primary School~W6~9BA~p~London~Voluntary aided school~4~11~Hammersmith and Fulham~205/3578
+100353~St Stephen's CofE Primary School~W12~8LH~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3600
+100354~Good Shepherd RC Primary School~W12~9BY~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3602
+100379~Woodlane High School~W12~0TN~X~London~Community special school~11~16~Hammersmith and Fulham~205/7153
+100381~Jack Tizard School~W12~7PA~X~London~Community special school~2~19~Hammersmith and Fulham~205/7203
+100382~Cambridge School~W12~0SP~X~London~Community special school~11~16~Hammersmith and Fulham~205/7204
+100384~Margaret McMillan Nursery School~N19~3SF~n~London~Local authority nursery school~0~5~Islington~206/1009
+100385~Kate Greenaway Nursery School and Children's Centre~N1~0UH~n~London~Local authority nursery school~0~5~Islington~206/1033
+100386~North Islington Nursery School~N4~3RB~n~London~Local authority nursery school~0~5~Islington~206/1047
+100388~New River College Primary~N1~0HN~a~London~Pupil referral unit~5~11~Islington~206/1101
+100391~New River College Secondary~N7~8RH~A~London~Pupil referral unit~11~16~Islington~206/1104
+100397~Ambler Primary School and Children's Centre~N4~2DR~p~London~Community school~0~11~Islington~206/2015
+100402~Drayton Park Primary School~N5~1PJ~p~London~Community school~3~11~Islington~206/2166
+100403~Duncombe Primary School~N19~4JA~p~London~Community school~2~11~Islington~206/2170
+100405~Gillespie Primary School~N5~1LH~p~London~Community school~3~11~Islington~206/2251
+100406~Grafton Primary School~N7~6AR~p~London~Community school~2~11~Islington~206/2261
+100407~Hanover Primary School~N1~8BD~p~London~Community school~3~11~Islington~206/2279
+100408~Hargrave Park School~N19~5BS~p~London~Community school~0~11~Islington~206/2282
+100411~Laycock Primary School~N1~1SW~p~London~Community school~3~11~Islington~206/2379
+100415~Moreland Primary School~EC1V~8BB~p~London~Community school~0~11~Islington~206/2429
+100418~Pakeman Primary School~N7~6DU~p~London~Community school~2~11~Islington~206/2455
+100422~Robert Blair School and Children's Centre~N7~9QJ~p~London~Community school~0~11~Islington~206/2515
+100425~Thornhill Primary School~N1~1HX~p~London~Community school~3~11~Islington~206/2596
+100426~Vittoria Primary School~N1~0WF~p~London~Community school~3~11~Islington~206/2624
+100428~Winton Primary School~N1~9AZ~p~London~Community school~2~11~Islington~206/2646
+100429~Yerbury Primary School~N19~4RR~p~London~Community school~3~11~Islington~206/2666
+100430~Tufnell Park Primary School~N7~0HJ~p~London~Community school~2~11~Islington~206/2803
+100432~Ashmount Primary School~N8~9EG~p~London~Community school~3~11~Islington~206/2809
+100434~Prior Weston Primary School and Children's Centre~EC1Y~8JA~p~London~Community school~0~11~Islington~206/2850
+100437~Sacred Heart Catholic Primary School~N7~8JN~p~London~Voluntary aided school~3~11~Islington~206/3384
+100438~St John Evangelist Catholic Primary School~N1~8BL~p~London~Voluntary aided school~3~11~Islington~206/3456
+100439~St John's Upper Holloway CofE Primary School~N19~5RR~p~London~Voluntary aided school~2~11~Islington~206/3465
+100440~St John's Highbury Vale CofE Primary School~N5~1DL~p~London~Voluntary aided school~4~11~Islington~206/3471
+100441~St Joseph's Catholic Primary School~N19~5NE~p~London~Voluntary aided school~2~11~Islington~206/3483
+100443~St Luke's CofE Primary School~EC1V~3SJ~p~London~Voluntary aided school~3~11~Islington~206/3495
+100444~St Mark's CofE Primary School~N19~4JF~p~London~Voluntary aided school~2~11~Islington~206/3501
+100446~St Mary's CofE Primary School~N1~2EP~p~London~Voluntary aided school~4~11~Islington~206/3527
+100447~St Peter and St Paul Catholic Primary School~EC1V~0EU~p~London~Voluntary aided school~2~11~Islington~206/3575
+100448~St Andrew's (Barnsbury) CofE Primary School~N1~0LB~p~London~Voluntary aided school~4~11~Islington~206/3606
+100449~St Joan of Arc RC Primary School~N5~2UX~p~London~Voluntary aided school~3~11~Islington~206/3631
+100450~Christ The King Catholic Primary School~N4~3QW~p~London~Voluntary aided school~3~11~Islington~206/3633
+100455~Highbury Fields School~N5~1AR~s~London~Community school~11~18~Islington~206/4307
+100457~Elizabeth Garrett Anderson School~N1~9QG~s~London~Community school~11~16~Islington~206/4324
+100458~Central Foundation Boys' School~EC2A~4SH~s~London~Voluntary aided school~11~18~Islington~206/4614
+100467~Richard Cloudesley School~N1~8RE~X~London~Community special school~2~19~Islington~206/7030
+100469~Samuel Rhodes MLD School~N5~2EG~X~London~Community special school~11~19~Islington~206/7146
+100472~Golborne & Maxilla Nursery School~W10~5TN~n~London~Local authority nursery school~2~5~Kensington and Chelsea~207/1010
+100473~St Anne's & Avondale Park Nursery School~W11~4EE~n~London~Local authority nursery school~3~5~Kensington and Chelsea~207/1021
+100474~Chelsea Open Air Nursery School~SW3~5JE~n~London~Local authority nursery school~2~5~Kensington and Chelsea~207/1053
+100477~Ashburnham Community School~SW10~0DT~p~London~Community school~3~11~Kensington and Chelsea~207/2021
+100478~Barlby Primary School~W10~6DW~p~London~Community school~3~11~Kensington and Chelsea~207/2030
+100479~Bevington Primary School~W10~5TW~p~London~Community school~0~11~Kensington and Chelsea~207/2050
+100480~Bousfield Primary School~SW5~0DJ~p~London~Community school~3~11~Kensington and Chelsea~207/2060
+100481~Colville Primary School~W11~2DF~p~London~Community school~0~11~Kensington and Chelsea~207/2121
+100482~Fox Primary School~W8~7PP~p~London~Community school~4~11~Kensington and Chelsea~207/2229
+100483~Marlborough Primary School~SW3~3AP~p~London~Community school~0~11~Kensington and Chelsea~207/2399
+100485~Oxford Gardens Primary School~W10~6NF~p~London~Community school~3~11~Kensington and Chelsea~207/2452
+100486~Park Walk Primary School~SW10~0AY~p~London~Community school~3~11~Kensington and Chelsea~207/2456
+100487~Avondale Park Primary School~W11~4EE~p~London~Community school~3~11~Kensington and Chelsea~207/2538
+100488~Thomas Jones Primary School~W11~1RQ~p~London~Community school~3~11~Kensington and Chelsea~207/2594
+100489~Christ Church CofE Primary School~SW3~4AA~p~London~Voluntary aided school~4~11~Kensington and Chelsea~207/3321
+100490~Holy Trinity CofE Primary School~SW1X~9DE~p~London~Voluntary aided school~4~11~Kensington and Chelsea~207/3356
+100491~Oratory Roman Catholic Primary School~SW3~6QH~p~London~Voluntary aided school~5~11~Kensington and Chelsea~207/3379
+100492~St Thomas' CofE Primary School~W10~5EF~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/3402
+100493~St Barnabas and St Philip's CofE Primary School~W8~6EJ~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/3417
+100494~Saint Francis of Assisi Catholic Primary School~W11~4BJ~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/3437
+100495~St Clement and St James CofE Primary School~W11~4PG~p~London~Voluntary aided school~4~11~Kensington and Chelsea~207/3455
+100497~St Mary Abbots CofE Primary School~W8~4SP~p~London~Voluntary aided school~4~11~Kensington and Chelsea~207/3504
+100499~Saint Mary's Catholic Primary School~W10~5AW~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/3542
+100500~Servite RC Primary School~SW10~9NA~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/3613
+100503~All Saints Catholic College~W10~6EL~s~London~Voluntary aided school~11~16~Kensington and Chelsea~207/4801
+100505~St Charles Catholic Primary School~W10~6EB~p~London~Voluntary aided school~3~11~Kensington and Chelsea~207/5201
+100549~Chelsea Community Hospital School~W10~6EB~X~London~Community special school~2~19~Kensington and Chelsea~207/7165
+100550~Triangle Nursery School~SW2~1PL~n~London~Local authority nursery school~2~4~Lambeth~208/1027
+100551~Effra Nursery School and Children's Centre~SW2~1PL~n~London~Local authority nursery school~2~5~Lambeth~208/1043
+100552~Ethelred Nursery School and Children's Centre~SE11~6BG~n~London~Local authority nursery school~2~4~Lambeth~208/1049
+100553~Maytree Nursery School~SW4~8EG~n~London~Local authority nursery school~2~4~Lambeth~208/1055
+100554~Holmewood Nursery School~SW2~2RW~n~London~Local authority nursery school~2~4~Lambeth~208/1058
+100556~Ashmole Primary School~SW8~1NT~p~London~Community school~3~11~Lambeth~208/2022
+100560~Clapham Manor Primary School~SW4~0BZ~p~London~Community school~3~11~Lambeth~208/2115
+100564~Granton Primary School~SW16~5AN~p~London~Community school~3~11~Lambeth~208/2265
+100566~Heathbrook Primary School~SW8~3EH~p~London~Community school~3~11~Lambeth~208/2292
+100567~Henry Cavendish Primary School~SW12~0JA~p~London~Community school~3~11~Lambeth~208/2295
+100572~Jessop Primary School~SE24~0BJ~p~London~Community school~2~11~Lambeth~208/2331
+100574~Kingswood Primary School~SE27~9RD~p~London~Community school~3~11~Lambeth~208/2359
+100576~Larkhall Primary Campus~SW4~6PH~p~London~Community school~2~11~Lambeth~208/2371
+100577~Paxton Primary School~SE19~1PA~p~London~Community school~3~11~Lambeth~208/2459
+100578~Richard Atkins Primary School~SW2~4JP~p~London~Community school~3~11~Lambeth~208/2504
+100582~Stockwell Primary School~SW9~9TG~p~London~Community school~2~11~Lambeth~208/2902
+100584~Sudbourne Primary School~SW2~5EF~p~London~Community school~3~11~Lambeth~208/2575
+100585~Sunnyhill Primary School~SW16~2UW~p~London~Community school~3~11~Lambeth~208/2578
+100586~Telferscot Primary School~SW12~0HW~p~London~Community school~3~11~Lambeth~208/2591
+100588~Vauxhall Primary School~SE11~5LG~p~London~Foundation school~3~11~Lambeth~208/2617
+100589~Walnut Tree Walk Primary School~SE11~6DS~p~London~Community school~3~11~Lambeth~208/2626
+100590~Woodmansterne School~SW16~5UQ~b~London~Community school~3~18~Lambeth~208/2657
+100591~Wyvil Primary School and Resource Bases for Speech, Language and Communication Needs, and Autism~SW8~2TJ~p~London~Foundation school~3~11~Lambeth~208/2664
+100593~Crown Lane Primary School~SW16~3HX~p~London~Community school~3~11~Lambeth~208/2783
+100595~Fenstanton Primary School~SW2~3PW~p~London~Community school~3~11~Lambeth~208/2785
+100597~Elm Wood School~SE27~9RR~p~London~Community school~3~11~Lambeth~208/2794
+100598~Allen Edwards Primary School~SW4~6RP~p~London~Community school~3~11~Lambeth~208/2808
+100601~Glenbrook Primary School~SW4~8LD~p~London~Community school~3~11~Lambeth~208/2836
+100602~Julian's School~SE27~0JF~p~London~Foundation school~3~11~Lambeth~208/5209
+100604~Herbert Morrison Primary School~SW8~2HP~p~London~Community school~3~11~Lambeth~208/2868
+100609~Archbishop Sumner Church of England Primary School~SE11~4PH~p~London~Voluntary aided school~4~11~Lambeth~208/3307
+100610~Christ Church Primary SW9~SW9~6HN~p~London~Voluntary aided school~3~11~Lambeth~208/3324
+100612~Macaulay Church of England Primary School~SW4~0NU~p~London~Voluntary aided school~3~11~Lambeth~208/3375
+100613~St Andrew's Church of England Primary School~SW9~9DE~p~London~Voluntary aided school~4~11~Lambeth~208/3403
+100614~St John the Divine Church of England Primary School~SE5~0SX~p~London~Voluntary aided school~3~11~Lambeth~208/3457
+100615~St John's Angell Town Church of England Primary School~SW9~7HH~p~London~Voluntary aided school~3~11~Lambeth~208/3466
+100616~St Jude's Church of England Primary School~SE24~0EL~p~London~Voluntary aided school~4~11~Lambeth~208/3491
+100619~St Mark's Church of England Primary School~SE11~5SL~p~London~Voluntary aided school~3~11~Lambeth~208/3502
+100620~St Saviour's Church of England Primary School~SE24~0AY~p~London~Voluntary aided school~4~11~Lambeth~208/3589
+100621~St Stephen's Church of England Primary School~SW8~1EJ~p~London~Voluntary aided school~3~11~Lambeth~208/3596
+100622~Holy Trinity Church of England Primary School~SW2~2RL~p~London~Voluntary aided school~4~11~Lambeth~208/3621
+100623~St Helen's Catholic Primary School~SW9~0TQ~p~London~Voluntary aided school~3~11~Lambeth~208/3641
+100624~The Norwood School~SE19~3NY~s~London~Community school~11~19~Lambeth~208/4223
+100625~Lilian Baylis Technology School~SE11~5QY~s~London~Community school~11~18~Lambeth~208/4321
+100627~Saint Gabriel's College~SW9~6UL~s~London~Voluntary aided school~11~16~Lambeth~208/4509
+100629~St Anne's Catholic Primary School~SE11~5JA~p~London~Voluntary aided school~4~11~Lambeth~208/5201
+100631~St Bede's Catholic Primary School~SW12~0LF~p~London~Voluntary aided school~3~11~Lambeth~208/5203
+100632~St Andrew's Catholic Primary School~SW16~2ET~p~London~Voluntary aided school~4~11~Lambeth~208/5204
+100633~Immanuel and St Andrew Church of England Primary School~SW16~5SL~p~London~Voluntary aided school~3~11~Lambeth~208/5205
+100634~Reay Primary School~SW9~0EN~p~LONDON~Foundation school~3~11~Lambeth~208/5206
+100636~St Mary's Roman Catholic Primary School~SW4~9QJ~p~London~Voluntary aided school~3~11~Lambeth~208/5208
+100637~La Retraite Roman Catholic Girls' School~SW12~0AB~s~London~Voluntary aided school~11~18~Lambeth~208/5400
+100638~Bishop Thomas Grant Catholic Secondary School~SW16~2HY~s~London~Voluntary aided school~11~19~Lambeth~208/5401
+100643~Turney Primary and Secondary Special School~SE21~8LX~X~London~Foundation special school~4~18~Lambeth~208/5950
+100654~Lansdowne School~SW9~9QD~X~London~Community special school~11~18~Lambeth~208/7001
+100659~Elm Court School~SW2~2EF~X~London~Community special school~11~19~Lambeth~208/7115
+100667~Clyde Nursery School.~SE8~5NH~n~London~Local authority nursery school~2~5~Lewisham~209/1002
+100668~Chelwood Nursery School~SE4~2QQ~n~London~Local authority nursery school~2~5~Lewisham~209/1011
+100671~Adamsrill Primary School~SE26~4AQ~p~London~Community school~3~11~Lewisham~209/2000
+100672~Athelney Primary School~SE6~3LD~p~London~Community school~2~11~Lewisham~209/2023
+100673~Baring Primary School~SE12~0NB~p~London~Community school~3~11~Lewisham~209/2029
+100674~Beecroft Garden Primary~SE4~2BS~p~London~Community school~4~11~Lewisham~209/2068
+100676~Cooper's Lane Primary School~SE12~0LF~p~London~Community school~3~11~Lewisham~209/2127
+100677~Dalmain Primary School~SE23~1AS~p~London~Community school~3~11~Lewisham~209/2148
+100678~Deptford Park Primary School~SE8~5RJ~p~London~Community school~4~11~Lewisham~209/2158
+100679~Downderry Primary School~BR1~5QL~p~Bromley~Community school~3~11~Lewisham~209/2163
+100680~Edmund Waller Primary School~SE14~5LY~p~London~Community school~3~11~Lewisham~209/2187
+100681~Elfrida Primary School~SE6~3EN~p~London~Community school~2~11~Lewisham~209/2197
+100683~Forster Park Primary School~SE6~1PQ~p~Lewisham~Community school~4~11~Lewisham~209/2225
+100684~Gordonbrock Primary School~SE4~1HQ~p~Brockley~Community school~3~11~Lewisham~209/2259
+100685~Grinling Gibbons Primary School~SE8~5LW~p~London~Community school~3~11~Lewisham~209/2267
+100686~Haseltine Primary School~SE26~5AD~p~London~Community school~3~11~Lewisham~209/2289
+100687~Brindishe Green School~SE13~6EH~p~London~Community school~3~11~Lewisham~209/2304
+100688~Holbeach Primary School~SE6~4TP~p~London~Community school~3~11~Lewisham~209/2307
+100689~John Stainer Community Primary School~SE4~2DY~p~London~Community school~3~11~Lewisham~209/2342
+100690~Kelvin Grove Primary School~SE26~6BB~p~London~Community school~3~11~Lewisham~209/2347
+100691~Kender Primary School~SE14~5JA~p~London~Community school~2~11~Lewisham~209/2349
+100692~Launcelot Primary School and Nursery~BR1~5EA~p~Bromley~Community school~3~11~Lewisham~209/2374
+100693~Brindishe Manor School~SE13~5LS~p~London~Community school~3~11~Lewisham~209/2381
+100695~Oak Gardens Primary School~SE8~4QB~p~London~Community school~3~11~Lewisham~209/2390
+100696~Marvels Lane Primary School~SE12~9RA~p~London~Community school~3~11~Lewisham~209/2403
+100699~Rangefield Primary School~BR1~4RP~p~Bromley~Community school~3~11~Lewisham~209/2491
+100700~Rathfern Primary School~SE6~4NL~p~London~Community school~2~11~Lewisham~209/2493
+100701~Rushey Green Primary School~SE6~2LA~p~London~Community school~3~11~Lewisham~209/2529
+100703~Sandhurst Primary School~SE6~1NW~p~London~Community school~3~11~Lewisham~209/2536
+100704~Stillness Junior School~SE23~1NH~p~London~Community school~7~11~Lewisham~209/2570
+100705~Stillness Infant School~SE23~1NH~p~London~Community school~3~7~Lewisham~209/2571
+100708~Torridon Primary School~SE6~1TG~p~London~Community school~3~11~Lewisham~209/2606
+100709~John Ball Primary School~SE3~0TP~p~London~Community school~2~11~Lewisham~209/2782
+100710~Fairlawn Primary School~SE23~3SB~p~London~Community school~3~11~Lewisham~209/2811
+100711~Eliot Bank Primary School~SE26~4BU~p~London~Community school~3~11~Lewisham~209/2815
+100712~Twin Oaks Primary School~SE8~5AE~p~London~Community school~4~11~Lewisham~209/2818
+100713~Myatt Garden Primary School~SE4~1DF~p~London~Community school~3~11~Lewisham~209/2869
+100714~Horniman Primary School~SE23~3BP~p~London~Community school~5~11~Lewisham~209/2870
+100715~Perrymount Primary School~SE23~2PX~p~London~Community school~3~11~Lewisham~209/2871
+100716~Ashmead Primary School~SE8~4DX~p~London~Community school~3~11~Lewisham~209/2878
+100717~Brindishe Lee School~SE12~8NA~p~London~Community school~4~11~Lewisham~209/2887
+100718~Kilmorie Primary School~SE23~2SP~p~London~Community school~3~11~Lewisham~209/2911
+100719~All Saints' Church of England Primary School Blackheath~SE3~0TX~p~London~Voluntary aided school~4~11~Lewisham~209/3301
+100722~Good Shepherd RC School~BR1~5EP~p~Bromley~Voluntary aided school~3~11~Lewisham~209/3344
+100723~Holy Trinity Church of England Primary School~SE23~3HZ~p~London~Voluntary aided school~3~11~Lewisham~209/3360
+100724~St Margaret's Lee CofE Primary School~SE13~5SG~p~London~Voluntary aided school~4~11~Lewisham~209/3374
+100725~St Augustine's Catholic Primary School and Nursery~SE6~3RD~p~London~Voluntary aided school~3~11~Lewisham~209/3416
+100726~St Bartholomews's Church of England Primary School~SE26~4LJ~p~London~Voluntary aided school~5~11~Lewisham~209/3420
+100728~St John Baptist Southend Church of England Primary School~BR1~5RL~p~Bromley~Voluntary aided school~4~11~Lewisham~209/3472
+100729~St Joseph's Catholic Primary School~SE8~3PH~p~London~Voluntary aided school~4~11~Lewisham~209/3478
+100730~St Mary's Lewisham Church of England Primary School~SE13~6NX~p~London~Voluntary aided school~3~11~Lewisham~209/3518
+100733~St Saviour's Catholic Primary School~SE13~6AL~p~London~Voluntary aided school~3~11~Lewisham~209/3594
+100737~St William of York Catholic Primary School~SE23~1PS~p~London~Voluntary aided school~3~11~Lewisham~209/3650
+100739~Holy Cross Catholic Primary School~SE6~2LD~p~London~Voluntary aided school~3~11~Lewisham~209/3661
+100740~Deptford Green School~SE14~6AN~s~London~Community school~11~16~Lewisham~209/4047
+100741~Sydenham School~SE26~4RD~s~London~Community school~11~18~Lewisham~209/4204
+100745~Forest Hill School~SE23~2XN~s~London~Community school~11~18~Lewisham~209/4289
+100748~Addey and Stanhope School~SE14~6TJ~s~London~Voluntary aided school~11~16~Lewisham~209/4600
+100749~Trinity Church of England School, Lewisham~SE12~8PD~b~London~Voluntary aided school~4~16~Lewisham~209/4636
+100760~Brent Knoll School~SE23~2QU~X~London~Foundation special school~4~17~Lewisham~209/7038
+100763~New Woodlands School~BR1~5PD~X~Bromley~Community special school~5~16~Lewisham~209/7141
+100765~Greenvale School~SE6~1UF~X~London~Community special school~11~19~Lewisham~209/7180
+100766~Watergate School~SE6~3WG~x~London~Foundation special school~4~11~Lewisham~209/7182
+100767~Kintore Way Nursery School~SE1~3BW~n~London~Local authority nursery school~2~4~Southwark~210/1000
+100769~Dulwich Wood Nursery School~SE21~8QS~n~London~Local authority nursery school~2~5~Southwark~210/1035
+100770~Nell Gwynn Nursery School~SE15~2TT~n~London~Local authority nursery school~2~5~Southwark~210/1044
+100771~The Grove Nursery School~SE15~6BY~n~London~Local authority nursery school~2~4~Southwark~210/1050
+100774~Albion Primary School~SE16~7JD~p~London~Community school~3~11~Southwark~210/2003
+100775~Bellenden Primary School~SE15~4JP~p~London~Community school~3~11~Southwark~210/2038
+100780~Bird In Bush School~SE15~1QP~p~Peckham~Community school~3~11~Southwark~210/2085
+100784~Crampton Primary~SE17~3LE~p~London~Community school~4~11~Southwark~210/2138
+100785~Crawford Primary School~SE5~9NF~p~London~Community school~3~11~Southwark~210/2142
+100790~Goodrich Community Primary School~SE22~0EP~p~London~Community school~3~11~Southwark~210/2257
+100791~Grange Primary School~SE1~4RP~p~London~Community school~3~11~Southwark~210/2263
+100793~Heber Primary School~SE22~9LA~p~London~Community school~3~11~Southwark~210/2293
+100794~Hollydale Primary School~SE15~2AR~p~London~Community school~4~11~Southwark~210/2308
+100795~Ilderton Primary School~SE16~3LA~p~London~Community school~3~11~Southwark~210/2323
+100796~Ivydale Primary School~SE15~3BU~p~London~Community school~3~11~Southwark~210/2328
+100798~John Ruskin Primary School and Language Classes~SE5~0PQ~p~London~Community school~3~11~Southwark~210/2339
+100800~Keyworth Primary School~SE17~3TR~p~London~Community school~2~11~Southwark~210/2351
+100801~Dulwich Wood Primary School~SE21~8NS~p~London~Community school~4~11~Southwark~210/2365
+100803~Michael Faraday School~SE17~2HR~p~London~Community school~3~11~Southwark~210/2411
+100808~Riverside Primary School~SE16~4PS~p~London~Community school~3~11~Southwark~210/2514
+100809~Robert Browning Primary School~SE17~1DQ~p~London~Community school~3~11~Southwark~210/2516
+100811~Snowsfields Primary School~SE1~3TD~p~London~Community school~3~11~Southwark~210/2560
+100812~Southwark Park Primary School~SE16~2JH~p~London~Community school~3~11~Southwark~210/2562
+100813~Tower Bridge Primary School~SE1~2AE~p~London~Community school~3~11~Southwark~210/2607
+100815~Victory Primary School~SE17~1PT~p~London~Community school~3~11~Southwark~210/2621
+100817~Phoenix Primary School~SE1~5JT~p~London~Community school~3~11~Southwark~210/2848
+100818~Pilgrims' Way Primary School~SE15~1EF~p~London~Community school~3~11~Southwark~210/2852
+100819~Alfred Salter Primary School~SE16~7LP~p~London~Community school~3~11~Southwark~210/2853
+100821~Oliver Goldsmith Primary School~SE5~8UH~p~London~Community school~3~11~Southwark~210/2855
+100822~Boutcher Church of England Primary School~SE1~3BW~p~London~Voluntary aided school~5~11~Southwark~210/3313
+100823~Dulwich Village Church of England Infants' School~SE21~7BU~p~London~Voluntary aided school~4~7~Southwark~210/3337
+100824~English Martyrs' Roman Catholic Primary School~SE17~1RB~p~London~Voluntary aided school~4~11~Southwark~210/3341
+100825~St James the Great Roman Catholic Primary School~SE15~5LP~p~London~Voluntary aided school~3~11~Southwark~210/3399
+100826~St Francis RC Primary School~SE15~1RQ~p~London~Voluntary aided school~3~11~Southwark~210/3435
+100827~St George's Church of England Primary School~SE5~7TF~p~London~Voluntary aided school~4~11~Southwark~210/3445
+100829~St James' Church of England Primary School~SE16~4SU~p~London~Voluntary aided school~3~11~Southwark~210/3452
+100830~St John's and St Clement's Church of England Primary School~SE15~4DY~p~London~Voluntary aided school~5~11~Southwark~210/3460
+100834~Saint Joseph's Catholic Primary School, the Borough~SE1~1NJ~p~London~Voluntary aided school~3~11~Southwark~210/3484
+100835~St Jude's Church of England Primary School~SE1~6HA~p~London~Voluntary aided school~3~11~Southwark~210/3492
+100837~Peter Hills with St Mary's and St Paul's CofE Primary School~SE16~5ED~p~London~Voluntary aided school~3~11~Southwark~210/3516
+100839~St Peter's Church of England Primary School~SE17~2HH~p~London~Voluntary aided school~3~11~Southwark~210/3586
+100840~The Cathedral School of St Saviour and St Mary Overie~SE1~1HG~p~LONDON~Voluntary aided school~3~11~Southwark~210/3593
+100841~St John's Roman Catholic Primary School~SE16~6SD~p~London~Voluntary aided school~3~11~Southwark~210/3669
+100849~St Saviour's and St Olave's Church of England School~SE1~4AN~s~London~Voluntary aided school~11~18~Southwark~210/4680
+100853~St Joseph's Catholic Junior School~SE5~0TS~p~London~Voluntary aided school~7~11~Southwark~210/5203
+100854~St Joseph's Catholic Infants School~SE5~0TS~p~London~Voluntary aided school~3~7~Southwark~210/5204
+100855~Friars Primary Foundation School~SE1~0RF~p~London~Foundation school~3~11~Southwark~210/5205
+100857~The St Thomas the Apostle College~SE15~2EB~s~London~Voluntary aided school~11~18~Southwark~210/5402
+100872~Highshore School~SE5~0TW~X~London~Community special school~11~19~Southwark~210/7007
+100875~Evelina Hospital School~SE1~7EH~X~London~Community special school~2~19~Southwark~210/7066
+100878~Haymerle School~SE15~6SY~x~London~Community special school~5~11~Southwark~210/7126
+100879~Beormund Primary School~SE1~3PS~x~London~Community special school~5~11~Southwark~210/7167
+100880~Tuke School~SE15~6ER~X~London~Community special school~11~19~Southwark~210/7174
+100881~Cherry Garden School~SE15~5BB~x~London~Community special school~2~11~Southwark~210/7186
+100882~Childrens House Nursery School~E3~3HL~n~London~Local authority nursery school~2~5~Tower Hamlets~211/1012
+100884~Columbia Market Nursery School~E2~7PG~n~London~Local authority nursery school~2~5~Tower Hamlets~211/1024
+100887~Alice Model Nursery School~E1~4NQ~n~London~Local authority nursery school~2~5~Tower Hamlets~211/1040
+100889~Leap School~E1~4EE~A~London~Pupil referral unit~5~19~Tower Hamlets~211/1100
+100890~Ben Jonson Primary School~E1~4PZ~p~London~Community school~3~11~Tower Hamlets~211/2043
+100891~Bonner Primary School~E2~0NF~p~London~Community school~4~11~Tower Hamlets~211/2056
+100892~Old Palace Primary School~E3~3BT~p~London~Community school~4~11~Tower Hamlets~211/2059
+100894~Cayley Primary School~E14~7NG~p~London~Community school~3~11~Tower Hamlets~211/2097
+100895~Blue Gate Fields Junior School~E1~0EH~p~London~Community school~7~11~Tower Hamlets~211/2099
+100896~Chisenhale Primary School~E3~5QY~p~London~Community school~3~11~Tower Hamlets~211/2110
+100898~Cubitt Town Primary School~E14~3NE~p~London~Community school~3~11~Tower Hamlets~211/2144
+100902~Globe Primary School~E2~0JH~p~London~Community school~2~11~Tower Hamlets~211/2254
+100903~Hague Primary School~E2~0BP~p~London~Community school~3~11~Tower Hamlets~211/2270
+100904~Harbinger Primary School~E14~3QP~p~London~Community school~3~11~Tower Hamlets~211/2281
+100906~John Scurr Primary School~E1~4AX~p~London~Community school~2~11~Tower Hamlets~211/2341
+100907~Lawdale Junior School~E2~6LS~p~London~Community school~7~11~Tower Hamlets~211/2377
+100908~Elizabeth Selby Infants' School~E2~6PP~p~London~Community school~2~7~Tower Hamlets~211/2378
+100911~Marion Richardson Primary School~E1~0QF~p~London~Community school~3~11~Tower Hamlets~211/2397
+100912~Marner Primary School~E3~3LL~p~London~Community school~3~11~Tower Hamlets~211/2402
+100913~Mayflower Primary School~E14~6DU~p~London~Community school~3~11~Tower Hamlets~211/2406
+100914~Mowlem Primary School~E2~9HE~p~London~Community school~3~11~Tower Hamlets~211/2432
+100915~Blue Gate Fields Infants' School~E1~0EH~p~London~Community school~3~7~Tower Hamlets~211/2441
+100916~Olga Primary School~E3~5DN~p~London~Community school~3~11~Tower Hamlets~211/2446
+100917~Stepney Park Primary School~E1~3BW~p~London~Community school~3~11~Tower Hamlets~211/2499
+100920~Manorfield Primary School~E14~6QD~p~London~Community school~2~11~Tower Hamlets~211/2533
+100923~Stewart Headlam Primary School~E1~5RE~p~London~Community school~3~11~Tower Hamlets~211/2569
+100927~Wellington Primary School~E3~4NE~p~London~Community school~3~11~Tower Hamlets~211/2631
+100928~Woolmore Primary School~E14~0EW~p~London~Community school~3~11~Tower Hamlets~211/2658
+100930~Thomas Buxton Primary School~E1~5AR~p~London~Community school~3~11~Tower Hamlets~211/2828
+100931~Seven Mills Primary School~E14~8LY~p~London~Community school~3~11~Tower Hamlets~211/2857
+100934~Osmani Primary School~E1~5AD~p~London~Community school~3~11~Tower Hamlets~211/2908
+100937~Bangabandhu Primary School~E2~0LB~p~London~Community school~3~11~Tower Hamlets~211/2912
+100938~Halley Primary School~E14~7SS~p~London~Community school~3~11~Tower Hamlets~211/2916
+100939~Bigland Green Primary School~E1~2ND~p~London~Community school~3~11~Tower Hamlets~211/2917
+100940~Kobi Nazrul Primary School~E1~1JP~p~London~Community school~3~11~Tower Hamlets~211/2918
+100943~William Davis Primary School~E2~6ET~p~London~Community school~3~11~Tower Hamlets~211/2921
+100944~Christ Church CofE School~E1~6PU~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3332
+100946~Stepney Greencoat Church of England Primary School~E14~7TF~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3350
+100949~St Agnes RC Primary School~E3~3ER~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3397
+100951~St Edmund's Catholic School~E14~3RS~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3431
+100953~St John's Church of England Primary School~E2~9LR~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3462
+100954~St Luke's Church of England Primary School~E14~3EB~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3497
+100958~St Paul With St Luke CofE Primary Federation~E3~4LA~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3563
+100959~St Paul's Whitechapel Church of England Primary School~E1~8HY~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3574
+100960~St Peter's London Docks CofE Primary School~E1W~3QT~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3581
+100961~St Saviour's Church of England Primary School~E14~6BB~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3592
+100962~English Martyrs Roman Catholic Primary School~E1~8DJ~p~London~Voluntary aided school~3~11~Tower Hamlets~211/3619
+100965~Bow School~E3~3QW~s~London~Community school~11~18~Tower Hamlets~211/4024
+100966~Langdon Park Community School~E14~0RZ~s~London~Community school~11~18~Tower Hamlets~211/4105
+100967~Morpeth School~E2~0PX~s~London~Community school~11~18~Tower Hamlets~211/4150
+100972~Oaklands School~E2~6PR~s~London~Community school~11~18~Tower Hamlets~211/4296
+100973~Swanlea School~E1~5DJ~s~London~Community school~11~18~Tower Hamlets~211/4297
+100974~George Green's School~E14~3DW~s~London~Voluntary controlled school~11~19~Tower Hamlets~211/4505
+100975~Central Foundation Girls' School~E3~2AE~s~London~Voluntary aided school~11~19~Tower Hamlets~211/4507
+100977~Stepney All Saints Church of England Secondary School~E1~0RH~s~London~Voluntary aided school~11~18~Tower Hamlets~211/4722
+100986~Bowden House School~BN25~2JB~X~Seaford~Community special school~5~18~Tower Hamlets~211/7084
+100987~Phoenix School~E3~2AD~X~London~Community special school~3~19~Tower Hamlets~211/7095
+100989~Beatrice Tate School~E3~4PX~X~London~Community special school~11~19~Tower Hamlets~211/7168
+100990~Balham Nursery School~SW12~8JL~n~London~Local authority nursery school~2~5~Wandsworth~212/1015
+100991~Eastwood Nursery School~SW15~4EU~n~London~Local authority nursery school~2~5~Wandsworth~212/1036
+100992~Somerset Nursery School and Children's Centre~SW11~3ND~n~London~Local authority nursery school~2~5~Wandsworth~212/1057
+100994~Francis Barber Pupil Referral Unit~SW17~8HE~A~London~Pupil referral unit~11~16~Wandsworth~212/1101
+100995~Alderbrook Primary School~SW12~8PP~p~London~Community school~3~11~Wandsworth~212/2004
+100996~Allfarthing Primary School~SW18~2LR~p~London~Community school~3~11~Wandsworth~212/2010
+100997~Beatrix Potter Primary School~SW18~3ER~p~London~Community school~3~11~Wandsworth~212/2034

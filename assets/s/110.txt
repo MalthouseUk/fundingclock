@@ -1,0 +1,338 @@
+110003~St Anne's Catholic Primary School~RG4~5AA~p~Reading~Voluntary aided school~2~11~Reading~870/3302
+110004~English Martyrs' Catholic Primary School~RG30~4BE~p~Reading~Voluntary aided school~3~11~Reading~870/3304
+110005~Christ The King Catholic Primary School~RG2~8LX~p~Reading~Voluntary aided school~3~11~Reading~870/3305
+110006~St Paul's Catholic Primary School~RG31~4SZ~p~Reading~Voluntary aided school~4~11~West Berkshire~869/3306
+110007~Bradfield C.E. Primary School~RG7~6HR~p~Reading~Voluntary aided school~4~11~West Berkshire~869/3310
+110008~Brightwalton C.E. Aided Primary School~RG20~7BN~p~Newbury~Voluntary aided school~4~11~West Berkshire~869/3311
+110010~St Michael's Easthampstead Church of England Voluntary Aided Primary School~RG12~7EH~p~Bracknell~Voluntary aided school~4~11~Bracknell Forest~867/3313
+110011~Englefield C.E. Primary School~RG7~5ER~p~Reading~Voluntary aided school~4~11~West Berkshire~869/3314
+110012~Finchampstead CofE VA Primary School~RG40~4JR~p~Wokingham~Voluntary aided school~4~11~Wokingham~872/3315
+110013~St Nicolas C.E. Junior School~RG14~7LU~p~Newbury~Voluntary aided school~7~11~West Berkshire~869/3316
+110014~The Royal First School~SL4~2HP~p~Windsor~Voluntary aided school~4~9~Windsor and Maidenhead~868/3318
+110017~Stockcross C.E. School~RG20~8LD~p~Newbury~Voluntary aided school~4~11~West Berkshire~869/3321
+110018~Holy Trinity CofE Primary School, Sunningdale~SL5~0NJ~p~Ascot~Voluntary aided school~4~11~Windsor and Maidenhead~868/3322
+110019~St Michael's CofE Primary School, Sunninghill~SL5~7AD~p~Ascot~Voluntary aided school~5~11~Windsor and Maidenhead~868/3323
+110020~Cheapside CofE Primary School~SL5~7QJ~p~Ascot~Voluntary aided school~4~11~Windsor and Maidenhead~868/3324
+110021~Sulhamstead and Ufton Nervet School~RG7~4HH~p~Reading~Voluntary aided school~4~11~West Berkshire~869/3325
+110023~Trinity St Stephen CofE Aided First School~SL4~5DF~p~Windsor~Voluntary aided school~5~9~Windsor and Maidenhead~868/3327
+110025~Woolhampton C.E. Primary School~RG7~5TB~p~Reading~Voluntary aided school~4~11~West Berkshire~869/3331
+110026~Yattendon C.E. Primary School~RG18~0UR~p~Thatcham~Voluntary aided school~4~11~West Berkshire~869/3332
+110027~St Joseph's Catholic Primary School, Bracknell~RG12~9AP~p~Bracknell Forest~Voluntary aided school~4~11~Bracknell Forest~867/3333
+110031~St Edward's Catholic First School~SL4~5EN~p~Windsor~Voluntary aided school~5~9~Windsor and Maidenhead~868/3338
+110037~St Finian's Catholic Primary School~RG18~9HU~p~Thatcham~Voluntary aided school~4~11~West Berkshire~869/3358
+110038~St Martin's Catholic Primary School~RG4~6SS~p~Reading~Voluntary aided school~4~11~Reading~870/3360
+110041~St Dominic Savio Catholic Primary School~RG5~3BH~p~Woodley~Voluntary aided school~4~11~Wokingham~872/3368
+110048~The Willink School~RG7~3XJ~s~Reading~Community school~11~18~West Berkshire~869/4031
+110063~Little Heath School~RG31~5TY~s~Reading~Voluntary aided school~11~18~West Berkshire~869/4052
+110069~Garth Hill College~RG42~2AD~s~Bracknell~Community school~11~18~Bracknell Forest~867/4059
+110078~Wexham School~SL2~5QP~s~Slough~Community school~11~19~Slough~871/4089
+110084~St Bernard's Catholic Grammar School~SL3~7AF~s~Slough~Voluntary aided school~11~18~Slough~871/4700
+110086~St Edward's Royal Free Ecumenical Middle School, Windsor~SL4~5EN~s~Windsor~Voluntary aided school~9~13~Windsor and Maidenhead~868/4704
+110089~Priory School~SL1~6HE~p~Slough~Foundation school~3~11~Slough~871/5201
+110093~St John the Evangelist CofE Infant and Nursery School~RG14~7DE~p~Newbury~Voluntary aided school~3~7~West Berkshire~869/5205
+110094~St Joseph's Catholic Primary School~RG14~2AW~p~Newbury~Voluntary aided school~3~11~West Berkshire~869/5206
+110107~Blessed Hugh Faringdon Catholic School~RG30~3EP~s~Reading~Voluntary aided school~11~18~Reading~870/5411
+110182~The Castle School~RG14~2JG~X~Newbury~Community special school~3~19~West Berkshire~869/7007
+110193~The Holy Brook School~RG30~3LJ~x~Reading~Community special school~5~11~Reading~870/7036
+110195~Henry Allen Nursery School~HP6~6NW~n~Amersham~Local authority nursery school~2~5~Buckinghamshire~825/1000
+110197~Knowles Nursery School~MK2~2HB~n~Milton Keynes~Local authority nursery school~2~5~Milton Keynes~826/1003
+110199~Bowerdean Nursery School~HP13~6AW~n~High Wycombe~Local authority nursery school~2~5~Buckinghamshire~825/1005
+110206~Oak Green School~HP21~8LJ~p~Aylesbury~Community school~2~11~Buckinghamshire~825/2001
+110209~Bledlow Ridge School~HP14~4AZ~p~High Wycombe~Community school~4~11~Buckinghamshire~825/2008
+110213~Castlethorpe First School~MK19~7EW~p~milton keynes~Community school~4~7~Milton Keynes~826/2015
+110214~Chalfont St Giles Infant School and Nursery~HP8~4JJ~p~Chalfont St Giles~Community school~3~7~Buckinghamshire~825/2016
+110215~Cheddington Combined School~LU7~0RG~p~~Community school~4~11~Buckinghamshire~825/2019
+110217~Newtown School~HP5~3AT~p~Chesham~Community school~2~7~Buckinghamshire~825/2021
+110219~Denham Village School~UB9~5AE~p~Uxbridge~Community school~4~11~Buckinghamshire~825/2027
+110222~Drayton Parslow Village School~MK17~0JR~p~Milton Keynes~Community school~4~7~Buckinghamshire~825/2030
+110223~Dropmore Infant School~SL1~8PF~p~Burnham~Community school~4~7~Buckinghamshire~825/2031
+110227~Fulmer Infant School~SL3~6JB~p~Slough~Community school~5~7~Buckinghamshire~825/2037
+110228~Roundwood Primary School~MK18~4HY~p~Buckingham~Community school~4~11~Buckinghamshire~825/2038
+110229~Haddenham Community Infant School~HP17~8DS~p~Aylesbury~Community school~4~7~Buckinghamshire~825/2040
+110230~Hanslope Primary School~MK19~7BL~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2042
+110231~Haversham Village School~MK19~7AN~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2043
+110237~Hyde Heath Infant School~HP6~5RW~p~Amersham~Community school~4~7~Buckinghamshire~825/2059
+110239~The Iver Village Junior School~SL0~9QA~p~Iver~Community school~7~11~Buckinghamshire~825/2061
+110240~Oldbrook First School and Nursery~MK6~2NH~p~Milton Keynes~Community school~2~7~Milton Keynes~826/2062
+110241~Jordans School~HP9~2TE~p~Beaconsfield~Community school~4~7~Buckinghamshire~825/2065
+110243~Ley Hill School~HP5~1YF~p~Chesham~Community school~3~11~Buckinghamshire~825/2068
+110244~Little Kingshill Combined School~HP16~0DZ~p~Great Missenden~Community school~3~11~Buckinghamshire~825/2071
+110248~Steeple Claydon School and Pre-School~MK18~2PA~p~Buckingham~Community school~2~11~Buckinghamshire~825/2107
+110249~Stoke Mandeville Combined School~HP22~5XA~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2108
+110252~Russell Street School~MK11~1BT~p~Milton Keynes~Community school~3~7~Milton Keynes~826/2112
+110253~Thornborough Infant School~MK18~2DF~p~Buckingham~Community school~3~7~Buckinghamshire~825/2113
+110255~Tylers Green First School~HP10~8EF~p~High Wycombe~Community school~4~7~Buckinghamshire~825/2115
+110256~Bushfield School~MK12~5JG~p~Milton Keynes~Foundation school~7~11~Milton Keynes~826/2121
+110257~Wyvern School~MK12~5HU~p~Milton Keynes~Foundation school~2~7~Milton Keynes~826/2122
+110260~Booker Hill Primary School & Nursery~HP12~4LR~p~High Wycombe~Community school~3~11~Buckinghamshire~825/2126
+110265~Farnham Common Junior School~SL2~3TZ~p~Farnham Common~Community school~7~11~Buckinghamshire~825/2142
+110268~Holmer Green First School and Pre-School~HP15~6UG~p~High Wycombe~Community school~5~7~Buckinghamshire~825/2150
+110269~Chalfont St Peter Infant School~SL9~9PB~p~Gerrards Cross~Community school~5~7~Buckinghamshire~825/2151
+110270~Broughton Junior School~HP20~1NQ~p~Aylesbury~Community school~7~11~Buckinghamshire~825/2152
+110274~Carrington Junior School~HP10~9AA~p~High Wycombe~Community school~7~11~Buckinghamshire~825/2157
+110276~Haydon Abbey School and Pre-School~HP19~9NS~p~Aylesbury~Community school~2~11~Buckinghamshire~825/2162
+110277~Danesfield School~SL7~2EW~p~Marlow~Foundation school~3~11~Buckinghamshire~825/5208
+110279~Iver Heath Junior School~SL0~0DA~p~Iver Heath~Community school~7~11~Buckinghamshire~825/2168
+110282~Bedgrove Infant School~HP21~9DJ~p~Aylesbury~Foundation school~3~7~Buckinghamshire~825/2175
+110283~Carrington Infant School~HP10~9AA~p~High Wycombe~Community school~5~7~Buckinghamshire~825/2176
+110284~Broughton Community Schools (Infants)~HP20~1NX~p~Aylesbury~Community school~4~7~Buckinghamshire~825/2179
+110287~Chalfont St Giles Junior School~HP8~4JW~p~Chalfont St Giles~Community school~7~11~Buckinghamshire~825/2182
+110289~Oakridge School~HP11~2PN~p~High Wycombe~Community school~2~11~Buckinghamshire~825/2184
+110291~Butlers Court School~HP9~1RW~p~Beaconsfield~Community school~4~11~Buckinghamshire~825/2186
+110293~The John Hampden School~HP22~6HF~p~Aylesbury~Community school~3~7~Buckinghamshire~825/2189
+110294~Chestnut Lane School~HP6~6EF~p~Amersham~Community school~3~7~Buckinghamshire~825/2191
+110297~Manor Farm Community Infant School~HP15~7PH~p~High Wycombe~Community school~4~7~Buckinghamshire~825/2196
+110298~Chartridge Combined School~HP5~2TW~p~Chesham~Community school~4~11~Buckinghamshire~825/2197
+110299~Juniper Hill School~HP10~9LA~p~High Wycombe~Community school~4~11~Buckinghamshire~825/2199
+110300~Holmer Green Junior School~HP15~6TD~p~High Wycombe~Community school~7~11~Buckinghamshire~825/2200
+110303~Tylers Green Middle School~HP10~8DS~p~High Wycombe~Community school~7~11~Buckinghamshire~825/2203
+110313~Thomas Hickman School~HP19~9HP~p~Aylesbury~Community school~2~11~Buckinghamshire~825/2219
+110326~Claytons Primary School~SL8~5NS~p~Bourne End~Community school~3~11~Buckinghamshire~825/2235
+110327~Barleyhurst Park Primary~MK3~7NA~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2238
+110329~Buckingham Primary School~MK18~1TT~p~Buckingham~Community school~4~11~Buckinghamshire~825/2245
+110330~Pepper Hill School~MK13~7BQ~p~Milton Keynes~Community school~3~7~Milton Keynes~826/2247
+110332~Aston Clinton School~HP22~5JJ~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2250
+110333~Whitchurch Combined School~HP22~4JG~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2251
+110335~Widmer End Community Combined School~HP15~6AH~p~High Wycombe~Community school~4~11~Buckinghamshire~825/2254
+110338~Long Crendon School~HP18~9BZ~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2261
+110342~Stokenchurch Primary School~HP14~3RN~p~High Wycombe~Community school~3~11~Buckinghamshire~825/2269
+110343~Iver Heath Infant School and Nursery~SL0~0DT~p~Iver~Community school~3~7~Buckinghamshire~825/2270
+110344~Farnham Common Infant School~SL2~3HS~p~Slough~Community school~3~7~Buckinghamshire~825/2271
+110345~Greenleys First School~MK12~6AT~p~Milton Keynes~Community school~4~7~Milton Keynes~826/2272
+110347~Haddenham Community Junior School~HP17~8DS~p~Aylesbury~Community school~7~11~Buckinghamshire~825/2276
+110351~Turnfurlong Junior School~HP21~7PL~p~Aylesbury~Foundation school~7~11~Buckinghamshire~825/2280
+110353~Elangeni School~HP6~6EG~p~Amersham~Community school~7~11~Buckinghamshire~825/2282
+110355~Falconhurst School~MK6~5AX~p~Milton Keynes~Community school~3~11~Milton Keynes~826/2285
+110358~William Harding School~HP21~9TJ~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2288
+110359~Turnfurlong Infant School~HP21~7PL~p~Aylesbury~Foundation school~2~7~Buckinghamshire~825/2289
+110360~Robertswood School~SL9~0EW~p~Gerrards Cross~Community school~3~11~Buckinghamshire~825/2292
+110363~Southwood School~MK14~7AR~p~Milton Keynes~Foundation school~7~11~Milton Keynes~826/2299
+110365~Stanton School~MK13~7BE~p~MILTON KEYNES~Foundation school~7~11~Milton Keynes~826/2301
+110366~Great Linford Primary School~MK14~5BL~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2303
+110367~Greenleys Junior School~MK12~5DE~p~Milton Keynes~Community school~7~11~Milton Keynes~826/2305
+110368~Wood End Infant & Pre-School~MK14~6BB~p~Milton Keynes~Community school~4~7~Milton Keynes~826/2306
+110369~Bradwell Village School~MK13~9AZ~p~Milton Keynes~Community school~7~11~Milton Keynes~826/2309
+110372~Downs Barn School~MK14~7NA~p~Milton Keynes~Community school~2~7~Milton Keynes~826/2313
+110375~Germander Park School~MK14~7DU~p~Milton Keynes~Foundation school~2~7~Milton Keynes~826/2316
+110376~Waddesdon Village Primary School~HP18~0LQ~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2317
+110379~The Willows School and Early Years Centre~MK6~2LP~p~Milton Keynes~Community school~0~7~Milton Keynes~826/2320
+110380~Priory Common School~MK13~9EZ~p~Milton Keynes~Community school~4~7~Milton Keynes~826/2322
+110381~Giffard Park Primary School~MK14~5PY~p~Milton Keynes~Community school~3~11~Milton Keynes~826/2323
+110382~Heelands School~MK13~7QL~p~Milton Keynes~Community school~4~7~Milton Keynes~826/2324
+110385~Summerfield School~MK13~8PG~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2327
+110391~Halton Community Combined School~HP22~5PN~p~Aylesbury~Community school~4~11~Buckinghamshire~825/2333
+110393~Naphill and Walters Ash School~HP14~4UL~p~High Wycombe~Community school~4~11~Buckinghamshire~825/2335
+110394~Caroline Haslett Primary School~MK5~7DF~p~MILTON KEYNES~Community school~4~11~Milton Keynes~826/2336
+110395~Green Park School~MK16~0NH~p~Newport Pagnell~Foundation school~4~11~Milton Keynes~826/2337
+110398~Holtspur School & Pre-School~HP9~1BH~p~Beaconsfield~Community school~4~11~Buckinghamshire~825/2345
+110399~Cedars Primary School~MK16~0DT~p~Newport Pagnell~Community school~3~11~Milton Keynes~826/2346
+110400~Glastonbury Thorn School~MK5~6BX~p~Milton Keynes~Foundation school~4~7~Milton Keynes~826/2347
+110401~Abbeys Primary School~MK3~6PS~p~Milton Keynes~Community school~4~11~Milton Keynes~826/2348
+110403~Highworth Combined School and Nursery~HP13~7PH~p~High Wycombe~Community school~3~11~Buckinghamshire~825/2352
+110405~Newton Blossomville Church of England School~MK43~8AL~p~Bedford~Voluntary controlled school~4~7~Milton Keynes~826/3003
+110406~North Crawley CofE School~MK16~9LL~p~Newport Pagnell~Voluntary controlled school~4~7~Milton Keynes~826/3004
+110407~Sherington Church of England School~MK16~9NF~p~Newport Pagnell~Voluntary controlled school~4~7~Milton Keynes~826/3005
+110408~Stoke Goldington Church of England School~MK16~8NP~p~Newport Pagnell~Voluntary controlled school~4~7~Milton Keynes~826/3006
+110410~St James and St John CofE Primary School~MK18~5JE~p~Buckingham~Voluntary controlled school~4~11~Buckinghamshire~825/3008
+110411~Marsh Gibbon CofE Primary School~OX27~0HJ~p~Bicester~Voluntary aided school~4~11~Buckinghamshire~825/3012
+110412~North Marston Church of England School~MK18~3PE~p~Buckingham~Voluntary controlled school~4~11~Buckinghamshire~825/3014
+110414~St Michael's Church of England Combined School~LU7~0HA~p~Leighton Buzzard~Voluntary controlled school~4~11~Buckinghamshire~825/3017
+110415~Whaddon CofE School~MK17~0LS~p~Milton Keynes~Voluntary aided school~4~11~Buckinghamshire~825/3018
+110417~Bierton Church of England Combined School~HP22~5DF~p~Aylesbury~Voluntary controlled school~4~11~Buckinghamshire~825/3022
+110419~High Ash Church of England Primary School~MK17~9AS~p~~Voluntary controlled school~4~11~Buckinghamshire~825/3025
+110420~Stone Church of England Combined School~HP17~8PD~p~Aylesbury~Voluntary controlled school~4~11~Buckinghamshire~825/3028
+110421~Wendover Church of England Junior School~HP22~6HF~p~Aylesbury~Voluntary controlled school~7~11~Buckinghamshire~825/3029
+110422~Weston Turville Church of England School~HP22~5RW~p~Aylesbury~Voluntary aided school~4~11~Buckinghamshire~825/3030
+110423~Wingrave Church of England Combined School~HP22~4QG~p~Aylesbury~Voluntary controlled school~4~11~Buckinghamshire~825/3031
+110424~St George's Church of England Infant School~HP7~9HX~p~Amersham~Voluntary controlled school~4~7~Buckinghamshire~825/3033
+110426~Coleshill Church of England Infant School~HP7~0LQ~p~Amersham~Voluntary controlled school~4~7~Buckinghamshire~825/3035
+110428~Lee Common Church of England School~HP16~9JH~p~Great Missenden~Voluntary controlled school~2~7~Buckinghamshire~825/3037
+110434~Monks Risborough CofE Primary School~HP27~9LZ~p~Princes Risborough~Voluntary controlled school~4~11~Buckinghamshire~825/3046
+110435~St Mary's Farnham Royal CofE Primary School~SL2~3AW~p~Farnham Royal~Voluntary aided school~3~11~Buckinghamshire~825/3053
+110437~Twyford C of E School~MK18~4EU~p~Buckingham~Voluntary controlled school~2~11~Buckinghamshire~825/3056
+110438~Maids Moreton Church of England School~MK18~1QA~p~Maids Moreton~Voluntary aided school~4~11~Buckinghamshire~825/3057
+110440~Newton Longville Church of England Primary School~MK17~0BZ~p~Newton Longville~Voluntary aided school~4~11~Buckinghamshire~825/3061
+110444~Mursley Church of England School~MK17~0RT~p~Milton Keynes~Voluntary controlled school~2~7~Buckinghamshire~825/3068
+110445~Hawridge and Cholesbury Church of England School~HP5~2UQ~p~Chesham~Voluntary aided school~4~11~Buckinghamshire~825/3072
+110446~Haddenham St Mary's Church of England School~HP17~8AF~p~Aylesbury~Voluntary controlled school~4~7~Buckinghamshire~825/3073
+110447~Quainton Church of England School~HP22~4BJ~p~Aylesbury~Voluntary controlled school~4~11~Buckinghamshire~825/3074
+110448~Oakley Church of England Combined School~HP18~9QY~p~Aylesbury~Voluntary controlled school~4~11~Buckinghamshire~825/3100
+110449~Winslow Church of England School~MK18~3EN~p~Buckingham~Voluntary controlled school~4~11~Buckinghamshire~825/3101
+110450~St Peter's Church of England Primary School~SL1~7DE~p~Burnham~Voluntary aided school~2~11~Buckinghamshire~825/3102
+110451~Swanbourne Church of England VA School~MK17~0SW~p~Milton Keynes~Voluntary aided school~7~11~Buckinghamshire~825/3305
+110452~Cuddington and Dinton CofE School~HP18~0AP~p~Aylesbury~Voluntary aided school~4~11~Buckinghamshire~825/3309
+110454~Marsworth Church of England Infant School~HP23~4LT~p~Marsworth~Voluntary aided school~3~7~Buckinghamshire~825/3315
+110455~St Mary's CofE Primary School, Amersham~HP7~0EL~p~Amersham~Voluntary aided school~4~11~Buckinghamshire~825/3320
+110457~Little Missenden Church of England School~HP7~0RA~p~Amersham~Voluntary aided school~2~7~Buckinghamshire~825/3325
+110459~St Mary and All Saints CofE Primary School~HP9~1RG~p~Beaconsfield~Voluntary aided school~4~11~Buckinghamshire~825/3328
+110460~Cadmore End CofE School~HP14~3PE~p~High Wycombe~Voluntary aided school~3~11~Buckinghamshire~825/3329
+110461~Frieth Church of England Combined School~RG9~6PR~p~Henley-on-Thames~Voluntary aided school~4~11~Buckinghamshire~825/3330
+110462~Hazlemere Church of England Combined School~HP15~7PZ~p~High Wycombe~Voluntary aided school~4~11~Buckinghamshire~825/3333
+110463~High Wycombe Church of England Combined School~HP11~2JU~p~High Wycombe~Voluntary aided school~4~11~Buckinghamshire~825/3334
+110464~Ibstone CofE Primary School~HP14~3XZ~p~High Wycombe~Voluntary aided school~4~11~Buckinghamshire~825/3335
+110467~Radnage Church of England Primary School~HP14~4DW~p~High Wycombe~Voluntary aided school~4~11~Buckinghamshire~825/3339
+110468~Speen CofE VA School~HP27~0SX~p~Princes Risborough~Voluntary aided school~4~7~Buckinghamshire~825/3340
+110469~St Paul's Church of England Combined School, Wooburn~HP10~0QH~p~High Wycombe~Voluntary aided school~3~11~Buckinghamshire~825/3342
+110471~Holy Trinity Church of England (Aided) School~SL7~3AG~p~Marlow~Voluntary aided school~7~11~Buckinghamshire~825/3347
+110476~St Thomas Aquinas Catholic Primary School~MK3~5DT~p~Milton Keynes~Voluntary aided school~2~11~Milton Keynes~826/3369
+110481~Bishop Parker Catholic School~MK2~3BT~p~Milton Keynes~Voluntary aided school~2~11~Milton Keynes~826/3377
+110482~St Monica's Catholic Primary School~MK14~6HB~p~Milton Keynes~Voluntary aided school~3~11~Milton Keynes~826/3378
+110483~St Mary Magdalene Catholic Primary School~MK12~6AY~p~Milton Keynes~Voluntary aided school~3~11~Milton Keynes~826/3379
+110484~Buckingham School~MK18~1AT~s~Buckingham~Community school~11~18~Buckinghamshire~825/4004
+110488~The Grange School~HP21~7NH~s~Aylesbury~Foundation school~11~18~Buckinghamshire~825/4034
+110500~Cressex Community School~HP12~4QA~s~High Wycombe~Foundation school~11~18~Buckinghamshire~825/4072
+110517~St Paul's Catholic School~MK6~5EN~s~Milton Keynes~Voluntary aided school~11~19~Milton Keynes~826/4702
+110518~Brookmead School~LU7~9EX~p~Leighton Buzzard~Foundation school~4~11~Buckinghamshire~825/5200
+110519~Overstone Combined School~LU7~0NY~p~Wing~Foundation school~3~11~Buckinghamshire~825/5201
+110522~Castlefield School~HP12~3LE~p~High Wycombe~Foundation school~2~11~Buckinghamshire~825/5204
+110523~Brushwood Junior School~HP5~3DW~p~Chesham~Foundation school~7~11~Buckinghamshire~825/5205
+110524~Loudwater Combined School~HP11~1JJ~p~High Wycombe~Foundation school~4~11~Buckinghamshire~825/5206
+110532~The Radcliffe School~MK12~5BT~s~Milton Keynes~Foundation school~11~19~Milton Keynes~826/5406
+110533~The Cottesloe School~LU7~0NY~s~Aylesbury~Foundation school~11~18~Buckinghamshire~825/5407
+110575~White Spire School~MK3~6EW~X~Milton Keynes~Community special school~4~19~Milton Keynes~826/7009
+110576~Pebble Brook School~HP21~8LZ~X~Aylesbury~Community special school~11~19~Buckinghamshire~825/7010
+110578~Chiltern Wood School~HP12~3NE~X~High Wycombe~Community special school~3~19~Buckinghamshire~825/7013
+110579~Stony Dean School~HP7~9JW~X~Amersham~Community special school~11~18~Buckinghamshire~825/7014
+110580~Romans Field School~MK3~7AW~X~Milton Keynes~Community special school~5~16~Milton Keynes~826/7015
+110581~Stocklake Park Community School~HP20~1DP~X~Aylesbury~Community special school~11~19~Buckinghamshire~825/7016
+110582~Heritage House School~HP5~3BP~X~Chesham~Community special school~2~19~Buckinghamshire~825/7018
+110584~The Woodlands School~MK8~0PU~X~Milton Keynes~Community special school~4~19~Milton Keynes~826/7021
+110585~Furze Down School~MK18~3BL~X~Buckingham~Community special school~4~19~Buckinghamshire~825/7023
+110587~Slated Row School~MK12~5NJ~X~Milton Keynes~Community special school~4~19~Milton Keynes~826/7026
+110588~Booker Park Community School~HP21~9ET~x~Aylesbury~Community special school~3~11~Buckinghamshire~825/7028
+110592~The Redway School~MK6~4HG~X~Milton Keynes~Community special school~2~19~Milton Keynes~826/7034
+110593~The Fields Nursery School~CB5~8ND~n~Cambridge~Local authority nursery school~2~5~Cambridgeshire~873/1001
+110594~Homerton Early Years Centre~CB1~7ST~n~Cambridge~Local authority nursery school~2~5~Cambridgeshire~873/1002
+110595~Histon Early Years Centre~CB24~9LL~n~Cambridge~Local authority nursery school~1~5~Cambridgeshire~873/1003
+110596~Brunswick Nursery School~CB1~2LZ~n~Cambridge~Local authority nursery school~2~5~Cambridgeshire~873/1005
+110597~Colleges Nursery School~CB4~2LD~n~Cambridge~Local authority nursery school~2~5~Cambridgeshire~873/1006
+110598~Huntingdon Federation Nursery School~PE29~1AD~n~Huntingdon~Local authority nursery school~2~5~Cambridgeshire~873/1007
+110599~Caverstede Nursery School~PE4~6EX~n~Peterborough~Local authority nursery school~2~5~Peterborough~874/1008
+110602~Bassingbourn Primary School~SG8~5NP~p~Royston~Community school~5~11~Cambridgeshire~873/2002
+110603~Caldecote Primary School~CB23~7NX~p~Cambridge~Community school~4~11~Cambridgeshire~873/2004
+110604~Cottenham Primary School~CB24~8TA~p~Cambridge~Community school~5~11~Cambridgeshire~873/2006
+110606~Fen Drayton Primary School~CB24~4SL~p~Cambridge~Community school~4~11~Cambridgeshire~873/2010
+110607~Fowlmere Primary School~SG8~7SL~p~Royston~Community school~4~11~Cambridgeshire~873/2011
+110608~Foxton Primary School~CB22~6RN~p~Cambridge~Community school~5~11~Cambridgeshire~873/2012
+110611~Great Abington Primary School~CB21~6AE~p~Cambridge~Community school~4~11~Cambridgeshire~873/2016
+110614~Melbourn Primary School~SG8~6DB~p~Royston~Community school~4~11~Cambridgeshire~873/2028
+110615~Meldreth Primary School~SG8~6LA~p~Nr Royston~Community school~4~11~Cambridgeshire~873/2029
+110616~Over Primary School~CB24~5PG~p~Cambridge~Community school~4~11~Cambridgeshire~873/2031
+110617~Pendragon Community Primary School~CB23~3XQ~p~Cambridge~Community school~4~11~Cambridgeshire~873/2033
+110620~Swavesey Primary School~CB24~4RN~p~Cambridge~Community school~4~11~Cambridgeshire~873/2046
+110621~Waterbeach Community Primary School~CB25~9JU~p~Cambridge~Community school~4~11~Cambridgeshire~873/2048
+110622~Willingham Primary School~CB24~5LE~p~Cambridge~Community school~4~11~Cambridgeshire~873/2054
+110626~Meridian Primary School~CB23~7DD~p~Cambridge~Community school~4~11~Cambridgeshire~873/2059
+110627~Benwick Primary School~PE15~0XA~p~March~Community school~4~11~Cambridgeshire~873/2060
+110630~Townley Primary School~PE14~9NA~p~Wisbech~Community school~2~11~Cambridgeshire~873/2064
+110631~Coates Primary School~PE7~2BP~p~Peterborough~Community school~5~11~Cambridgeshire~873/2065
+110632~Lionel Walden Primary School~PE15~0TF~p~March~Community school~4~11~Cambridgeshire~873/2066
+110633~Friday Bridge Community Primary School~PE14~0HW~p~Wisbech~Community school~4~11~Cambridgeshire~873/2068
+110635~Robert Arkenstall Primary School~CB6~3UA~p~Ely~Community school~4~11~Cambridgeshire~873/2070
+110637~Littleport Community Primary School~CB6~1JT~p~Ely~Community school~4~11~Cambridgeshire~873/2074
+110638~Manea Community Primary School~PE15~0HA~p~Manea~Community school~4~11~Cambridgeshire~873/2075
+110643~Beaupre Community Primary School~PE14~8RH~p~Wisbech~Community school~4~11~Cambridgeshire~873/2082
+110644~Alderman Payne Primary School~PE13~4JA~p~Wisbech~Community school~4~11~Cambridgeshire~873/2083
+110645~Stretham Community Primary School~CB6~3JN~p~Ely~Community school~4~11~Cambridgeshire~873/2084
+110649~Clarkson Infants School~PE13~2ES~p~Wisbech~Community school~2~7~Cambridgeshire~873/2091
+110657~Morley Memorial Primary School~CB1~7TX~p~Cambridge~Community school~4~11~Cambridgeshire~873/2107
+110658~Newnham Croft Primary School~CB3~9JF~p~Cambridge~Community school~4~11~Cambridgeshire~873/2109
+110663~Shirley Community Primary School~CB4~1TF~p~Cambridge~Community school~4~11~Cambridgeshire~873/2115
+110664~Arbury Primary School~CB4~2DE~p~Cambridge~Community school~5~11~Cambridgeshire~873/2118
+110665~Colville Primary School~CB1~9EJ~p~Cambridge~Community school~3~11~Cambridgeshire~873/2119
+110668~The Grove Primary School~CB4~2NB~p~Cambridge~Community school~4~11~Cambridgeshire~873/2123
+110673~Hauxton Primary School~CB22~5HY~p~Cambridge~Community school~4~11~Cambridgeshire~873/2205
+110676~Fenstanton and Hilton Primary School~PE28~9JR~p~Huntingdon~Community school~4~11~Cambridgeshire~873/2208
+110679~Hemingford Grey Primary School~PE28~9DU~p~Huntingdon~Community school~4~11~Cambridgeshire~873/2211
+110680~Houghton Primary School~PE28~2AY~p~Huntingdon~Community school~4~11~Cambridgeshire~873/2212
+110683~Old Fletton Primary School~PE2~9DR~p~Peterborough~Community school~3~11~Peterborough~874/2215
+110685~The Ashbeach Primary School~PE26~2TG~p~Huntingdon~Community school~4~11~Cambridgeshire~873/2217
+110687~Priory Park Infant School & Pre-School~PE19~1DZ~p~St Neots~Community school~4~7~Cambridgeshire~873/2219
+110691~Southfields Primary School~PE2~8PU~p~Peterborough~Community school~4~11~Peterborough~874/2223
+110698~Westfield Junior School~PE27~5RG~p~St Ives~Community school~7~11~Cambridgeshire~873/2232
+110702~Priory Junior School~PE19~1TF~p~St Neots~Community school~7~11~Cambridgeshire~873/2239
+110703~Wyton on the Hill Community Primary School~PE28~2JB~p~Huntingdon~Community school~4~11~Cambridgeshire~873/2240
+110705~The Duke of Bedford Primary School~PE6~0ST~p~Peterborough~Community school~4~11~Peterborough~874/2244
+110707~Eastfield Infant and Nursery School~PE27~5QT~p~St Ives~Community school~3~7~Cambridgeshire~873/2246
+110710~Oakdale Primary School~PE2~8TD~p~Peterborough~Community school~5~11~Peterborough~874/2251
+110713~Yaxley Infant School~PE7~3LU~p~Peterborough~Community school~4~7~Cambridgeshire~873/2254
+110714~Sawtry Infants' School~PE28~5SH~p~Huntingdon~Community school~4~7~Cambridgeshire~873/2255
+110717~The Newton Community Primary School~PE19~6TL~p~St Neots~Community school~4~11~Cambridgeshire~873/2260
+110722~Brewster Avenue Infant School~PE2~9PN~p~Peterborough~Community school~3~7~Peterborough~874/2269
+110723~Queen's Drive Infant School~PE1~2UU~p~Peterborough~Community school~5~7~Peterborough~874/2270
+110733~Little Paxton Primary School~PE19~6NG~p~St. Neots~Community school~4~11~Cambridgeshire~873/2293
+110734~Norwood Primary School~PE4~7DZ~p~Peterborough~Community school~4~11~Peterborough~874/2295
+110743~Leighton Primary and Preschool~PE2~5PL~p~Peterborough~Community school~2~11~Peterborough~874/2307
+110746~Bewick Bridge Community Primary School~CB1~9ND~p~Cambridge~Community school~4~11~Cambridgeshire~873/2312
+110747~Winyates Primary School~PE2~5RF~p~Peterborough~Community school~4~11~Peterborough~874/2313
+110748~Hardwick and Cambourne Community Primary School~CB23~7RE~p~Cambridge~Community school~4~11~Cambridgeshire~873/2315
+110750~St Matthew's Primary School~CB1~2LD~p~Cambridge~Community school~3~11~Cambridgeshire~873/2317
+110754~Fourfields Community Primary School~PE7~3ZT~p~Peterborough~Community school~5~11~Cambridgeshire~873/2321
+110756~The Beeches Primary School~PE1~2EH~p~Peterborough~Community school~5~11~Peterborough~874/2325
+110758~Burwell Village College (Primary)~CB25~0DU~p~Cambridge~Community school~4~11~Cambridgeshire~873/2327
+110759~Fulbourn Primary School~CB21~5BH~p~Cambridge~Community school~4~11~Cambridgeshire~873/2328
+110760~Spring Meadow Infant School~CB7~4RB~p~Ely~Community school~4~7~Cambridgeshire~873/2329
+110762~Kinderley Primary School~PE13~5LG~p~Wisbech~Community school~2~11~Cambridgeshire~873/2331
+110763~Queen Edith Primary School~CB1~8QP~p~Cambridge~Foundation school~4~11~Cambridgeshire~873/2333
+110765~The Spinney Primary School~CB1~9PB~p~Cambridge~Community school~4~11~Cambridgeshire~873/2335
+110766~Fawcett Primary School~CB2~9FS~p~Cambridge~Foundation school~3~11~Cambridgeshire~873/2336
+110771~Kettlefields Primary School~CB8~9UH~p~Newmarket~Community school~4~11~Cambridgeshire~873/2442
+110772~Stukeley Meadows Primary School~PE29~6UH~p~Huntingdon~Community school~5~11~Cambridgeshire~873/2443
+110773~Ely St John's Community Primary School~CB6~3BW~p~Ely~Community school~4~11~Cambridgeshire~873/2444
+110775~Kings Hedges Primary School~CB4~2HU~p~Cambridge~Community school~4~11~Cambridgeshire~873/2446
+110778~Paston Ridings Primary School~PE4~7XG~p~Peterborough~Community school~4~11~Peterborough~874/2449
+110781~Barrington CofE VC Primary School~CB22~7RG~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3001
+110784~Castle Camps Church of England (Controlled) Primary School~CB21~4TH~p~Cambridge~Voluntary controlled school~3~11~Cambridgeshire~873/3008
+110785~Cheveley CofE Primary School~CB8~9DF~p~Newmarket~Voluntary controlled school~4~11~Cambridgeshire~873/3009
+110786~Coton Church of England (Voluntary Controlled) Primary School~CB23~7PW~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3011
+110787~Dry Drayton CofE (C) Primary School, and Pre-School~CB23~8DA~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3012
+110788~Fordham CofE Primary School~CB7~5NL~p~Ely~Voluntary controlled school~4~11~Cambridgeshire~873/3014
+110791~Isleham Church of England Primary School~CB7~5RZ~p~Ely~Voluntary controlled school~4~11~Cambridgeshire~873/3022
+110793~Steeple Morden CofE VC Primary School~SG8~0PD~p~Royston~Voluntary controlled school~3~11~Cambridgeshire~873/3029
+110795~William Westley Church of England VC Primary School~CB22~4NE~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3032
+110796~Haslingfield Endowed Primary School~CB23~1JW~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3035
+110798~Duxford Church of England Community Primary School~CB22~4RA~p~Cambridge~Voluntary controlled school~4~11~Cambridgeshire~873/3041
+110801~Cherry Hinton Church of England Voluntary Controlled Primary School~CB1~9HH~p~Cambridge~Voluntary controlled school~3~11~Cambridgeshire~873/3050
+110802~Sutton CofE VC Primary School~CB6~2PU~p~Ely~Voluntary controlled school~4~11~Cambridgeshire~873/3052
+110804~Wilburton CofE Primary School~CB6~3RJ~p~Ely~Voluntary controlled school~3~11~Cambridgeshire~873/3054
+110807~The Rackham Church of England Primary School and Pre-School~CB6~2HQ~p~Ely~Voluntary controlled school~4~11~Cambridgeshire~873/3058
+110809~Alconbury CofE Primary School~PE28~4EQ~p~Huntingdon~Voluntary controlled school~4~11~Cambridgeshire~873/3061
+110812~Folksworth CofE Primary School~PE7~3TY~p~Peterborough~Voluntary controlled school~4~11~Cambridgeshire~873/3065
+110814~Barnabas Oley CofE Primary School~SG19~3AE~p~Sandy~Voluntary controlled school~5~11~Cambridgeshire~873/3067
+110815~Great Paxton CofE Primary School~PE19~6YJ~p~St Neots~Voluntary controlled school~4~11~Cambridgeshire~873/3068
+110817~Holywell CofE Primary School~PE27~4TF~p~St Ives~Voluntary controlled school~4~11~Cambridgeshire~873/3071
+110820~Eynesbury CofE C Primary School~PE19~2TD~p~St Neots~Voluntary controlled school~4~11~Cambridgeshire~873/3074
+110823~Barnack CofE (Controlled) Primary School~PE9~3DZ~p~Stamford~Voluntary controlled school~5~11~Peterborough~874/3077
+110824~Castor CofE Primary School~PE5~7AY~p~Peterborough~Voluntary controlled school~4~11~Peterborough~874/3078
+110825~Eye CofE Primary School~PE6~7TD~p~Peterborough~Voluntary controlled school~4~11~Peterborough~874/3079
+110827~Brington CofE Primary School~PE28~5AE~p~Brington~Voluntary controlled school~4~11~Cambridgeshire~873/3081
+110829~Barton CofE VA Primary School~CB23~7BD~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3301
+110830~Elsworth CofE VA Primary School~CB23~4JD~p~~Voluntary aided school~4~11~Cambridgeshire~873/3308
+110831~Great and Little Shelford CofE (Aided) Primary School~CB22~5EL~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3310
+110832~Linton CofE Infant School~CB21~4JX~p~Cambridge~Voluntary aided school~5~7~Cambridgeshire~873/3317
+110834~Teversham CofE VA Primary School~CB1~9AZ~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3325
+110836~Petersfield CofE Aided Primary School~SG8~5QG~p~Royston~Voluntary aided school~4~11~Cambridgeshire~873/3331
+110837~Park Street CofE Primary School~CB5~8AR~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3350
+110839~St Pauls CofE VA Primary School~CB2~1HJ~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3356
+110840~St Philip's CofE Aided Primary School~CB1~3DR~p~Cambridge~Voluntary aided school~4~11~Cambridgeshire~873/3358
+110847~The Elton CofE Primary School of the Foundation of Frances and Jane Proby~PE8~6RS~p~Peterborough~Voluntary aided school~5~11~Cambridgeshire~873/3368
+110850~Abbots Ripton CofE Primary School~PE28~2LT~p~Huntingdon~Voluntary aided school~4~11~Cambridgeshire~873/3373
+110852~All Saints' CofE (Aided) Primary School~PE1~3PW~p~Peterborough~Voluntary aided school~4~11~Peterborough~874/3376
+110853~St Augustine's CofE (Voluntary Aided) Junior School~PE2~9DH~p~Peterborough~Voluntary aided school~7~11~Peterborough~874/3377
+110856~St John's Church School~PE2~5SP~p~Peterborough~Voluntary aided school~2~11~Peterborough~874/3380
+110943~Marshfields School~PE1~4PP~X~Peterborough~Community special school~7~19~Peterborough~874/7013
+110948~Heltwate School~PE3~8RL~X~Peterborough~Community special school~4~18~Peterborough~874/7020
+110951~Samuel Pepys School~PE19~2EZ~X~St Neots~Community special school~3~19~Cambridgeshire~873/7023
+110953~Westminster Nursery School~CW2~7LJ~n~Crewe~Local authority nursery school~2~4~Cheshire East~895/1001
+110956~Sandy Lane Nursery and Forest School~WA2~9HY~n~Warrington~Local authority nursery school~2~4~Warrington~877/1004
+110957~Aspiring Foundations Federated Nursery Schools - Ditton Nursery School~WA8~8DF~n~Widnes~Local authority nursery school~2~4~Halton~876/1005
+110958~Birchfield Nursery School~WA8~7TH~n~widnes~Local authority nursery school~2~5~Halton~876/1006
+110959~Aspiring Foundations Federated Nursery Schools - Warrington Road Nursery School~WA8~0BS~n~Widnes~Local authority nursery school~2~4~Halton~876/1007
+110976~Newton Primary School~CH2~2LA~p~Chester~Community school~4~11~Cheshire West and Chester~896/2055
+110983~J H Godwin Primary School~CH1~5JG~p~Chester~Community school~4~11~Cheshire West and Chester~896/2065
+110987~Neston Primary School~CH64~9RE~p~Neston~Community school~4~11~Cheshire West and Chester~896/2100
+110990~Moore Primary School~WA4~6UG~p~Warrington~Community school~4~11~Halton~876/2104
+110992~Victoria Road Primary School~WA7~5BN~p~Runcorn~Community school~5~11~Halton~876/2107
+110993~Aston by Sutton Primary School~WA7~3DB~p~Runcorn~Community school~4~11~Cheshire West and Chester~896/2108
+110995~Kingsley Community Primary School and Nursery~WA6~6TZ~p~Frodsham~Community school~3~11~Cheshire West and Chester~896/2111
+110996~Stockton Heath Primary School~WA4~6HX~p~Warrington~Community school~4~11~Warrington~877/2112

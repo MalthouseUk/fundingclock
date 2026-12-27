@@ -27,7 +27,10 @@ A = R / 'assets'; shutil.rmtree(A, ignore_errors=True); A.mkdir()
 places = schools + '\f' + clubs
 ver = lambda x: hashlib.sha256(x.encode()).hexdigest()[:10]
 (A / 'places.txt').write_text(places, encoding='utf-8')
-boot = 'window.FCV=' + json.dumps({'main': link(main), 'po': po, 'la': la, 'places': '/assets/places.txt?v=' + ver(places)}, ensure_ascii=False).replace('\u2028', '\\u2028').replace('\u2029', '\\u2029') + ''';
+# Official facts for each school, split by the first three digits of its number so a shared link loads one small file
+facts = (R / 'src/schools.txt').read_text(encoding='utf-8'); (A / 's').mkdir()
+for k in sorted({l[:3] for l in facts.split('\n') if l}): (A / 's' / f'{k}.txt').write_text('\n'.join(l for l in facts.split('\n') if l.startswith(k)), encoding='utf-8')
+boot = 'window.FCV=' + json.dumps({'main': link(main), 'po': po, 'la': la, 'places': '/assets/places.txt?v=' + ver(places), 'sch': '/assets/s/*.txt?v=' + ver(facts)}, ensure_ascii=False).replace('\u2028', '\\u2028').replace('\u2029', '\\u2029') + ''';
 document.querySelector('main').innerHTML=FCV.main;
 for(const[i,k]of[['podata','po'],['ladata','la']]){const e=document.createElement('script');e.type='text/plain';e.id=i;e.textContent=FCV[k];document.body.append(e)}
 '''

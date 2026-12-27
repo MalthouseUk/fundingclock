@@ -1,0 +1,151 @@
+126000~West Wittering Parochial Church of England School~PO20~8AJ~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3039
+126001~Yapton CE Primary School~BN18~0DU~p~Arundel~Voluntary controlled school~4~11~West Sussex~938/3040
+126002~William Penn School~RH13~8GR~p~Horsham~Voluntary controlled school~4~11~West Sussex~938/3042
+126003~Easebourne CofE Primary School~GU29~9AG~p~Midhurst~Voluntary controlled school~4~11~West Sussex~938/3043
+126005~St Peter's CofE Primary School~RH17~6UQ~p~Haywards Heath~Voluntary controlled school~4~11~West Sussex~938/3050
+126007~Bolney CofE Primary School~RH17~5QP~p~Haywards Heath~Voluntary controlled school~4~11~West Sussex~938/3052
+126009~St Augustine's CofE Primary School~RH17~7PB~p~Haywards Heath~Voluntary controlled school~4~11~West Sussex~938/3055
+126013~Copthorne CofE Junior School~RH10~3RD~p~Copthorne~Voluntary controlled school~7~11~West Sussex~938/3059
+126015~St. Mark's CofE Primary School~RH17~6EN~p~Haywards Heath~Voluntary controlled school~4~11~West Sussex~938/3061
+126016~West Park CofE Primary (Controlled) School~BN12~4HD~p~Worthing~Voluntary controlled school~4~11~West Sussex~938/3062
+126017~Harting CofE Primary School~GU31~5QT~p~South Harting~Voluntary controlled school~4~11~West Sussex~938/3063
+126018~St Margaret's CofE Primary School~BN16~4LP~p~Littlehampton~Voluntary aided school~4~11~West Sussex~938/3300
+126019~Arundel CofE Primary School~BN18~9HT~p~Arundel~Voluntary aided school~4~11~West Sussex~938/3301
+126020~Ashurst CofE Primary School~BN44~3AY~p~Steyning~Voluntary aided school~4~11~West Sussex~938/3302
+126021~Nyewood CofE Junior School~PO21~5NW~p~Bognor Regis~Voluntary aided school~7~11~West Sussex~938/3303
+126022~Bury CofE Primary School~RH20~1HB~p~Pulborough~Voluntary aided school~4~11~West Sussex~938/3304
+126024~St Mary's CofE Primary School~BN17~5QU~p~Littlehampton~Voluntary aided school~4~11~West Sussex~938/3308
+126025~St Peter's CofE (Aided) Primary School~RH13~8QZ~p~Horsham~Voluntary aided school~4~11~West Sussex~938/3309
+126027~St John the Baptist CofE Primary School~BN14~0TR~p~Worthing~Voluntary aided school~4~11~West Sussex~938/3313
+126029~St Mary's CofE (Aided) Primary School~RH12~1JL~p~Horsham~Voluntary aided school~4~11~West Sussex~938/3315
+126030~St Andrew's CofE Primary School~RH13~6LH~p~Horsham~Voluntary aided school~4~11~West Sussex~938/3317
+126033~Broadwater CofE Primary School~BN14~7TQ~p~Worthing~Voluntary aided school~4~11~West Sussex~938/3324
+126039~St John's Catholic Primary School~RH12~1RR~p~Horsham~Voluntary aided school~4~11~West Sussex~938/3331
+126045~Goring-By-Sea CofE (Aided) Primary School~BN12~4RN~p~Worthing~Voluntary aided school~4~11~West Sussex~938/3339
+126046~St Francis of Assisi Catholic Primary School, Crawley~RH10~6HD~p~Crawley~Voluntary aided school~4~11~West Sussex~938/3340
+126047~St Andrew's CofE Primary School~RH10~6NU~p~Crawley~Voluntary aided school~2~11~West Sussex~938/3341
+126048~St Mary's Church of England Primary School~RH20~2AN~p~Pulborough~Voluntary aided school~4~11~West Sussex~938/3342
+126050~Bishop Tufnell CofE Primary School, Felpham~PO22~6BN~p~Bognor Regis~Voluntary aided school~4~11~West Sussex~938/3344
+126051~English Martyrs Catholic Primary School, Worthing~BN12~6LA~p~Worthing~Voluntary aided school~4~11~West Sussex~938/3345
+126057~St Giles CofE Primary School~RH17~7AY~p~Haywards Heath~Voluntary aided school~4~11~West Sussex~938/3353
+126060~St Peter's Catholic Primary School~RH19~1JB~p~East Grinstead~Voluntary aided school~4~11~West Sussex~938/3356
+126064~Tanbridge House School~RH12~1SR~s~Horsham~Community school~11~16~West Sussex~938/4002
+126066~Millais School~RH13~5HR~s~Horsham~Community school~11~16~West Sussex~938/4010
+126068~Weald School, The~RH14~9RY~s~Billingshurst~Community school~11~18~West Sussex~938/4025
+126069~Bourne Community College~PO10~8PJ~s~Emsworth~Foundation school~11~16~West Sussex~938/4028
+126080~Felpham Community College~PO22~8EL~s~Bognor Regis~Community school~11~18~West Sussex~938/4059
+126081~The Angmering School~BN16~4HH~s~Littlehampton~Community school~11~19~West Sussex~938/4060
+126085~Oathall Community College~RH16~2AQ~s~Haywards Heath~Community school~11~16~West Sussex~938/4102
+126087~Downlands Community School~BN6~8LP~s~Hassocks~Community school~11~16~West Sussex~938/4105
+126088~Imberhorne School~RH19~1QY~s~East Grinstead~Community school~11~18~West Sussex~938/4106
+126089~Sackville School~RH19~3TY~s~East Grinstead~Community school~11~18~West Sussex~938/4107
+126093~Davison Church of England High School for Girls, Worthing~BN11~2JX~s~Worthing~Voluntary controlled school~11~16~West Sussex~938/4502
+126094~St Andrew's CofE High School~BN14~8BG~s~Worthing~Voluntary aided school~11~16~West Sussex~938/4601
+126095~St Wilfrid's Catholic Comprehensive School, Crawley~RH11~8PG~s~Crawley~Voluntary aided school~11~18~West Sussex~938/4602
+126096~St Oscar Romero Catholic School~BN12~5AF~s~Worthing~Voluntary aided school~11~18~West Sussex~938/4603
+126098~Holy Trinity CofE Secondary School, Crawley~RH11~8JE~s~Crawley~Voluntary aided school~11~18~West Sussex~938/4606
+126155~St Anthony's School~PO19~5PA~X~Chichester~Community special school~4~16~West Sussex~938/7004
+126157~Manor Green College~RH11~0DX~X~Crawley~Community special school~11~19~West Sussex~938/7006
+126159~Palatine Primary School~BN12~6JP~x~Worthing~Community special school~4~11~West Sussex~938/7008
+126160~Queen Elizabeth II Silver Jubilee School, Horsham~RH13~5NW~X~Horsham~Community special school~2~19~West Sussex~938/7009
+126161~Oak Grove College~BN13~1JX~X~Worthing~Community special school~11~19~West Sussex~938/7010
+126162~Manor Green Primary School~RH11~0DU~x~Crawley~Community special school~2~11~West Sussex~938/7011
+126163~Fordwater School, Chichester~PO19~6PP~X~Chichester~Community special school~2~19~West Sussex~938/7012
+126169~Herons Dale School~BN43~6TN~x~Shoreham-by-Sea~Community special school~4~11~West Sussex~938/7021
+126170~Cornfield School, Littlehampton~BN17~6HY~X~Littlehampton~Community special school~8~16~West Sussex~938/7022
+126171~EOTAS Swindon~SN2~1HL~A~Swindon~Pupil referral unit~5~16~Swindon~866/1100
+126178~Bratton Primary School~BA13~4RL~p~Westbury~Community school~4~11~Wiltshire~865/2009
+126182~St Paul's Primary School~SN15~1DU~p~Chippenham~Community school~4~11~Wiltshire~865/2023
+126183~Chiseldon Primary & Nursery School~SN4~0NS~p~Swindon~Community school~2~11~Swindon~866/2026
+126188~Monkton Park Primary School~SN15~3PN~p~Chippenham~Community school~4~11~Wiltshire~865/2034
+126198~Hilmarton Primary School~SN11~8SG~p~Calne~Community school~4~11~Wiltshire~865/2052
+126199~Horningsham Primary School~BA12~7LW~p~WARMINSTER~Community school~5~11~Wiltshire~865/2053
+126200~Luckington Community School~SN14~6NU~p~Chippenham~Community school~4~11~Wiltshire~865/2060
+126204~Stanton St Quintin Primary and Nursery School~SN14~6DQ~p~Nr. Chippenham~Community school~4~11~Wiltshire~865/2086
+126205~Ramsbury Primary School~SN8~2QH~p~Marlborough~Community school~4~11~Wiltshire~865/2087
+126206~Harnham Infants' School~SP2~8JZ~p~Salisbury~Community school~4~7~Wiltshire~865/2091
+126228~Lainesmead Primary School and Nursery~SN3~1EA~p~Swindon~Community school~3~11~Swindon~866/2123
+126233~Westbury Infant School~BA13~3NY~p~Westbury~Community school~4~7~Wiltshire~865/2136
+126235~Wootton Bassett Infants' School~SN4~7BS~p~Swindon~Community school~4~7~Wiltshire~865/2140
+126248~Kiwi Primary School~SP4~9JY~p~Salisbury~Community school~3~11~Wiltshire~865/2159
+126252~Colebrook Junior School~SN3~4AS~p~Swindon~Community school~7~11~Swindon~866/2166
+126253~Westrop Primary & Nursery School~SN6~7DN~p~Swindon~Community school~2~11~Swindon~866/2167
+126254~Priestley Primary School~SN11~8TG~p~Calne~Community school~4~11~Wiltshire~865/2168
+126260~Redland Primary School~SN14~0JE~p~Chippenham~Community school~4~11~Wiltshire~865/2180
+126262~Longleaze Primary School~SN4~8BA~p~Swindon~Foundation school~4~11~Wiltshire~865/2184
+126263~Mere School~BA12~6EW~p~Warminster~Community school~4~11~Wiltshire~865/2185
+126264~Woodlands Primary School~SP2~9DY~p~Salisbury~Community school~2~11~Wiltshire~865/2190
+126265~Salisbury, Manor Fields Primary School~SP2~7EJ~p~Salisbury~Community school~5~11~Wiltshire~865/2191
+126269~Holbrook Primary School~BA14~0PS~p~Trowbridge~Community school~4~11~Wiltshire~865/2196
+126289~Walwayne Court School~BA14~9DU~p~Trowbridge~Community school~4~11~Wiltshire~865/2222
+126291~Bitham Brook Primary School~BA13~3UA~p~Westbury~Community school~4~11~Wiltshire~865/2225
+126293~Newtown Community Primary School~BA14~0BB~p~Trowbridge~Community school~4~11~Wiltshire~865/2227
+126297~Ashton Keynes Church of England Primary School~SN6~6NZ~p~Swindon~Voluntary controlled school~4~11~Wiltshire~865/3002
+126300~Bishopstone Church of England Primary School~SN6~8PW~p~Swindon~Voluntary controlled school~4~11~Swindon~866/3009
+126303~Christ Church Church of England Controlled Primary School~BA15~1ST~p~Bradford-on-Avon~Voluntary controlled school~3~11~Wiltshire~865/3015
+126305~Broad Hinton Church of England Primary School~SN4~9PQ~p~Swindon~Voluntary controlled school~4~11~Wiltshire~865/3018
+126306~Broad Town Church of England Primary School~SN4~7RE~p~Swindon~Voluntary controlled school~4~11~Wiltshire~865/3019
+126313~Cherhill CofE School~SN11~8XX~p~Calne~Voluntary aided school~4~11~Wiltshire~865/3035
+126316~Colerne CofE Primary School~SN14~8DU~p~Chippenham~Voluntary controlled school~4~11~Wiltshire~865/3040
+126317~St Sampson's Church of England Primary School~SN6~6AX~p~Swindon~Voluntary controlled school~4~11~Wiltshire~865/3045
+126318~Crockerton CofE Primary School~BA12~8AB~p~Warminster~Voluntary aided school~4~11~Wiltshire~865/3047
+126319~Crudwell CofE Primary School~SN16~9ER~p~Malmesbury~Voluntary controlled school~4~11~Wiltshire~865/3048
+126320~Collingbourne Church of England Primary School~SN8~3UH~p~Marlborough~Voluntary controlled school~4~11~Wiltshire~865/3049
+126324~Durrington Church of England Controlled Junior School~SP4~8DL~p~Salisbury~Voluntary controlled school~7~11~Wiltshire~865/3063
+126327~Heddington Church of England Primary School~SN11~0PJ~p~Calne~Voluntary aided school~4~11~Wiltshire~865/3086
+126328~Hilperton Church of England Voluntary Controlled Primary School~BA14~7SB~p~Trowbridge~Voluntary controlled school~4~11~Wiltshire~865/3088
+126329~Holt Voluntary Controlled Primary School~BA14~6RA~p~Trowbridge~Voluntary controlled school~4~11~Wiltshire~865/3090
+126330~Hullavington CofE Primary and Nursery School~SN14~6EF~p~Chippenham~Voluntary controlled school~2~11~Wiltshire~865/3091
+126332~Kington St Michael Church of England Primary School~SN14~6JG~p~Chippenham~Voluntary controlled school~5~11~Wiltshire~865/3096
+126333~Lacock Church of England Primary School~SN15~2LQ~p~Chippenham~Voluntary controlled school~4~11~Wiltshire~865/3100
+126334~Langley Fitzurse Church of England Primary School~SN15~5NN~p~Chippenham~Voluntary controlled school~4~11~Wiltshire~865/3102
+126335~Lea and Garsdon Church of England Primary School~SN16~9PG~p~Malmesbury~Voluntary controlled school~4~11~Wiltshire~865/3104
+126343~Newton Tony Church of England Voluntary Controlled School~SP4~0HF~p~Salisbury~Voluntary controlled school~5~11~Wiltshire~865/3134
+126345~Oaksey CofE Primary School~SN16~9TG~p~Malmesbury~Voluntary controlled school~4~11~Wiltshire~865/3140
+126349~Preshute Church of England Primary School~SN8~4HH~p~Marlborough~Voluntary controlled school~4~11~Wiltshire~865/3149
+126350~St Mary's Church of England Primary School & Nursery, Purton~SN5~4AR~p~Swindon~Voluntary controlled school~2~11~Wiltshire~865/3150
+126351~Harnham Church of England Controlled Junior School~SP2~8JZ~p~Salisbury~Voluntary controlled school~7~11~Wiltshire~865/3158
+126356~Sherston CofE Primary School~SN16~0NJ~p~Malmesbury~Voluntary controlled school~4~11~Wiltshire~865/3163
+126360~Staverton Church of England Voluntary Controlled Primary School~BA14~6NZ~p~Trowbridge~Voluntary controlled school~2~11~Wiltshire~865/3170
+126361~Stratford-sub-Castle Church of England Voluntary Controlled Primary School~SP1~3LL~p~Salisbury~Voluntary controlled school~4~11~Wiltshire~865/3172
+126362~Sutton Veny CofE School~BA12~7AP~p~Sutton Veny~Voluntary controlled school~4~11~Wiltshire~865/3174
+126368~The Minster CofE Primary School~BA12~8JA~p~Warminster~Voluntary controlled school~4~11~Wiltshire~865/3191
+126369~Westbury Church of England Junior School~BA13~3LY~p~Westbury~Voluntary controlled school~7~11~Wiltshire~865/3192
+126374~Sambourne Church of England Voluntary Controlled Primary School~BA12~8LF~p~Warminster~Voluntary controlled school~4~11~Wiltshire~865/3205
+126379~Minety Church of England Primary School~SN16~9QL~p~Malmesbury~Voluntary controlled school~4~11~Wiltshire~865/3220
+126382~Coombe Bissett Church of England Primary School~SP5~4LU~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3229
+126388~St John's Church of England Primary School, Tisbury~SP3~6HJ~p~Salisbury~Voluntary controlled school~4~11~Wiltshire~865/3239
+126390~Brinkworth Earl Danby's Church of England Primary~SN15~5AX~p~Chippenham~Voluntary controlled school~4~11~Wiltshire~865/3242
+126392~St Michael's CofE Aided Primary~SN8~2BP~p~Marlborough~Voluntary aided school~4~11~Wiltshire~865/3300
+126394~Baydon St Nicholas Church of England Primary School~SN8~2JJ~p~Marlborough~Voluntary aided school~4~11~Wiltshire~865/3306
+126397~Chilton Foliat Church of England Primary School~RG17~0TF~p~Hungerford~Voluntary aided school~4~11~Wiltshire~865/3318
+126400~Derry Hill Church of England Voluntary Aided Primary School~SN11~9NN~p~Calne~Voluntary aided school~5~11~Wiltshire~865/3330
+126411~Sarum St Paul's CofE (VA) Primary School~SP2~7DG~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3383
+126419~Whiteparish All Saints Church of England Primary School~SP5~2SU~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3402
+126424~St Joseph's Catholic Primary School, Malmesbury~SN16~9BB~p~Malmesbury~Voluntary aided school~4~11~Wiltshire~865/3418
+126425~St Osmund's Catholic Primary School, Salisbury~SP1~2SG~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3425
+126429~St John's Catholic Primary School, Trowbridge~BA14~9EA~p~Trowbridge~Voluntary aided school~4~11~Wiltshire~865/3430
+126430~Wardour Catholic Primary School~SP3~6RF~p~Tisbury~Voluntary aided school~4~11~Wiltshire~865/3435
+126431~St Patrick's Catholic Primary School, Corsham~SN13~9HS~p~Corsham~Voluntary aided school~4~11~Wiltshire~865/3437
+126438~Chilmark and Fonthill Bishop Church of England Aided Primary School~SP3~5AR~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3453
+126439~Semley Church of England Voluntary Aided Primary School~SP7~9AU~p~Shaftesbury~Voluntary aided school~4~11~Wiltshire~865/3454
+126440~Oliver Tomkins Church of England Junior School~SN5~8LW~p~Swindon~Voluntary aided school~7~11~Swindon~866/3455
+126443~Oliver Tomkins Church of England Infant and Nursery School~SN5~8LW~p~Swindon~Voluntary aided school~3~7~Swindon~866/3458
+126444~Hindon Church of England Voluntary Aided Primary School, St Mary's and St John's~SP3~6EA~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/3459
+126446~Kennet Valley Church of England Aided Primary School~SN8~4EL~p~Marlborough~Voluntary aided school~4~11~Wiltshire~865/3461
+126458~The Stonehenge School~SP4~7PW~s~Amesbury~Community school~11~16~Wiltshire~865/4070
+126473~St Joseph's Catholic School~SP1~1QY~s~Salisbury~Voluntary aided school~11~16~Wiltshire~865/4610
+126475~Downton CofE VA Primary School~SP5~3LZ~p~Salisbury~Voluntary aided school~4~11~Wiltshire~865/5201
+126479~Frogwell Primary School~SN14~0DG~p~Chippenham~Foundation school~4~11~Wiltshire~865/5205
+126481~St George's Catholic Primary School, Warminster~BA12~9EZ~p~Warminster~Voluntary aided school~4~11~Wiltshire~865/5207
+126489~Ludgershall Castle Primary School~SP11~9RB~p~Andover~Foundation school~4~11~Wiltshire~865/5215
+126492~Clarendon Junior School (Clarendon Federation)~SP9~7QD~p~Tidworth~Foundation school~7~11~Wiltshire~865/5218
+126493~Clarendon Infant School (Clarendon Federation)~SP9~7QD~p~Tidworth~Foundation school~4~7~Wiltshire~865/5219
+126510~Matravers School~BA13~3QH~s~Westbury~Foundation school~11~18~Wiltshire~865/5415
+126549~Crowdys Hill School~SN2~7HJ~X~Swindon~Community special school~4~19~Swindon~866/7006
+126550~Downland School~SN10~5EF~X~Devizes~Community special school~10~16~Wiltshire~865/7007
+126562~The Kingsdown Nursery School, Lincoln~LN6~0FB~n~Lincoln~Local authority nursery school~2~4~Lincolnshire~925/1010
+126563~The Gainsborough Nursery School~DN21~2RR~n~Gainsborough~Local authority nursery school~2~4~Lincolnshire~925/1011
+126564~Boston Nursery School~PE21~0LJ~n~Boston~Local authority nursery school~2~4~Lincolnshire~925/1012
+126565~Moorlands Centre Nursery School~MK6~4LP~n~Milton Keynes~Local authority nursery school~2~4~Milton Keynes~826/1090
+126911~Holy Trinity Church of England VC Primary School & Community Nursery~DT4~9QX~p~Weymouth~Voluntary controlled school~2~11~Dorset~838/3700

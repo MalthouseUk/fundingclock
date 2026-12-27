@@ -1,0 +1,238 @@
+111000~Thelwall Community Junior School~WA4~2HX~p~Warrington~Community school~7~11~Warrington~877/2116
+111001~The Cobbs Infant and Nursery School~WA4~3DB~p~Warrington~Community school~2~7~Warrington~877/2117
+111003~Alvanley and Manley Village School~WA6~9DD~p~Frodsham~Community school~5~11~Cheshire West and Chester~896/2119
+111004~Helsby Hillside Primary School~WA6~9LN~p~Frodsham~Community school~4~11~Cheshire West and Chester~896/2123
+111009~Styal Primary School~SK9~4JE~p~Wilmslow~Community school~4~11~Cheshire East~895/2131
+111031~Lindow Community Primary School~SK9~6EH~p~Wilmslow~Community school~4~11~Cheshire East~895/2161
+111033~Buglawton Primary School~CW12~2EL~p~Congleton~Community school~4~11~Cheshire East~895/2163
+111039~Scholar Green Primary School~ST7~3HF~p~Stoke-on-Trent~Community school~2~11~Cheshire East~895/2169
+111044~Havannah Primary School~CW12~2DF~p~Congleton~Community school~3~11~Cheshire East~895/2175
+111052~Moulton School~CW9~8PD~p~Northwich~Community school~4~11~Cheshire West and Chester~896/2183
+111053~Charles Darwin Community Primary School~CW8~1BN~p~Northwich~Community school~4~11~Cheshire West and Chester~896/2186
+111054~Weaverham Forest Primary School~CW8~3EY~p~Northwich~Community school~2~11~Cheshire West and Chester~896/2187
+111055~Byley Primary School and Nursery~CW10~9NG~p~Middlewich~Community school~3~11~Cheshire West and Chester~896/2189
+111057~Winsford High Street Community Primary School~CW7~2AU~p~Winsford~Community school~3~11~Cheshire West and Chester~896/2191
+111061~Brierley Primary School~CW1~2AZ~p~Crewe~Community school~3~11~Cheshire East~895/2201
+111074~Sound and District Primary School~CW5~8AE~p~Nantwich~Community school~3~11~Cheshire East~895/2220
+111078~Wrenbury Primary School~CW5~8EN~p~Nantwich~Community school~3~11~Cheshire East~895/2225
+111080~The Dingle Primary School~CW1~5SD~p~Crewe~Community school~4~11~Cheshire East~895/2228
+111082~Mickle Trafford Village School~CH2~4EF~p~Chester~Community school~4~11~Cheshire West and Chester~896/2233
+111084~Cambridge Road Community Primary and Nursery School~CH65~4AQ~p~Ellesmere Port~Community school~3~11~Cheshire West and Chester~896/2235
+111087~Whitby Heath Primary School~CH65~6RJ~p~Ellesmere Port~Community school~4~11~Cheshire West and Chester~896/2240
+111093~Huntington Community Primary School~CH3~6EA~p~Chester~Community school~3~11~Cheshire West and Chester~896/2247
+111096~High Legh Primary School~WA16~6NW~p~Knutsford~Community school~4~11~Cheshire East~895/2256
+111103~Sutton Green Primary School~CH66~4NW~p~Ellesmere Port~Community school~4~11~Cheshire West and Chester~896/2268
+111106~Waverton Community Primary School~CH3~7QT~p~Chester~Community school~5~11~Cheshire West and Chester~896/2272
+111107~Farndon Primary School~CH3~6QP~p~Chester~Community school~3~11~Cheshire West and Chester~896/2273
+111108~Tattenhall Park Primary School~CH3~9AH~p~Select~Community school~3~11~Cheshire West and Chester~896/2274
+111109~Ashton Hayes Primary School~CH3~8AB~p~Chester~Community school~4~11~Cheshire West and Chester~896/2275
+111112~Rossmore School~CH66~1HF~p~Ellesmere Port~Community school~3~11~Cheshire West and Chester~896/2279
+111114~Weston Primary School~WA7~4RA~p~Runcorn~Community school~4~11~Halton~876/2281
+111116~Castle View Primary School~WA7~2DZ~p~Runcorn~Community school~3~11~Halton~876/2283
+111124~The Brow Community Primary School~WA7~2HB~p~Runcorn~Community school~3~11~Halton~876/2295
+111125~Woodside Primary School~WA7~5YP~p~Runcorn~Community school~5~11~Halton~876/2297
+111126~Parkgate Primary School~CH64~6SW~p~Neston~Community school~4~11~Cheshire West and Chester~896/2298
+111129~Horn's Mill Primary School~WA6~0ED~p~Frodsham~Community school~4~11~Cheshire West and Chester~896/2301
+111133~Darnhall Primary School~CW7~1JL~p~Winsford~Community school~2~11~Cheshire West and Chester~896/2311
+111141~Pewithall School~WA7~4XQ~p~Runcorn~Community school~4~11~Halton~876/2325
+111143~Vine Tree Primary School~CW2~8AD~p~Crewe~Community school~4~11~Cheshire East~895/2328
+111144~Hartford Manor Primary School & Nursery~CW8~1NU~p~Northwich~Community school~3~11~Cheshire West and Chester~896/2329
+111147~Dean Valley Community Primary School~SK10~5HS~p~Macclesfield~Community school~4~11~Cheshire East~895/2332
+111149~Christleton Primary School~CH3~7AY~p~Chester~Community school~4~11~Cheshire West and Chester~896/2334
+111150~Cherry Tree School~WA13~0NX~p~Warrington~Community school~2~11~Warrington~877/2335
+111159~Rode Heath Primary School~ST7~3RY~p~Stoke-on-Trent~Community school~3~11~Cheshire East~895/2349
+111160~Wincham Community Primary School~CW9~6EP~p~Northwich~Community school~3~11~Cheshire West and Chester~896/2350
+111167~Weaver Primary School~CW5~7AJ~p~Nantwich~Community school~4~11~Cheshire East~895/2367
+111169~Hillview Primary School~WA7~3HB~p~Runcorn~Community school~4~11~Halton~876/2376
+111170~Edleston Primary School~CW2~7PX~p~Crewe~Community school~4~11~Cheshire East~895/2377
+111171~Goostrey Community Primary School~CW4~8PE~p~Near Crewe~Community school~4~11~Cheshire East~895/2378
+111174~Murdishaw West Primary and Nursery School~WA7~6EP~p~Runcorn~Community school~2~11~Halton~876/2381
+111175~Beechwood Primary School~WA7~2TT~p~Runcorn~Community school~5~11~Halton~876/2382
+111176~Gorsewood Primary School~WA7~6ES~p~Runcorn~Community school~4~11~Halton~876/2383
+111177~Windmill Hill Primary School~WA7~6QE~p~Runcorn~Community school~4~11~Halton~876/2387
+111188~Moorfield Primary School~WA8~3HJ~p~Widnes~Community school~4~11~Halton~876/2415
+111189~Newchurch Community Primary School~WA3~4DX~p~Warrington~Community school~4~11~Warrington~877/2416
+111195~Twiss Green Community Primary School~WA3~4DQ~p~Warrington~Community school~3~11~Warrington~877/2423
+111197~Fairfield Primary School~WA8~6TH~p~Widnes~Community school~4~11~Halton~876/2425
+111199~Lunts Heath Primary School~WA8~9RJ~p~Widnes~Community school~4~11~Halton~876/2428
+111203~Rainow Primary School~SK10~5UB~p~Macclesfield~Community school~4~11~Cheshire East~895/2664
+111209~Cherry Grove Primary School~CH3~5EG~p~Chester~Community school~3~11~Cheshire West and Chester~896/2688
+111211~Beechwood Primary School and Nursery~CW1~2PH~p~Crewe~Community school~2~11~Cheshire East~895/2693
+111212~Winnington Park Community Primary and Nursery School~CW8~4AZ~p~Northwich~Community school~3~11~Cheshire West and Chester~896/2695
+111216~Mablins Lane Community Primary School~CW1~3YR~p~Crewe~Community school~4~11~Cheshire East~895/2699
+111217~Astmoor Primary School~WA7~2JE~p~Runcorn~Community school~4~11~Halton~876/2700
+111218~Dee Point Primary School~CH1~5NF~p~Chester~Community school~3~11~Cheshire West and Chester~896/2701
+111219~Pebble Brook Primary School~CW2~6PL~p~Crewe~Foundation school~2~11~Cheshire East~895/2702
+111225~Elton Primary School~CH2~4LT~p~Chester~Community school~2~11~Cheshire West and Chester~896/2708
+111227~Ashdene Primary School~SK9~6LJ~p~Wilmslow~Community school~4~11~Cheshire East~895/2710
+111234~Barrow Hall Community Primary School~WA5~3TX~p~Warrington~Community school~4~11~Warrington~877/2717
+111236~Frodsham Manor House Primary School~WA6~7LE~p~Frodsham~Community school~4~11~Cheshire West and Chester~896/2719
+111240~Westfield Primary School~WA7~4TR~p~Runcorn~Community school~4~11~Halton~876/2723
+111244~Halebank CofE Primary School~WA8~8UZ~p~Widnes~Voluntary controlled school~4~11~Halton~876/3050
+111245~Willaston CofE Primary School~CH64~2TN~p~Neston~Voluntary controlled school~4~11~Cheshire West and Chester~896/3101
+111246~Antrobus St Mark's CofE Primary School~CW9~6LB~p~Northwich~Voluntary aided school~3~11~Cheshire West and Chester~896/5204
+111247~Frodsham CofE Primary School~WA6~6AF~p~Frodsham~Voluntary controlled school~2~11~Cheshire West and Chester~896/3103
+111248~Great Budworth CofE Primary School~CW9~6HQ~p~Northwich~Voluntary aided school~3~11~Cheshire West and Chester~896/3104
+111252~Bollington Cross CofE Primary School~SK10~5EG~p~Macclesfield~Voluntary controlled school~5~11~Cheshire East~895/3113
+111254~Chelford CofE Primary School~SK11~9AY~p~Macclesfield~Voluntary controlled school~4~11~Cheshire East~895/3115
+111255~Woodcocks' Well CofE Primary School~ST7~3NQ~p~Stoke-on-Trent~Voluntary aided school~4~11~Cheshire East~895/3120
+111256~Elworth CofE Primary School~CW11~3HU~p~Sandbach~Voluntary controlled school~4~11~Cheshire East~895/3121
+111260~Tarporley CofE Primary School~CW6~0AN~p~Tarporley~Voluntary controlled school~4~11~Cheshire West and Chester~896/3132
+111262~St. Chad's Church of England Primary School~CW7~4AT~p~Winsford~Voluntary controlled school~4~11~Cheshire West and Chester~896/3134
+111263~Over St John's CofE Primary School~CW7~2LU~p~Winsford~Voluntary controlled school~4~11~Cheshire West and Chester~896/3135
+111268~Bickerton Holy Trinity CofE Primary School~SY14~8AP~p~Malpas~Voluntary controlled school~4~11~Cheshire East~895/3142
+111270~Barrow CofE Primary School~CH3~7HW~p~Chester~Voluntary controlled school~4~11~Cheshire West and Chester~896/3149
+111273~Guilden Sutton CofE Primary School~CH3~7ES~p~Chester~Voluntary controlled school~4~11~Cheshire West and Chester~896/3152
+111277~Mobberley CofE Primary School~WA16~7RA~p~Knutsford~Voluntary controlled school~4~11~Cheshire East~895/3157
+111281~Duddon St Peter's CofE Primary School~CW6~0EL~p~Tarporley~Voluntary controlled school~2~11~Cheshire West and Chester~896/3163
+111282~Malpas Alport Endowed Primary School~SY14~8PY~p~Malpas~Community school~2~11~Cheshire West and Chester~896/3164
+111283~Shocklach Oviatt CofE Primary School~SY14~7BN~p~Malpas~Voluntary controlled school~3~11~Cheshire West and Chester~896/3165
+111285~Tushingham With Grindley CofE Primary School~SY13~4QS~p~Whitchurch~Voluntary controlled school~3~11~Cheshire West and Chester~896/3167
+111287~St Anne's Fulshaw C of E Primary School~SK9~5JQ~p~Wilmslow~Voluntary controlled school~4~11~Cheshire East~895/3169
+111294~Hale Church of England Voluntary Controlled Primary School~L24~4AN~p~Liverpool~Voluntary controlled school~4~11~Halton~876/3176
+111304~Birchwood CofE Primary School~WA3~6QG~p~Warrington~Voluntary aided school~4~11~Warrington~877/3316
+111306~Sacred Heart Catholic Primary School~WA5~1NS~p~Warrington~Voluntary aided school~4~11~Warrington~877/3401
+111307~St Alban's Catholic Primary School~WA5~0JS~p~Warrington~Voluntary aided school~3~11~Warrington~877/3402
+111308~St Benedict's Catholic Primary School~WA2~7SB~p~Warrington~Voluntary aided school~3~11~Warrington~877/3404
+111309~St Augustine's Catholic Primary School~WA4~1PY~p~Warrington~Voluntary aided school~3~11~Warrington~877/3409
+111310~St Stephen's Catholic Primary School~WA2~9HS~p~Warrington~Voluntary aided school~4~11~Warrington~877/3410
+111311~St Clare's Catholic Primary School~CH4~8HX~p~Chester~Voluntary aided school~4~11~Cheshire West and Chester~896/3415
+111312~Bishop Wilson Church of England Primary School~CH64~5SE~p~Neston~Voluntary aided school~4~11~Cheshire West and Chester~896/3500
+111313~St Winefride's Catholic Primary School~CH64~9RW~p~Neston~Voluntary aided school~4~11~Cheshire West and Chester~896/3501
+111314~Runcorn All Saints CofE Primary School~WA7~1LD~p~Runcorn~Voluntary aided school~4~11~Halton~876/3502
+111315~Grappenhall St Wilfrid's CofE Primary School~WA4~3EP~p~Warrington~Voluntary aided school~5~11~Warrington~877/3505
+111319~St Edward's Catholic Primary School~WA7~1RZ~p~Runcorn~Voluntary aided school~4~11~Halton~876/3509
+111320~St Clement's Catholic Primary School~WA7~4NX~p~Runcorn~Voluntary aided school~4~11~Halton~876/3510
+111321~The Holy Spirit Catholic Primary School~WA7~2NL~p~Runcorn~Voluntary aided school~3~11~Halton~876/3511
+111322~St Monica's Catholic Primary School~WA4~3AG~p~Warrington~Voluntary aided school~4~11~Warrington~877/3512
+111324~Bollington St John's CofE Primary School~SK10~5LY~p~Macclesfield~Voluntary aided school~2~11~Cheshire East~895/3516
+111325~Prestbury CofE Primary School~SK10~4JJ~p~Macclesfield~Voluntary aided school~3~11~Cheshire East~895/3518
+111326~Wincle CofE Primary School~SK11~0QH~p~Macclesfield~Voluntary aided school~4~11~Cheshire East~895/3520
+111329~Marton and District CofE Aided Primary School~SK11~9HD~p~Macclesfield~Voluntary aided school~4~11~Cheshire East~895/3524
+111331~St John the Evangelist CofE Primary School Macclesfield~SK11~8QN~p~Macclesfield~Voluntary aided school~4~11~Cheshire East~895/3526
+111336~Crowton Christ Church CofE Primary School~CW8~2RW~p~Northwich~Voluntary aided school~4~11~Cheshire West and Chester~896/3532
+111338~Whitegate CofE Primary School~CW8~2AY~p~Northwich~Voluntary aided school~4~11~Cheshire West and Chester~896/3534
+111339~St Gabriel's Catholic Primary School~ST7~2PG~p~Stoke-on-Trent~Voluntary aided school~3~11~Cheshire East~895/3536
+111341~St Bede's Catholic Primary School, Weaverham~CW8~3BY~p~Northwich~Voluntary aided school~4~11~Cheshire West and Chester~896/3538
+111343~Bridgemere CofE Primary School~CW5~7PX~p~Nantwich~Voluntary aided school~3~11~Cheshire East~895/3543
+111347~St Anne's Catholic Primary School~CW5~7DA~p~Nantwich~Voluntary aided school~4~11~Cheshire East~895/3547
+111349~Eccleston CofE Primary School~CH4~9HD~p~Chester~Voluntary aided school~4~11~Cheshire West and Chester~896/3550
+111350~Saighton Church of England Primary School & Pre-School~CH3~6EG~p~Chester~Voluntary aided school~3~11~Cheshire West and Chester~896/3551
+111351~Ellesmere Port Christ Church CofE Primary School~CH65~6TQ~p~Ellesmere Port~Voluntary aided school~4~11~Cheshire West and Chester~896/3552
+111360~Bollinbrook CofE (A) Primary School~SK10~3AT~p~Macclesfield~Voluntary aided school~4~11~Cheshire East~895/3562
+111363~Christ Church CofE Primary School Padgate~WA2~0QJ~p~Warrington~Voluntary aided school~4~11~Warrington~877/3601
+111366~Woolston CofE Aided Primary School~WA1~4QL~p~Warrington~Voluntary aided school~5~11~Warrington~877/3609
+111367~St Paul of the Cross Catholic Primary School~WA5~4PN~p~Warrington~Voluntary aided school~3~11~Warrington~877/3610
+111368~St Lewis Catholic Primary School~WA3~7BD~p~Warrington~Voluntary aided school~3~11~Warrington~877/3611
+111369~St Oswald's Catholic Primary School~WA1~3LB~p~Warrington~Voluntary aided school~3~11~Warrington~877/3612
+111370~St Peter's Catholic Primary School~WA1~4PQ~p~Warrington~Voluntary aided school~4~11~Warrington~877/3613
+111371~St Bede's Catholic Junior School~WA8~6EL~p~WIDNES~Voluntary aided school~7~11~Halton~876/3614
+111372~St Bede's Catholic Infant School~WA8~6EL~p~Widnes~Voluntary aided school~5~7~Halton~876/3615
+111373~St Joseph's Catholic Primary School~WA5~2AU~p~Warrington~Voluntary aided school~4~11~Warrington~877/3622
+111376~St Vincent's Catholic Primary School~WA5~2PN~p~Warrington~Voluntary aided school~3~11~Warrington~877/3627
+111377~St Bridget's Catholic Primary School~WA2~0ER~p~WARRINGTON~Voluntary aided school~3~11~Warrington~877/3629
+111378~Our Lady Mother of the Saviour Catholic Primary School~WA7~2TP~p~Runcorn~Voluntary aided school~3~11~Halton~876/3632
+111379~St Luke's Catholic Primary School~WA6~7QP~p~Frodsham~Voluntary aided school~4~11~Cheshire West and Chester~896/3633
+111380~St Martin's Catholic Primary School and Preschool~WA7~6HZ~p~Runcorn~Voluntary aided school~2~11~Halton~876/3637
+111384~St Werburgh's and St Columba's Catholic Primary School~CH2~3AD~p~Chester~Voluntary aided school~5~11~Cheshire West and Chester~896/3641
+111388~St Theresa's Catholic Primary School~CH1~5UU~p~Chester~Voluntary aided school~3~11~Cheshire West and Chester~896/3646
+111389~Witton Church Walk CofE Aided Nursery and Primary School~CW9~5QQ~p~Northwich~Voluntary aided school~2~11~Cheshire West and Chester~896/3800
+111390~St Basil's Catholic Primary School~WA8~4SZ~p~Widnes~Voluntary aided school~3~11~Halton~876/3648
+111391~St Gerard's Catholic Primary and Nursery School~WA8~6DD~p~Widnes~Voluntary aided school~2~11~Halton~876/3649
+111392~St John Fisher Catholic Primary School~WA8~0BW~p~Widnes~Voluntary aided school~4~11~Halton~876/3650
+111393~St Michaels Catholic Primary & Nursery School~WA8~8TD~p~Widnes~Voluntary aided school~3~11~Halton~876/3651
+111394~Farnworth Church of England Controlled Primary School~WA8~9HS~p~Widnes~Voluntary controlled school~4~11~Halton~876/3177
+111396~Blacon High School, A Specialist Sports College~CH1~5JH~s~Chester~Foundation school~11~16~Cheshire West and Chester~896/4006
+111417~Ruskin Community High School~CW2~7JT~s~Crewe~Community school~11~16~Cheshire East~895/4139
+111422~Upton-by-Chester High School~CH2~1NN~s~Chester~Foundation school~11~18~Cheshire West and Chester~896/4153
+111424~Bishop Heber High School~SY14~8JD~s~Malpas~Foundation school~11~18~Cheshire West and Chester~896/4158
+111429~The Whitby High School~CH66~2NU~s~Ellesmere Port~Foundation school~11~18~Cheshire West and Chester~896/4167
+111430~Culcheth High School~WA3~5HH~s~Warrington~Community school~11~16~Warrington~877/4200
+111440~Helsby High School~WA6~0HY~s~Frodsham~Community school~11~18~Cheshire West and Chester~896/4221
+111443~Wilmslow High School~SK9~1LZ~s~Wilmslow~Community school~11~18~Cheshire East~895/4225
+111450~St Nicholas Catholic High School~CW8~1JW~s~Northwich~Voluntary aided school~11~18~Cheshire West and Chester~896/4610
+111454~St Gregory's Catholic High School~WA5~1HG~s~Warrington~Voluntary aided school~11~16~Warrington~877/4622
+111456~Cardinal Newman Catholic High School~WA4~1RX~s~Warrington~Voluntary aided school~11~16~Warrington~877/4624
+111457~Saints Peter and Paul Catholic High School~WA8~7DW~s~Widnes~Voluntary aided school~11~16~Halton~876/4625
+111459~Kettleshulme St James CofE (VA) Primary School~SK23~7QU~p~Kettleshulme. High Peak~Voluntary aided school~4~11~Cheshire East~895/5200
+111461~St Wilfrid's Catholic Primary School~CW8~1JW~p~Northwich~Voluntary aided school~5~11~Cheshire West and Chester~896/5202
+111462~Pott Shrigley CofE Primary School~SK10~5RT~p~Macclesfield~Voluntary aided school~4~11~Cheshire East~895/5203
+111494~Dee Banks School~CH3~5UX~X~Chester~Community special school~2~19~Cheshire West and Chester~896/7000
+111495~Green Lane Community Special School~WA1~4LS~X~Warrington~Community special school~4~16~Warrington~877/7001
+111496~Fox Wood Special School~WA1~4LS~X~Warrington~Community special school~4~19~Warrington~877/7002
+111501~Woolston Brook School~WA1~4JL~X~Warrington~Community special school~7~16~Warrington~877/7103
+111503~Greenbank School~CW8~1LD~X~Northwich~Community special school~11~18~Cheshire West and Chester~896/7106
+111504~Oaklands School~CW7~1NU~X~Winsford~Community special school~11~17~Cheshire West and Chester~896/7108
+111507~Springfield School~CW1~5HS~X~Crewe~Community special school~4~19~Cheshire East~895/7111
+111508~Park Lane School~SK11~8JR~X~Macclesfield~Community special school~4~19~Cheshire East~895/7112
+111510~Hinderton School~CH65~7AQ~x~Ellesmere Port~Community special school~4~11~Cheshire West and Chester~896/7115
+111511~Dorin Park School & Specialist SEN College~CH2~1HD~X~Chester~Community special school~4~19~Cheshire West and Chester~896/7118
+111513~Rosebank School~CW8~4QP~x~Northwich~Community special school~4~11~Cheshire West and Chester~896/7120
+111514~Chesnut Lodge Special School~WA8~7HF~X~Widnes~Community special school~2~16~Halton~876/7200
+111515~Ashley High School~WA8~7HG~X~Widnes~Community special school~11~19~Halton~876/7202
+111517~Archers Brook SEMH School~CH66~2NA~X~Ellesmere Port~Community special school~9~16~Cheshire West and Chester~896/7208
+111524~Billingham South Community Primary School~TS23~1BE~p~Billingham~Community school~3~11~Stockton-on-Tees~808/2005
+111533~Lockwood Primary School~TS12~3BL~p~Saltburn-by-the-Sea~Foundation school~3~11~Redcar and Cleveland~807/2018
+111539~Mill Lane Primary School~TS18~1QX~p~Stockton-on-Tees~Community school~3~11~Stockton-on-Tees~808/2030
+111540~Bowesfield Primary School~TS18~3JB~p~Stockton-on-Tees~Community school~3~11~Stockton-on-Tees~808/2032
+111550~The Glebe Primary School~TS20~1QY~p~Stockton-on-Tees~Community school~3~11~Stockton-on-Tees~808/2057
+111577~Beech Grove Primary School~TS4~3AP~p~Middlesbrough~Community school~3~11~Middlesbrough~806/2120
+111580~Newport Primary School~TS1~5NQ~p~Middlesbrough~Foundation school~3~11~Middlesbrough~806/2124
+111600~Fens Primary School~TS25~2LY~p~Hartlepool~Community school~3~11~Hartlepool~805/2187
+111601~Kingsley Primary School~TS25~5JR~p~Hartlepool~Community school~2~11~Hartlepool~805/2189
+111612~Throston Primary School~TS26~0TJ~p~Hartlepool~Community school~3~11~Hartlepool~805/2236
+111618~Hummersea Primary School~TS13~4XD~p~Saltburn-by-the-Sea~Community school~2~11~Redcar and Cleveland~807/2311
+111626~Berwick Hills Primary School~TS3~7QH~p~Middlesbrough~Foundation school~3~11~Middlesbrough~806/2326
+111632~Park End Primary School~TS3~0AA~p~Middlesbrough~Community school~2~11~Middlesbrough~806/2332
+111638~Newcomen Primary School~TS10~1NL~p~Redcar~Community school~3~11~Redcar and Cleveland~807/2339
+111640~Rift House Primary School~TS25~4JY~p~Hartlepool~Community school~2~11~Hartlepool~805/2341
+111662~Belmont Primary School~TS14~7BS~p~Guisborough~Foundation school~3~11~Redcar and Cleveland~807/2365
+111668~St John the Baptist Church of England Voluntary Controlled Primary School~TS19~0FB~p~Stockton-on-Tees~Voluntary controlled school~2~11~Stockton-on-Tees~808/3001
+111720~William Cassidi Church of England Aided Primary School~TS21~1JD~p~Stockton-on-Tees~Voluntary aided school~3~11~Stockton-on-Tees~808/3392
+111731~Northfield School and Sports College~TS22~5EG~s~Billingham~Community school~11~16~Stockton-on-Tees~808/4102
+111748~High Tunstall College of Science~TS26~0LQ~s~Hartlepool~Foundation school~11~16~Hartlepool~805/4133
+111775~Holmwood School~TS4~3PT~x~Middlesbrough~Community special school~4~11~Middlesbrough~806/7005
+111777~Kirkleatham Hall School~TS10~4QR~X~Redcar~Community special school~4~19~Redcar and Cleveland~807/7008
+111789~Camborne Nursery School~TR14~7DT~n~Camborne~Local authority nursery school~1~5~Cornwall~908/1000
+111790~Truro Nursery School~TR1~3RJ~n~Truro~Local authority nursery school~2~5~Cornwall~908/1001
+111791~Trythall Community Primary School~TR20~8XR~p~Penzance~Foundation school~2~11~Cornwall~908/2003
+111794~Heamoor Community Primary School~TR18~3JZ~p~Penzance~Foundation school~5~11~Cornwall~908/2006
+111800~St Ives Junior School~TR26~1DN~p~St Ives~Community school~7~11~Cornwall~908/2018
+111803~St Levan Primary School~TR19~6HD~p~Penzance~Foundation school~4~11~Cornwall~908/2025
+111813~Germoe Community Primary School~TR20~9QY~p~Penzance~Foundation school~3~11~Cornwall~908/2109
+111818~Mylor Bridge Community Primary School~TR11~5SE~p~Falmouth~Community school~5~11~Cornwall~908/2116
+111826~Boskenwyn Community Primary School~TR13~0NG~p~Helston~Foundation school~4~11~Cornwall~908/2126
+111840~St Day and Carharrack Community School~TR16~5LG~p~Redruth~Foundation school~4~11~Cornwall~908/2219
+111841~Treleigh Community Primary School~TR16~4AY~p~Redruth~Foundation school~4~11~Cornwall~908/2221
+111846~Gwinear Community Primary School~TR27~5LA~p~Hayle~Foundation school~4~11~Cornwall~908/2227
+111851~Stithians Community Primary School~TR3~7DH~p~Truro~Community school~4~11~Cornwall~908/2232
+111861~Kea Community Primary School~TR3~6AY~p~Truro~Community school~4~11~Cornwall~908/2302
+111863~Perran-Ar-Worthal Community Primary School~TR3~7LA~p~Truro~Community school~4~11~Cornwall~908/2306
+111871~St Erme with Trispen Community Primary School~TR4~9BJ~p~Truro~Community school~4~11~Cornwall~908/2317
+111872~Devoran School~TR3~6PA~p~Truro~Community school~4~11~Cornwall~908/2318
+111875~Bosvigo School~TR1~3BJ~p~Truro~Community school~4~11~Cornwall~908/2321
+111882~Gorran School~PL26~6LH~p~St Austell~Community school~4~11~Cornwall~908/2403
+111901~St Wenn School~PL30~5PS~p~Bodmin~Foundation school~3~11~Cornwall~908/2444
+111914~Nanstallon Community Primary School~PL30~5JZ~p~Bodmin~Foundation school~4~11~Cornwall~908/2507
+111929~Boscastle Community Primary School~PL35~0AU~p~Boscastle~Foundation school~4~11~Cornwall~908/2606
+111930~Kilkhampton Junior and Infant School~EX23~9QU~p~Bude~Foundation school~5~11~Cornwall~908/2608
+111933~Trekenner Community Primary School~PL15~9PH~p~Launceston~Foundation school~2~11~Cornwall~908/2613
+111941~Whitstone Primary School~EX22~6TH~p~Holsworthy~Foundation school~2~11~Cornwall~908/2627
+111947~South Petherwin Community Primary School~PL15~7LE~p~Launceston~Foundation school~4~11~Cornwall~908/2633
+111948~Tregadillett Primary School~PL15~7EU~p~Launceston~Foundation school~4~11~Cornwall~908/2634
+111951~Calstock Community Primary School~PL18~9QL~p~Calstock~Community school~2~11~Cornwall~908/2701
+111960~Fourlanesend Community Primary School~PL10~1LR~p~Torpoint~Community school~4~11~Cornwall~908/2713
+111963~Pensilva Primary School~PL14~5PG~p~Liskeard~Community school~4~11~Cornwall~908/2718
+111964~St Neot Community Primary School~PL14~6NL~p~Liskeard~Community school~4~11~Cornwall~908/2719
+111966~St Stephens (Saltash) Community Primary School & Nursery~PL12~4AQ~p~Saltash~Community school~4~11~Cornwall~908/2723
+111967~Stoke Climsland School~PL17~8ND~p~CALLINGTON~Community school~5~11~Cornwall~908/2724
+111968~Torpoint Nursery and Infant School~PL11~2LU~p~Torpoint~Community school~3~7~Cornwall~908/2725
+111969~Carbeile Junior School~PL11~2NH~p~Torpoint~Community school~7~11~Cornwall~908/2726
+111972~Burraton Community Primary School~PL12~4LT~p~Saltash~Community school~4~11~Cornwall~908/2730
+111975~Menheniot Primary School~PL14~3QY~p~Liskeard~Foundation school~4~11~Cornwall~908/2736
+111978~Marlborough School~TR11~4HU~p~Falmouth~Community school~4~11~Cornwall~908/2741
+111983~Stratton Primary School~EX23~9AP~p~Bude~Foundation school~4~11~Cornwall~908/2747
+111988~Flushing School~TR11~5TX~p~Falmouth~Voluntary controlled school~4~11~Cornwall~908/3033
+111990~St Mary's CofE School, Truro~TR1~3RJ~p~Truro~Voluntary controlled school~4~11~Cornwall~908/3091
+111996~Madron Daniel CofE (VA) School~TR20~8SP~p~Penzance~Voluntary aided school~3~11~Cornwall~908/3300
+111998~St Mary's CofE Primary School, Penzance~TR18~4HP~p~Penzance~Voluntary aided school~3~11~Cornwall~908/3302

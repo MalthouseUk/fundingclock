@@ -1,0 +1,273 @@
+125003~West Byfleet Infant School~KT14~6EF~p~West Byfleet~Community school~4~7~Surrey~936/2279
+125008~The Greville Primary School~KT21~1SH~p~Ashtead~Community school~4~11~Surrey~936/2297
+125009~Merrow Junior School~GU1~2SG~p~Guildford~Foundation school~7~11~Surrey~936/5220
+125012~Meath Green Junior School~RH6~8HW~p~Horley~Community school~7~11~Surrey~936/2311
+125017~Heather Ridge Infant School~GU15~1AY~p~Camberley~Community school~2~7~Surrey~936/2329
+125019~Oakfield Junior School~KT22~9ND~p~Leatherhead~Community school~7~11~Surrey~936/2335
+125021~Godstone Primary and Nursery School~RH9~8NH~p~Godstone~Foundation school~2~11~Surrey~936/5218
+125023~Banstead Community Junior School~SM7~2BQ~p~Banstead~Community school~7~11~Surrey~936/2343
+125028~Prior Heath Infant School~GU15~1DA~p~Camberley~Community school~4~7~Surrey~936/2359
+125029~Shawfield Primary School~GU12~6SX~p~Ash~Community school~5~11~Surrey~936/2361
+125037~The Grange Community Infant School~KT15~3RL~p~Addlestone~Community school~4~7~Surrey~936/2384
+125042~Ongar Place Primary School~KT15~1NY~p~Addlestone~Community school~4~11~Surrey~936/2394
+125044~Godalming Junior School~GU7~3HW~p~Godalming~Foundation school~7~11~Surrey~936/2400
+125049~Moss Lane School~GU7~1EF~p~Godalming~Foundation school~4~7~Surrey~936/2409
+125051~Badshot Lea Village Infant School~GU9~9LE~p~Farnham~Community school~4~7~Surrey~936/2415
+125055~Burhill Primary School~KT12~4HQ~p~Hersham~Foundation school~3~11~Surrey~936/2427
+125056~Grovelands Primary School~KT12~2EB~p~Walton on Thames~Community school~3~11~Surrey~936/2428
+125060~Audley Primary School~CR3~5ED~p~Caterham~Community school~4~11~Surrey~936/2435
+125065~Meadowcroft Community Primary School~KT16~9PT~p~Chertsey~Community school~4~11~Surrey~936/2445
+125066~Stamford Green Primary School and Nursery~KT19~8LU~p~Epsom~Community school~2~11~Surrey~936/2446
+125067~Onslow Infant School~GU2~7DD~p~Guildford~Community school~5~7~Surrey~936/2448
+125068~Earlswood Junior School~RH1~6JX~p~Redhill~Community school~7~11~Surrey~936/2453
+125070~Reigate Priory Community Junior School~RH2~7RL~p~Reigate~Community school~7~11~Surrey~936/2457
+125072~Thorpe Lea Primary School~TW20~8DY~p~Egham~Community school~3~11~Surrey~936/2467
+125073~St Ann's Heath Junior School~GU25~4DS~p~Virginia Water~Community school~7~11~Surrey~936/2468
+125075~Manby Lodge Infant School~KT13~9DA~p~Weybridge~Community school~5~7~Surrey~936/2472
+125081~West Byfleet Junior School~KT14~6EF~p~West Byfleet~Community school~7~11~Surrey~936/2491
+125083~Meath Green Infant School~RH6~8JG~p~Horley~Community school~4~7~Surrey~936/2493
+125088~Clarendon Primary School~TW15~2HZ~p~Ashford~Community school~2~11~Surrey~936/2873
+125094~Chennestone Primary School~TW16~5ED~p~Sunbury-on-Thames~Community school~5~11~Surrey~936/2907
+125096~Beauclerc Infant and Nursery School~TW16~5LE~p~Sunbury-on-Thames~Community school~3~7~Surrey~936/2912
+125104~Langshott Primary School~RH6~9AU~p~Horley~Community school~5~11~Surrey~936/2925
+125107~Hythe Primary School~TW18~3HD~p~Staines~Community school~4~11~Surrey~936/2928
+125108~Claygate Primary School~KT10~0NB~p~Esher~Foundation school~4~11~Surrey~936/2929
+125113~Ashford Park Primary School~TW15~3HN~p~Ashford~Community school~4~11~Surrey~936/2937
+125116~Ash Grange Nursery and Primary School~GU12~6LX~p~Ash~Community school~2~11~Surrey~936/2940
+125122~Stepgates Community School~KT16~8HT~p~CHERTSEY~Community school~2~11~Surrey~936/2946
+125124~Lingfield Primary School~RH7~6HA~p~Lingfield~Community school~3~11~Surrey~936/2948
+125126~Town Farm Primary School & Nursery~TW19~7HU~p~Staines~Foundation school~3~11~Surrey~936/2950
+125137~Lyne and Longcross CofE Aided Primary School~KT16~0AJ~p~Chertsey~Voluntary aided school~2~11~Surrey~936/3931
+125143~The Royal Kent CofE Primary School~KT22~0LE~p~Leatherhead~Voluntary controlled school~4~11~Surrey~936/3022
+125148~St Paul's CofE Primary School & Nursery~GU10~1EF~p~Farnham~Voluntary controlled school~2~8~Surrey~936/3033
+125153~Bisley CofE Primary School~GU24~9DF~p~Woking~Voluntary aided school~2~11~Surrey~936/3050
+125159~Witley CofE Controlled Infant School~GU8~5PN~p~Godalming~Voluntary controlled school~4~7~Surrey~936/3060
+125160~Merrow CofE Controlled Infant School~GU4~7EA~p~Guildford~Voluntary controlled school~4~7~Surrey~936/3061
+125163~St James CofE Primary School~KT13~8PL~p~Weybridge~Voluntary controlled school~4~11~Surrey~936/3064
+125164~St John's CofE Aided Primary School~CR3~6RN~p~Caterham~Voluntary aided school~2~11~Surrey~936/3313
+125165~St Peter and St Paul Church Primary School~CR3~5BN~p~Caterham~Voluntary aided school~4~11~Surrey~936/3314
+125167~Chilworth CofE (Aided) Infant School~GU4~8NP~p~Guildford~Voluntary aided school~4~7~Surrey~936/3317
+125173~St Jude's Church of England Junior School~TW20~0RU~p~Egham~Voluntary aided school~7~11~Surrey~936/3331
+125174~Thorpe CofE Aided Primary School~TW20~8QD~p~Egham~Voluntary aided school~4~11~Surrey~936/3333
+125176~St James CofE Aided Primary School~GU8~6DH~p~Godalming~Voluntary aided school~2~11~Surrey~936/3335
+125178~St Matthew's CofE Aided Infant School, Cobham~KT11~3NA~p~Cobham~Voluntary aided school~5~7~Surrey~936/3340
+125179~St Lawrence CofE Aided Junior School, East Molesey~KT8~9DR~p~East Molesey~Voluntary aided school~7~11~Surrey~936/3341
+125180~Long Ditton St Mary's CofE (Aided) Junior School~KT7~0AD~p~Surbiton~Voluntary aided school~7~11~Surrey~936/3343
+125181~Ewhurst CofE Aided Primary School~GU6~7PX~p~Ewhurst~Voluntary aided school~4~8~Surrey~936/3344
+125182~St Peter's CofE Primary School~GU9~8TF~p~Farnham~Voluntary aided school~4~11~Surrey~936/3345
+125183~St Mary's CofE Aided Infant School, Frensham~GU10~3DS~p~Farnham~Voluntary aided school~5~7~Surrey~936/3346
+125184~St John's CofE Aided Infant School~GU10~2JE~p~Farnham~Voluntary aided school~4~7~Surrey~936/3347
+125186~Busbridge CofE Aided Junior School~GU7~1XA~p~Godalming~Voluntary aided school~7~11~Surrey~936/3350
+125190~St Giles' CofE (Aided) Infant School~KT21~1EA~p~Ashtead~Voluntary aided school~5~7~Surrey~936/3369
+125191~Limpsfield CofE Infant School~RH8~0EA~p~Oxted~Voluntary aided school~4~7~Surrey~936/3370
+125192~Newdigate CofE Endowed Aided Infant School~RH5~5DJ~p~Dorking~Voluntary aided school~2~7~Surrey~936/3375
+125193~Nutfield Church CofE Primary School~RH1~4JJ~p~Redhill~Voluntary aided school~5~11~Surrey~936/3376
+125194~St Mary's CofE Primary School~RH8~0NP~p~Oxted~Voluntary aided school~4~11~Surrey~936/3380
+125196~Reigate Parish Church Primary School~RH2~7DB~p~Reigate~Voluntary aided school~4~11~Surrey~936/3387
+125197~St Peter's CofE Infant School~RH8~9NN~p~Oxted~Voluntary aided school~4~7~Surrey~936/3405
+125198~All Saints CofE Aided Infant School~GU10~2DA~p~Farnham~Voluntary aided school~4~7~Surrey~936/3407
+125199~Clandon CofE Aided Primary School~GU4~7ST~p~Guildford~Voluntary aided school~5~10~Surrey~936/3408
+125200~The Chandler CofE Aided Junior School~GU8~5PB~p~Godalming~Voluntary aided school~7~11~Surrey~936/3415
+125202~Wonersh and Shamley Green CofE Aided Primary School~GU5~0RT~p~Guildford~Voluntary aided school~4~11~Surrey~936/3417
+125205~St Joseph's Catholic Primary School~KT18~7RT~p~Epsom~Voluntary aided school~5~11~Surrey~936/3423
+125212~St Paul's Catholic Primary School, Thames Ditton~KT7~0LP~p~Thames Ditton~Voluntary aided school~4~11~Surrey~936/3446
+125218~Send CofE Primary School~GU23~7BS~p~Woking~Voluntary aided school~3~11~Surrey~936/3468
+125219~St Anne's Catholic Primary School~SM7~2PH~p~Banstead~Voluntary aided school~4~11~Surrey~936/3469
+125228~Ashford CofE Primary School~TW15~2BW~p~Ashford~Voluntary aided school~4~11~Surrey~936/3580
+125229~Laleham CofE VA Primary School~TW18~1SB~p~Staines~Voluntary aided school~4~11~Surrey~936/3581
+125230~St Nicholas CofE Primary School~TW17~9AD~p~Shepperton~Voluntary aided school~5~11~Surrey~936/3583
+125231~Littleton CofE Infant School~TW17~0QE~p~Shepperton~Voluntary aided school~2~7~Surrey~936/3585
+125238~St Dunstan's Catholic Primary School, Woking~GU22~7AX~p~Woking~Voluntary aided school~4~11~Surrey~936/3920
+125242~St Bartholomew's CofE Aided Primary School~GU27~1BP~p~Haslemere~Voluntary aided school~4~11~Surrey~936/3924
+125245~Grayswood Church of England (Aided) Primary School~GU27~2DR~p~Haslemere~Voluntary aided school~4~11~Surrey~936/3927
+125246~Shere CofE Aided Infant School~GU5~9HB~p~Guildford~Voluntary aided school~2~7~Surrey~936/3928
+125271~Ash Manor School~GU12~6QH~s~Ash~Community school~11~16~Surrey~936/4463
+125273~Oakwood School~RH6~9AE~s~Horley~Community school~11~16~Surrey~936/4465
+125278~St Bede's School~RH1~2LQ~s~Redhill~Voluntary aided school~11~18~Surrey~936/4622
+125279~Royal Alexandra and Albert School~RH2~0TD~b~Reigate~Voluntary aided school~7~18~Surrey~936/4623
+125284~Hawkedale Primary School~TW16~6PG~p~Sunbury on Thames~Foundation school~4~11~Surrey~936/5202
+125288~Holy Trinity, Guildford, CofE Aided Junior School~GU1~3QF~p~Guildford~Voluntary aided school~7~11~Surrey~936/5206
+125293~Park Mead Primary~GU6~7HB~p~Cranleigh~Foundation school~4~11~Surrey~936/5211
+125298~Wallace Fields Junior School~KT17~3BH~p~Epsom~Community school~7~11~Surrey~936/5216
+125314~The Winston Churchill School A Specialist Sports College~GU21~8TL~s~Woking~Foundation school~11~16~Surrey~936/5414
+125452~Gosden House School~GU5~0AH~X~Guildford~Community special school~4~16~Surrey~936/7003
+125458~Sunnydown School~CR3~5ED~X~Caterham~Community special school~11~16~Surrey~936/7014
+125459~Limpsfield Grange School~RH8~0RZ~X~Oxted~Community special school~11~16~Surrey~936/7019
+125474~Portesbery School~GU16~6TA~X~Deepcut~Community special school~3~19~Surrey~936/7056
+125477~Freemantles School~GU22~0AN~X~Woking~Community special school~4~19~Surrey~936/7062
+125481~Woodfield School~RH1~3PR~X~Redhill~Community special school~11~19~Surrey~936/7066
+125484~Atherstone Nursery School~CV9~1LF~n~Atherstone~Local authority nursery school~2~5~Warwickshire~937/1000
+125486~Bedworth Heath Nursery School~CV12~0DP~n~Bedworth~Local authority nursery school~2~5~Warwickshire~937/1002
+125487~Whitnash Nursery School~CV31~2PW~n~Leamington Spa~Local authority nursery school~2~5~Warwickshire~937/1003
+125488~Kenilworth Nursery School & Early Years Training Centre~CV8~1JP~n~Kenilworth~Local authority nursery school~2~5~Warwickshire~937/1020
+125490~Warwick Nursery School~CV34~4LJ~n~Warwick~Local authority nursery school~2~5~Warwickshire~937/1022
+125491~Stockingford Maintained Nursery School~CV10~8HW~n~Nuneaton~Local authority nursery school~2~4~Warwickshire~937/1041
+125500~Nursery Hill Primary School~CV10~0PY~p~Nuneaton~Community school~3~11~Warwickshire~937/2001
+125507~Claverdon Primary School~CV35~8QA~p~Warwick~Community school~4~11~Warwickshire~937/2017
+125510~Wheelwright Lane Primary School~CV7~9HN~p~Coventry~Community school~4~11~Warwickshire~937/2021
+125513~Nathaniel Newton Infant School~CV10~0LS~p~Nuneaton~Community school~4~7~Warwickshire~937/2029
+125515~Hurley Primary School~CV9~2HY~p~Atherstone~Community school~4~11~Warwickshire~937/2032
+125519~Quinton Primary School~CV37~8SA~p~Stratford-upon-Avon~Community school~3~11~Warwickshire~937/2043
+125521~Snitterfield Primary School~CV37~0JL~p~Stratford-upon-Avon~Community school~4~11~Warwickshire~937/2046
+125525~Thomas Jolyffe Primary School~CV37~6TE~p~Stratford-upon-Avon~Community school~4~11~Warwickshire~937/2052
+125526~Bridgetown Primary School~CV37~7JP~p~Stratford-upon-Avon~Community school~4~11~Warwickshire~937/2053
+125528~Welford-on-Avon Primary School~CV37~8ER~p~Stratford-upon-Avon~Community school~3~11~Warwickshire~937/2058
+125530~Lighthorne Heath Primary School~CV33~9TW~p~Leamington Spa~Community school~3~11~Warwickshire~937/2064
+125537~Chilvers Coton Community Infant School~CV11~5RB~p~Nuneaton~Community school~3~7~Warwickshire~937/2103
+125539~Galley Common Infant School~CV10~9NZ~p~Nuneaton~Community school~4~7~Warwickshire~937/2107
+125545~Whitestone Infant School~CV11~4SQ~p~Nuneaton~Community school~4~7~Warwickshire~937/2123
+125550~Thorns Community Infant School~CV8~2DS~p~Kenilworth~Community school~4~7~Warwickshire~937/2307
+125551~Clinton Primary School~CV8~1DL~p~Kenilworth~Community school~4~11~Warwickshire~937/2308
+125552~Park Hill Junior School~CV8~2JJ~p~Kenilworth~Community school~7~11~Warwickshire~937/2309
+125560~Whitnash Primary School~CV31~2EX~p~Leamington Spa~Community school~4~11~Warwickshire~937/2324
+125561~Newburgh Primary School~CV34~6LD~p~Warwick~Community school~4~11~Warwickshire~937/2325
+125562~Telford Infant School~CV32~7TE~p~Leamington Spa~Community school~4~7~Warwickshire~937/2326
+125563~Briar Hill Infant School~CV31~2JF~p~Leamington Spa~Community school~4~7~Warwickshire~937/2327
+125565~Brookhurst Primary School~CV32~6NH~p~Leamington Spa~Community school~4~11~Warwickshire~937/2330
+125566~Emscote Infant School~CV34~5NH~p~Warwick~Community school~4~7~Warwickshire~937/2332
+125570~Long Lawford Primary School~CV23~9AL~p~Rugby~Community school~4~11~Warwickshire~937/2405
+125573~Abbots Farm Infant School~CV21~4AP~p~Rugby~Community school~4~7~Warwickshire~937/2410
+125575~Eastlands Primary School~CV21~3RY~p~Rugby~Community school~4~11~Warwickshire~937/2415
+125576~Northlands Primary School~CV21~2SS~p~Rugby~Community school~4~11~Warwickshire~937/2417
+125579~Bilton Infant School~CV22~7NH~p~Rugby~Community school~4~7~Warwickshire~937/2420
+125580~Abbots Farm Junior School~CV21~4AP~p~Rugby~Community school~7~11~Warwickshire~937/2421
+125581~Bawnmore Community Infant School~CV22~6JS~p~Rugby~Community school~3~7~Warwickshire~937/2423
+125584~High Meadow Community School~B46~1ES~p~Coleshill~Community school~4~11~Warwickshire~937/2569
+125591~Chetwynd Junior School~CV11~4SE~p~Nuneaton~Community school~7~11~Warwickshire~937/2581
+125595~Glendale Infant School~CV10~7LW~p~Nuneaton~Community school~4~7~Warwickshire~937/2585
+125598~Boughton Leigh Junior School~CV21~1LT~p~Rugby~Community school~7~11~Warwickshire~937/2590
+125603~Boughton Leigh Infant School~CV21~1LT~p~Rugby~Community school~3~7~Warwickshire~937/2598
+125605~Croft Junior School~CV10~8ER~p~Nuneaton~Community school~7~11~Warwickshire~937/2601
+125607~Bishopton Primary School~CV37~9PB~p~Stratford-upon-Avon~Community school~5~11~Warwickshire~937/2603
+125609~Priors Field Primary School~CV8~1BA~p~Kenilworth~Community school~4~11~Warwickshire~937/2605
+125610~Milverton Primary School~CV32~6ES~p~Leamington Spa~Community school~4~11~Warwickshire~937/2606
+125616~Race Leys Infant School~CV12~8AD~p~Bedworth~Community school~4~7~Warwickshire~937/2614
+125618~Brownsover Community School~CV23~0UP~p~Rugby~Community school~3~11~Warwickshire~937/2616
+125620~Water Orton Primary School~B46~1SG~p~Birmingham~Community school~4~11~Warwickshire~937/2618
+125623~Alveston CofE Primary School~CV37~7BZ~p~Stratford-upon-Avon~Voluntary controlled school~4~11~Warwickshire~937/3002
+125625~Bidford-on-Avon CofE Primary School~B50~4QG~p~Alcester~Voluntary controlled school~4~11~Warwickshire~937/3011
+125631~Ettington CofE Primary School~CV37~7SP~p~Stratford-upon-Avon~Voluntary controlled school~2~11~Warwickshire~937/3024
+125635~Hampton Lucy CofE Primary School~CV35~8BE~p~Warwick~Voluntary controlled school~4~11~Warwickshire~937/3031
+125637~Ilmington CofE Primary School~CV36~4LJ~p~Shipston-on-Stour~Voluntary controlled school~4~11~Warwickshire~937/3035
+125639~Loxley CofE Community Primary School~CV35~9JT~p~Warwick~Voluntary controlled school~4~11~Warwickshire~937/3040
+125640~Mappleborough Green CofE Primary School~B80~7DR~p~Studley~Voluntary controlled school~4~11~Warwickshire~937/3041
+125646~Shottery St Andrew's CofE Primary School~CV37~9BL~p~Stratford-upon-Avon~Voluntary controlled school~4~11~Warwickshire~937/3057
+125653~All Saints CofE Primary School and Nursery, Nuneaton~CV10~7AT~p~Nuneaton~Voluntary controlled school~3~11~Warwickshire~937/3101
+125654~Abbey CofE Infant School~CV11~5EL~p~Nuneaton~Voluntary controlled school~2~7~Warwickshire~937/3103
+125656~St Paul's CofE Primary School, Nuneaton~CV10~8NH~p~Nuneaton~Voluntary controlled school~3~11~Warwickshire~937/3106
+125657~Bishops Tachbrook CofE Primary School~CV33~9RY~p~Leamington Spa~Voluntary controlled school~4~11~Warwickshire~937/3141
+125660~Cubbington CofE Primary School~CV32~7JY~p~Leamington Spa~Voluntary controlled school~4~11~Warwickshire~937/3144
+125662~Lapworth CofE Primary School~B94~6LT~p~Solihull~Voluntary controlled school~4~11~Warwickshire~937/3147
+125665~Radford Semele CofE Primary School~CV31~1TQ~p~Leamington Spa~Voluntary controlled school~4~11~Warwickshire~937/3152
+125666~All Saints' CofE Junior School~CV34~5LY~p~Warwick~Voluntary controlled school~7~11~Warwickshire~937/3154
+125667~St. Margaret's CofE Junior School~CV31~2JF~p~Leamington Spa~Voluntary controlled school~7~11~Warwickshire~937/3157
+125670~Clifton-upon-Dunsmore CofE Primary School~CV23~0BT~p~Rugby~Voluntary controlled school~4~11~Warwickshire~937/3177
+125676~Wolston St Margaret's CofE Primary School~CV8~3HH~p~Coventry~Voluntary controlled school~4~11~Warwickshire~937/3192
+125677~Wolvey CofE Primary School~LE10~3LA~p~Hinckley~Voluntary controlled school~2~11~Warwickshire~937/3193
+125681~Holy Trinity CofE Primary School~CV37~9QN~p~Stratford-upon-Avon~Voluntary controlled school~4~11~Warwickshire~937/3204
+125682~Bilton CofE Junior School~CV22~6LB~p~Rugby~Voluntary controlled school~7~11~Warwickshire~937/3205
+125684~Shustoke CofE Primary School~B46~2AU~p~Birmingham~Voluntary controlled school~4~11~Warwickshire~937/3207
+125689~The Canons C of E Primary School~CV12~8RT~p~Bedworth~Voluntary aided school~4~11~Warwickshire~937/3302
+125701~St Paul's CofE Primary School, Leamington Spa~CV32~4JZ~p~Leamington Spa~Voluntary aided school~3~11~Warwickshire~937/3371
+125729~Barford St Peter's CofE Primary School~CV35~8EW~p~Warwick~Voluntary aided school~4~11~Warwickshire~937/3587
+125760~Wolverton Primary School~CV35~8JN~p~Warwick~Foundation school~4~11~Warwickshire~937/5201
+125761~Middlemarch School~CV10~7BQ~p~Nuneaton~Foundation school~7~11~Warwickshire~937/5202
+125762~Dunnington CofE Primary School~B49~5NT~p~Alcester~Voluntary aided school~4~11~Warwickshire~937/5203
+125764~The Avon Valley School and Performing Arts College~CV21~1EH~s~Rugby~Foundation school~11~16~Warwickshire~937/5400
+125794~Exhall Grange Specialist School~CV7~9HP~X~Coventry~Community special school~4~19~Warwickshire~937/7000
+125807~Bognor Regis Nursery School~PO21~2TB~n~Bognor Regis~Local authority nursery school~3~5~West Sussex~938/1000
+125808~Chichester Nursery School~PO19~7AB~n~Chichester~Local authority nursery school~3~5~West Sussex~938/1001
+125809~Horsham Nursery School~RH13~5UT~n~Horsham~Local authority nursery school~3~5~West Sussex~938/1003
+125810~Boundstone Nursery School~BN15~9QX~n~Lancing~Local authority nursery school~3~5~West Sussex~938/1004
+125816~Aldingbourne Primary School~PO20~3QR~p~Chichester~Community school~4~11~West Sussex~938/2000
+125819~Bosham Primary School~PO18~8QF~p~Chichester~Community school~4~11~West Sussex~938/2009
+125820~Shelley Primary School~RH12~3LU~p~Horsham~Community school~4~11~West Sussex~938/2010
+125821~Camelsdale Primary School~GU27~3RN~p~Haslemere~Community school~4~11~West Sussex~938/2011
+125825~Colgate Primary School~RH13~6HS~p~Horsham~Community school~4~11~West Sussex~938/2015
+125826~West Green Primary School~RH11~7EL~p~Crawley~Community school~4~11~West Sussex~938/2018
+125829~East Wittering Community Primary School~PO20~8NH~p~Chichester~Community school~4~11~West Sussex~938/2025
+125830~Funtington Primary School~PO18~8DR~p~Chichester~Community school~4~11~West Sussex~938/2028
+125832~Hollycombe Primary School~GU30~7LY~p~Liphook~Community school~4~11~West Sussex~938/2030
+125835~Trafalgar Community Infant School~RH12~2JF~p~Horsham~Community school~4~7~West Sussex~938/2035
+125836~Oakfields Primary School, Horsham~RH12~4ET~p~Horsham~Community school~4~11~West Sussex~938/2036
+125838~Barns Green Primary School~RH13~0PJ~p~Horsham~Community school~4~11~West Sussex~938/2038
+125841~North Lancing Primary School~BN15~0PT~p~Lancing~Community school~4~11~West Sussex~938/2042
+125845~Loxwood Primary School~RH14~0SR~p~Billingshurst~Community school~4~11~West Sussex~938/2046
+125846~Northchapel Community Primary School~GU28~9JA~p~Petworth~Community school~4~11~West Sussex~938/2048
+125847~North Mundham Primary School~PO20~1LA~p~Chichester~Community school~4~11~West Sussex~938/2049
+125848~Plaistow and Kirdford Primary School~RH14~0PX~p~Billingshurst~Community school~4~11~West Sussex~938/2050
+125849~Rudgwick Primary School~RH12~3HW~p~Horsham~Community school~4~11~West Sussex~938/2051
+125853~Sidlesham Primary School~PO20~7NL~p~Chichester~Community school~4~11~West Sussex~938/2058
+125854~Stedham Primary School~GU29~0NY~p~Midhurst~Community school~4~11~West Sussex~938/2066
+125856~Thakeham Primary School~RH20~3AA~p~Pulborough~Community school~4~11~West Sussex~938/2069
+125857~Upper Beeding Primary School~BN44~3HY~p~Steyning~Community school~4~11~West Sussex~938/2070
+125859~West Chiltington Community Primary School~RH20~2JY~p~Pulborough~Community school~4~11~West Sussex~938/2072
+125860~Wisborough Green Primary School~RH14~0EE~p~Billingshurst~Community school~4~11~West Sussex~938/2073
+125862~Durrington Infant School~BN13~2JD~p~Worthing~Community school~3~7~West Sussex~938/2076
+125863~Elm Grove Primary School, Worthing~BN11~5LQ~p~Worthing~Community school~4~11~West Sussex~938/2077
+125865~Vale School, Worthing~BN14~0DB~p~Worthing~Community school~4~11~West Sussex~938/2082
+125868~Thorney Island Community Primary School~PO10~8DJ~p~Emsworth~Community school~4~11~West Sussex~938/2093
+125873~Bersted Green Primary School, Bognor Regis~PO22~9HT~p~Bognor Regis~Community school~4~11~West Sussex~938/2101
+125874~Storrington Primary School~RH20~4PG~p~Pulborough~Community school~4~11~West Sussex~938/2102
+125875~Southbourne Infant School~PO10~8JX~p~Emsworth~Community school~4~7~West Sussex~938/2105
+125878~Southbourne Junior School~PO10~8JX~p~Emsworth~Community school~7~11~West Sussex~938/2110
+125880~Jessie Younghusband Primary School~PO19~3RE~p~Chichester~Community school~4~11~West Sussex~938/2112
+125883~Arunside School, Horsham~RH12~1RR~p~Horsham~Community school~4~11~West Sussex~938/2124
+125885~Shoreham Beach Primary School~BN43~5RH~p~Shoreham-by-Sea~Community school~4~11~West Sussex~938/2131
+125887~Heron Way Primary School~RH13~6DJ~p~Horsham~Community school~4~11~West Sussex~938/2133
+125901~Three Bridges Primary School~RH10~1QG~p~Crawley~Community school~3~11~West Sussex~938/2153
+125905~Pound Hill Junior School, Crawley~RH10~7EB~p~Crawley~Community school~7~11~West Sussex~938/2161
+125914~Swiss Gardens Primary School~BN43~5WH~p~Shoreham-by-Sea~Community school~4~11~West Sussex~938/2173
+125918~Leechpool Primary School~RH13~6AG~p~Horsham~Community school~4~11~West Sussex~938/2182
+125919~East Preston Infant School~BN16~1EZ~p~Littlehampton~Community school~4~7~West Sussex~938/2183
+125921~Parklands Community Primary School~PO19~3AG~p~Chichester~Community school~4~11~West Sussex~938/2185
+125922~Bartons Primary School, Bognor Regis~PO21~5EJ~p~Bognor Regis~Community school~4~11~West Sussex~938/2186
+125927~Lyminster Primary School~BN17~7JZ~p~Littlehampton~Community school~4~11~West Sussex~938/2198
+125928~Rose Green Infant School~PO21~3LW~p~Bognor Regis~Community school~4~7~West Sussex~938/2199
+125931~London Meed Community Primary School~RH15~9YQ~p~Burgess Hill~Community school~4~11~West Sussex~938/2202
+125932~Handcross Primary School~RH17~6HB~p~Haywards Heath~Community school~2~11~West Sussex~938/2205
+125933~Hassocks Infant School~BN6~8EY~p~Hassocks~Community school~4~7~West Sussex~938/2206
+125939~The Windmills Junior School~BN6~8LS~p~Hassocks~Community school~7~11~West Sussex~938/2213
+125940~The Gattons Infant School~RH15~9SL~p~Burgess Hill~Community school~4~7~West Sussex~938/2214
+125941~Southway Junior School~RH15~9SU~p~Burgess Hill~Community school~7~11~West Sussex~938/2215
+125943~Fairway Infant School, Copthorne~RH10~3QD~p~Crawley~Community school~4~7~West Sussex~938/2218
+125944~Birchwood Grove Community Primary School, Burgess Hill~RH15~0DP~p~Burgess Hill~Community school~4~11~West Sussex~938/2219
+125945~Estcots Primary School~RH19~3TY~p~East Grinstead~Community school~4~11~West Sussex~938/2220
+125949~North Heath Community Primary School~RH12~5XL~p~Horsham~Community school~4~11~West Sussex~938/2225
+125952~Durrington Junior School~BN13~2JD~p~Worthing~Community school~7~11~West Sussex~938/2229
+125954~Thomas A Becket Infant School~BN13~1JB~p~Worthing~Community school~4~7~West Sussex~938/2231
+125955~Thomas A Becket Junior School~BN14~7PR~p~Worthing~Community school~7~11~West Sussex~938/2232
+125958~Sheddingdean Community Primary School~RH15~8JT~p~Burgess Hill~Community school~4~11~West Sussex~938/2235
+125959~Georgian Gardens Community Primary School~BN16~3JJ~p~Littlehampton~Community school~4~11~West Sussex~938/2237
+125961~Homefield Primary School and SSC~BN11~2AA~p~Worthing~Community school~4~11~West Sussex~938/2239
+125962~Maidenbower Infant School and Nursery~RH10~7RA~p~Crawley~Community school~2~7~West Sussex~938/2240
+125964~The Meads Primary School~RH19~4DD~p~East Grinstead~Community school~4~11~West Sussex~938/2242
+125965~Holbrook Primary School~RH12~5PP~p~Horsham~Community school~4~11~West Sussex~938/2243
+125967~Springfield Infant School and Nursery~BN14~8BQ~p~Worthing~Community school~3~7~West Sussex~938/2245
+125968~Bramber Primary School~BN14~8QB~p~Worthing~Community school~4~11~West Sussex~938/2246
+125970~Amberley CofE Primary School~BN18~9NB~p~Arundel~Voluntary controlled school~4~11~West Sussex~938/3000
+125971~Ashington CofE Primary School~RH20~3PG~p~Pulborough~Voluntary controlled school~4~11~West Sussex~938/3001
+125972~Birdham CE Primary School~PO20~7HB~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3002
+125973~South Bersted CofE Primary School~PO22~9PZ~p~Bognor Regis~Voluntary controlled school~4~11~West Sussex~938/3003
+125974~Boxgrove CofE Primary School~PO18~0EE~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3004
+125976~Chidham Parochial Primary School~PO18~8TH~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3006
+125978~St James' CofE Primary School, Coldwaltham~RH20~1LW~p~Pulborough~Voluntary controlled school~4~11~West Sussex~938/3009
+125979~Compton and Up Marden CofE Primary School~PO18~9EZ~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3010
+125980~Duncton CofE Junior School~GU28~0LB~p~Petworth~Voluntary controlled school~7~11~West Sussex~938/3013
+125981~Eastergate CofE Primary School~PO20~3UT~p~Chichester~Voluntary controlled school~4~11~West Sussex~938/3014
+125982~Ferring C of E Primary School~BN12~5DU~p~Worthing~Voluntary controlled school~4~11~West Sussex~938/3016
+125984~Fittleworth CofE Village School~RH20~1JB~p~Fittleworth~Voluntary controlled school~4~11~West Sussex~938/3018
+125985~Jolesfield CofE Primary School~RH13~8JJ~p~Horsham~Voluntary controlled school~4~11~West Sussex~938/3020
+125987~Holy Trinity CofE Primary School, Lower Beeding~RH13~6NS~p~Horsham~Voluntary controlled school~4~11~West Sussex~938/3022
+125988~Midhurst CofE Primary School~GU29~9JX~p~Midhurst~Voluntary controlled school~4~11~West Sussex~938/3023
+125989~Rake CofE Primary School~GU33~7JH~p~Liss~Voluntary controlled school~4~11~West Sussex~938/3024
+125990~Petworth Cof E Primary School~GU28~0EE~p~Petworth~Voluntary controlled school~4~11~West Sussex~938/3026
+125991~Rogate CofE Primary School~GU31~5HH~p~Petersfield~Voluntary controlled school~4~11~West Sussex~938/3027
+125992~Shipley CofE Primary School~RH13~8PL~p~Horsham~Voluntary controlled school~4~11~West Sussex~938/3028
+125993~Singleton CofE Primary School~PO18~0HP~p~Singleton~Voluntary controlled school~4~11~West Sussex~938/3029
+125994~Slindon CofE Primary School~BN18~0QU~p~Arundel~Voluntary controlled school~4~11~West Sussex~938/3030
+125995~Slinfold CofE Primary School and Pre School~RH13~0RR~p~Horsham~Voluntary controlled school~2~11~West Sussex~938/3031
+125996~Steyning CofE Primary School~BN44~3RQ~p~Steyning~Voluntary controlled school~4~11~West Sussex~938/3033
+125997~Walberton & Binsted CofE Primary School~BN18~0PH~p~Arundel~Voluntary controlled school~4~11~West Sussex~938/3036
+125998~Warnham CofE Primary School~RH12~3RQ~p~Horsham~Voluntary controlled school~4~11~West Sussex~938/3037
+125999~St Mary's CofE Primary School~RH20~4AP~p~Pulborough~Voluntary controlled school~4~11~West Sussex~938/3038

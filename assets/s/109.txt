@@ -1,0 +1,307 @@
+109007~Twerton Infant School~BA2~1QR~p~Bath~Community school~2~7~Bath and North East Somerset~800/2160
+109014~Shield Road Primary School~BS7~0RR~p~Bristol~Community school~4~11~South Gloucestershire~803/2172
+109024~Hambrook Primary School~BS16~1SJ~p~Bristol~Community school~4~11~South Gloucestershire~803/2186
+109025~North Road Community Primary School~BS37~7LQ~p~Bristol~Community school~4~11~South Gloucestershire~803/2187
+109028~Bromley Heath Junior School~BS16~6NJ~p~Bristol~Community school~7~11~South Gloucestershire~803/2191
+109029~Bromley Heath Infant School~BS16~6NJ~p~Bristol~Community school~4~7~South Gloucestershire~803/2192
+109030~Longwell Green Primary School~BS30~9BA~p~Bristol~Community school~5~11~South Gloucestershire~803/2194
+109046~St Stephen's Infant School~BS15~1XD~p~Bristol~Community school~5~7~South Gloucestershire~803/2215
+109047~Barley Close Community Primary School~BS16~9DL~p~Bristol~Community school~5~11~South Gloucestershire~803/2216
+109054~Courtney Primary School~BS15~9RD~p~Bristol~Community school~4~11~South Gloucestershire~803/2227
+109089~Paulton Junior School~BS39~7QY~p~Paulton~Community school~7~11~Bath and North East Somerset~800/2270
+109110~Hannah More Primary School~BS2~0LT~p~Bristol~Community school~4~11~Bristol~801/2299
+109113~Wellesley Primary School~BS37~8YR~p~Bristol~Community school~5~11~South Gloucestershire~803/2306
+109116~Bishop Road Primary School~BS7~8LS~p~Bristol~Community school~3~11~Bristol~801/2312
+109117~Elm Park Primary School~BS36~1NF~p~Bristol~Community school~4~11~South Gloucestershire~803/2313
+109118~Blaise Primary and Nursery School~BS10~7EJ~p~Bristol~Community school~3~11~Bristol~801/2314
+109130~Fair Furlong Primary School~BS13~9HS~p~Bristol~Community school~3~11~Bristol~801/2326
+109132~Whitehall Primary School~BS5~9AT~p~Bristol~Community school~5~11~Bristol~801/2328
+109133~Beacon Rise Primary School~BS15~8NU~p~Bristol~Community school~4~11~South Gloucestershire~803/2329
+109140~Avonmouth Church of England Primary School and Nursery~BS11~9LG~p~Bristol~Voluntary controlled school~2~11~Bristol~801/3000
+109146~St Johns Church of England Primary School, Clifton~BS8~2UH~p~Bristol~Voluntary controlled school~5~11~Bristol~801/3014
+109157~Almondsbury Church of England Primary School~BS32~4DS~p~Almondsbury~Voluntary controlled school~4~11~South Gloucestershire~803/3042
+109159~St Anne's Church of England Primary School~BS30~6PH~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3044
+109160~Frampton Cotterell Church of England Primary School~BS36~2BT~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3045
+109163~Christ Church Hanham CofE Primary School~BS15~3LA~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3048
+109165~Christ Church, Church of England Junior School, Downend~BS16~5JJ~p~Bristol~Voluntary controlled school~7~11~South Gloucestershire~803/3050
+109166~Christ Church, Church of England Infant School, Downend~BS16~5TG~p~Bristol~Voluntary controlled school~5~7~South Gloucestershire~803/3051
+109168~Marshfield Church of England Primary School~SN14~8NY~p~Chippenham~Voluntary controlled school~4~11~South Gloucestershire~803/3053
+109169~Oldbury on Severn Church of England Primary School~BS35~1QG~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3054
+109170~Olveston Church of England Primary School~BS35~4DB~p~Bristol~Voluntary controlled school~5~11~South Gloucestershire~803/3055
+109171~Pucklechurch CofE VC Primary School~BS16~9RF~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3056
+109176~The Manor Church of England Primary School~BS36~2LF~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3064
+109177~Wick Church of England Primary School~BS30~5PD~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3065
+109178~Frenchay Church of England Primary School~BS16~1UZ~p~Bristol~Voluntary controlled school~5~11~South Gloucestershire~803/3067
+109179~St Chad's Patchway CofE Primary School~BS34~6AQ~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3070
+109181~St Andrew's Church of England Primary School, Cromhall~GL12~8AL~p~Wotton-under-Edge~Voluntary controlled school~5~11~South Gloucestershire~803/3072
+109182~Trinity Church of England Primary School~GL9~1HJ~p~Badminton~Voluntary controlled school~4~11~South Gloucestershire~803/3073
+109228~St Michael's Church of England Primary School, Stoke Gifford~BS34~8SG~p~Bristol~Voluntary controlled school~4~11~South Gloucestershire~803/3126
+109229~St John's Mead Church of England Primary School~BS37~6EE~p~Bristol~Voluntary controlled school~3~11~South Gloucestershire~803/3127
+109243~School of Christ The King Catholic Primary~BS4~1HD~p~Bristol~Voluntary aided school~3~11~Bristol~801/3400
+109244~Holy Cross RC Primary School~BS3~1DB~p~Bristol~Voluntary aided school~4~11~Bristol~801/3401
+109245~Ss Peter and Paul RC Primary School~BS6~6HY~p~Bristol~Voluntary aided school~4~11~Bristol~801/3402
+109247~St Joseph's Catholic Primary School~BS16~3QR~p~Bristol~Voluntary aided school~4~11~Bristol~801/3405
+109249~Holy Trinity Primary School~BS32~0BD~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3410
+109251~Our Lady of the Rosary Catholic Primary School, Bristol~BS11~0PA~p~Bristol~Voluntary aided school~4~11~Bristol~801/3412
+109254~St Bernadette Catholic Voluntary Aided Primary School~BS14~9LP~p~Bristol~Voluntary aided school~3~11~Bristol~801/3415
+109262~Horton CofE VA Primary School~BS37~6QP~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3431
+109263~St Mary's Church of England Primary School, Thornbury~BS35~1HJ~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3432
+109265~Our Lady of Lourdes Catholic Primary School~BS15~8PX~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3434
+109266~Holy Family Catholic Primary School~BS34~6BY~p~Patchway, Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3435
+109267~Christ The King Catholic Primary School, Thornbury~BS35~1AW~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3436
+109268~St Augustine of Canterbury Catholic Primary School~BS16~6QR~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3437
+109269~St Paul's Catholic Primary School~BS37~4EP~p~Bristol~Voluntary aided school~4~11~South Gloucestershire~803/3438
+109319~Brimsham Green School~BS37~7LB~s~Bristol~Community school~11~19~South Gloucestershire~803/4146
+109327~St Mary Redcliffe and Temple School~BS1~6RT~s~Bristol~Voluntary aided school~11~18~Bristol~801/4603
+109329~Saint Gregory's Catholic College~BA2~8PA~s~Bath~Voluntary aided school~11~18~Bath and North East Somerset~800/4608
+109331~St Bernadette Catholic Secondary School~BS14~9LS~s~Bristol~Voluntary aided school~11~16~Bristol~801/4801
+109385~Elmfield School for Deaf Children~BS7~0PU~X~Bristol~Community special school~2~16~Bristol~801/7000
+109386~Kingsweston School~BS11~0UT~X~Bristol~Community special school~4~19~Bristol~801/7002
+109391~Claremont School~BS9~4LR~X~Bristol~Community special school~2~19~Bristol~801/7011
+109393~New Fosseway School~BS13~0RG~X~Bristol~Foundation special school~4~19~Bristol~801/7014
+109403~Warmley Park School~BS30~8XL~X~Bristol~Community special school~2~19~South Gloucestershire~803/7028
+109406~Westhaven School~BS23~4UT~X~Weston-super-Mare~Foundation special school~4~18~North Somerset~802/7036
+109407~Ravenswood School~BS48~2NN~X~Bristol~Community special school~4~19~North Somerset~802/7037
+109409~Baytree School~BS24~7DX~X~Weston-super-Mare~Community special school~3~19~North Somerset~802/7039
+109410~Briarwood School~BS16~4EA~X~Bristol~Community special school~3~19~Bristol~801/7042
+109413~Cherry Trees Nursery School~MK42~9LS~n~Bedford~Local authority nursery school~2~5~Bedford~822/1000
+109415~Willow Nursery School~LU5~4QU~n~Dunstable~Local authority nursery school~2~5~Central Bedfordshire~823/1002
+109417~Peter Pan Nursery School~MK42~9DR~n~Bedford~Local authority nursery school~2~5~Bedford~822/1009
+109418~Hart Hill Nursery School~LU2~0JS~n~Luton~Local authority nursery school~2~5~Luton~821/1012
+109419~Rothesay Nursery School~LU1~1RB~n~Luton~Local authority nursery school~2~5~Luton~821/1014
+109420~Grasmere Nursery School~LU3~2BT~n~Luton~Local authority nursery school~3~5~Luton~821/1015
+109421~Chapel Street Nursery School~LU1~5EA~n~Luton~Local authority nursery school~2~4~Luton~821/1016
+109422~Westfield Nursery School~LU6~1DL~n~Dunstable~Local authority nursery school~2~5~Central Bedfordshire~823/1017
+109423~Pastures Way Nursery School~LU4~0PE~n~Luton~Local authority nursery school~2~5~Luton~821/1018
+109429~Swallowfield Primary~MK17~8SR~p~Milton Keynes~Community school~2~11~Central Bedfordshire~823/2003
+109432~Livingstone Primary School~MK41~7LG~p~Bedford~Foundation school~2~11~Bedford~822/2006
+109433~Edith Cavell Primary School~MK41~7NH~p~Bedford~Foundation school~3~11~Bedford~822/2007
+109436~Priory Primary School~MK40~1JD~p~Bedford~Foundation school~3~11~Bedford~822/2013
+109440~Slip End Village School~LU1~4DD~p~Luton~Community school~3~11~Central Bedfordshire~823/2032
+109442~Sheerhatch Primary School~MK44~3TH~p~Bedford~Community school~4~11~Bedford~822/2035
+109443~Eileen Wade Primary School~PE28~0ND~p~Huntingdon~Foundation school~4~11~Bedford~822/2036
+109446~Cotton End Forest School~MK45~3AG~p~Bedford~Community school~2~11~Bedford~822/2041
+109451~Pinchmill Primary School~MK43~7JD~p~Bedford~Foundation school~2~11~Bedford~822/2048
+109452~Flitwick Lower School~MK45~1LU~p~Bedford~Community school~2~9~Central Bedfordshire~823/2049
+109456~Haynes Lower School~MK45~3PR~p~Bedford~Community school~2~9~Central Bedfordshire~823/2055
+109457~Derwent Primary School~SG16~6BA~p~Henlow~Foundation school~3~11~Central Bedfordshire~823/2056
+109458~Houghton Conquest Primary School~MK45~3LL~p~Bedford~Community school~2~11~Central Bedfordshire~823/2057
+109459~Houghton Regis Primary School~LU5~5DH~p~Dunstable~Community school~3~11~Central Bedfordshire~823/2058
+109460~Husborne Crawley Lower School~MK43~0UZ~p~Husborne Crawley~Community school~4~9~Central Bedfordshire~823/2059
+109462~Camestone School~MK42~8NW~p~Bedford~Community school~4~11~Bedford~822/2062
+109463~Kempston Rural Primary School~MK42~7FJ~p~Kempston~Community school~5~11~Bedford~822/2063
+109464~Balliol Primary School~MK42~7ER~p~Bedford~Community school~2~11~Bedford~822/2064
+109466~Beaudesert Lower School~LU7~3DX~p~Leighton Buzzard~Community school~4~9~Central Bedfordshire~823/2067
+109468~Lidlington Primary School~MK43~0SB~p~Bedford~Community school~3~11~Central Bedfordshire~823/2070
+109469~Stondon Lower School~SG16~6LQ~p~Henlow~Community school~5~9~Central Bedfordshire~823/2072
+109472~Maulden Lower School~MK45~2AU~p~Bedford~Community school~2~9~Central Bedfordshire~823/2112
+109473~Moggerhanger Primary School~MK44~3RD~p~Bedford~Foundation school~2~11~Central Bedfordshire~823/5204
+109475~Potton Primary School~SG19~2PG~p~Sandy~Foundation school~4~11~Central Bedfordshire~823/2117
+109476~Ridgmont Lower School~MK43~0TS~p~Bedford~Community school~3~9~Central Bedfordshire~823/2118
+109479~Shefford Lower School~SG17~5XA~p~Shefford~Community school~3~9~Central Bedfordshire~823/2121
+109480~Shillington Lower School~SG5~3NX~p~Hitchin~Community school~2~9~Central Bedfordshire~823/2122
+109481~Southill Lower School~SG18~9JA~p~Biggleswade~Community school~3~9~Central Bedfordshire~823/2124
+109482~Stanbridge Lower School~LU7~9HY~p~Leighton Buzzard~Community school~3~9~Central Bedfordshire~823/2125
+109483~Broadmead Lower School~MK43~9NN~p~Bedford~Community school~4~9~Bedford~822/2128
+109484~Roecroft Lower School~SG5~4PF~p~Hitchin~Community school~5~9~Central Bedfordshire~823/2129
+109486~Thurleigh Primary School~MK44~2DB~p~Bedford~Foundation school~3~11~Bedford~822/2135
+109487~Chalton Lower School~LU4~9UJ~p~Luton~Community school~4~9~Central Bedfordshire~823/2136
+109489~Turvey Primary School~MK43~8DY~p~Bedford~Foundation school~5~11~Bedford~822/5205
+109493~Woburn Lower School~MK17~9QL~p~Woburn~Community school~4~9~Central Bedfordshire~823/2143
+109495~Russell Lower School~MK45~2TD~p~Ampthill~Community school~5~9~Central Bedfordshire~823/2146
+109502~King's Oak Primary School~MK42~0HH~p~Bedford~Community school~1~11~Bedford~822/2156
+109503~Brickhill Primary School~MK41~7AA~p~Bedford~Community school~5~11~Bedford~822/2163
+109504~Thornhill Primary School~LU5~5PE~p~Dunstable~Community school~2~11~Central Bedfordshire~823/2166
+109506~Hazeldene School~MK41~9AT~p~Bedford~Foundation school~3~11~Bedford~822/2173
+109507~Kingsmoor Lower School~MK45~1EY~p~Bedford~Community school~2~9~Central Bedfordshire~823/2174
+109508~The Mary Bassett Lower School~LU7~1AR~p~Leighton Buzzard~Community school~2~9~Central Bedfordshire~823/2176
+109509~Leedon Lower School~LU7~3LZ~p~Leighton Buzzard~Community school~2~9~Central Bedfordshire~823/2177
+109512~Scott Primary School & Nursery~MK41~7JA~p~Bedford~Community school~3~11~Bedford~822/2183
+109513~Heathwood Lower School~LU7~3AU~p~Leighton Buzzard~Community school~2~9~Central Bedfordshire~823/2184
+109515~Linslade Lower School~LU7~2QU~p~Leighton Buzzard~Community school~3~9~Central Bedfordshire~823/2188
+109521~Clipstone Brook Lower School~LU7~3PG~p~Leighton Buzzard~Community school~3~9~Central Bedfordshire~823/2201
+109522~Robert Peel Primary School~SG19~1QJ~p~Sandy~Foundation school~3~11~Central Bedfordshire~823/2202
+109523~Southcott Lower School~LU7~2UA~p~Leighton Buzzard~Community school~2~9~Central Bedfordshire~823/2203
+109527~Templefield Lower School~MK45~1AJ~p~Bedford~Community school~2~9~Central Bedfordshire~823/2213
+109534~Denbigh Primary School~LU3~1NS~p~Luton~Community school~4~11~Luton~821/2225
+109546~Maidenhall Primary School~LU4~8LD~p~Luton~Community school~4~11~Luton~821/2237
+109548~Norton Road Primary School~LU3~2NX~p~Luton~Community school~5~11~Luton~821/2239
+109552~St Matthew's Primary School~LU2~0NJ~p~Luton~Community school~4~11~Luton~821/2243
+109553~Stopsley Community Primary School~LU2~7UG~p~Luton~Community school~3~11~Luton~821/2244
+109556~Parklea Primary School~LU3~3EW~p~Luton~Community school~4~11~Luton~821/2247
+109558~The Meads Primary School~LU3~2UE~p~Luton~Community school~4~11~Luton~821/2250
+109560~William Austin Junior School~LU3~1UA~p~Luton~Community school~7~11~Luton~821/2252
+109562~Warden Hill Junior School~LU3~2DN~p~Luton~Community school~7~11~Luton~821/2254
+109564~Putteridge Primary School~LU2~8HJ~p~Luton~Community school~4~11~Luton~821/2256
+109567~Downside Primary School~LU4~8EZ~p~Luton~Community school~4~11~Luton~821/2259
+109571~Cutenhoe Hill Primary School~LU1~3NJ~p~Luton~Community school~3~11~Luton~821/2263
+109572~Foxdell Primary School~LU1~1TG~p~Luton~Community school~4~11~Luton~821/2264
+109574~Pirton Hill Primary School~LU4~9EX~p~Luton~Community school~4~11~Luton~821/2266
+109575~Someries Junior School~LU2~8AH~p~Luton~Community school~7~11~Luton~821/2267
+109578~Hillborough Junior School~LU1~5EZ~p~Luton~Community school~7~11~Luton~821/2271
+109579~Icknield Primary School~LU3~2JB~p~Luton~Community school~4~11~Luton~821/2272
+109581~Hillborough Infant and Nursery School~LU1~5EZ~p~Luton~Community school~3~7~Luton~821/2274
+109583~Someries Infant School and Early Childhood Education Centre~LU2~8AH~p~Luton~Foundation school~2~7~Luton~821/2276
+109584~William Austin Infant School~LU3~1PZ~p~Luton~Community school~5~7~Luton~821/2278
+109585~Tithe Farm Primary School~LU5~5JB~p~Dunstable~Community school~2~11~Central Bedfordshire~823/2279
+109588~Wigmore Primary~LU2~9TB~p~Luton~Community school~4~11~Luton~821/2283
+109590~Kymbrook Primary School~MK44~2HH~p~Bedford~Foundation school~2~11~Bedford~822/2287
+109591~Greenleas School~LU7~2AB~p~Leighton Buzzard~Community school~2~9~Central Bedfordshire~823/2289
+109594~Bramingham Primary School~LU3~4BL~p~Luton~Community school~4~11~Luton~821/2293
+109595~St Andrew's CofE VC Primary School~SG18~0LY~p~Biggleswade~Voluntary controlled school~4~11~Central Bedfordshire~823/3001
+109599~Dunton CofE Junior School~SG18~8RN~p~Biggleswade~Voluntary controlled school~7~11~Central Bedfordshire~823/3006
+109603~Renhold VC Primary School~MK41~0LU~p~Bedford~Voluntary controlled school~3~11~Bedford~822/3011
+109604~St Swithun's Church of England VC Primary School~SG19~1AX~p~Sandy~Voluntary controlled school~3~11~Central Bedfordshire~823/3012
+109605~Silsoe CofE VC Lower School~MK45~4GP~p~Bedford~Voluntary controlled school~4~9~Central Bedfordshire~823/3013
+109609~Wrestlingworth CofE Infant School~SG19~2EU~p~Sandy~Voluntary controlled school~4~7~Central Bedfordshire~823/3017
+109610~Carlton CofE Primary School~MK43~7JR~p~Bedford~Voluntary controlled school~2~11~Bedford~822/3018
+109611~Bromham CofE Primary School~MK43~8NR~p~Bedford~Voluntary controlled school~4~11~Bedford~822/3020
+109613~Milton Ernest CofE Primary School~MK44~1RF~p~Bedford~Voluntary controlled school~4~11~Bedford~822/3023
+109615~John Donne Church of England Primary School~MK44~3NL~p~Bedford~Voluntary aided school~3~11~Central Bedfordshire~823/3302
+109617~St Mary's VA CofE Lower School~MK45~4BE~p~Clophill~Voluntary aided school~2~9~Central Bedfordshire~823/3307
+109619~Pulford CofE VA Lower School~LU7~1AB~p~Leighton Buzzard~Voluntary aided school~2~9~Central Bedfordshire~823/3313
+109622~Christopher Reeves CofE VA Primary School~NN29~7HU~p~Podington~Voluntary aided school~4~11~Bedford~822/3326
+109624~Riseley CofE Primary School~MK44~1DR~p~Bedford~Voluntary aided school~3~11~Bedford~822/3328
+109626~Sutton CofE VA Primary School~SG19~2NE~p~Sutton~Voluntary aided school~4~11~Central Bedfordshire~823/3331
+109627~Wilden CofE VA Primary School~MK44~2PB~p~Bedford~Voluntary aided school~2~11~Bedford~822/3332
+109628~St Lawrence Church of England Primary School~NN10~9LL~p~Rushden~Voluntary aided school~3~11~Bedford~822/3334
+109664~Caddington Village School~LU1~4JD~p~Luton~Community school~3~11~Central Bedfordshire~823/3353
+109666~Westfield Primary School~MK40~4HW~p~Bedford~Community school~3~11~Bedford~822/4072
+109669~Sandy Secondary School~SG19~1BL~s~Sandy~Foundation school~11~18~Central Bedfordshire~823/4078
+109686~Lealands High School~LU3~3AL~s~Luton~Foundation school~11~16~Luton~821/4111
+109689~Leighton Middle School~LU7~1EX~s~Leighton Buzzard~Community school~9~13~Central Bedfordshire~823/4120
+109690~Biddenham International School and Sports College~MK40~4AZ~s~Bedford~Foundation school~11~18~Bedford~822/4124
+109694~Edward Peake CofE VC School~SG18~0EJ~s~Biggleswade~Voluntary controlled school~11~16~Central Bedfordshire~823/4502
+109702~Crawley Green Infant School~LU2~0RW~p~Luton~Foundation school~4~7~Luton~821/5201
+109703~Ashton St Peter's VA C of E School~LU6~1EW~p~Dunstable~Voluntary aided school~5~11~Central Bedfordshire~823/5202
+109707~Queen Elizabeth School~LU2~9AG~s~Luton~Foundation school~11~18~Luton~821/5403
+109739~Ivel Valley School & College~SG18~0NL~X~Biggleswade~Community special school~3~19~Central Bedfordshire~823/7009
+109742~Ridgeway School~MK42~7EB~X~Bedford~Community special school~2~19~Bedford~822/7012
+109743~Richmond Hill School~LU2~7JL~x~Luton~Community special school~5~11~Luton~821/7014
+109744~Woodlands Secondary School~LU3~3SP~X~Luton~Community special school~11~18~Luton~821/7015
+109745~Lady Zia Wernher School~LU2~9AY~x~Luton~Community special school~2~11~Luton~821/7016
+109746~The Chiltern School~LU5~5PX~X~Dunstable~Community special school~3~19~Central Bedfordshire~823/7017
+109748~Blagdon Nursery School~RG2~7NT~n~Reading~Local authority nursery school~2~5~Reading~870/1000
+109749~Blagrave Nursery School~RG30~4UA~n~Reading~Local authority nursery school~2~4~Reading~870/1001
+109750~Caversham Nursery School~RG4~5NA~n~Reading~Local authority nursery school~2~5~Reading~870/1003
+109751~Norcot Early Years Centre~RG30~6UB~n~Reading~Local authority nursery school~2~5~Reading~870/1004
+109752~New Bridge Nursery School~RG4~5AU~n~Reading~Local authority nursery school~2~5~Reading~870/1006
+109754~Cookham Nursery School~SL6~9BT~n~Maidenhead~Local authority nursery school~3~5~Windsor and Maidenhead~868/1011
+109755~Hungerford Nursery School Centre for Children~RG17~0HY~n~Hungerford~Local authority nursery school~2~4~West Berkshire~869/1012
+109756~Maidenhead Nursery School~SL6~7PG~n~Maidenhead~Local authority nursery school~2~5~Windsor and Maidenhead~868/1013
+109757~Victoria Park Nursery School~RG14~1EH~n~Newbury~Local authority nursery school~2~5~West Berkshire~869/1014
+109758~The Lawns Nursery School~SL4~3RU~n~Windsor~Local authority nursery school~2~5~Windsor and Maidenhead~868/1016
+109759~The Ambleside Centre~RG5~4JJ~n~Reading~Local authority nursery school~3~5~Wokingham~872/1017
+109760~Slough Centre Nursery School~SL1~3EA~n~Slough~Local authority nursery school~2~4~Slough~871/1020
+109761~Baylis Court Nursery School~SL1~3HS~n~Slough~Local authority nursery school~2~4~Slough~871/1021
+109762~Cippenham Village Nursery School~SL1~5NL~n~Slough~Local authority nursery school~2~4~Slough~871/1022
+109763~Lea Nursery School~SL2~5FF~n~Slough~Local authority nursery school~2~4~Slough~871/1023
+109765~Chalvey Nursery School & Early Years Centre~SL1~2SR~n~Slough~Local authority nursery school~2~4~Slough~871/1025
+109776~Alfred Sutton Primary School~RG6~1JR~p~Reading~Community school~3~11~Reading~870/2000
+109778~Caversham Primary School~RG4~7RA~p~Reading~Community school~5~11~Reading~870/2003
+109779~Coley Primary School~RG1~6AZ~p~Reading~Community school~3~11~Reading~870/2005
+109780~E P Collier Primary School~RG1~8DZ~p~Reading~Community school~3~11~Reading~870/2006
+109781~Geoffrey Field Junior School~RG2~8RH~p~Reading~Community school~7~11~Reading~870/2007
+109782~Geoffrey Field Infant School~RG2~8RH~p~Reading~Community school~3~7~Reading~870/2008
+109786~Oxford Road Community School~RG1~7PJ~p~Reading~Community school~3~11~Reading~870/2016
+109787~Redlands Primary School~RG1~5QH~p~Reading~Community school~3~11~Reading~870/2018
+109788~The Hill Primary School~RG4~8TU~p~Reading~Community school~4~11~Reading~870/2019
+109789~The Ridgeway Primary School~RG2~8JD~p~Reading~Community school~3~11~Reading~870/2020
+109790~Park Lane Primary School~RG31~5BD~p~Reading~Community school~5~11~Reading~870/2021
+109793~Wilson Primary School~RG30~2RW~p~Reading~Community school~3~11~Reading~870/2024
+109794~Emmer Green Primary School~RG4~8LN~p~Reading~Community school~4~11~Reading~870/2026
+109795~Southcote Primary School~RG30~3EJ~p~Reading~Community school~4~11~Reading~870/2027
+109796~St Michael's Primary School~RG30~4AS~p~Reading~Community school~5~11~Reading~870/2029
+109799~Moorlands Primary School~RG30~4UN~p~Reading~Community school~4~11~Reading~870/2034
+109800~Thameside Primary School~RG4~8DB~p~Reading~Community school~5~11~Reading~870/2036
+109802~Beenham Primary School~RG7~5NN~p~Reading~Community school~4~11~West Berkshire~869/2050
+109805~Fox Hill Primary School~RG12~7JZ~p~Bracknell~Community school~3~11~Bracknell Forest~867/2057
+109807~Holly Spring Primary School~RG12~2SW~p~Bracknell~Community school~3~11~Bracknell Forest~867/2060
+109810~Chieveley Primary School~RG20~8TY~p~Newbury~Community school~4~11~West Berkshire~869/2063
+109811~Curridge Primary School~RG18~9DZ~p~Thatcham~Community school~4~11~West Berkshire~869/2064
+109813~The Ilsleys Primary School~RG20~7LP~p~Newbury~Community school~4~11~West Berkshire~869/2066
+109815~Hermitage Primary School~RG18~9SA~p~Thatcham~Community school~4~11~West Berkshire~869/2068
+109816~Hungerford Primary School~RG17~0BT~p~Hungerford~Community school~4~11~West Berkshire~869/2069
+109817~Inkpen Primary School~RG17~9QE~p~Hungerford~Community school~5~11~West Berkshire~869/2070
+109818~Alwyn Infant School~SL6~6EU~p~Maidenhead~Community school~4~7~Windsor and Maidenhead~868/2071
+109819~Courthouse Junior School~SL6~5HE~p~Maidenhead~Community school~7~11~Windsor and Maidenhead~868/2072
+109820~Riverside Primary School and Nursery~SL6~7JA~p~Maidenhead~Community school~3~11~Windsor and Maidenhead~868/2074
+109821~Wessex Primary School~SL6~3AT~p~Maidenhead~Community school~4~11~Windsor and Maidenhead~868/2077
+109827~King's Court First School~SL4~2NE~p~Windsor~Community school~4~9~Windsor and Maidenhead~868/2085
+109828~College Town Primary School~GU47~0QF~p~Sandhurst~Community school~3~11~Bracknell Forest~867/2087
+109829~Farley Hill Primary School~RG2~9YW~p~Arborfield Green~Community school~3~11~Wokingham~872/2088
+109832~Waltham St Lawrence Primary School~RG10~0NU~p~Reading~Community school~4~11~Windsor and Maidenhead~868/2092
+109833~Hilltop First School~SL4~4DW~p~Windsor~Community school~4~9~Windsor and Maidenhead~868/2096
+109835~Cranbourne Primary School~SL4~2EU~p~Windsor~Community school~5~11~Bracknell Forest~867/2099
+109836~Bearwood Primary School~RG41~5BB~p~Wokingham~Community school~3~11~Wokingham~872/2100
+109842~Furze Platt Junior School~SL6~6HQ~p~Maidenhead~Community school~7~11~Windsor and Maidenhead~868/2108
+109843~South Ascot Village Primary School~SL5~9EA~p~Ascot~Community school~4~11~Windsor and Maidenhead~868/2109
+109844~Birch Copse Primary School~RG31~5LN~p~Reading~Community school~4~11~West Berkshire~869/2110
+109845~Westwood Farm Junior School~RG31~6RY~p~Reading~Community school~7~11~West Berkshire~869/2111
+109846~Furze Platt Infant School~SL6~6HQ~p~Maidenhead~Community school~4~7~Windsor and Maidenhead~868/2112
+109850~Aldryngton Primary School~RG6~7HR~p~Reading~Community school~5~11~Wokingham~872/2116
+109853~Long Lane Primary School~RG31~6YG~p~Reading~Community school~4~11~West Berkshire~869/2119
+109856~Cookham Rise Primary School~SL6~9JF~p~Maidenhead~Community school~4~11~Windsor and Maidenhead~868/2123
+109858~Garland Junior School~RG7~3HG~p~Reading~Community school~7~11~West Berkshire~869/2125
+109861~Robert Sandilands Primary School and Nursery~RG14~1TS~p~Newbury~Community school~3~11~West Berkshire~869/2128
+109864~Westwood Farm Infant School~RG31~6RY~p~Reading~Community school~3~7~West Berkshire~869/2131
+109866~Springfield Primary School~RG31~5NJ~p~Reading~Community school~3~11~West Berkshire~869/2133
+109867~Ascot Heath Primary School~SL5~8PN~p~Ascot~Community school~4~11~Bracknell Forest~867/2135
+109869~Walter Infant School~RG41~2TA~p~Wokingham~Community school~3~7~Wokingham~872/2137
+109871~Falkland Primary School~RG14~6NU~p~Newbury~Community school~4~11~West Berkshire~869/2140
+109873~Homer First School and Nursery~SL4~5RL~p~Windsor~Community school~3~9~Windsor and Maidenhead~868/2143
+109875~Parsons Down Infant School~RG19~3SR~p~Thatcham~Community school~4~7~West Berkshire~869/2145
+109876~Winnersh Primary School~RG41~5LH~p~Wokingham~Community school~4~11~Wokingham~872/2146
+109877~Gorse Ride Junior School~RG40~4JJ~p~Wokingham~Community school~7~11~Wokingham~872/2148
+109878~The Colleton Primary School~RG10~0AX~p~Reading~Community school~2~11~Wokingham~872/2149
+109883~New Scotland Hill Primary School~GU47~8NQ~p~Sandhurst~Community school~3~11~Bracknell Forest~867/2154
+109884~Alexander First School~SL4~4XP~p~Windsor~Community school~3~9~Windsor and Maidenhead~868/2155
+109887~Mrs Bland's Infant School~RG7~3LP~p~Reading~Community school~2~7~West Berkshire~869/2158
+109888~Oldfield Primary School~SL6~1UE~p~Maidenhead~Community school~5~11~Windsor and Maidenhead~868/2159
+109896~Downsway Primary School~RG31~6FE~p~Reading~Community school~4~11~West Berkshire~869/2174
+109898~Kennet Valley Primary School~RG31~7YT~p~Reading~Community school~4~11~West Berkshire~869/2180
+109907~Wraysbury Primary School~TW19~5DJ~p~Staines~Community school~4~11~Windsor and Maidenhead~868/2202
+109920~Katesgrove Primary School~RG1~2NL~p~Reading~Community school~3~11~Reading~870/2226
+109923~Parsons Down Junior School~RG19~3SR~p~Thatcham~Community school~7~11~West Berkshire~869/2231
+109924~Gorse Ride Infants' School~RG40~4EH~p~Wokingham~Community school~5~7~Wokingham~872/2232
+109925~Caversham Park Primary School~RG4~6RP~p~Reading~Community school~5~11~Reading~870/2233
+109926~Micklands Primary School~RG4~6LU~p~Reading~Community school~4~11~Reading~870/2234
+109931~Calcot Infant School and Nursery~RG31~4XG~p~Reading~Community school~3~7~West Berkshire~869/2239
+109932~Calcot Junior School~RG31~4XG~p~Reading~Community school~7~11~West Berkshire~869/2240
+109937~Spurcroft Primary School~RG19~3XX~p~Thatcham~Community school~3~11~West Berkshire~869/2246
+109938~Larchfield Primary and Nursery School~SL6~2SG~p~Maidenhead~Community school~3~11~Windsor and Maidenhead~868/2247
+109940~Pangbourne Primary School~RG8~7LB~p~Reading~Community school~4~11~West Berkshire~869/2249
+109941~Wildridings Primary School~RG12~7DX~p~Bracknell~Community school~3~11~Bracknell Forest~867/2250
+109943~Wexham Court Primary School~SL3~6LU~p~Slough~Community school~3~11~Slough~871/2252
+109944~Manor Primary School~RG30~3LJ~p~Reading~Community school~3~11~Reading~870/2253
+109945~All Saints Church of England Aided Infant School~RG1~6NP~p~Reading~Voluntary aided school~5~7~Reading~870/3000
+109947~Aldermaston C.E. Primary School~RG7~4LX~p~Reading~Voluntary controlled school~4~11~West Berkshire~869/3004
+109950~Beedon C.E. (Controlled) Primary School~RG20~8SL~p~Newbury~Voluntary controlled school~4~11~West Berkshire~869/3007
+109952~Braywood CofE First School~SL4~4QF~p~Windsor~Voluntary controlled school~3~9~Windsor and Maidenhead~868/3011
+109954~Brimpton C.E. Primary School~RG7~4TL~p~Reading~Voluntary controlled school~4~11~West Berkshire~869/3013
+109955~Bucklebury C.E. Primary School~RG7~6QP~p~Reading~Voluntary controlled school~3~11~West Berkshire~869/3014
+109956~Burghfield St Mary's C.E. Primary School~RG30~3TX~p~Reading~Voluntary controlled school~4~11~West Berkshire~869/3015
+109957~Chaddleworth St Andrew's C.E. Primary School~RG20~7DT~p~Newbury~Voluntary controlled school~4~11~West Berkshire~869/3016
+109958~Cold Ash St Mark's CE Primary School~RG18~9PT~p~Thatcham~Voluntary controlled school~5~11~West Berkshire~869/3018
+109960~Cookham Dean CofE Primary School~SL6~9PH~p~Maidenhead~Voluntary aided school~5~11~Windsor and Maidenhead~868/3021
+109961~Holy Trinity CofE Primary School, Cookham~SL6~9QJ~p~Maidenhead~Voluntary controlled school~4~11~Windsor and Maidenhead~868/3022
+109962~Crowthorne Church of England Primary School~RG45~6ND~p~Crowthorne~Voluntary controlled school~4~11~Bracknell Forest~867/3023
+109963~Enborne C.E. Primary School~RG20~0JU~p~Newbury~Voluntary aided school~4~11~West Berkshire~869/3024
+109964~Hampstead Norreys C.E. Primary School~RG18~0TR~p~Thatcham~Voluntary controlled school~4~11~West Berkshire~869/3026
+109967~Kintbury St Mary's C.E. Primary School~RG17~9XN~p~Hungerford~Voluntary controlled school~3~11~West Berkshire~869/3029
+109969~Boyne Hill CofE Infant and Nursery School~SL6~4HZ~p~Maidenhead~Voluntary controlled school~3~7~Windsor and Maidenhead~868/3031
+109971~Purley CofE Primary School~RG8~8AF~p~Reading~Voluntary controlled school~3~11~West Berkshire~869/3036
+109974~Shaw-cum-Donnington C.E. Primary School~RG14~2JG~p~Newbury~Voluntary controlled school~3~11~West Berkshire~869/3039
+109975~Shefford C.E. Primary School~RG17~7DB~p~Hungerford~Voluntary controlled school~4~11~West Berkshire~869/3040
+109977~Mortimer St Mary's C.E. Junior School~RG7~3PB~p~Reading~Voluntary aided school~7~11~West Berkshire~869/3042
+109978~Mortimer St. John's C.E. Infant School~RG7~3RD~p~Reading~Voluntary controlled school~4~7~West Berkshire~869/3043
+109980~Theale C.E. Primary School~RG7~5AS~p~Reading~Voluntary controlled school~4~11~West Berkshire~869/3045
+109982~Warfield Church of England Primary School~RG42~6BR~p~Bracknell~Voluntary controlled school~4~11~Bracknell Forest~867/3047
+109984~Welford and Wickham C.E. Primary School~RG20~8HL~p~Newbury~Voluntary aided school~5~11~West Berkshire~869/3049
+109987~St Paul's CofE Junior School~RG41~2YJ~p~Wokingham~Voluntary controlled school~7~11~Wokingham~872/3055
+109988~Woodley CofE Primary School~RG5~4UX~p~Reading~Voluntary controlled school~5~11~Wokingham~872/3056
+109994~Winkfield St Mary's CofE Primary School~RG42~6NH~p~Bracknell~Voluntary controlled school~5~11~Bracknell Forest~867/3062
+109995~St Mary's Church of England Primary School~SL1~2AR~p~Slough~Voluntary controlled school~3~11~Slough~871/3070
+109996~Eton Wick CofE First School~SL4~6JB~p~Windsor~Voluntary controlled school~3~9~Windsor and Maidenhead~868/3072
+109997~The Queen Anne Royal Free CofE Controlled First School~SL4~3EH~p~Windsor~Voluntary controlled school~4~9~Windsor and Maidenhead~868/3074
+109999~Binfield Church of England Primary School~RG42~4EW~p~Bracknell~Voluntary aided school~4~11~Bracknell Forest~867/3076

@@ -1,0 +1,208 @@
+113031~Brackenfield Special School~NG10~4DA~X~Nottingham~Community special school~3~19~Derbyshire~830/7005
+113033~Swanwick School and Sports College~DE55~1AR~X~Alfreton~Community special school~5~16~Derbyshire~830/7009
+113040~Alfreton Park Community Special School~DE55~7AL~X~Alfreton~Community special school~2~19~Derbyshire~830/7018
+113050~Chestnut Nursery School - Exeter Nursery Schools Federation~EX2~6DJ~n~Exeter~Local authority nursery school~2~5~Devon~878/1007
+113051~Ham Drive Nursery School and Day Care~PL2~2NJ~n~Plymouth~Local authority nursery school~0~5~Plymouth~879/1008
+113052~Plym Bridge Nursery School and Day Care~PL6~8UN~n~Plymouth~Local authority nursery school~0~5~Plymouth~879/1009
+113060~Bow Community Primary School~EX17~6HU~p~Crediton~Community school~4~11~Devon~878/2002
+113064~Cheriton Fitzpaine Primary School~EX17~4AN~p~Crediton~Community school~4~11~Devon~878/2007
+113065~Clyst Hydon Primary School~EX15~2ND~p~Cullompton~Foundation school~4~11~Devon~878/2008
+113066~Clyst St Mary Primary School~EX5~1BG~p~Exeter~Community school~4~11~Devon~878/2009
+113068~Copplestone Primary School~EX17~5NX~p~Crediton~Foundation school~4~11~Devon~878/2011
+113069~Hayward's Primary School~EX17~3AX~p~Crediton~Community school~4~11~Devon~878/2012
+113071~Culmstock Primary School~EX15~3JP~p~Cullompton~Community school~4~11~Devon~878/2015
+113082~Montgomery Primary School~EX4~1BS~p~Exeter~Foundation school~2~11~Devon~878/2028
+113086~Stoke Hill Infant and Nursery School~EX4~7DB~p~Exeter~Community school~3~7~Devon~878/2033
+113087~Stoke Hill Junior School~EX4~7DP~p~Exeter~Community school~7~11~Devon~878/2034
+113095~Exeter Road Community Primary School~EX8~1PU~p~Exmouth~Foundation school~2~11~Devon~878/2043
+113098~Honiton Primary School~EX14~1QF~p~Honiton~Community school~2~11~Devon~878/2048
+113100~Kilmington Primary School~EX13~7RG~p~Axminster~Community school~4~11~Devon~878/2050
+113103~Newton Poppleford Primary School~EX10~0EL~p~Sidmouth~Community school~4~11~Devon~878/2054
+113104~Newton St Cyres Primary School~EX5~5DL~p~Exeter~Community school~2~11~Devon~878/2055
+113105~Ottery St Mary Primary School~EX11~1HY~p~Ottery St Mary~Foundation school~4~11~Devon~878/2056
+113106~West Hill Primary School~EX11~1UQ~p~Ottery St Mary~Foundation school~4~11~Devon~878/2058
+113107~Sandford School~EX17~4NE~p~Crediton~Community school~4~11~Devon~878/2059
+113108~Seaton Primary School~EX12~2HF~p~Seaton~Community school~4~11~Devon~878/2060
+113109~Shute Community Primary School~EX13~7QR~p~Axminster~Community school~4~11~Devon~878/2062
+113112~Upottery Primary School~EX14~9QT~p~Honiton~Community school~4~11~Devon~878/2073
+113113~Whimple Primary School~EX5~2TS~p~Exeter~Community school~4~11~Devon~878/2074
+113114~Willand School~EX15~2QL~p~Cullompton~Community school~4~11~Devon~878/2075
+113117~Landscore Primary School~EX17~3JH~p~Crediton~Community school~4~11~Devon~878/2079
+113120~Bassetts Farm Primary School~EX8~4GB~p~Exmouth~Foundation school~2~11~Devon~878/2085
+113124~Spreyton School~EX17~5AJ~p~Crediton~Foundation school~3~11~Devon~878/2089
+113125~Appledore School~EX39~1PF~p~Bideford~Foundation school~3~11~Devon~878/2200
+113126~Ashwater Primary School~EX21~5EW~p~Beaworthy~Community school~2~11~Devon~878/2201
+113130~East-the-Water Community Primary School~EX39~4BZ~p~Bideford~Community school~2~11~Devon~878/2207
+113132~West Croft School~EX39~3DE~p~Bideford~Community school~2~11~Devon~878/2209
+113133~Bishops Nympton Primary School~EX36~4PU~p~South Molton~Community school~2~11~Devon~878/2210
+113134~Bishops Tawton Primary School~EX32~0AE~p~Barnstaple~Foundation school~4~11~Devon~878/2211
+113138~Caen Community Primary School~EX33~1AD~p~Braunton~Foundation school~2~11~Devon~878/2215
+113139~Southmead School~EX33~2BU~p~Braunton~Foundation school~4~11~Devon~878/2216
+113141~Buckland Brewer Primary School~EX39~5LX~p~Bideford~Foundation school~2~11~Devon~878/2218
+113146~East Anstey Primary School~EX16~9JP~p~Tiverton~Community school~2~11~Devon~878/2223
+113148~Filleigh Community Primary School~EX32~0RS~p~Barnstaple~Foundation school~3~11~Devon~878/2225
+113151~Halwill Community Primary School~EX21~5XU~p~Beaworthy~Community school~4~11~Devon~878/2228
+113152~Hartland Primary School~EX39~6BP~p~Bideford~Foundation school~2~11~Devon~878/2229
+113155~Ilfracombe Infant and Nursery School~EX34~8JL~p~Ilfracombe~Community school~2~7~Devon~878/2232
+113156~Instow Community Primary and Pre-School~EX39~4LU~p~Bideford~Foundation school~4~11~Devon~878/2233
+113157~Kentisbury Primary School~EX31~4NG~p~Barnstaple~Community school~4~11~Devon~878/2234
+113158~Kings Nympton Community Primary School~EX37~9SP~p~Umberleigh~Foundation school~4~11~Devon~878/2235
+113160~Langtree Community School and Nursery Unit~EX38~8NF~p~Torrington~Community school~2~11~Devon~878/2237
+113162~Monkleigh Primary School~EX39~5JY~p~Bideford~Community school~0~11~Devon~878/2239
+113164~Parkham Primary School~EX39~5PL~p~Bideford~Foundation school~2~11~Devon~878/2241
+113165~St Giles-on-the-Heath Community School~PL15~9SD~p~Launceston~Community school~2~11~Devon~878/2242
+113166~Shebbear Community School~EX21~5SG~p~Beaworthy~Community school~4~11~Devon~878/2243
+113174~Winkleigh Primary School~EX19~8JQ~p~Winkleigh~Foundation school~0~11~Devon~878/2252
+113176~Woolsery Primary School~EX39~5QS~p~Bideford~Foundation school~2~11~Devon~878/2254
+113179~Kingsacre Primary School~EX33~1BQ~p~Braunton~Foundation school~4~11~Devon~878/2257
+113183~Abbotskerswell Primary School~TQ12~5NS~p~Newton Abbot~Community school~4~11~Devon~878/2400
+113185~Bishopsteignton School~TQ14~9RJ~p~Teignmouth~Community school~2~11~Devon~878/2402
+113197~Denbury Primary School~TQ12~6DP~p~Newton Abbot~Community school~2~11~Devon~878/2416
+113198~Doddiscombsleigh Primary School~EX6~7PR~p~Exeter~Foundation school~4~11~Devon~878/2417
+113201~Exminster Community Primary~EX6~8AJ~p~Exeter~Community school~4~11~Devon~878/2420
+113203~Ipplepen Primary School~TQ12~5QL~p~Newton Abbot~Foundation school~4~11~Devon~878/2423
+113207~Loddiswell Primary School~TQ7~4BY~p~Kingsbridge~Community school~4~11~Devon~878/2428
+113209~Decoy Primary School~TQ12~1DH~p~Newton Abbot~Community school~3~11~Devon~878/2431
+113210~Highweek Community Primary and Nursery School~TQ12~1TX~p~Newton Abbot~Community school~2~11~Devon~878/2432
+113216~White Rock Primary School~TQ4~7AW~p~Paignton~Foundation school~2~11~Torbay~880/2439
+113222~Stokeinteignhead School~TQ12~4QE~p~Newton Abbot~Foundation school~4~11~Devon~878/2445
+113223~Stokenham Area Primary School~TQ7~2SJ~p~Kingsbridge~Community school~4~11~Devon~878/2446
+113224~Hazeldown School~TQ14~8SE~p~Teignmouth~Community school~4~11~Devon~878/2448
+113231~Homelands Primary School~TQ1~4NT~p~Torquay~Community school~3~11~Torbay~880/2455
+113233~Watcombe Primary School~TQ2~8NU~p~Torquay~Community school~3~11~Torbay~880/2460
+113234~The Grove School~TQ9~5ED~p~Totnes~Community school~3~11~Devon~878/2461
+113240~Sherwell Valley Primary School~TQ2~6ES~p~Torquay~Community school~2~11~Torbay~880/2469
+113241~Bradley Barton Primary School and Nursery Unit~TQ12~1PR~p~Newton Abbot~Community school~3~11~Devon~878/2472
+113245~Canada Hill Community Primary School~TQ12~6YS~p~Newton Abbot~Community school~4~11~Devon~878/2476
+113251~Hatherleigh Community Primary School~EX20~3JB~p~Okehampton~Community school~4~11~Devon~878/2605
+113253~Horrabridge Primary & Nursery School~PL20~7SZ~p~Yelverton~Foundation school~2~11~Devon~878/2608
+113254~The Erme Primary School~PL21~0AJ~p~Ivybridge~Community school~4~11~Devon~878/2609
+113264~Mary Tavy and Brentor Community Primary School~PL19~9PR~p~Tavistock~Community school~4~11~Devon~878/2622
+113265~Tavistock Primary & Nursery School~PL19~8BX~p~Tavistock~Foundation school~2~11~Devon~878/2623
+113276~College Road Primary School~PL2~1NS~p~Plymouth~Foundation school~5~11~Plymouth~879/2638
+113278~Laira Green Primary School~PL3~6BP~p~Plymouth~Community school~2~11~Plymouth~879/2640
+113297~Pennycross Primary School~PL2~3RL~p~Plymouth~Community school~4~11~Plymouth~879/2670
+113298~Lipson Vale Primary School~PL4~7HW~p~Plymouth~Community school~5~11~Plymouth~879/2671
+113328~Yealmpstone Farm Primary School~PL7~1XQ~p~Plymouth~Community school~4~11~Plymouth~879/2707
+113335~Modbury Primary School~PL21~0RB~p~Ivybridge~Community school~4~11~Devon~878/2715
+113338~Halberton Primary School~EX16~7AT~p~Tiverton~Foundation school~4~11~Devon~878/2718
+113340~Castle Primary School~EX16~6QR~p~Tiverton~Foundation school~4~11~Devon~878/2720
+113341~Two Moors Primary School~EX16~6HH~p~Tiverton~Foundation school~2~11~Devon~878/2721
+113343~Heathcoat Primary School~EX16~5HE~p~Tiverton~Foundation school~3~11~Devon~878/2723
+113347~Brampford Speke Church of England Primary School~EX5~5HE~p~Exeter~Voluntary controlled school~2~11~Devon~878/3001
+113355~Withycombe Raleigh Church of England Primary School~EX8~3BA~p~Exmouth~Voluntary controlled school~4~11~Devon~878/3011
+113357~Kentisbeare Church of England Primary School~EX15~2AD~p~Cullompton~Voluntary controlled school~4~11~Devon~878/3013
+113358~Lympstone Church of England Primary School~EX8~5JY~p~Exmouth~Voluntary controlled school~4~11~Devon~878/3014
+113359~Offwell Church of England Primary School~EX14~9SA~p~Honiton~Voluntary controlled school~4~11~Devon~878/3015
+113360~Payhembury Church of England Primary School~EX14~3HT~p~Exeter~Voluntary controlled school~4~11~Devon~878/3016
+113361~Plymtree Church of England Primary School~EX15~2JU~p~Cullompton~Voluntary controlled school~4~11~Devon~878/3017
+113365~Silverton Church of England Primary School~EX5~4JY~p~Exeter~Voluntary controlled school~2~11~Devon~878/3022
+113367~Stoke Canon Church of England Primary School and Pre-School~EX5~4AS~p~Exeter~Voluntary controlled school~2~11~Devon~878/3024
+113368~Thorverton Church of England Primary School~EX5~5NR~p~Exeter~Voluntary controlled school~4~11~Devon~878/3025
+113369~Uplowman Church of England Primary School~EX16~7DR~p~Tiverton~Voluntary controlled school~4~11~Devon~878/3026
+113376~Goodleigh Church of England Primary School~EX32~7LU~p~Barnstaple~Voluntary controlled school~4~11~Devon~878/3060
+113377~Great Torrington Bluecoat Church of England Primary School~EX38~7NU~p~Torrington~Voluntary controlled school~2~11~Devon~878/3061
+113379~Holsworthy Church of England Primary School~EX22~6HD~p~Holsworthy~Voluntary controlled school~0~11~Devon~878/3063
+113381~Ilfracombe Church of England Junior School~EX34~9LW~p~Ilfracombe~Voluntary controlled school~7~11~Devon~878/3065
+113382~Parracombe Church of England Primary School~EX31~4QJ~p~Barnstaple~Voluntary controlled school~4~11~Devon~878/3066
+113392~Chudleigh Church of England Community Primary School~TQ13~0LS~p~Newton Abbot~Voluntary controlled school~4~11~Devon~878/3105
+113398~Kingskerswell Church of England Primary School~TQ12~5HN~p~Newton Abbot~Voluntary controlled school~4~11~Devon~878/3112
+113399~Malborough with South Huish Church of England Primary School~TQ7~3RN~p~Kingsbridge~Voluntary controlled school~4~11~Devon~878/3114
+113407~St Michael's Church of England Primary School~TQ12~3BQ~p~Newton Abbot~Voluntary controlled school~3~11~Devon~878/3128
+113409~Cornwood Church of England Primary School~PL21~9PZ~p~Ivybridge~Voluntary controlled school~4~11~Devon~878/3152
+113416~Compton CofE Primary School~PL3~5JB~p~Plymouth~Voluntary controlled school~4~11~Plymouth~879/3159
+113417~St Andrew's Cof E VA Primary School~PL1~3AY~p~Plymouth~Voluntary aided school~5~11~Plymouth~879/3160
+113422~Awliscombe Church of England Primary School~EX14~3PJ~p~Honiton~Voluntary aided school~4~11~Devon~878/3300
+113425~St Peter's Church of England Primary School~EX9~6QF~p~Budleigh Salterton~Voluntary aided school~3~11~Devon~878/3304
+113430~The Beacon Church of England (VA) Primary School~EX8~2SR~p~Exmouth~Voluntary aided school~4~11~Devon~878/3309
+113433~Feniton Church of England Primary School~EX14~3EA~p~Honiton~Voluntary aided school~4~11~Devon~878/3312
+113438~Tipton St John Church of England Primary School~EX10~0AG~p~Sidmouth~Voluntary aided school~4~11~Devon~878/3319
+113440~Woodbury Church of England Primary School~EX5~1EA~p~Exeter~Voluntary aided school~4~11~Devon~878/3321
+113445~Pinhoe Church of England Primary School & Nursery~EX4~8PE~p~Exeter~Voluntary aided school~2~11~Devon~878/3328
+113451~Lynton Church of England Primary School~EX35~6AF~p~Lynton~Voluntary aided school~4~11~Devon~878/3455
+113455~Swimbridge Church of England Primary School~EX32~0PJ~p~Barnstaple~Voluntary aided school~4~11~Devon~878/3460
+113463~St Catherine's CofE Primary School~TQ12~6SB~p~Newton Abbot~Voluntary aided school~4~11~Devon~878/3605
+113465~Marldon Church of England Primary School~TQ3~1PD~p~Paignton~Voluntary aided school~4~11~Devon~878/3607
+113478~St Mary's Church of England Primary School~PL8~2AG~p~Plymouth~Voluntary aided school~4~11~Devon~878/3751
+113493~Bickleigh Down Church of England Primary School~PL6~7JW~p~Plymouth~Voluntary aided school~4~11~Devon~878/3768
+113495~Rackenford Church of England Primary School~EX16~8DU~p~Tiverton~Voluntary aided school~4~11~Devon~878/3772
+113512~South Molton Community College~EX36~4LA~s~South Molton~Foundation school~11~16~Devon~878/4057
+113526~The Spires College~TQ1~3PE~s~Torquay~Foundation school~11~18~Torbay~880/4117
+113551~St Cuthbert Mayne School~TQ1~4RN~s~Torquay~Voluntary aided school~11~18~Torbay~880/4601
+113553~St Peter's Church of England Aided School~EX2~5AP~s~Exeter~Voluntary aided school~11~16~Devon~878/4607
+113633~Ellen Tinkham School~EX1~3RW~X~Exeter~Foundation special school~3~19~Devon~878/7002
+113634~Southbrook School~EX2~6JB~X~Exeter~Foundation special school~11~16~Devon~878/7005
+113636~Barley Lane School~EX4~1TA~X~Exeter~Foundation special school~7~16~Devon~878/7008
+113638~Pathfield School~EX31~1JU~X~Barnstaple~Foundation special school~3~19~Devon~878/7021
+113641~Mayfield School~TQ2~8NH~X~Torquay~Community special school~2~19~Torbay~880/7042
+113643~Bidwell Brook School~TQ9~6JU~X~Totnes~Foundation special school~3~19~Devon~878/7044
+113644~Woodlands School~PL6~5ES~X~Plymouth~Foundation special school~2~19~Plymouth~879/7062
+113645~Cann Bridge School~PL6~8EE~X~Plymouth~Community special school~3~19~Plymouth~879/7063
+113648~Brook Green Centre for Learning~PL5~4DZ~X~Plymouth~Community special school~11~16~Plymouth~879/7066
+113650~Longcause Community Special School~PL7~1JB~X~Plymouth~Community special school~4~16~Plymouth~879/7068
+113651~Mill Ford School~PL5~2PY~X~Plymouth~Community special school~3~19~Plymouth~879/7069
+113659~Downlands Community School~DT11~8BG~p~Blandford Forum~Community school~3~11~Dorset~838/2002
+113661~Broadmayne First School and Nursery~DT2~8PH~p~Dorchester~Community school~2~9~Dorset~838/2005
+113663~Cheselbourne Village School~DT2~7NT~p~DORCHESTER~Community school~3~9~Dorset~838/2009
+113669~Hazelbury Bryan Primary School~DT10~2ED~p~Sturminster Newton~Community school~2~11~Dorset~838/2022
+113674~Stower Provost Community School~SP8~5LX~p~Gillingham~Community school~4~11~Dorset~838/2030
+113675~Sturminster Marshall First School~BH21~4AY~p~Wimborne~Community school~4~9~Dorset~838/2032
+113676~William Barnes Primary School~DT10~1BZ~p~Sturminster Newton~Community school~4~11~Dorset~838/2034
+113684~Rushcombe First School~BH21~3PX~p~Wimborne~Community school~4~9~Dorset~838/2050
+113713~Wyke Regis Infant School and Nursery~DT4~9LU~p~Weymouth~Community school~3~7~Dorset~838/2209
+113716~Bincombe Valley Primary School~DT3~6AW~p~Weymouth~Community school~2~11~Dorset~838/2213
+113717~Radipole Primary School~DT3~5HS~p~Weymouth~Community school~4~11~Dorset~838/2214
+113719~Southill Primary School~DT4~9UF~p~Weymouth~Community school~4~11~Dorset~838/2216
+113736~Somerford Primary School~BH23~3AS~p~Christchurch~Community school~4~11~Bournemouth, Christchurch and Poole~839/2243
+113738~Mudeford Community Infants' School~BH23~3HH~p~Christchurch~Community school~4~7~Bournemouth, Christchurch and Poole~839/2245
+113740~Mudeford Junior School~BH23~3HP~p~Christchurch~Community school~7~11~Bournemouth, Christchurch and Poole~839/2247
+113747~The Prince of Wales School~DT1~2HH~p~Dorchester~Community school~2~9~Dorset~838/2262
+113759~Cerne Abbas CofE VC First School~DT2~7LA~p~Dorchester~Voluntary controlled school~3~9~Dorset~838/3009
+113762~Maiden Newton, Greenford Church of England Primary School~DT2~0AX~p~Dorchester~Voluntary controlled school~4~11~Dorset~838/3021
+113777~Broadwindsor Church of England Voluntary Controlled Primary School~DT8~3QL~p~Beaminster~Voluntary controlled school~4~11~Dorset~838/3051
+113787~Wyke Regis Church of England Junior School~DT4~9NU~p~Weymouth~Voluntary controlled school~7~11~Dorset~838/3202
+113789~Burton Church of England Primary School~BH23~7JY~p~Christchurch~Voluntary controlled school~4~11~Bournemouth, Christchurch and Poole~839/3207
+113799~Sticklands Church of England Voluntary Aided Primary School~DT2~0JP~p~Dorchester~Voluntary aided school~5~11~Dorset~838/3321
+113804~Thorner's Church of England School, Litton Cheney~DT2~9AU~p~Dorchester~Voluntary aided school~2~11~Dorset~838/3332
+113807~Parrett and Axe Church of England Voluntary Aided Primary School~DT8~3JQ~p~Beaminster~Voluntary aided school~4~11~Dorset~838/3342
+113809~Salway Ash Church of England Voluntary Aided Primary School~DT6~5JE~p~Bridport~Voluntary aided school~5~11~Dorset~838/3345
+113812~Powerstock Church of England Voluntary Aided Primary School~DT6~3TB~p~Bridport~Voluntary aided school~4~11~Dorset~838/3352
+113815~Symondsbury Church of England Voluntary Aided Primary School~DT6~6HD~p~Bridport~Voluntary aided school~4~11~Dorset~838/3364
+113818~Sandford St Martin's Church of England Voluntary Aided Primary School~BH20~7BN~p~Wareham~Voluntary aided school~4~11~Dorset~838/3372
+113820~Winterbourne Valley Church of England Aided First School~DT2~9LW~p~Dorchester~Voluntary aided school~3~9~Dorset~838/3377
+113841~St Katharine's Church of England Primary School~BH6~4NA~p~Bournemouth~Voluntary aided school~4~11~Bournemouth, Christchurch and Poole~839/3679
+113845~Corpus Christi Catholic Primary School~BH5~2BX~p~Bournemouth~Voluntary aided school~2~11~Bournemouth, Christchurch and Poole~839/3684
+113847~The Priory Church of England Primary School~BH23~1HX~p~Christchurch~Voluntary aided school~4~11~Bournemouth, Christchurch and Poole~839/3690
+113848~St Joseph's Catholic Primary School, Christchurch~BH23~3DA~p~Christchurch~Voluntary aided school~5~11~Bournemouth, Christchurch and Poole~839/3691
+113850~The Abbey CofE VA Primary School, Shaftesbury~SP7~8HQ~p~Shaftesbury~Voluntary aided school~4~11~Dorset~838/3693
+113853~Cranborne Middle School~BH21~5RP~s~Wimborne~Community school~9~13~Dorset~838/4020
+113854~Ferndown Upper School~BH22~9EY~s~Ferndown~Foundation school~13~19~Dorset~838/4022
+113861~West Moors Middle School~BH22~0DA~s~Ferndown~Community school~9~13~Dorset~838/4033
+113863~Lytchett Minster School~BH16~6JD~s~Poole~Foundation school~11~19~Dorset~838/4035
+113884~Beaminster School~DT8~3EP~s~Beaminster~Voluntary controlled school~11~18~Dorset~838/4505
+113888~The Blandford School~DT11~7SQ~s~Blandford Forum~Voluntary controlled school~11~18~Dorset~838/4510
+113893~St Edward's Roman Catholic/Church of England School, Poole~BH15~3HY~s~Poole~Voluntary aided school~11~18~Bournemouth, Christchurch and Poole~839/4610
+113898~St. Walburga's Catholic Primary School~BH9~3BY~p~Bournemouth~Voluntary aided school~4~11~Bournemouth, Christchurch and Poole~839/5200
+113899~Stalbridge Church of England Primary School~DT10~2LP~p~Stalbridge~Foundation school~4~11~Dorset~838/5201
+113901~The Woodroffe School~DT7~3LX~s~Lyme Regis~Foundation school~11~18~Dorset~838/5401
+113955~Winchelsea School~BH12~4LL~X~Poole~Community special school~4~19~Bournemouth, Christchurch and Poole~839/7005
+113956~Beaucroft Foundation School~BH21~2SS~X~Wimborne~Foundation special school~4~19~Dorset~838/5950
+113957~Mountjoy School~DT8~3HB~X~Beaminster~Community special school~4~19~Dorset~838/7007
+113960~Westfield Arts College~DT3~6AA~X~Weymouth~Foundation special school~4~19~Dorset~838/5953
+113961~Linwood School~BH9~1AJ~X~Bournemouth~Community special school~2~19~Bournemouth, Christchurch and Poole~839/7012
+113965~Yewstock School~DT10~1EW~X~Sturminster Newton~Community special school~2~19~Dorset~838/7019
+113970~Oxhill Nursery School~DH9~7LR~n~Stanley~Local authority nursery school~2~4~County Durham~840/1014
+113971~Wingate Community Nursery School~TS28~5BD~n~Wingate~Local authority nursery school~2~4~County Durham~840/1016
+113972~Aclet Close Nursery School~DL14~6PX~n~Bishop Auckland~Local authority nursery school~0~4~County Durham~840/1018
+113975~Seaham Harbour Nursery School~SR7~7NN~n~Seaham~Local authority nursery school~2~5~County Durham~840/1023
+113976~Etherley Lane Nursery School~DL14~7RF~n~Bishop Auckland~Local authority nursery school~2~4~County Durham~840/1024
+113977~Langley Moor Nursery School~DH7~8LL~n~Durham~Local authority nursery school~2~5~County Durham~840/1025
+113982~Borough Road Nursery School~DL1~1SG~n~Darlington~Local authority nursery school~2~5~Darlington~841/1030
+113983~George Dent Nursery School~DL3~7PY~n~Darlington~Local authority nursery school~2~5~Darlington~841/1031
+113985~Beechdale Nursery School~DH8~6AY~n~Consett~Local authority nursery school~3~5~County Durham~840/1033
+113986~Horden Nursery School~SR8~4TB~n~Peterlee~Local authority nursery school~2~5~County Durham~840/1035
+113989~Rosemary Lane Nursery School~SR8~3BQ~n~Peterlee~Local authority nursery school~2~5~County Durham~840/1038
+113991~Tudhoe Moor Nursery School~DL16~6EX~n~Spennymoor~Local authority nursery school~0~5~County Durham~840/1040
+113992~The Woodlands~DL17~8AN~A~Ferryhill~Pupil referral unit~6~16~County Durham~840/1100
+113993~Ropery Walk Primary School~SR7~7JZ~p~Seaham~Community school~4~11~County Durham~840/2000
+113998~Westlea Primary School~SR7~8JU~p~Seaham~Community school~3~11~County Durham~840/2043

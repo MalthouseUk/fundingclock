@@ -1,0 +1,167 @@
+134003~St Mark's Church of England Academy~CR4~1SF~s~Mitcham~Academy sponsor led~11~18~Merton~315/6906
+134009~Larmenier & Sacred Heart Catholic Primary School~W6~7BL~p~London~Voluntary aided school~3~11~Hammersmith and Fulham~205/3649
+134028~Ordsall Primary School~DN22~7SL~p~Retford~Community school~3~11~Nottinghamshire~891/3772
+134041~Gatton (VA) Primary School~SW17~0DS~p~London~Voluntary aided school~4~11~Wandsworth~212/2005
+134042~Oriel High School~RH10~7XW~s~Crawley~Community school~11~18~West Sussex~938/4003
+134043~Necton VA Primary School~PE37~8HT~p~Swaffham~Voluntary aided school~3~11~Norfolk~926/2001
+134057~The Discovery School~ME19~4GJ~p~West Malling~Community school~4~11~Kent~886/2065
+134065~Springfield Primary School~CM1~6XW~p~Chelmsford~Community school~4~11~Essex~881/2020
+134073~Giles Brook Primary School~MK4~3GB~p~Milton Keynes~Community school~3~11~Milton Keynes~826/3376
+134076~Whinney Banks Primary School~TS5~4QQ~p~Middlesbrough~Community school~2~11~Middlesbrough~806/2002
+134080~Conifers Primary School~DT4~0QF~p~Weymouth~Community school~4~11~Dorset~838/3408
+134094~Mapledene Primary School~B26~3XE~p~Birmingham~Community school~4~11~Birmingham~330/2004
+134098~Kings Heath Primary School~B14~7AJ~p~Birmingham~Community school~3~11~Birmingham~330/2005
+134099~Wheelers Lane Primary School~B13~0SF~p~Birmingham~Community school~3~11~Birmingham~330/2011
+134102~James Watt Primary School~B21~0RE~p~Birmingham~Community school~3~11~Birmingham~330/2015
+134108~The Surrey Teaching Centre~KT20~5RU~A~Tadworth~Pupil referral unit~2~18~Surrey~936/1120
+134127~Oswaldtwistle School~BB5~3DA~A~Accrington~Pupil referral unit~11~16~Lancashire~888/1113
+134130~Shaftesbury High School~PR7~3NQ~A~Chorley~Pupil referral unit~11~16~Lancashire~888/1116
+134151~St Francis CofE Primary School~SN25~1UH~p~Swindon~Voluntary aided school~3~11~Swindon~866/3460
+134155~Ramridge Primary School~LU2~9AH~p~Luton~Community school~3~11~Luton~821/2006
+134159~Merit Hospital School and Medical Pupil Referral Unit~ST2~9JA~A~Stoke-on-Trent~Pupil referral unit~4~18~Stoke-on-Trent~861/1111
+134160~Malmesbury Primary School~E3~2AB~p~London~Community school~3~11~Tower Hamlets~211/2005
+134185~Orchard Primary School~DA14~6LW~p~Sidcup~Community school~3~11~Bexley~303/2019
+134187~Westoe Crown Primary School~NE33~3NS~p~South Shields~Community school~3~11~South Tyneside~393/2001
+134190~Heart of the Forest Community Special School~GL16~7EJ~X~Coleford~Community special school~4~19~Gloucestershire~916/7025
+134195~Manchester Mesivta School~M25~0PH~s~Prestwich~Voluntary aided school~11~18~Bury~351/4005
+134210~Childwall Valley Primary School~L25~1NW~p~Liverpool~Community school~4~11~Liverpool~341/2001
+134211~Mawsley Primary School~NN14~1GZ~p~Kettering~Community school~4~11~North Northamptonshire~940/2029
+134214~Valley Primary School and Nursery~CA28~8DA~p~Whitehaven~Community school~3~11~Cumberland~942/3661
+134217~Petts Hill Primary School~UB5~4HB~p~Northolt~Community school~3~11~Ealing~307/3511
+134220~Broadfield Community Primary School~OL16~1QT~p~Rochdale~Community school~3~11~Rochdale~354/2001
+134222~City of London Academy (Southwark)~SE1~5LA~s~London~Academy sponsor led~11~19~Southwark~210/6905
+134223~The King's Academy~TS8~0GA~s~Middlesbrough~Academy sponsor led~11~18~Middlesbrough~806/6906
+134224~Manchester Academy~M14~4PX~s~Manchester~Academy sponsor led~11~16~Manchester~352/6905
+134225~Harris Academy Peckham~SE15~5DZ~s~London~Academy sponsor led~11~16~Southwark~210/6906
+134226~Harris Lowe Academy Willesden~NW10~3ST~s~London~Academy sponsor led~11~18~Brent~304/6905
+134229~Fortuna School~LN6~0FB~x~Lincoln~Community special school~4~11~Lincolnshire~925/7031
+134230~Sea View Primary School~NE34~7TD~p~South Shields~Community school~4~11~South Tyneside~393/2002
+134237~SS Osmund and Andrew's R.C. Primary School~BL2~6NW~p~Bolton~Voluntary aided school~3~11~Bolton~350/3371
+134241~Knowle West Early Years Centre~BS4~1NN~n~Bristol~Local authority nursery school~2~4~Bristol~801/1012
+134245~St. Margaret's Anfield Church of England Primary School~L6~4BX~p~Liverpool~Voluntary controlled school~3~11~Liverpool~341/2004
+134249~The Oaks Community Primary School~CH65~9EX~p~Ellesmere Port~Community school~4~11~Cheshire West and Chester~896/2013
+134250~All Saints' Catholic Voluntary Aided Primary School~L4~2QG~p~Liverpool~Voluntary aided school~2~11~Liverpool~341/2006
+134253~Djanogly City Academy~NG7~6ND~s~Nottingham~Academy sponsor led~11~19~Nottingham~892/6905
+134260~The St Aubyn Centre Education Department~CO4~5HG~A~Colchester~Pupil referral unit~13~18~Essex~881/1108
+134273~Normand Croft Community School for Early Years and Primary Education~W14~9PA~p~London~Community school~2~11~Hammersmith and Fulham~205/3650
+134274~New River College Medical~N1~0TJ~A~London~Pupil referral unit~5~16~Islington~206/1110
+134279~West Heath Primary School~B38~8HU~p~Birmingham~Community school~4~11~Birmingham~330/2019
+134283~Alder Community High School~SK14~5NJ~s~Hyde~Community school~11~16~Tameside~357/4006
+134297~Landgate School, Bryn~WN4~0EP~X~Wigan~Community special school~4~19~Wigan~359/7001
+134305~Rolleston Primary School~LE2~9PT~p~Leicester~Community school~3~11~Leicester~856/2388
+134307~Starks Field Primary School~N9~9SJ~p~London~Community school~3~11~Enfield~308/2094
+134311~Oasis Academy Enfield~EN3~7XH~s~Enfield~Academy sponsor led~11~18~Enfield~308/6905
+134314~St Mary Magdalene Academy~N7~8PG~b~London~Academy sponsor led~4~19~Islington~206/6905
+134317~Rufford Park Primary School~LS19~7QR~p~Leeds~Foundation school~3~11~Leeds~383/2002
+134318~St Bernadette's Catholic Primary School~MK10~9PH~p~Milton Keynes~Voluntary aided school~3~11~Milton Keynes~826/3383
+134321~The Bridge School~WA7~1PW~A~Runcorn~Pupil referral unit~11~16~Halton~876/1100
+134336~Kingsmead Primary School~CW9~8WA~p~Northwich~Community school~4~11~Cheshire West and Chester~896/3802
+134343~Springwell Park Community Primary School~L20~6PG~p~Bootle~Community school~2~11~Sefton~343/3378
+134353~St Lukes CofE Primary School~WS11~1HN~p~Cannock~Voluntary controlled school~3~11~Staffordshire~860/3492
+134366~Redbridge Alternative Provision~IG6~1PU~A~Ilford~Pupil referral unit~5~16~Redbridge~317/1101
+134369~Alec Reed Academy~UB5~5LQ~b~Northolt~Academy sponsor led~3~19~Ealing~307/6905
+134371~Rimrose Hope CofE Primary School~L21~1AD~p~Liverpool~Voluntary controlled school~2~11~Sefton~343/3385
+134373~The Compass~DT4~0QU~A~Weymouth~Pupil referral unit~5~16~Dorset~838/1105
+134374~Christchurch Learning Centre~BH23~1PJ~A~Christchurch~Pupil referral unit~11~16~Bournemouth, Christchurch and Poole~839/1106
+134376~Ossett South Parade Primary~WF5~0DZ~p~Wakefield~Community school~3~11~Wakefield~384/3341
+134390~Tuition, Medical and Behaviour Support Service~SY1~4RG~A~Shrewsbury~Pupil referral unit~4~16~Shropshire~893/1100
+134407~Drighlington Primary School~BD11~1JY~p~Bradford~Community school~3~11~Leeds~383/3921
+134423~Bow Brickhill CofE VA Primary School~MK17~9JT~p~Milton Keynes~Voluntary aided school~4~11~Milton Keynes~826/3384
+134426~Howes Community Primary School~CV3~5EH~p~Coventry~Community school~3~11~Coventry~331/3437
+134473~Cragside CofE Controlled Primary School~NE23~6LW~p~Cramlington~Voluntary controlled school~4~11~Northumberland~929/3918
+134476~St Peters CofE Primary School~B17~0BE~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3428
+134479~Sacred Heart RC Primary School~M18~7NJ~p~Manchester~Voluntary aided school~3~11~Manchester~352/3505
+134507~The Orchard School~SW2~3NE~p~London~Voluntary aided school~4~11~Lambeth~208/3642
+134513~Hollybush Primary~LS13~2JJ~p~Leeds~Community school~3~11~Leeds~383/3922
+134515~Downsview Community Primary School~BR8~8AU~p~Swanley~Community school~4~11~Kent~886/3896
+134525~Avenue Centre for Education~LU1~3NJ~A~Luton~Pupil referral unit~11~16~Luton~821/1102
+134532~Wessington Primary School~NE38~7PY~p~Washington~Community school~2~11~Sunderland~394/3332
+134597~Ealing Primary Centre~UB6~8QJ~a~London~Pupil referral unit~5~11~Ealing~307/1104
+134598~St Francis of Assisi Catholic Primary School~WN8~9AZ~p~Skelmersdale~Voluntary aided school~2~11~Lancashire~888/3998
+134599~Woodland Community Primary School~WN8~6QH~p~Skelmersdale~Community school~3~11~Lancashire~888/3996
+134603~Brookfield Park Primary School~WN8~8EH~p~Skelmersdale~Community school~2~11~Lancashire~888/3995
+134621~Fairfield Primary School~TS19~7PW~p~Stockton-on-Tees~Community school~3~11~Stockton-on-Tees~808/3393
+134623~Highfields College~SK5~8DR~A~Stockport~Pupil referral unit~11~16~Stockport~356/1103
+134625~The Rose School~BB11~4DT~X~Burnley~Community special school~11~16~Lancashire~888/7111
+134635~New Regent's College~N1~7RD~A~London~Pupil referral unit~5~16~Hackney~204/1103
+134646~Ladybridge High School~BL3~4NG~s~Bolton~Community school~11~16~Bolton~350/4805
+134652~Chiltern Primary School~RG22~5BB~p~Basingstoke~Community school~4~11~Hampshire~850/3199
+134657~Seaham Trinity Primary School~SR7~7SP~p~Seaham~Community school~3~11~County Durham~840/3524
+134658~Childwall Abbey School~L16~5EY~X~Liverpool~Community special school~11~19~Liverpool~341/7069
+134659~Moorside Community Primary School~HX2~8AP~p~Halifax~Community school~3~11~Calderdale~381/3332
+134661~Carr Mill Primary School~WA11~7PQ~p~St Helens~Community school~3~11~St. Helens~342/3828
+134662~The Oaks Secondary School~DL16~7DB~X~Spennymoor~Community special school~11~19~County Durham~840/7033
+134663~Evergreen Primary School~DL14~6LS~x~Bishop Auckland~Community special school~2~11~County Durham~840/7034
+134666~Chase View Community Primary School~WS15~1NE~p~Rugeley~Community school~2~11~Staffordshire~860/3494
+134674~West Exe Nursery School - Exeter Nursery Schools Federation~EX4~1HL~n~Exeter~Local authority nursery school~2~5~Devon~878/1008
+134677~Woodcroft Primary School~HA8~0QF~p~EDGWARE~Community school~2~11~Barnet~302/3518
+134680~Chestnuts Primary School~N15~3AS~p~London~Foundation school~3~11~Haringey~309/3511
+134681~North Harringay Primary School~N8~0NU~p~London~Foundation school~3~11~Haringey~309/3512
+134693~Mossbourne Community Academy~E5~8JY~s~London~Academy sponsor led~11~18~Hackney~204/6905
+134694~Tor School~BA6~9NS~A~Glastonbury~Pupil referral unit~5~16~Somerset~933/1109
+134701~Beechwood Primary School~LU4~9RD~p~Luton~Community school~3~11~Luton~821/3363
+134705~South Bank Community Primary School~TS6~6SY~p~Middlesbrough~Foundation school~3~11~Redcar and Cleveland~807/3394
+134732~Manorfield Primary and Nursery School~RH6~8AL~p~Horley~Community school~2~11~Surrey~936/3937
+134734~Cadland Primary School~SO45~2HW~p~Holbury~Community school~4~11~Hampshire~850/3667
+134739~Beckstone Primary School~CA14~5PX~p~Workington~Community school~3~11~Cumberland~942/3662
+134740~The Pines School~RG12~7WX~p~Bracknell~Community school~3~11~Bracknell Forest~867/3357
+134742~Westfield Community School~WN5~9XN~p~Wigan~Community school~3~11~Wigan~359/3437
+134745~Willenhall Community Primary School~CV3~3DB~p~Coventry~Community school~3~11~Coventry~331/3438
+134751~Pipworth Community Primary School~S2~1AA~p~Sheffield~Community school~3~11~Sheffield~373/3433
+134758~Willow Vale School~TA1~2JD~A~Taunton~Pupil referral unit~5~16~Somerset~933/1115
+134759~The Grove Partnership~OL1~4HX~A~Oldham~Pupil referral unit~10~16~Oldham~353/1100
+134765~Pilgrim Pathways School~CB21~5EE~A~Cambridge~Pupil referral unit~5~18~Cambridgeshire~873/1105
+134766~Ancora House School~CH2~1BQ~A~Chester~Pupil referral unit~11~18~Cheshire West and Chester~896/1103
+134768~Sycamore Short Stay School~DY1~3QE~A~Dudley~Pupil referral unit~5~15~Dudley~332/1104
+134773~St Joseph's Catholic and CofE (VA) Primary School~S43~3LY~p~Chesterfield~Voluntary aided school~3~11~Derbyshire~830/3549
+134776~Kingslea Primary School~RH13~5PS~p~Horsham~Community school~4~11~West Sussex~938/3365
+134779~Woodley Primary School~SK6~1LH~p~Stockport~Community school~3~11~Stockport~356/3525
+134783~Meadowfield School~ME10~4NL~X~SITTINGBOURNE~Foundation special school~4~19~Kent~886/7072
+134784~Higher Failsworth Primary School~M35~9EA~p~Oldham~Community school~3~11~Oldham~353/3504
+134789~St Herbert's CofE (VA) Primary and Nursery School~CA12~4HZ~p~Keswick~Voluntary aided school~3~11~Cumberland~942/3663
+134791~Buckingham Park Primary School~BN43~5UD~p~Shoreham-by-Sea~Community school~4~11~West Sussex~938/3370
+134798~London Academy~HA8~8DE~b~Edgware~Academy sponsor led~4~19~Barnet~302/6905
+134813~Park View School~NE34~0QA~X~South Shields~Community special school~11~16~South Tyneside~393/7006
+134814~Northampton Academy~NN3~8NH~s~Northampton~Academy sponsor led~11~18~West Northamptonshire~941/6905
+134815~The Elms Academy~SW4~9ET~s~London~Academy sponsor led~11~18~Lambeth~208/6905
+134840~Clifton Primary School~B12~8NX~p~Birmingham~Community school~3~11~Birmingham~330/3432
+134841~Dovecote Primary and Nursery School~NG11~8EY~p~Nottingham~Community school~3~11~Nottingham~892/3323
+134842~Greenfields Community School~NG2~2JE~p~Nottingham~Community school~3~11~Nottingham~892/3324
+134844~Lanterns Nursery School and Extended Services~SO22~6AJ~n~Winchester~Local authority nursery school~2~5~Hampshire~850/1005
+134846~Ashley College~HA9~8NP~A~Wembley~Pupil referral unit~5~18~Brent~304/1110
+134857~Greenfields Community Primary School~ME15~8DF~p~Maidstone~Community school~2~11~Kent~886/3898
+134859~Devon Hospitals' Short Stay School~EX2~5DW~A~Exeter~Pupil referral unit~5~16~Devon~878/1110
+134865~Lansbury Bridge School~WA9~1TB~X~St Helens~Community special school~4~14~St. Helens~342/7008
+134867~Oakfield Primary School~DN16~3JF~p~Scunthorpe~Community school~3~11~North Lincolnshire~813/3508
+134870~The Hope Service~GU2~9RS~A~Guildford~Pupil referral unit~11~18~Surrey~936/1122
+134872~The Acorns School~L39~4QX~A~Ormskirk~Pupil referral unit~11~16~Lancashire~888/1118
+134880~Burton PRU~DE15~0HR~A~Burton-on-Trent~Pupil referral unit~11~16~Staffordshire~860/1111
+134883~Moorfield Primary School~SK7~5HP~p~Stockport~Community school~4~11~Stockport~356/3526
+134884~West Specialist Inclusive Learning Centre~LS28~6HL~X~Pudsey~Community special school~2~19~Leeds~383/7074
+134894~The Vine Inter-Church Primary School~CB23~6DY~p~Cambourne~Voluntary aided school~4~11~Cambridgeshire~873/3389
+134896~Sompting Village Primary School~BN15~0BU~p~Lancing~Community school~4~11~West Sussex~938/3368
+134897~The Arches Community Primary School~CH1~5EZ~p~Chester~Community school~4~11~Cheshire West and Chester~896/3804
+134903~Rye Oak Primary School~SE15~3PD~p~London~Community school~2~11~Southwark~210/3670
+134904~Fairview Community Primary School~ME8~0NU~p~Gillingham~Community school~3~11~Medway~887/3759
+134913~Great Preston VC CofE Primary School~LS26~8AR~p~Leeds~Voluntary controlled school~3~11~Leeds~383/3925
+134917~St Keyna Primary School~BS31~2JP~p~Bristol~Community school~3~11~Bath and North East Somerset~800/3448
+134919~New Directions~E16~2LS~A~London~Pupil referral unit~14~16~Newham~316/1101
+134924~Kingsbury Primary School~B78~2HW~p~Tamworth~Community school~4~11~Warwickshire~937/3596
+134929~St John's CofE School~HA7~3FD~p~Stanmore~Voluntary aided school~2~11~Harrow~310/3511
+134937~Granta School~CB21~4NN~X~Cambridge~Community special school~2~19~Cambridgeshire~873/7025
+134945~Romsey Primary School & Nursery~SO51~7PH~p~Romsey~Community school~3~11~Hampshire~850/3668
+134958~Mile Cross Primary School~NR3~2QU~p~Norwich~Community school~3~11~Norfolk~926/3424
+134960~Catton Grove Primary School~NR3~3TP~p~Norwich~Community school~2~11~Norfolk~926/3425
+134964~Recreation Road Infant School~NR2~3PA~p~Norwich~Community school~5~7~Norfolk~926/3428
+134965~Lakenham Primary School~NR1~2HL~p~Norwich~Foundation school~3~11~Norfolk~926/3429
+134970~Inspired Pathways~CV6~2HD~A~Coventry~Pupil referral unit~11~16~Coventry~331/1107
+134971~Laleham Gap School~CT12~6FH~X~Ramsgate~Foundation special school~4~18~Kent~886/7073
+134972~Castle School, Cambridge~CB4~2EE~X~Cambridge~Community special school~2~19~Cambridgeshire~873/7026
+134977~Wylye Valley Church of England Voluntary Aided Primary School~BA12~0PN~p~Warminster~Voluntary aided school~5~11~Wiltshire~865/3465
+134979~Orchard Park Community Primary School~CB4~2GR~p~Cambridge~Community school~4~11~Cambridgeshire~873/3390
+134987~Highcliffe St Mark Primary School~BH23~5AZ~p~Christchurch~Foundation school~3~11~Bournemouth, Christchurch and Poole~839/3699
+134989~Pendle Vale College~BB9~8LF~s~Nelson~Community school~11~16~Lancashire~888/4799
+134991~Appletree Nursery School~LA1~5QB~n~Lancaster~Local authority nursery school~0~4~Lancashire~888/1049
+134993~Sandwell Academy~B71~4LG~s~West Bromwich~Academy sponsor led~11~18~Sandwell~333/6905
+134994~Shuttleworth College~BB12~8ST~s~Burnley~Foundation school~11~16~Lancashire~888/4801
+134996~Sir John Thursby Community College~BB10~2AT~s~Burnley~Foundation school~11~16~Lancashire~888/4803

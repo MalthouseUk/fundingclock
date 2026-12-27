@@ -1,0 +1,322 @@
+114002~Lumley Junior School~DH3~4JJ~p~Chester le Street~Community school~7~11~County Durham~840/2107
+114003~Lumley Infant and Nursery School~DH3~4JL~p~Chester le Street~Community school~2~7~County Durham~840/2108
+114004~West Pelton Primary School~DH9~6SQ~p~Stanley~Community school~2~11~County Durham~840/2114
+114005~Nettlesworth Primary School~DH2~3PF~p~Chester le Street~Community school~4~11~County Durham~840/2116
+114008~Red Rose Primary School~DH3~3NA~p~Chester le Street~Community school~3~11~County Durham~840/2125
+114012~Cestria Primary School~DH3~3PZ~p~Chester le Street~Community school~2~11~County Durham~840/2133
+114018~Bournmoor Primary School~DH4~6HF~p~Houghton le Spring~Community school~3~11~County Durham~840/2146
+114020~Cotherstone Primary School~DL12~9QB~p~Barnard Castle~Community school~3~11~County Durham~840/2185
+114033~Stanley Burnside Primary School~DH9~6QP~p~Stanley~Community school~2~11~County Durham~840/2232
+114035~Burnopfield Primary School~NE16~6PT~p~Newcastle-upon-Tyne~Community school~2~11~County Durham~840/2234
+114038~Shotley Bridge Primary School~DH8~0ES~p~Consett~Community school~2~11~County Durham~840/2257
+114039~Leadgate Primary School - Split Site~DH8~7RH~p~Consett~Community school~2~11~County Durham~840/2259
+114046~The Grove Primary School~DH8~8AP~p~Consett~Community school~2~11~County Durham~840/2269
+114047~Delves Lane Primary School~DH8~7ES~p~Consett~Community school~2~11~County Durham~840/2272
+114051~Consett Junior School~DH8~6AY~p~Consett~Community school~7~11~County Durham~840/2277
+114052~Consett Infant School~DH8~6AF~p~Consett~Community school~4~7~County Durham~840/2278
+114053~Hamsterley Primary School~DL13~3QF~p~Bishop Auckland~Community school~4~11~County Durham~840/2301
+114055~Tow Law Millennium Primary School~DL13~4LF~p~Bishop Auckland~Community school~3~11~County Durham~840/2307
+114056~Crook Primary School~DL15~8QG~p~Crook~Community school~2~11~County Durham~840/2308
+114059~Stanley (Crook) Primary School~DL15~9AN~p~Crook~Community school~4~11~County Durham~840/2313
+114060~Sunnybrow Primary School~DL15~0LT~p~Crook~Community school~2~11~County Durham~840/2316
+114062~Frosterley Primary School~DL13~2SN~p~Bishop Auckland~Community school~3~11~County Durham~840/2319
+114064~St John's Chapel Primary School~DL13~1QH~p~Bishop Auckland~Community school~2~11~County Durham~840/2322
+114065~Wearhead Primary School~DL13~1BN~p~Bishop Auckland~Community school~2~11~County Durham~840/2324
+114066~Willington Primary School~DL15~0EQ~p~Crook~Community school~2~11~County Durham~840/2326
+114068~Wolsingham Primary School~DL13~3ET~p~Bishop Auckland~Community school~3~11~County Durham~840/2329
+114069~Oakley Cross Primary School and Nursery~DL14~9UD~p~Bishop Auckland~Community school~2~11~County Durham~840/2330
+114070~Byers Green Primary School~DL16~7PN~p~Spennymoor~Community school~4~11~County Durham~840/2351
+114074~Kirk Merrington Primary School~DL16~7JB~p~Spennymoor~Community school~4~11~County Durham~840/2361
+114075~Cassop Primary School~DH6~4RA~p~Durham~Community school~3~11~County Durham~840/2362
+114078~Ferryhill Station Primary School~DL17~0DB~p~Ferryhill~Community school~2~11~County Durham~840/2368
+114079~West Cornforth Primary School~DL17~9HP~p~Ferryhill~Community school~2~11~County Durham~840/2370
+114080~Coxhoe Primary School~DH6~4EJ~p~Durham~Community school~4~11~County Durham~840/2372
+114086~Dean Bank Primary and Nursery School~DL17~8PP~p~Ferryhill~Community school~3~11~County Durham~840/2385
+114091~Springmoor Grange School~DL16~6SQ~p~Spennymoor~Community school~2~11~County Durham~840/2394
+114096~Broom Cottages Primary & Nursery School~DL17~8AN~p~Ferryhill~Community school~3~11~County Durham~840/2400
+114097~Etherley Lane Primary School~DL14~7RB~p~Bishop Auckland~Community school~4~11~County Durham~840/2401
+114099~Ramshaw Primary School~DL14~9SD~p~Bishop Auckland~Community school~4~11~County Durham~840/2409
+114102~Butterknowle Primary School~DL13~5PB~p~Bishop Auckland~Community school~3~11~County Durham~840/2413
+114103~Escomb Primary School~DL14~7SR~p~Bishop Auckland~Community school~3~11~County Durham~840/2417
+114106~Thornhill Primary School~DL4~1ES~p~Shildon~Community school~4~11~County Durham~840/2423
+114107~Toft Hill Primary School~DL14~0JA~p~Bishop Auckland~Community school~4~11~County Durham~840/2426
+114108~Woodland Primary School~DL13~5RF~p~Bishop Auckland~Community school~3~11~County Durham~840/2428
+114110~Cockton Hill Junior School~DL14~6HW~p~Bishop Auckland~Community school~7~11~County Durham~840/2433
+114111~Cockton Hill Infant School~DL14~6HW~p~Bishop Auckland~Community school~2~7~County Durham~840/2434
+114113~Timothy Hackworth Primary School~DL4~1HN~p~Shildon~Community school~2~11~County Durham~840/2438
+114114~Cockfield Primary School~DL13~5EN~p~Bishop Auckland~Community school~2~11~County Durham~840/2440
+114115~Montalbo Nursery & Primary School~DL12~8TN~p~Barnard Castle~Community school~3~11~County Durham~840/2442
+114120~Langley Moor Primary School~DH7~8LL~p~Durham~Community school~4~11~County Durham~840/2455
+114122~Witton Gilbert Primary School~DH7~6TF~p~Durham~Community school~4~11~County Durham~840/2462
+114125~Pittington Primary School~DH6~1AF~p~DURHAM~Community school~2~11~County Durham~840/2470
+114126~Ludworth Primary School~DH6~1LZ~p~Durham~Community school~2~11~County Durham~840/2472
+114127~Sherburn Primary School~DH6~1DU~p~Durham~Community school~3~11~County Durham~840/2473
+114128~West Rainton Primary School~DH4~6RN~p~Houghton le Spring~Community school~2~11~County Durham~840/2475
+114129~Bearpark Primary School~DH7~7AU~p~Durham~Community school~2~11~County Durham~840/2477
+114130~Neville's Cross Primary School and Nursery~DH1~4JG~p~Durham~Community school~2~11~County Durham~840/2481
+114134~Durham Newton Hall Infants' School~DH1~5LP~p~Durham~Community school~3~7~County Durham~840/2488
+114139~Belmont Cheveley Park Primary School~DH1~2TX~p~Durham~Community school~3~11~County Durham~840/2498
+114140~Laurel Avenue Community Primary School~DH1~2EY~p~Durham~Community school~2~11~County Durham~840/2499
+114143~Hesleden Primary School~TS27~4PT~p~Hartlepool~Community school~2~11~County Durham~840/2509
+114147~Wheatley Hill Community Primary School~DH6~3RQ~p~Durham~Community school~2~11~County Durham~840/2526
+114150~Cotsford Primary School~SR8~4EH~p~Peterlee~Community school~4~11~County Durham~840/2532
+114152~Shotton Primary School~DH6~2JP~p~Shotton Colliery~Community school~3~11~County Durham~840/2536
+114154~Acre Rigg Infant School~SR8~2DU~p~Peterlee~Community school~2~7~County Durham~840/2540
+114159~Sedgefield Primary School~TS21~2BJ~p~Stockton-on-Tees~Community school~3~11~County Durham~840/2563
+114183~Red Hall Primary School~DL1~2ST~p~Darlington~Community school~2~11~Darlington~841/2669
+114189~Byerley Park Primary School~DL5~7LE~p~Newton Aycliffe~Community school~4~11~County Durham~840/2706
+114197~Yohden Primary School~SR8~4HP~p~Peterlee~Community school~2~11~County Durham~840/2733
+114198~Howletch Lane Primary School~SR8~2NQ~p~Peterlee~Community school~2~11~County Durham~840/2734
+114201~Blackhall Primary School~TS27~4NA~p~Hartlepool~Community school~2~11~County Durham~840/2737
+114207~Sugar Hill Primary School~DL5~5NU~p~Newton Aycliffe~Community school~3~11~County Durham~840/2743
+114208~Roseberry Primary and Nursery School~DH2~1NP~p~Chester le Street~Community school~2~11~County Durham~840/2744
+114209~Bullion Lane Primary School~DH2~2DP~p~Chester le Street~Community school~2~11~County Durham~840/2745
+114210~Easington Colliery Primary School~SR8~3DJ~p~Peterlee~Community school~3~11~County Durham~840/2746
+114211~Durham Gilesgate Primary School~DH1~1PH~p~Durham~Community school~2~11~County Durham~840/2747
+114213~Chester-Le-Street CofE (Controlled) Primary School~DH2~2JT~p~Chester le Street~Voluntary controlled school~0~11~County Durham~840/3031
+114214~Ebchester CofE Primary School~DH8~0QB~p~Consett~Voluntary controlled school~3~11~County Durham~840/3063
+114216~St Stephen's Church of England Primary School~DL15~0QH~p~Crook~Voluntary controlled school~3~11~County Durham~840/3085
+114220~St Anne's CofE Primary School~DL14~6LS~p~Bishop Auckland~Voluntary controlled school~3~11~County Durham~840/3123
+114226~Staindrop CofE (Controlled) Primary School~DL2~3NL~p~Darlington~Voluntary controlled school~3~11~County Durham~840/3141
+114227~Belmont CofE (Controlled) Primary School~DH1~2AG~p~Durham~Voluntary controlled school~2~11~County Durham~840/3161
+114228~St Oswald's Church of England Aided Primary and Nursery School~DH1~3DQ~p~Durham~Voluntary aided school~2~11~County Durham~840/3165
+114229~Shincliffe CofE (Controlled) Primary School~DH1~2PN~p~Durham~Voluntary controlled school~4~11~County Durham~840/3167
+114230~St Margaret's Church of England Primary School~DH1~4QB~p~Durham~Voluntary controlled school~4~11~County Durham~840/3168
+114237~Bowes Hutchinson's CofE (Aided) School~DL12~9LG~p~Barnard Castle~Voluntary aided school~2~11~County Durham~840/3303
+114267~St Francis Horndale CofE Primary School~DL5~7HB~p~Newton Aycliffe~Voluntary aided school~3~11~County Durham~840/3472
+114274~Blue Coat CofE (Aided) Junior School~DH1~5LP~p~Durham~Voluntary aided school~7~11~County Durham~840/3491
+114276~St Joseph's Catholic Primary School, Murton~SR7~9RD~p~Seaham~Voluntary aided school~2~11~County Durham~840/3501
+114285~St John's Church of England Aided Primary School, Shildon~DL4~2EQ~p~Shildon~Voluntary aided school~3~11~County Durham~840/3513
+114308~Belmont Community School~DH1~2AG~s~Durham~Community school~11~16~County Durham~840/4185
+114312~Durham Johnston Comprehensive School~DH1~4SU~s~Durham~Community school~11~18~County Durham~840/4200
+114337~Elemore Hall School~DH6~1QD~X~Durham~Community special school~11~16~County Durham~840/7006
+114340~Croft Community School~DH9~8PR~X~Stanley~Community special school~4~16~County Durham~840/7013
+114341~Walworth School~DL5~7LP~x~Newton Aycliffe~Community special school~4~11~County Durham~840/7014
+114345~Villa Real School~DH8~6BH~X~Consett~Community special school~2~19~County Durham~840/7028
+114349~Durham Trinity School & Sports College~DH1~5WB~X~Durham~Community special school~2~19~County Durham~840/7032
+114350~Tarnerland Nursery School~BN2~0GR~n~Brighton~Local authority nursery school~2~5~Brighton and Hove~846/1001
+114351~Royal Spa Nursery School~BN2~0BT~n~Brighton~Local authority nursery school~2~5~Brighton and Hove~846/1002
+114366~Downs Junior School~BN1~6ED~p~Brighton~Community school~7~11~Brighton and Hove~846/2009
+114367~Downs Infant School~BN1~6JA~p~Brighton~Community school~5~7~Brighton and Hove~846/2010
+114368~Hertford Primary School~BN1~7FP~p~Brighton~Community school~4~11~Brighton and Hove~846/2017
+114372~Patcham Junior School~BN1~8TA~p~Brighton~Community school~7~11~Brighton and Hove~846/2021
+114373~Patcham Infant School~BN1~8WW~p~Brighton~Community school~3~7~Brighton and Hove~846/2022
+114374~St Luke's Primary School~BN2~9ZF~p~Brighton~Community school~4~11~Brighton and Hove~846/2026
+114377~Stanford Primary School~BN1~5PS~p~Brighton~Community school~4~11~Brighton and Hove~846/2029
+114380~Westdene Primary School~BN1~5GN~p~Brighton~Community school~3~11~Brighton and Hove~846/2036
+114381~Carlton Hill Primary School~BN2~9HS~p~BRIGHTON~Community school~4~11~Brighton and Hove~846/2037
+114382~Balfour Primary School~BN1~6NE~p~Brighton~Community school~4~11~Brighton and Hove~846/2040
+114384~Coldean Primary School~BN1~9EN~p~Brighton~Community school~3~11~Brighton and Hove~846/2044
+114385~Alfriston School~BN26~5XB~p~Polegate~Community school~5~11~East Sussex~845/2050
+114389~Brede Primary School~TN31~6DG~p~Rye~Community school~4~11~East Sussex~845/2054
+114391~Chiddingly Primary School~BN8~6HN~p~Lewes~Community school~5~11~East Sussex~845/2056
+114392~Ashdown Primary School~TN6~2HW~p~Crowborough~Community school~4~11~East Sussex~845/2057
+114394~Hamsey Community Primary School~BN8~4SJ~p~Lewes~Community school~4~11~East Sussex~845/2060
+114395~Hankham Primary School~BN24~5AY~p~Pevensey~Community school~4~11~East Sussex~845/2061
+114398~Goldstone Primary School~BN3~7JW~p~Hove~Community school~4~11~Brighton and Hove~846/2065
+114403~Hove Junior School~BN3~5JA~p~Hove~Community school~7~11~Brighton and Hove~846/2070
+114404~Laughton Community Primary School~BN8~6AH~p~Lewes~Community school~5~11~East Sussex~845/2071
+114405~Wallands Community Primary and Nursery School~BN7~1PU~p~Lewes~Community school~3~11~East Sussex~845/2072
+114406~Western Road Community Primary School~BN7~1JB~p~Lewes~Foundation school~4~11~East Sussex~845/2073
+114407~Maynards Green Community Primary School~TN21~0DD~p~Heathfield~Community school~4~11~East Sussex~845/2074
+114408~Park Mead Primary School~BN27~3QP~p~Hailsham~Community school~4~11~East Sussex~845/2076
+114410~Plumpton Primary School~BN7~3EB~p~Near Lewes~Community school~4~11~East Sussex~845/2078
+114413~Brackenbury Primary School~BN41~2LA~p~Brighton~Community school~5~11~Brighton and Hove~846/2081
+114414~Punnetts Town Community Primary School and Nursery~TN21~9DE~p~Heathfield~Community school~4~11~East Sussex~845/2082
+114416~Rotherfield Primary School~TN6~3NA~p~Crowborough~Community school~4~11~East Sussex~845/2084
+114419~Seaford Primary School~BN25~2JF~p~Seaford~Community school~4~11~East Sussex~845/2087
+114421~Westfield School~TN35~4QE~p~Hastings~Community school~4~11~East Sussex~845/2089
+114422~Willingdon Primary School~BN20~9RJ~p~Eastbourne~Community school~4~11~East Sussex~845/2090
+114423~St Michael's Primary School~TN7~4BP~p~Hartfield~Community school~4~11~East Sussex~845/2091
+114424~Wivelsfield Primary School and Nursery~RH17~7QN~p~Wivelsfield Green~Community school~4~11~East Sussex~845/2092
+114428~West Hove Infant School~BN3~5JA~p~Hove~Community school~5~7~Brighton and Hove~846/2096
+114430~Mile Oak Primary School~BN41~2WN~p~Brighton~Community school~4~11~Brighton and Hove~846/2100
+114433~Denton Community Primary School and Nursery~BN9~0QJ~p~Newhaven~Community school~3~11~East Sussex~845/2103
+114434~Cradle Hill Community Primary School~BN25~3BA~p~Seaford~Community school~4~11~East Sussex~845/2104
+114435~Polegate Primary School~BN26~6PT~p~Polegate~Community school~2~11~East Sussex~845/2105
+114437~Manor Primary School~TN22~1UB~p~Uckfield~Community school~4~11~East Sussex~845/2107
+114441~Harbour Primary and Nursery School~BN9~9LX~p~Newhaven~Community school~4~11~East Sussex~845/2112
+114443~Peter Gladwin Primary School~BN41~2PA~p~Brighton~Community school~4~11~Brighton and Hove~846/2114
+114446~Brunswick Primary School~BN3~1RP~p~Hove~Community school~4~11~Brighton and Hove~846/2119
+114447~Sandown Primary School and Nursery~TN34~2AA~p~Hastings~Community school~4~11~East Sussex~845/2120
+114460~Motcombe Infants' School~BN21~1SN~p~Eastbourne~Community school~5~7~East Sussex~845/2136
+114461~Pashley Down Infant School~BN20~8NX~p~Eastbourne~Community school~4~7~East Sussex~845/2137
+114466~West Rise Primary School and Nursery~BN23~7SL~p~Eastbourne~Community school~4~11~East Sussex~845/2142
+114471~Rocks Park Primary School~TN22~2AY~p~Uckfield~Community school~4~11~East Sussex~845/2149
+114473~Bourne Primary School~BN22~8BD~p~Eastbourne~Community school~3~11~East Sussex~845/2151
+114475~Meridian Community Primary School and Nursery~BN10~8BZ~p~Peacehaven~Community school~2~11~East Sussex~845/2153
+114477~Elm Grove Primary School~BN2~3ES~p~Brighton~Community school~4~11~Brighton and Hove~846/2155
+114478~Queen's Park Primary School~BN2~0BN~p~Brighton~Community school~4~11~Brighton and Hove~846/2156
+114479~Saltdean Primary School~BN2~8HB~p~Brighton~Community school~4~11~Brighton and Hove~846/2157
+114482~Parkside Community Primary School~TN21~8QQ~p~Heathfield~Community school~2~11~East Sussex~845/2160
+114484~Stone Cross School~BN24~5EF~p~Pevensey~Community school~4~11~East Sussex~845/2162
+114485~Bevendean Primary School and Nursery~BN2~4JP~p~Brighton~Community school~3~11~Brighton and Hove~846/2163
+114486~Rudyard Kipling Primary School & Nursery~BN2~6RH~p~Brighton~Community school~2~11~Brighton and Hove~846/2164
+114487~Fairlight Primary School~BN2~3AJ~p~Brighton~Community school~3~11~Brighton and Hove~846/2165
+114488~Barcombe Church of England Primary School~BN8~5DN~p~Lewes~Voluntary controlled school~4~11~East Sussex~845/3002
+114489~Battle and Langton Church of England Primary School~TN33~0HQ~p~Battle~Voluntary controlled school~4~11~East Sussex~845/3003
+114490~Beckley Church of England Primary School~TN31~6RN~p~Rye~Voluntary controlled school~5~11~East Sussex~845/3004
+114491~All Saints Church of England Primary School, Bexhill~TN39~5HA~p~Bexhill-on-Sea~Voluntary controlled school~2~11~East Sussex~845/3006
+114492~Burwash CofE School~TN19~7DZ~p~Etchingham~Voluntary controlled school~4~11~East Sussex~845/3009
+114493~Buxted CofE Primary School~TN22~4BB~p~Uckfield~Voluntary controlled school~4~11~East Sussex~845/3011
+114494~Catsfield Church of England Primary School~TN33~9DP~p~Battle~Voluntary controlled school~4~11~East Sussex~845/3012
+114495~Chailey St Peter's Church of England Primary School~BN8~4DB~p~Lewes~Voluntary controlled school~4~11~East Sussex~845/3013
+114496~Cross-in-Hand Church of England Primary School~TN21~0XG~p~Heathfield~Voluntary controlled school~5~11~East Sussex~845/3015
+114497~Crowhurst CofE Primary School~TN33~9AJ~p~Battle~Voluntary controlled school~5~11~East Sussex~845/3016
+114498~Dallington Church of England Primary School~TN21~9NH~p~Heathfield~Voluntary controlled school~4~11~East Sussex~845/3017
+114499~Danehill Church of England Primary School~RH17~7JB~p~Haywards Heath~Voluntary controlled school~4~11~East Sussex~845/3018
+114501~East Hoathly CofE Primary School~BN8~6EQ~p~Lewes~Voluntary controlled school~3~11~East Sussex~845/3022
+114502~Etchingham Church of England Primary School~TN19~7BY~p~Etchingham~Voluntary controlled school~5~11~East Sussex~845/3023
+114503~Fletching Church of England Primary School~TN22~3SP~p~Uckfield~Voluntary controlled school~4~11~East Sussex~845/3026
+114504~Forest Row Church of England Primary School and Nursery~RH18~5EB~p~Forest Row~Voluntary controlled school~4~11~East Sussex~845/3028
+114505~Frant Church of England Primary School~TN3~9DX~p~Tunbridge Wells~Voluntary controlled school~4~11~East Sussex~845/3029
+114506~Herstmonceux Church of England Primary School~BN27~4LG~p~Hailsham~Voluntary controlled school~4~11~East Sussex~845/3032
+114507~High Hurstwood Church of England Primary School~TN22~4AD~p~Uckfield~Voluntary controlled school~4~11~East Sussex~845/3033
+114509~South Malling CofE Primary and Nursery School~BN7~2HS~p~Lewes~Voluntary controlled school~3~11~East Sussex~845/3040
+114510~Southover CofE Primary School~BN7~1JP~p~Lewes~Voluntary controlled school~4~11~East Sussex~845/3041
+114511~Bonners CofE School & Nursery~TN22~2EG~p~Uckfield~Voluntary controlled school~4~11~East Sussex~845/3042
+114512~Mayfield Church of England Primary School~TN20~6TA~p~Mayfield~Voluntary controlled school~4~11~East Sussex~845/3043
+114514~Netherfield CofE Primary School~TN33~9QF~p~Battle~Voluntary controlled school~5~11~East Sussex~845/3045
+114517~Nutley Church of England Primary School~TN22~3NW~p~Uckfield~Voluntary controlled school~5~11~East Sussex~845/3048
+114518~Peasmarsh Church of England Primary School~TN31~6UW~p~Rye~Voluntary controlled school~4~11~East Sussex~845/3049
+114519~Pevensey and Westham CofE Primary School~BN24~5LP~p~Pevensey~Voluntary controlled school~4~11~East Sussex~845/3050
+114520~St Michael's Church of England Primary School~TN31~7PJ~p~Playden Rye~Voluntary controlled school~5~11~East Sussex~845/3051
+114521~Salehurst Church of England Primary School~TN32~5BU~p~Robertsbridge~Voluntary controlled school~4~11~East Sussex~845/3055
+114523~Stonegate Church of England Primary School~TN5~7EN~p~Wadhurst~Voluntary controlled school~4~11~East Sussex~845/3062
+114524~Ticehurst and Flimwell Church of England Primary School~TN5~7DH~p~Wadhurst~Voluntary controlled school~4~11~East Sussex~845/3063
+114525~Firle Church of England Primary School~BN8~6LF~p~Lewes~Voluntary controlled school~4~11~East Sussex~845/3068
+114526~Five Ashes CofE Primary School~TN20~6HY~p~Mayfield~Voluntary controlled school~4~11~East Sussex~845/3071
+114527~Icklesham Church of England Primary School and Nursery~TN36~4BX~p~Winchelsea~Voluntary controlled school~4~11~East Sussex~845/3072
+114529~Bodiam Church of England Primary School~TN32~5UH~p~Robertsbridge~Voluntary controlled school~4~11~East Sussex~845/3076
+114530~Iford and Kingston Church of England Primary School~BN7~3NR~p~Lewes~Voluntary controlled school~2~11~East Sussex~845/3077
+114531~Staplecross Methodist Primary School~TN32~5QD~p~Robertsbridge~Voluntary controlled school~4~11~East Sussex~845/3080
+114532~Wadhurst CofE Primary School and Nursery~TN5~6SR~p~Wadhurst~Voluntary controlled school~4~11~East Sussex~845/3081
+114537~St Margaret's CofE Primary School, Rottingdean~BN2~7HB~p~Brighton~Voluntary aided school~5~11~Brighton and Hove~846/3304
+114539~St Martin's CofE Primary School~BN2~3LJ~p~Brighton~Voluntary aided school~3~11~Brighton and Hove~846/3308
+114540~St John the Baptist Catholic Primary School~BN2~0AH~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3311
+114541~St Mary Magdalen Catholic Primary School~BN1~3EF~p~Brighton~Voluntary aided school~3~11~Brighton and Hove~846/3313
+114543~St Paul's CofE Primary School~BN1~3LP~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3315
+114544~Our Lady of Lourdes RC School~BN2~7HA~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3316
+114545~St Mark's CofE Primary School~BN2~5EA~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3317
+114546~St Bernadette's Catholic Primary School~BN1~6UT~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3318
+114547~Blackboys Church of England Primary School~TN22~5LL~p~Uckfield~Voluntary aided school~4~11~East Sussex~845/3320
+114549~St John's Church of England Primary School~TN6~1SD~p~Crowborough~Voluntary aided school~4~11~East Sussex~845/3322
+114550~Framfield Church of England Primary School~TN22~5NR~p~Uckfield~Voluntary aided school~4~11~East Sussex~845/3323
+114551~Guestling Bradshaw Church of England Primary School~TN35~4LS~p~Hastings~Voluntary aided school~5~11~East Sussex~845/3324
+114552~St Mark's Church of England Primary School~TN22~4HY~p~Uckfield~Voluntary aided school~5~11~East Sussex~845/3325
+114553~St Mary the Virgin Church of England Primary School~TN7~4AA~p~Hartfield~Voluntary aided school~4~11~East Sussex~845/3326
+114554~All Saints' and St Richard's Church of England Primary School~TN21~9AE~p~Heathfield~Voluntary aided school~4~11~East Sussex~845/3327
+114555~Aldrington CofE Primary School~BN3~7QD~p~Hove~Voluntary aided school~4~11~Brighton and Hove~846/3328
+114556~St Andrew's CofE (Aided) Primary School~BN3~3YT~p~Hove~Voluntary aided school~4~11~Brighton and Hove~846/3329
+114557~Little Horsted Church of England Primary School~TN22~5TS~p~Uckfield~Voluntary aided school~3~11~East Sussex~845/3330
+114558~Mark Cross Church of England Aided Primary School~TN6~3PJ~p~Crowborough~Voluntary aided school~4~11~East Sussex~845/3331
+114559~Groombridge St Thomas' Church of England Primary School~TN3~9SF~p~Tunbridge Wells~Voluntary aided school~4~11~East Sussex~845/3332
+114560~St Nicolas CofE Primary School~BN41~2LA~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3333
+114563~St Thomas' Church of England Aided Primary School~TN36~4ED~p~Winchelsea~Voluntary aided school~5~11~East Sussex~845/3336
+114564~St Peter and St Paul CofE Primary School~TN40~1QE~p~Bexhill-on-Sea~Voluntary aided school~5~11~East Sussex~845/3338
+114565~St Mary Magdalene Catholic Primary School~TN40~2ND~p~Bexhill-on-Sea~Voluntary aided school~4~11~East Sussex~845/3339
+114566~St Marys Catholic Primary School~TN6~2LB~p~Crowborough~Voluntary aided school~4~11~East Sussex~845/3340
+114567~Cottesmore St Mary's Catholic Primary School~BN3~6NB~p~Hove~Voluntary aided school~5~11~Brighton and Hove~846/3341
+114569~St Philip's Catholic Primary School~TN22~5DJ~p~Uckfield~Voluntary aided school~3~11~East Sussex~845/3343
+114570~St Mary's Catholic Primary School~BN41~1LB~p~Brighton~Voluntary aided school~4~11~Brighton and Hove~846/3344
+114579~Varndean School~BN1~6NP~s~Brighton~Community school~11~16~Brighton and Hove~846/4012
+114580~Dorothy Stringer School~BN1~6PZ~s~Brighton~Community school~11~16~Brighton and Hove~846/4016
+114581~Longhill High School~BN2~7FR~s~Brighton~Community school~11~16~Brighton and Hove~846/4018
+114584~Claverham Community College~TN33~0HT~s~Battle~Community school~11~16~East Sussex~845/4025
+114587~Heathfield Community College~TN21~8RJ~s~Heathfield~Community school~11~18~East Sussex~845/4028
+114590~Uckfield College~TN22~3DJ~s~Uckfield~Community school~11~18~East Sussex~845/4037
+114592~Willingdon Community School~BN20~9QX~s~Eastbourne~Community school~11~16~East Sussex~845/4039
+114594~Chailey School~BN8~4PU~s~Lewes~Community school~11~16~East Sussex~845/4042
+114598~Priory School~BN7~2XN~s~Lewes~Foundation school~11~16~East Sussex~845/4047
+114606~Blatchington Mill School~BN3~7BW~s~Hove~Community school~11~16~Brighton and Hove~846/4067
+114607~Hove Park School and Sixth Form Centre~BN3~7BN~s~Hove~Community school~11~18~Brighton and Hove~846/4068
+114608~Patcham High School~BN1~8PB~s~Brighton~Community school~11~16~Brighton and Hove~846/4072
+114611~Cardinal Newman Catholic School~BN3~6ND~s~Hove~Voluntary aided school~11~18~Brighton and Hove~846/4605
+114680~Downs View Special School~BN2~6BB~X~Brighton~Community special school~3~19~Brighton and Hove~846/7006
+114687~Hill Park School~BN41~2FU~X~Brighton~Community special school~4~16~Brighton and Hove~846/7018
+114698~Tanglewood Nursery School~CM1~2DX~n~Chelmsford~Local authority nursery school~2~5~Essex~881/1000
+114699~Woodcroft Nursery School~CM2~9UB~n~Chelmsford~Local authority nursery school~2~5~Essex~881/1001
+114704~St. George's School~CO2~7RU~p~Colchester~Community school~3~11~Essex~881/2001
+114706~Hamilton Primary School~CO3~3GB~p~Colchester~Community school~4~11~Essex~881/2003
+114707~Lexden Primary School with Unit for Hearing Impaired Pupils~CO3~9AS~p~Colchester~Community school~3~11~Essex~881/2006
+114708~Myland Community Primary School~CO4~5LD~p~Colchester~Community school~5~11~Essex~881/2007
+114709~North Primary School and Nursery~CO1~1RP~p~Colchester~Community school~3~11~Essex~881/2008
+114710~Old Heath Community Primary School~CO2~8DD~p~Colchester~Community school~4~11~Essex~881/2010
+114711~St John's Green Primary School~CO2~7HE~p~Colchester~Community school~5~11~Essex~881/2011
+114717~King's Ford Infant School and Nursery~CO2~9AZ~p~Colchester~Community school~2~7~Essex~881/2017
+114719~Chalkwell Hall Infant School~SS9~3NL~p~Leigh-on-Sea~Community school~3~7~Southend-on-Sea~882/2022
+114720~Earls Hall Primary School~SS0~0QN~p~Westcliff-on-Sea~Community school~4~11~Southend-on-Sea~882/2023
+114722~Oakwood Infant and Nursery School~CO15~2AH~p~Clacton-on-Sea~Community school~3~7~Essex~881/2027
+114732~Stanway Primary School~CO3~0RH~p~Colchester~Community school~5~11~Essex~881/2041
+114734~Alresford Primary School~CO7~8AU~p~Colchester~Community school~4~11~Essex~881/2043
+114735~Bradfield Primary School~CO11~2UZ~p~Manningtree~Community school~4~11~Essex~881/2044
+114738~Tendring Primary School~CO16~0BP~p~Clacton-on-Sea~Community school~4~11~Essex~881/2050
+114739~Wix and Wrabness Primary School~CO11~2RS~p~Manningtree~Community school~4~11~Essex~881/2051
+114742~Gosbecks Primary School~CO2~9DG~p~Colchester~Community school~5~11~Essex~881/2054
+114743~Prettygate Junior School~CO3~4PH~p~Colchester~Community school~7~11~Essex~881/2055
+114744~Prettygate Infant School~CO3~4PH~p~Colchester~Community school~5~7~Essex~881/2056
+114745~Hazelmere Junior School~CO4~3JP~p~Colchester~Community school~7~11~Essex~881/2057
+114746~Hazelmere Infant School and Nursery~CO4~3JP~p~Colchester~Community school~4~7~Essex~881/2058
+114747~The Mayflower Primary School~CO12~4AJ~p~Harwich~Community school~4~11~Essex~881/2059
+114750~Montgomery Primary School, Colchester~CO2~9QG~p~Colchester~Community school~3~11~Essex~881/2062
+114755~Brightlingsea Primary School and Nursery~CO7~0HU~p~Colchester~Community school~2~11~Essex~881/2068
+114756~Broomgrove Infant School~CO7~9QB~p~Colchester~Community school~4~7~Essex~881/2069
+114759~Broomgrove Junior School~CO7~9QB~p~Colchester~Community school~7~11~Essex~881/2073
+114760~Milldene Primary School~CO5~0EF~p~Colchester~Community school~4~11~Essex~881/2074
+114761~Friars Grove Primary School~CO4~0PZ~p~Colchester~Community school~5~11~Essex~881/2075
+114764~Stanway Fiveways Primary School~CO3~0QG~p~Colchester~Community school~5~11~Essex~881/2081
+114767~Baynards Primary School~CO5~0ND~p~Colchester~Community school~4~11~Essex~881/2088
+114769~Highfields Primary School~CO11~2BN~p~Manningtree~Community school~4~11~Essex~881/2090
+114774~Leigh North Street Primary School~SS9~1QE~p~Leigh-on-Sea~Community school~5~11~Southend-on-Sea~882/2096
+114780~West Leigh Infant School~SS9~2JB~p~Leigh-on-Sea~Community school~4~7~Southend-on-Sea~882/2109
+114801~Quilters Junior School~CM12~9LD~p~Billericay~Foundation school~7~11~Essex~881/2181
+114805~Trinity Road Primary School~CM2~6HS~p~Chelmsford~Community school~4~11~Essex~881/2210
+114811~Vange Primary School and Nursery~SS16~4QA~p~Basildon~Community school~3~11~Essex~881/2261
+114813~Wickford Primary School~SS12~0AG~p~Wickford~Community school~4~11~Essex~881/2271
+114817~St Michael's Primary School and Nursery, Colchester~CO2~9RA~p~Colchester~Community school~3~11~Essex~881/2297
+114818~John Bunyan Primary School and Nursery~CM7~5UL~p~Braintree~Community school~3~11~Essex~881/2300
+114821~Burnham-on-Crouch Primary School~CM0~8LG~p~Burnham-on-Crouch~Community school~4~11~Essex~881/2310
+114822~Canvey Primary School and Nursery~SS8~0JG~p~Canvey Island~Community school~3~11~Essex~881/2311
+114823~Roach Vale Primary School~CO4~3YN~p~Colchester~Community school~4~11~Essex~881/2317
+114827~Chipping Hill Primary School~CM8~1FR~p~Witham~Community school~5~11~Essex~881/2330
+114835~Great Bardfield Primary School~CM7~4RN~p~Braintree~Community school~4~11~Essex~881/2380
+114841~Fairways Primary School~SS9~4QW~p~Leigh-on-Sea~Community school~4~11~Southend-on-Sea~882/2407
+114843~Harwich Community Primary School and Nursery~CO12~3NS~p~Harwich~Community school~2~11~Essex~881/2414
+114852~Great Leighs Primary School~CM3~1RP~p~Chelmsford~Community school~5~11~Essex~881/2450
+114869~Highwood Primary School~CM1~3QH~p~Chelmsford~Community school~4~11~Essex~881/2500
+114875~Felsted Primary School~CM6~3EB~p~Dunmow~Community school~4~11~Essex~881/2510
+114879~Holt Farm Infant School~SS4~1RS~p~Rochford~Community school~4~7~Essex~881/2521
+114884~Quilters Infant School~CM12~9LD~p~Billericay~Foundation school~4~7~Essex~881/2541
+114887~Galleywood Infant School~CM2~8RR~p~CHELMSFORD~Community school~4~7~Essex~881/2549
+114888~Stebbing Primary School~CM6~3SH~p~Dunmow~Community school~4~11~Essex~881/2550
+114898~Baddow Hall Infant School~CM2~7QZ~p~Chelmsford~Community school~5~7~Essex~881/2579
+114902~Long Ridings Primary School~CM13~1DU~p~Brentwood~Community school~4~11~Essex~881/2588
+114904~Cold Norton Primary School~CM3~6JE~p~Chelmsford~Community school~4~11~Essex~881/2590
+114910~Sunnymede Primary School~CM11~2HL~p~Billericay~Foundation school~4~11~Essex~881/2601
+114912~Millhouse Primary School~SS15~5QF~p~Basildon~Community school~3~11~Essex~881/2606
+114913~Baddow Hall Junior School~CM2~7QZ~p~Chelmsford~Community school~7~11~Essex~881/2609
+114914~Ghyllgrove Primary School~SS14~2BG~p~Basildon~Community school~4~11~Essex~881/2611
+114921~West Horndon Primary School~CM13~3TR~p~Brentwood~Community school~4~11~Essex~881/2624
+114925~Tollesbury School~CM9~8QE~p~Maldon~Community school~4~11~Essex~881/2630
+114929~Blackmore Primary School~CM4~0QR~p~Ingatestone~Community school~4~11~Essex~881/2640
+114932~Limes Farm Junior School~IG7~5LP~p~Chigwell~Community school~7~11~Essex~881/2647
+114933~Wentworth Primary School~CM9~6JN~p~Maldon~Community school~4~11~Essex~881/2649
+114936~Down Hall Primary School~SS6~9LW~p~Rayleigh~Community school~4~11~Essex~881/2656
+114937~Boreham Primary School~CM3~3DB~p~Chelmsford~Community school~4~11~Essex~881/2659
+114946~South Green Junior School~CM12~9RJ~p~Billericay~Foundation school~7~11~Essex~881/2681
+114951~Howbridge Infant School~CM8~1DJ~p~Witham~Foundation school~5~7~Essex~881/5276
+114964~Ashdon Primary School~CB10~2HB~p~Saffron Walden~Community school~4~11~Essex~881/2710
+114967~Clavering Primary School~CB11~4PE~p~Saffron Walden~Community school~5~11~Essex~881/2720
+114969~Doddinghurst Infant School~CM15~0NJ~p~Brentwood~Community school~4~7~Essex~881/2729
+114970~Great Sampford Community Primary School~CB10~2RL~p~Saffron Walden~Community school~4~11~Essex~881/2730
+114974~Hatfield Peverel Infant and Nursery School~CM3~2RP~p~Chelmsford~Community school~2~7~Essex~881/2737
+114975~Henham and Ugley Primary and Nursery School~CM22~6BP~p~Bishop's Stortford~Community school~3~11~Essex~881/2740
+114978~Bentfield Primary School and Nursery~CM24~8DX~p~Stansted~Community school~3~11~Essex~881/2747
+114979~Manuden Primary School~CM23~1DE~p~Bishop's Stortford~Community school~4~11~Essex~881/2750
+114984~Great Bradfords Junior School~CM7~9LW~p~Braintree~Community school~7~11~Essex~881/2759
+114985~Newport Primary School~CB11~3PU~p~Newport~Community school~4~11~Essex~881/2760
+114988~White Court School~CM77~7UE~p~Braintree~Community school~2~11~Essex~881/2767
+114989~Great Bradfords Infant and Nursery School~CM7~9LW~p~Braintree~Community school~3~7~Essex~881/2769
+114992~Danbury Park Community Primary School~CM3~4AB~p~Danbury~Community school~4~11~Essex~881/2779
+114996~Beehive Lane Community Primary School~CM2~9SR~p~Chelmsford~Community school~4~11~Essex~881/2789
+114999~Eversley Primary School~SS13~2EF~p~Basildon~Community school~4~11~Essex~881/2798

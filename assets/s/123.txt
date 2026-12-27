@@ -1,0 +1,277 @@
+123001~Enstone Primary School~OX7~4LP~p~Chipping Norton~Community school~4~11~Oxfordshire~931/2103
+123002~Great Tew County Primary School~OX7~4DB~p~Chipping Norton~Community school~4~11~Oxfordshire~931/2104
+123003~Kingham Primary School~OX7~6YD~p~Kingham~Community school~3~11~Oxfordshire~931/2106
+123006~Five Acres Primary School~OX25~2SN~p~Bicester~Community school~3~11~Oxfordshire~931/2200
+123007~Brookside Primary School~OX26~2DB~p~Bicester~Community school~3~11~Oxfordshire~931/2202
+123008~Longfields Primary and Nursery School~OX26~6QL~p~Bicester~Community school~3~11~Oxfordshire~931/2207
+123009~Whitchurch Primary School~RG8~7EJ~p~Reading~Community school~4~11~Oxfordshire~931/2208
+123011~King's Meadow Primary School~OX26~2LU~p~Bicester~Community school~3~11~Oxfordshire~931/2210
+123016~Gateway Primary School~OX18~3SF~p~Carterton~Community school~4~11~Oxfordshire~931/2254
+123021~St Nicholas' Primary and Nursery School~OX3~0PJ~p~Oxford~Community school~3~11~Oxfordshire~931/2352
+123022~Stonesfield Primary School~OX29~8PU~p~Witney~Community school~4~11~Oxfordshire~931/2353
+123023~William Fletcher Primary School~OX5~1LW~p~Oxford~Community school~4~11~Oxfordshire~931/2354
+123025~North Kidlington Primary School~OX5~2DA~p~Kidlington~Community school~4~11~Oxfordshire~931/2357
+123028~RAF Benson Community Primary School~OX10~6EP~p~Wallingford~Community school~4~11~Oxfordshire~931/2450
+123031~Tetsworth Primary School~OX9~7AB~p~Thame~Community school~3~11~Oxfordshire~931/2456
+123034~Barley Hill Primary School~OX9~3DH~p~Thame~Community school~4~11~Oxfordshire~931/2463
+123036~Mill Lane Community Primary School~OX39~4RF~p~Chinnor~Community school~3~11~Oxfordshire~931/2465
+123038~Sonning Common Primary School~RG4~9RJ~p~Reading~Community school~4~11~Oxfordshire~931/2506
+123039~South Stoke Primary School~RG8~0JS~p~~Community school~4~11~Oxfordshire~931/2507
+123040~Woodcote Primary School~RG8~0QY~p~Reading~Community school~4~11~Oxfordshire~931/2510
+123041~Valley Road Primary School~RG9~1RR~p~Henley-on-Thames~Community school~4~11~Oxfordshire~931/2512
+123046~East Oxford Primary School~OX4~1JP~p~Oxford~Community school~3~11~Oxfordshire~931/2525
+123047~Windmill Primary School~OX3~8NG~p~Oxford~Community school~4~11~Oxfordshire~931/2527
+123050~West Oxford Community Primary School~OX2~0BY~p~Oxford~Community school~3~11~Oxfordshire~931/2533
+123057~Chilton County Primary School~OX11~0PQ~p~Didcot~Community school~4~11~Oxfordshire~931/2555
+123059~Drayton Community Primary School~OX14~4JF~p~Abingdon~Community school~3~11~Oxfordshire~931/2560
+123062~Harwell Primary School~OX11~0HX~p~Didcot~Community school~4~11~Oxfordshire~931/2563
+123063~Dry Sandford Primary School~OX13~6EE~p~Abingdon~Community school~4~11~Oxfordshire~931/2565
+123072~Stockham Primary School~OX12~9HL~p~Wantage~Community school~4~11~Oxfordshire~931/2583
+123073~Thomas Reade Primary School~OX14~3RR~p~Abingdon~Community school~3~11~Oxfordshire~931/2587
+123074~Wood Farm Primary School~OX3~8QQ~p~Oxford~Community school~4~11~Oxfordshire~931/2589
+123076~John Hampden Primary School~OX9~3HU~p~Thame~Community school~3~11~Oxfordshire~931/2591
+123080~Carswell Community Primary School~OX14~1DP~p~Abingdon~Community school~3~11~Oxfordshire~931/2595
+123085~Long Furlong Primary School~OX14~1XP~p~Abingdon~Community school~3~11~Oxfordshire~931/2602
+123087~Caldecott Primary School~OX14~5HB~p~Abingdon~Community school~3~11~Oxfordshire~931/2605
+123096~Chadlington Church of England Primary School~OX7~3LY~p~Chipping Norton~Voluntary controlled school~4~11~Oxfordshire~931/3043
+123097~Hook Norton Church of England Primary School~OX15~5JS~p~Banbury~Voluntary controlled school~3~11~Oxfordshire~931/3044
+123098~Bloxham Church of England Primary School~OX15~4HP~p~Banbury~Voluntary controlled school~4~11~Oxfordshire~931/3064
+123100~Charlton-on-Otmoor Church of England Primary School~OX5~2UT~p~Kidlington~Voluntary controlled school~3~11~Oxfordshire~931/3081
+123101~Chesterton Church of England Voluntary Aided Primary School~OX26~1UN~p~Bicester~Voluntary aided school~4~11~Oxfordshire~931/3082
+123102~Fringford Church of England Primary School~OX27~8DY~p~Bicester~Voluntary controlled school~4~11~Oxfordshire~931/3083
+123103~Launton Church of England Primary School~OX26~5DP~p~Bicester~Voluntary controlled school~3~11~Oxfordshire~931/3085
+123105~Clanfield CofE Primary School~OX18~2SP~p~Bampton~Voluntary controlled school~4~11~Oxfordshire~931/3100
+123106~Aston and Cote Church of England Primary School~OX18~2DU~p~Bampton~Voluntary controlled school~3~11~Oxfordshire~931/3120
+123107~Ducklington Primary School~OX29~7US~p~Witney~Voluntary controlled school~2~11~Oxfordshire~931/3122
+123108~Hailey Church of England Primary School~OX29~9UB~p~Witney~Voluntary controlled school~3~11~Oxfordshire~931/3123
+123110~St Kenelm's Church of England (VC) School~OX29~0SP~p~Witney~Voluntary controlled school~4~11~Oxfordshire~931/3125
+123115~Bletchingdon Parochial Church of England Primary School~OX5~3FD~p~Kidlington~Voluntary aided school~3~11~Oxfordshire~931/3141
+123116~Combe CofE Primary School~OX29~8NQ~p~Witney~Voluntary controlled school~4~11~Oxfordshire~931/3142
+123118~Woodstock Church of England Primary School~OX20~1LL~p~Woodstock~Voluntary controlled school~3~11~Oxfordshire~931/3145
+123119~Bladon Church of England Primary School~OX20~1RW~p~Woodstock~Voluntary controlled school~4~11~Oxfordshire~931/3146
+123124~Aston Rowant Church of England Primary School~OX49~5SU~p~Watlington~Voluntary aided school~4~11~Oxfordshire~931/3180
+123126~St Andrew's Church of England Primary School, Chinnor~OX39~4PU~p~Chinnor~Voluntary controlled school~4~11~Oxfordshire~931/3182
+123127~Clifton Hampden Church of England Primary School~OX14~3EE~p~Abingdon~Voluntary controlled school~4~11~Oxfordshire~931/3183
+123128~Lewknor Church of England Primary School~OX49~5TH~p~Watlington~Voluntary controlled school~4~11~Oxfordshire~931/3184
+123129~Dorchester St Birinus Church of England School~OX10~7HR~p~Wallingford~Voluntary controlled school~4~11~Oxfordshire~931/3186
+123130~Great Milton Church of England Primary School~OX44~7NT~p~Oxford~Voluntary controlled school~4~11~Oxfordshire~931/3187
+123131~Marsh Baldon CofE Primary School~OX44~9LJ~p~Marsh Baldon~Voluntary controlled school~4~11~Oxfordshire~931/3188
+123133~Crowmarsh Gifford Church of England School~OX10~8EN~p~Wallingford~Voluntary controlled school~3~11~Oxfordshire~931/3200
+123135~Peppard Church of England Primary School~RG9~5JU~p~Henley-on-Thames~Voluntary controlled school~4~11~Oxfordshire~931/3205
+123136~Stoke Row CofE Primary School~RG9~5QS~p~Nr. Henley-on-Thames~Voluntary aided school~4~11~Oxfordshire~931/3206
+123139~Church Cowley St James Church of England Primary School~OX4~3QH~p~Oxford~Voluntary controlled school~3~11~Oxfordshire~931/3210
+123140~St Andrew's Church of England Primary School, Oxford~OX3~9ED~p~Oxford~Voluntary controlled school~4~11~Oxfordshire~931/3211
+123142~New Hinksey Church of England Primary School~OX1~4RQ~p~Oxford~Voluntary controlled school~4~11~Oxfordshire~931/3213
+123143~St Michael's CofE Primary School, Oxford City~OX3~0EJ~p~Oxford~Voluntary aided school~3~11~Oxfordshire~931/3216
+123146~Cumnor Church of England School (Voluntary Controlled)~OX2~9PQ~p~Oxford~Voluntary controlled school~4~11~Oxfordshire~931/3223
+123151~The Ridgeway Church of England (C) Primary School~OX12~9UL~p~Wantage~Voluntary controlled school~4~11~Oxfordshire~931/3231
+123154~Longworth Primary School~OX13~5EU~p~Abingdon~Voluntary controlled school~5~11~Oxfordshire~931/3234
+123155~Marcham Church of England (Voluntary Controlled) Primary School~OX13~6PY~p~Abingdon~Voluntary controlled school~4~11~Oxfordshire~931/3235
+123157~Radley Church of England Primary School~OX14~3QF~p~Abingdon~Voluntary controlled school~3~11~Oxfordshire~931/3238
+123159~Stanford In the Vale CofE Primary School~SN7~8LH~p~Faringdon~Voluntary controlled school~3~11~Oxfordshire~931/3240
+123161~Sunningwell Church of England Primary School~OX13~6RE~p~Oxon~Voluntary controlled school~4~11~Oxfordshire~931/3242
+123166~St Nicolas Church of England Primary School, Abingdon~OX14~1HB~p~Abingdon~Voluntary controlled school~4~11~Oxfordshire~931/3247
+123170~Uffington Church of England Primary School~SN7~7RA~p~Faringdon~Voluntary controlled school~3~11~Oxfordshire~931/3251
+123173~Trinity Church of England Primary School~RG9~1HJ~p~Henley-on-Thames~Voluntary controlled school~4~11~Oxfordshire~931/3254
+123176~Wychwood Church of England Primary School~OX7~6BD~p~Chipping Norton~Voluntary controlled school~3~11~Oxfordshire~931/3257
+123177~St Swithun's CofE Primary School~OX1~5PS~p~Oxford~Voluntary controlled school~3~11~Oxfordshire~931/3258
+123178~St Blaise CofE Primary School~OX14~4DR~p~ABINGDON~Voluntary controlled school~4~11~Oxfordshire~931/3260
+123179~St Leonard's Church of England Primary School~OX16~4SB~p~Banbury~Voluntary controlled school~3~11~Oxfordshire~931/3262
+123183~Great Rollright Church of England (Aided) Primary School~OX7~5SA~p~Chipping Norton~Voluntary aided school~4~11~Oxfordshire~931/3408
+123187~Kirtlington Church of England Primary School~OX5~3HL~p~Oxford~Voluntary aided school~3~11~Oxfordshire~931/3500
+123188~St Edburg's Church of England (VA) School~OX26~1BF~p~Bicester~Voluntary aided school~2~11~Oxfordshire~931/3505
+123197~Ewelme CofE Primary School~OX10~6HU~p~Wallingford~Voluntary aided school~4~11~Oxfordshire~931/3752
+123198~Little Milton Church of England Primary School~OX44~7QD~p~Oxford~Voluntary aided school~3~11~Oxfordshire~931/3755
+123200~Checkendon Church of England (A) Primary School~RG8~0SR~p~Checkendon~Voluntary aided school~4~11~Oxfordshire~931/3801
+123201~Goring Church of England Aided Primary School~RG8~0BG~p~Reading~Voluntary aided school~4~11~Oxfordshire~931/3803
+123203~Shiplake Church of England School~RG9~4DN~p~Henley-on-Thames~Voluntary aided school~2~11~Oxfordshire~931/3810
+123204~Sacred Heart Catholic Primary School, Henley-on-Thames~RG9~1SL~p~Henley-on-Thames~Voluntary aided school~4~11~Oxfordshire~931/3820
+123211~St Barnabas' Church of England Aided Primary School~OX2~6BN~p~Oxford~Voluntary aided school~3~11~Oxfordshire~931/3832
+123212~St Ebbe's Church of England Aided Primary School~OX1~4NA~p~Oxford~Voluntary aided school~4~11~Oxfordshire~931/3833
+123213~St Mary and St John Church of England Primary School~OX4~1TJ~p~Oxford~Voluntary aided school~4~11~Oxfordshire~931/3834
+123214~St Philip and James' Church of England Aided Primary School Oxford~OX2~6AB~p~Oxford~Voluntary aided school~4~11~Oxfordshire~931/3835
+123216~St Joseph's Catholic Primary School, Oxford~OX3~7SX~p~Oxford~Voluntary aided school~4~11~Oxfordshire~931/3838
+123218~St Aloysius' Catholic Primary School~OX2~7PH~p~Oxford~Voluntary aided school~3~11~Oxfordshire~931/3842
+123219~Appleton Church of England (A) Primary School~OX13~5JL~p~Abingdon~Voluntary aided school~4~11~Oxfordshire~931/3850
+123222~Shellingford Church of England (Voluntary Aided) School~SN7~7QA~p~Faringdon~Voluntary aided school~4~11~Oxfordshire~931/3853
+123223~Wootton St Peter's Church of England Primary School~OX1~5HP~p~Oxford~Voluntary aided school~4~11~Oxfordshire~931/3854
+123224~St Amand's Catholic Primary School~OX12~8LF~p~Wantage~Voluntary aided school~4~11~Oxfordshire~931/3855
+123225~St Edmund's Catholic Primary School~OX14~3PP~p~Abingdon~Voluntary aided school~3~11~Oxfordshire~931/3856
+123227~St Mary's Church of England (Aided) Primary School, Chipping Norton~OX7~5DH~p~Chipping Norton~Voluntary aided school~2~11~Oxfordshire~931/3858
+123236~Carterton Community College~OX18~1BU~s~Carterton~Community school~11~18~Oxfordshire~931/4041
+123273~Shenington Church of England Primary School~OX15~6NF~p~Shenington~Voluntary aided school~4~11~Oxfordshire~931/5200
+123332~Frank Wise School~OX16~9RL~X~Banbury~Community special school~2~19~Oxfordshire~931/7010
+123337~Oxfordshire Hospital School~OX4~6SB~X~Oxford~Community special school~5~18~Oxfordshire~931/7017
+123347~Madeley Nursery School~TF7~5ET~n~Telford~Local authority nursery school~2~5~Telford and Wrekin~894/1000
+123348~Oakengates Nursery School~TF2~6BT~n~Telford~Local authority nursery school~2~4~Telford and Wrekin~894/1001
+123349~The Linden Centre~TF3~5BT~A~Telford~Pupil referral unit~5~16~Telford and Wrekin~894/1100
+123350~Silver Tree Primary School and Nursery~DH7~7LF~p~Durham~Community school~2~11~County Durham~840/3519
+123358~Church Aston Infant School~TF10~9JN~p~Newport~Community school~5~7~Telford and Wrekin~894/2033
+123359~Church Preen Primary School~SY6~7LH~p~Nr Much Wenlock~Community school~4~11~Shropshire~893/2034
+123364~Donnington Wood Infant School and Nursery Centre~TF2~8EP~p~Telford~Community school~2~7~Telford and Wrekin~894/2041
+123366~Gobowen Primary School~SY11~3LD~p~Oswestry~Community school~3~11~Shropshire~893/2046
+123370~High Ercall Primary School~TF6~6AF~p~Telford~Foundation school~4~11~Telford and Wrekin~894/2051
+123371~Highley Community Primary School~WV16~6EH~p~Bridgnorth~Community school~5~11~Shropshire~893/2052
+123377~Lawley Primary School and Nursery~TF4~2PR~p~Telford~Community school~3~11~Telford and Wrekin~894/2061
+123378~Lilleshall Primary School~TF10~9EY~p~Newport~Community school~5~11~Telford and Wrekin~894/2062
+123383~Minsterley Primary School~SY5~0BE~p~Shrewsbury~Community school~2~11~Shropshire~893/2072
+123384~Newport Infant School and Nursery~TF10~7DX~p~Newport~Community school~2~7~Telford and Wrekin~894/2074
+123385~Norbury Primary School and Nursery~SY9~5EA~p~Bishops Castle~Foundation school~2~11~Shropshire~893/2075
+123396~Sheriffhales Primary School and Preschool~TF11~8RA~p~Shifnal~Community school~5~11~Shropshire~893/2099
+123397~Buntingsdale Primary School and Nursery~TF9~2HB~p~Market Drayton~Community school~3~11~Shropshire~893/2101
+123399~Stoke-on-Tern Primary School~TF9~2LF~p~Market Drayton~Community school~2~11~Shropshire~893/2103
+123403~Weston Rhyn Primary School~SY10~7SR~p~Oswestry~Community school~3~11~Shropshire~893/2110
+123404~Wombridge Primary School~TF2~6AN~p~Telford~Community school~4~11~Telford and Wrekin~894/2112
+123406~Wrockwardine Wood Infant School and Nursery~TF2~7AH~p~Telford~Community school~2~7~Telford and Wrekin~894/2116
+123424~Shifnal Primary School~TF11~8EJ~p~Shifnal~Community school~2~11~Shropshire~893/2146
+123429~Holmer Lake Primary School~TF3~1LD~p~Telford~Community school~3~11~Telford and Wrekin~894/2153
+123435~Moorfield Primary School~TF10~7QU~p~Newport~Foundation school~5~11~Telford and Wrekin~894/5203
+123437~Belvidere Primary School~SY2~5YB~p~Shrewsbury~Community school~3~11~Shropshire~893/2164
+123438~Ladygrove Primary School~TF4~2LF~p~Telford~Community school~2~11~Telford and Wrekin~894/2168
+123443~Captain Webb Primary School~TF4~3DU~p~TELFORD~Community school~2~11~Telford and Wrekin~894/2174
+123445~John Randall Primary School~TF7~4DS~p~Telford~Community school~3~11~Telford and Wrekin~894/2176
+123451~Teagues Bridge Primary School~TF2~6RE~p~Telford~Community school~4~11~Telford and Wrekin~894/2191
+123452~The Meadows Primary School~SY11~2EA~p~Oswestry~Community school~5~11~Shropshire~893/2194
+123453~Muxton Primary School~TF2~8SA~p~Telford~Community school~5~11~Telford and Wrekin~894/2195
+123456~Hollinswood Primary School~TF3~2EP~p~Telford~Community school~3~11~Telford and Wrekin~894/2200
+123457~Adderley CofE Primary School~TF9~3TF~p~Market Drayton~Voluntary controlled school~2~11~Shropshire~893/3001
+123458~St Mary's CofE Primary School~WV7~3DS~p~Wolverhampton~Voluntary controlled school~5~11~Shropshire~893/3003
+123463~Brockton CofE Primary School~TF13~6JR~p~Much Wenlock~Voluntary controlled school~2~11~Shropshire~893/3015
+123467~Chirbury CofE VC Primary School & Busy Bees Nursery~SY15~6BN~p~Montgomery~Voluntary controlled school~2~11~Shropshire~893/3022
+123468~St Lawrence CofE Primary School~SY6~6EX~p~Church Stretton~Voluntary controlled school~2~11~Shropshire~893/3024
+123473~Donnington Wood CofE Voluntary Controlled Junior School~TF2~8BH~p~Telford~Voluntary controlled school~7~11~Telford and Wrekin~894/3035
+123474~St Peter's Church of England Controlled Primary School and Nursery~TF10~8JQ~p~Telford~Voluntary controlled school~2~11~Telford and Wrekin~894/3039
+123475~Farlow CofE Primary School~DY14~0RQ~p~Kidderminster~Voluntary controlled school~5~11~Shropshire~893/3041
+123478~Hadnall Church of England Primary School~SY4~4BE~p~Shrewsbury~Voluntary controlled school~4~11~Shropshire~893/3046
+123480~Kinlet CofE Primary School~DY12~3BG~p~Kinlet~Voluntary controlled school~4~11~Shropshire~893/3057
+123482~Longnor CofE Primary School~SY5~7PP~p~Shrewsbury~Voluntary controlled school~3~11~Shropshire~893/3068
+123484~Morda CofE Primary School~SY10~9NR~p~Oswestry~Voluntary controlled school~5~11~Shropshire~893/3074
+123485~Moreton Say CofE Primary School~TF9~3RS~p~Market Drayton~Voluntary controlled school~2~11~Shropshire~893/3077
+123487~Myddle CofE Primary School~SY4~3RP~p~Shrewsbury~Voluntary controlled school~2~11~Shropshire~893/3079
+123488~Newcastle CofE Primary School~SY7~8QL~p~Craven Arms~Voluntary controlled school~5~11~Shropshire~893/3081
+123489~Newport Church of England Voluntary Controlled Junior School~TF10~7EA~p~Newport~Voluntary controlled school~7~11~Telford and Wrekin~894/3082
+123490~Newtown CofE Primary School~SY4~5NU~p~Shrewsbury~Voluntary controlled school~2~11~Shropshire~893/3083
+123491~Norton-in-Hales CofE Primary School~TF9~4AT~p~Market Drayton~Voluntary controlled school~2~11~Shropshire~893/3084
+123493~Pontesbury CofE Primary School~SY5~0TF~p~Shrewsbury~Voluntary controlled school~4~11~Shropshire~893/3087
+123497~Rushbury CofE Primary School~SY6~7EB~p~Church Stretton~Voluntary controlled school~4~11~Shropshire~893/3093
+123500~St Andrew's CofE Primary School~TF11~9HD~p~Shifnal~Voluntary controlled school~5~11~Shropshire~893/3100
+123502~Oxon CofE Primary School~SY3~5BJ~p~Shrewsbury~Voluntary controlled school~5~11~Shropshire~893/3103
+123503~St Giles CofE Primary School~SY2~5NJ~p~Shrewsbury~Voluntary controlled school~5~11~Shropshire~893/3104
+123507~Trefonen CofE Primary School~SY10~9DY~p~Oswestry~Voluntary controlled school~5~11~Shropshire~893/3112
+123508~St Lucia's CofE Primary School & Nursery~SY4~4TZ~p~Shrewsbury~Voluntary controlled school~2~11~Shropshire~893/3113
+123510~Welshampton CofE Primary School~SY12~0PG~p~Ellesmere~Voluntary controlled school~5~11~Shropshire~893/3115
+123517~Wistanstow CofE Primary School~SY7~8DQ~p~Craven Arms~Voluntary controlled school~4~11~Shropshire~893/3123
+123518~Long Mountain CofE Primary School~SY5~9HT~p~Shrewsbury~Voluntary controlled school~2~11~Shropshire~893/3126
+123519~Stiperstones CofE Primary School~SY9~5EA~p~Bishops Castle~Voluntary controlled school~4~11~Shropshire~893/3127
+123520~Wrockwardine Wood Church of England Junior School~TF2~7HG~p~Telford~Voluntary controlled school~7~11~Telford and Wrekin~894/3129
+123523~Broseley CofE Primary School~TF12~5LW~p~Broseley~Voluntary controlled school~4~11~Shropshire~893/3133
+123525~St Thomas and St Anne CofE Primary School~SY5~8JN~p~Shrewsbury~Voluntary controlled school~3~11~Shropshire~893/3135
+123526~John Fletcher of Madeley Primary School~TF7~5DL~p~Telford~Voluntary controlled school~4~11~Telford and Wrekin~894/3152
+123527~St George's Church of England Primary School~TF2~9LJ~p~Telford~Voluntary controlled school~3~11~Telford and Wrekin~894/3154
+123528~Bryn Offa CofE Primary School~SY10~9QR~p~Oswestry~Voluntary controlled school~5~11~Shropshire~893/3155
+123529~St Laurence CofE Primary School~SY8~1TP~p~Ludlow~Voluntary controlled school~3~11~Shropshire~893/3156
+123532~Brown Clee CofE Primary School~WV16~6SS~p~Bridgnorth~Voluntary controlled school~4~11~Shropshire~893/3159
+123534~Baschurch CofE Primary School~SY4~2AU~p~Shrewsbury~Voluntary aided school~4~11~Shropshire~893/3301
+123537~St Mary's CofE Primary School~SY7~0AA~p~Bucknell~Voluntary aided school~2~11~Shropshire~893/3307
+123539~Claverley CofE Primary School~WV5~7DX~p~Wolverhampton~Voluntary aided school~4~11~Shropshire~893/3311
+123541~Clunbury CofE Primary School~SY7~0HE~p~Craven Arms~Voluntary aided school~2~11~Shropshire~893/3313
+123546~Longden CofE Primary School~SY5~8EX~p~Shrewsbury~Voluntary aided school~2~11~Shropshire~893/3321
+123549~Whittington CofE (VA) Primary School~SY11~4DA~p~Oswestry~Voluntary aided school~2~11~Shropshire~893/3329
+123556~St Mary's Catholic Primary School~TF7~5EJ~p~Telford~Voluntary aided school~4~11~Telford and Wrekin~894/3357
+123557~St Matthew's Church of England Aided Primary School and Nursery Centre~TF2~7PZ~p~Telford~Voluntary aided school~3~11~Telford and Wrekin~894/3358
+123559~Corvedale CofE Primary School~SY7~9DH~p~Craven Arms~Voluntary aided school~1~11~Shropshire~893/3360
+123564~The Community College, Bishop's Castle~SY9~5AY~s~Bishops Castle~Foundation school~11~16~Shropshire~893/4376
+123629~Haughton School~TF7~4BW~x~Telford~Community special school~4~11~Telford and Wrekin~894/7001
+123631~Southall School~TF4~3PX~X~Telford~Community special school~11~16~Telford and Wrekin~894/7012
+123635~The Bridge School~TF1~5NQ~X~Telford~Community special school~3~19~Telford and Wrekin~894/7017
+123641~Coxley Primary School~BA5~1RD~p~Wells~Community school~3~11~Somerset~933/2019
+123642~Ditcheat Primary School~BA4~6RB~p~Shepton Mallet~Community school~4~11~Somerset~933/2020
+123643~Dunster First School~TA24~6RX~p~Minehead~Community school~4~9~Somerset~933/2022
+123644~Vallis First School~BA11~3DB~p~Frome~Community school~4~9~Somerset~933/2028
+123650~Keinton Mandeville Primary School~TA11~6ES~p~Somerton~Community school~4~11~Somerset~933/2038
+123651~Kingsbury Episcopi Primary School~TA12~6BP~p~Martock~Community school~4~11~Somerset~933/2041
+123653~Meare Village Primary School~BA6~9SP~p~Glastonbury~Community school~4~11~Somerset~933/2045
+123658~Priddy Primary School~BA5~3BE~p~Wells~Community school~4~11~Somerset~933/2057
+123660~Shepton Mallet Community Infants' School & Nursery~BA4~5HE~p~Shepton Mallet~Community school~2~7~Somerset~933/2062
+123664~Hindhayes Infant School~BA16~0HB~p~Street~Community school~5~7~Somerset~933/2069
+123667~Wincanton Primary School~BA9~9EL~p~Wincanton~Community school~4~11~Somerset~933/2081
+123669~Wookey Primary School~BA5~1LQ~p~Wells~Community school~4~11~Somerset~933/2085
+123672~Bowlish Infant School~BA4~5JQ~p~Shepton Mallet~Community school~4~7~Somerset~933/2106
+123678~Ashcott Primary School~TA7~9PP~p~Bridgwater~Community school~4~11~Somerset~933/2150
+123679~Eastover Primary School~TA6~5EX~p~Bridgwater~Community school~5~11~Somerset~933/2152
+123681~Hamp Nursery and Infants' School~TA6~6JB~p~Bridgwater~Community school~2~7~Somerset~933/2157
+123683~Catcott Primary School~TA7~9HD~p~Bridgwater~Community school~4~11~Somerset~933/2166
+123689~North Newton Community Primary School~TA7~0BG~p~Bridgwater~Community school~4~11~Somerset~933/2175
+123695~Somerset Bridge Primary School~TA6~6AH~p~Bridgwater~Community school~4~11~Somerset~933/2182
+123697~Westonzoyland Community Primary School~TA7~0EY~p~Bridgwater~Community school~2~11~Somerset~933/2185
+123701~Churchstanton Primary School~TA3~7RL~p~Taunton~Community school~4~11~Somerset~933/2203
+123703~Milverton Community Primary School and Pre-School~TA4~1JP~p~Taunton~Community school~4~11~Somerset~933/2206
+123705~Sampford Arundel Community Primary School~TA21~9QN~p~Wellington~Community school~3~11~Somerset~933/2211
+123706~Stawley Primary School~TA21~0HH~p~Wellington~Community school~3~11~Somerset~933/2212
+123710~Wellsprings Primary School~TA2~7NF~p~Taunton~Community school~3~11~Somerset~933/2221
+123711~Beech Grove Primary School~TA21~8NE~p~Wellington~Community school~4~11~Somerset~933/2224
+123713~Wiveliscombe Primary School~TA4~2LA~p~Taunton~Community school~4~11~Somerset~933/2227
+123714~Parkfield Primary School~TA1~4RT~p~Taunton~Community school~4~11~Somerset~933/2228
+123718~Barwick and Stoford Community Primary School~BA22~9TH~p~Yeovil~Community school~4~11~Somerset~933/2300
+123719~East Coker Community Primary School~BA22~9HY~p~Yeovil~Community school~4~11~Somerset~933/2302
+123720~South Petherton Junior School~TA13~5AG~p~South Petherton~Community school~7~11~Somerset~933/2306
+123724~Milford Infants' School~BA21~4PG~p~Yeovil~Community school~4~7~Somerset~933/2311
+123726~Reckleford Infant School and Nursery~BA21~4ET~p~Yeovil~Community school~2~7~Somerset~933/2314
+123730~Birchfield Community Primary School~BA21~5RL~p~Yeovil~Community school~2~11~Somerset~933/2320
+123738~Kingsmoor Primary School~TA7~8PY~p~Bridgwater~Community school~4~11~Somerset~933/2331
+123739~Holway Park Community Primary School~TA1~2JA~p~Taunton~Community school~4~11~Somerset~933/2332
+123743~Berkley Church of England First School~BA11~5JH~p~Frome~Voluntary aided school~5~9~Somerset~933/3009
+123746~Charlton Mackrell CofE Primary School~TA11~7BN~p~Somerton~Voluntary controlled school~4~11~Somerset~933/3020
+123747~Bishop Henderson Church of England Primary School~BA3~5PN~p~Radstock~Voluntary controlled school~2~11~Somerset~933/3029
+123751~Curry Mallet Church of England Primary School~TA3~6TA~p~Taunton~Voluntary controlled school~2~11~Somerset~933/3039
+123752~Curry Rivel Church of England VC Primary School~TA10~0HD~p~Langport~Voluntary controlled school~2~11~Somerset~933/3040
+123754~All Saints CofE VC Infants School~TA22~9EN~p~Dulverton~Voluntary controlled school~2~7~Somerset~933/3042
+123756~Exford Church of England First School~TA24~7PP~p~Minehead~Voluntary controlled school~4~9~Somerset~933/3048
+123759~St John's Church of England Voluntary Controlled Infants School~BA6~9DR~p~Glastonbury~Voluntary controlled school~2~7~Somerset~933/3060
+123761~High Ham Church of England Primary School~TA10~9BY~p~Langport~Voluntary controlled school~4~11~Somerset~933/3062
+123762~Hinton St George Church of England Primary School~TA17~8SA~p~Hinton St George~Voluntary controlled school~4~11~Somerset~933/3064
+123764~Herne View Church of England Primary~TA19~0BL~p~Ilminster~Voluntary controlled school~4~11~Somerset~933/3066
+123774~Stogumber CofE Primary School~TA4~3TQ~p~Taunton~Voluntary controlled school~4~11~Somerset~933/3101
+123776~Walton Church of England Voluntary Controlled Primary School~BA16~9LA~p~Street~Voluntary controlled school~4~11~Somerset~933/3110
+123779~St Lawrence's CofE Primary School~BA5~1HL~p~Wells~Voluntary controlled school~4~11~Somerset~933/3119
+123780~West Pennard Church of England Primary School~BA6~8NT~p~Glastonbury~Voluntary controlled school~4~11~Somerset~933/3121
+123782~Upton Noble CofE VC Primary School~BA4~6AU~p~Shepton Mallet~Voluntary controlled school~2~11~Somerset~933/3129
+123783~St Paul's Church of England VC Junior School~BA4~5LA~p~Shepton Mallet~Voluntary controlled school~7~11~Somerset~933/3132
+123784~St Mary's Voluntary Controlled Church of England Primary School~TA6~7LX~p~Bridgwater~Voluntary controlled school~2~11~Somerset~933/3151
+123786~Cannington Church of England Primary School~TA5~2HP~p~Bridgwater~Voluntary controlled school~4~11~Somerset~933/3154
+123789~Nether Stowey Church of England Primary School~TA5~1NX~p~Bridgwater~Voluntary controlled school~5~11~Somerset~933/3158
+123793~Creech St Michael Church of England Primary School~TA3~5QQ~p~Taunton~Voluntary controlled school~4~11~Somerset~933/3178
+123795~Kingston St Mary Church of England Primary School~TA2~8JH~p~Taunton~Voluntary controlled school~5~11~Somerset~933/3180
+123796~Langford Budville Church of England Primary School~TA21~0RD~p~Wellington~Voluntary controlled school~4~11~Somerset~933/3181
+123800~Rockwell Green Church of England Primary School~TA21~9DJ~p~Wellington~Voluntary controlled school~5~11~Somerset~933/3186
+123815~Chilthorne Domer Church School~BA22~8RD~p~Yeovil~Voluntary controlled school~4~11~Somerset~933/3277
+123821~West Coker CofE VC Primary School~BA22~9AS~p~Yeovil~Voluntary controlled school~4~11~Somerset~933/3285
+123823~Rode Methodist VC First School~BA11~6NZ~p~Frome~Voluntary controlled school~4~9~Somerset~933/3287
+123827~Chewton Mendip Church of England VA Primary School~BA3~4LL~p~Radstock~Voluntary aided school~4~11~Somerset~933/3305
+123828~Combe St Nicholas Church of England VA Primary School~TA20~3NG~p~Chard~Voluntary aided school~4~11~Somerset~933/3307
+123830~Crowcombe CofE VA Primary School~TA4~4AA~p~Taunton~Voluntary aided school~4~11~Somerset~933/3313
+123831~Cutcombe Church of England First School~TA24~7DZ~p~Minehead~Voluntary aided school~2~9~Somerset~933/3314
+123833~St Benedict's Church of England Voluntary Aided Junior School~BA6~9EX~p~Glastonbury~Voluntary aided school~7~11~Somerset~933/3322
+123835~Long Sutton CofE Primary School~TA10~9NT~p~Langport~Voluntary aided school~4~11~Somerset~933/3331
+123836~Norton St Philip Church of England First School~BA2~7LU~p~Bath~Voluntary aided school~4~9~Somerset~933/3342
+123837~St Dubricius Church of England VA School~TA24~8QJ~p~Minehead~Voluntary aided school~2~9~Somerset~933/3344
+123841~Timberscombe Church of England First School~TA24~7TY~p~Minehead~Voluntary aided school~2~9~Somerset~933/3359
+123843~St John's Church of England Voluntary Aided First School, Frome~BA11~1QG~p~Frome~Voluntary aided school~4~9~Somerset~933/3369
+123849~Thurlbear Church of England Primary School~TA3~5BW~p~Taunton~Voluntary aided school~5~11~Somerset~933/3436
+123850~Trull Church of England VA Primary School~TA3~7JZ~p~Taunton~Voluntary aided school~4~11~Somerset~933/3437
+123851~St George's Catholic School~TA1~3NR~p~Taunton~Voluntary aided school~4~11~Somerset~933/3438
+123852~Bishop Henderson Church of England Primary School, Taunton~TA1~4TU~p~Taunton~Voluntary aided school~5~11~Somerset~933/3439
+123854~South Petherton Church of England Infants and Pre School~TA13~5DY~p~South Petherton~Voluntary aided school~2~7~Somerset~933/3484
+123855~St Margaret's School, Tintinhull~BA22~8PX~p~Yeovil~Voluntary aided school~4~11~Somerset~933/3485
+123860~Knights Templar Community Church School & Nursery~TA23~0EX~p~Watchet~Voluntary aided school~3~9~Somerset~933/3490
+123871~Dulverton Junior School~TA22~9EN~p~Dulverton~Community school~7~11~Somerset~933/4277
+123893~Wadham School~TA18~7NT~s~Crewkerne~Voluntary controlled school~11~16~Somerset~933/4508
+123899~Bruton Primary School~BA10~0DP~p~Bruton~Foundation school~2~11~Somerset~933/5200
+123900~St John's Church of England Primary School~TA21~9EJ~p~Wellington~Voluntary aided school~5~11~Somerset~933/5201
+123938~Polden Bower School~TA6~4GU~X~Bridgwater~Foundation special school~4~19~Somerset~933/7003
+123940~Fairmead School~BA21~4NZ~X~Yeovil~Community special school~4~19~Somerset~933/7007
+123944~Fiveways Special School~BA21~5AZ~X~Yeovil~Community special school~4~19~Somerset~933/7016
+123945~Avalon School~BA16~0PS~X~Street~Community special school~11~19~Somerset~933/7018
+123962~Hednesford Nursery School~WS12~1AR~n~Cannock~Local authority nursery school~0~4~Staffordshire~860/1022
+123967~Oaklands Nursery School~ST5~0EX~n~Newcastle~Local authority nursery school~2~5~Staffordshire~860/1028
+123999~The Willows Primary School~ST4~7JY~p~Stoke-on-Trent~Community school~3~11~Stoke-on-Trent~861/2059

@@ -1,0 +1,697 @@
+150000~Emersons Green Primary School~BS16~7GA~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2007
+150001~Parkside School~BD13~5AD~s~Bradford~Academy converter~11~18~Bradford~380/4112
+150002~Burley Oaks Primary School~LS29~7EJ~p~Ilkley~Academy converter~5~11~Bradford~380/2203
+150003~Priory CofE Academy~ST4~8EF~p~Stoke-on-Trent~Academy converter~3~11~Stoke-on-Trent~861/2000
+150004~South Lake Primary School~RG5~3NA~p~Reading~Academy converter~3~11~Wokingham~872/2247
+150005~Cambridge Primary School~LA13~9RP~p~Barrow-in-Furness~Academy converter~2~11~Westmorland and Furness~943/2002
+150006~Whinfield Primary School~DL1~3HT~p~Darlington~Academy converter~5~11~Darlington~841/3515
+150007~Kings' Forest Primary School~BS15~4PQ~p~Bristol~Academy converter~3~11~South Gloucestershire~803/3440
+150009~Abraham Moss Community School~M8~5UF~b~Manchester~Academy converter~3~16~Manchester~352/4271
+150010~Cromwell High School~SK16~5BJ~X~Dukinfield~Academy special converter~11~19~Tameside~357/7005
+150011~Beechcliffe Special School~BD20~6ED~X~Keighley~Academy special converter~11~19~Bradford~380/7032
+150012~Durham Sixth Form Centre~DH1~1SG~c~Durham~Academy 16-19 converter~16~19~County Durham~840/4191
+150014~St Thomas CofE Primary School~OL8~1SE~p~Oldham~Academy converter~2~11~Oldham~353/3315
+150015~St George's CofE Primary School~OL5~0HT~p~Ashton-Under-Lyne~Academy converter~2~11~Tameside~357/3317
+150016~Lidget Green Academy~BD7~2QN~p~Bradford~Academy converter~3~11~Bradford~380/2043
+150017~Tortworth Primary School~GL12~8HG~p~Wotton-under-Edge~Academy converter~4~11~South Gloucestershire~803/3071
+150018~Tillingbourne Junior School~GU4~8NB~p~Guildford~Academy converter~7~11~Surrey~936/2484
+150019~Chapelhill Primary School~CH46~9PS~p~Wirral~Academy sponsor led~3~11~Wirral~344/2006
+150020~Hoylandswaine Primary School~S36~7JJ~p~Sheffield~Academy sponsor led~4~11~Barnsley~370/2058
+150021~Whitehouse Primary School~NE29~8PE~p~North Shields~Academy sponsor led~2~11~North Tyneside~392/2003
+150022~Great Wilbraham CofE Primary Academy~CB21~5JQ~p~Cambridge~Academy sponsor led~3~11~Cambridgeshire~873/2100
+150023~Three Trees Infant Academy~DE11~7EA~p~Swadlincote~Academy sponsor led~5~7~Derbyshire~830/2087
+150024~Three Trees CofE Junior Academy~DE11~7EA~p~Swadlincote~Academy sponsor led~7~11~Derbyshire~830/2088
+150025~Broughton Primary Academy~DN20~0JW~p~Brigg~Academy sponsor led~4~11~North Lincolnshire~813/2010
+150026~Inglehurst Infant School~LE3~9FS~p~Leicester~Academy sponsor led~3~7~Leicester~856/2010
+150027~West Chinnock Church School~TA18~7PU~p~Crewkerne~Academy sponsor led~5~11~Somerset~933/2060
+150029~Lotus Academy~S5~7WE~X~Sheffield~Academy special sponsor led~6~16~Sheffield~373/7001
+150030~St Aldhelms Church School~BA4~4PL~p~Shepton Mallet~Academy converter~2~11~Somerset~933/3041
+150031~Abbas and Templecombe Church School~BA8~0HP~p~Templecombe~Academy converter~4~11~Somerset~933/3105
+150032~Norton Sub Hamdon Church School~TA14~6SF~p~Stoke-Sub-Hamdon~Academy converter~4~11~Somerset~933/3281
+150033~Bluecoat Bentinck Primary Academy~NG7~4AA~p~Nottingham~Academy sponsor led~3~11~Nottingham~892/2022
+150034~Highfield Community Primary School~PR6~0SP~p~Chorley~Academy converter~5~11~Lancashire~888/2145
+150036~Burpham Primary School~GU4~7LZ~p~Guildford~Academy converter~4~11~Surrey~936/5217
+150037~Hyde Park Infants' School~PL3~4RS~p~Plymouth~Academy converter~4~7~Plymouth~879/2010
+150038~Huish Episcopi Academy~TA10~9SS~s~LANGPORT~Academy converter~11~18~Somerset~933/4010
+150039~St Hugh's CofE Primary School~OL4~5NZ~p~Oldham~Academy converter~3~11~Oldham~353/3325
+150040~Barnburgh Primary Academy~DN5~7EZ~p~Doncaster~Academy converter~3~11~Doncaster~371/2106
+150046~Tudor Grange Primary Academy Langley~B92~7DJ~p~Solihull~Academy converter~2~11~Solihull~334/2091
+150047~Anns Grove Primary School~S2~3DJ~p~Sheffield~Academy converter~3~11~Sheffield~373/2343
+150048~Catshill First School~B61~0JP~p~Bromsgrove~Academy converter~3~9~Worcestershire~885/2015
+150049~Scalford Church of England Primary School~LE14~4DT~p~Melton Mowbray~Academy converter~4~11~Leicestershire~855/3077
+150050~Holden Lane Academy~ST1~6JS~p~Stoke-on-Trent~Academy converter~3~11~Stoke-on-Trent~861/2101
+150051~Dove Bank Primary School~ST7~4AP~p~Stoke-on-Trent~Academy converter~2~11~Staffordshire~860/2218
+150052~Lift Callowell~GL5~4DG~p~Stroud~Academy sponsor led~4~11~Gloucestershire~916/2129
+150054~Birches Green Primary School~B24~9SR~p~Birmingham~Academy converter~3~11~Birmingham~330/2211
+150055~Harris Academy Beulah Hill~SE19~3UG~s~London~Academy converter~11~19~Croydon~306/4016
+150060~Wolborough Church of England Nursery and Primary School~TQ12~2JX~p~Newton Abbot~Academy converter~2~11~Devon~878/3620
+150061~Wimbish Primary Academy~CB10~2XE~p~Saffron Walden~Academy converter~4~11~Essex~881/2770
+150062~Holy Trinity CofE Primary School, Eight Ash Green and Aldham~CO3~9UE~p~Colchester~Academy converter~5~11~Essex~881/3021
+150063~St Mary's Church of England Primary Academy~NR11~8AF~p~Norwich~Academy converter~2~11~Norfolk~926/3354
+150064~Fritwell Church of England Primary School~OX27~7PX~p~Bicester~Academy converter~3~11~Oxfordshire~931/3065
+150065~Cockfield Church of England Primary School~IP30~0LA~p~Bury St Edmunds~Academy converter~4~11~Suffolk~935/3013
+150066~Glebe Primary School~BN42~4GB~p~Brighton~Academy converter~4~11~West Sussex~938/2172
+150067~Happisburgh Church of England Primary Academy~NR12~0AB~p~Norwich~Academy converter~4~11~Norfolk~926/3037
+150068~Bannockburn Primary School~SE18~1HE~p~London~Academy converter~3~11~Greenwich~203/2028
+150069~Merriott Primary School~TA16~5PT~p~Merriott~Academy converter~5~11~Somerset~933/2046
+150070~Ashlands Church of England Primary School~TA18~7AL~p~Crewkerne~Academy converter~4~11~Somerset~933/3035
+150071~St Bartholomew's Church of England Primary School~TA18~8AS~p~Crewkerne~Academy converter~5~11~Somerset~933/3037
+150072~Haselbury Plucknett Church of England Primary School~TA18~7RQ~p~Crewkerne~Academy converter~4~11~Somerset~933/3278
+150074~Pilton Infants' School~EX31~1JU~p~Barnstaple~Academy converter~4~7~Devon~878/2205
+150075~St Margaret's Church of England Junior School~EX39~1EL~p~Bideford~Academy converter~7~11~Devon~878/3457
+150076~St George's CofE Infant and Nursery School~EX39~1HT~p~Bideford~Academy converter~3~7~Devon~878/3461
+150077~St Mary's CofE Primary School~TF9~4DN~p~Market Drayton~Academy converter~3~11~Staffordshire~860/3446
+150078~Trinity CofE Primary and Nursery School~EX2~7TR~p~Exeter~Academy converter~2~11~Devon~878/2046
+150080~St Edward's RC Primary School, a Voluntary Academy~BB3~0AA~p~Darwen~Academy converter~4~11~Blackburn with Darwen~889/3778
+150081~St Mary's RC Primary School, a Voluntary Academy~BB10~4BH~p~Burnley~Academy converter~4~11~Lancashire~888/3980
+150082~St Augustine's RC Primary School~W6~8QE~p~London~Academy converter~4~11~Hammersmith and Fulham~205/3378
+150083~Springdale Primary School~WV4~4NJ~p~Wolverhampton~Academy converter~3~11~Wolverhampton~336/2032
+150084~Warstones Primary School~WV4~4LU~p~Wolverhampton~Academy converter~2~11~Wolverhampton~336/2105
+150085~Lyndhurst Primary School~SK16~4JS~p~Dukinfield~Academy converter~3~11~Tameside~357/2024
+150086~Grenoside Community Primary School~S35~8QB~p~Sheffield~Academy converter~4~11~Sheffield~373/2296
+150088~Chenies School~WD3~6ER~p~Rickmansworth~Academy converter~4~11~Buckinghamshire~825/2020
+150089~Newham Bridge Primary School~TS5~7NJ~p~Middlesbrough~Academy converter~3~11~Middlesbrough~806/2138
+150090~Breckon Hill Primary School~TS4~2DS~p~Middlesbrough~Academy converter~2~11~Middlesbrough~806/2141
+150091~Newnham St Peter's Church of England Primary School~GL14~1AT~p~Newnham~Academy converter~3~11~Gloucestershire~916/3340
+150092~Longridge High School~PR3~3AR~s~Preston~Academy converter~11~16~Lancashire~888/4168
+150094~Ifield Community College~RH11~0DB~s~Crawley~Academy converter~11~18~West Sussex~938/4030
+150095~Abingdon Primary School~TS1~3JR~p~Middlesbrough~Academy converter~2~11~Middlesbrough~806/2000
+150096~Columbia Grange School~NE38~7NY~x~Washington~Academy special converter~5~11~Sunderland~394/7001
+150097~Bolnore Village Primary School~RH16~4GD~p~Haywards Heath~Academy converter~4~11~West Sussex~938/3372
+150098~Abbey Hill Primary & Nursery~NG17~7NZ~p~Nottingham~Academy converter~2~11~Nottinghamshire~891/3797
+150099~Medina College~PO30~2DX~s~Newport~Academy converter~11~19~Isle of Wight~921/4030
+150100~Carisbrooke College~PO30~5QU~s~Newport~Academy converter~11~16~Isle of Wight~921/4032
+150114~Merryhills Primary School~EN2~7RE~p~Enfield~Academy converter~4~11~Enfield~308/2048
+150115~Rock Ferry Primary School~CH42~2BL~p~Birkenhead~Academy converter~3~11~Wirral~344/2258
+150116~Mary Dean's CofE Primary School and Nursery~PL5~4LS~p~Plymouth~Academy converter~3~11~Plymouth~879/3161
+150117~Balshaw Lane Community Primary School~PR7~6NS~p~Chorley~Academy converter~4~11~Lancashire~888/2577
+150118~Woodfall Primary and Nursery School~CH64~4BT~p~Neston~Academy converter~2~11~Cheshire West and Chester~896/3807
+150119~Woodchurch Road Academy~CH42~9LJ~p~Birkenhead~Academy sponsor led~3~11~Wirral~344/2007
+150120~Overchurch Junior School~CH49~4NS~p~Wirral~Academy sponsor led~7~11~Wirral~344/2009
+150121~Blackshaw Lane Primary & Nursery School~OL2~6NT~p~Oldham~Academy sponsor led~3~11~Oldham~353/2028
+150122~Oakbridge Church of England Primary School~DL6~2GD~p~Northallerton~Free schools~4~11~North Yorkshire~815/2025
+150123~Chappel CofE Controlled Primary School~CO6~2DD~p~Colchester~Academy sponsor led~4~11~Essex~881/2189
+150124~Fordham All Saints CofE Voluntary Controlled Primary School~CO6~3NN~p~Colchester~Academy sponsor led~4~11~Essex~881/2190
+150125~Widden Primary School~GL1~4AW~p~Gloucester~Academy sponsor led~2~11~Gloucestershire~916/2133
+150126~Woodlea Primary School~GU35~9QX~p~Bordon~Academy sponsor led~4~11~Hampshire~850/2066
+150127~Danebury School~SO20~6HA~s~Stockbridge~Academy sponsor led~11~16~Hampshire~850/4019
+150128~Stoke Prior Primary School~HR6~0ND~p~Leominster~Academy sponsor led~4~11~Herefordshire~884/2008
+150129~Langar CofE Primary School~NG13~9HH~p~Nottingham~Academy sponsor led~4~11~Nottinghamshire~891/2047
+150130~Monkton Wood Academy~TA2~8PD~s~Taunton~Academy sponsor led~11~18~Somerset~933/4011
+150131~Four Oaks Community Primary School~L5~1XP~p~Liverpool~Academy sponsor led~2~11~Liverpool~341/2061
+150132~Lingdale Primary School~TS12~3DU~p~Saltburn-by-the-Sea~Academy converter~2~11~Redcar and Cleveland~807/2016
+150133~Milton School~S64~8QG~X~Mexborough~Academy special converter~4~16~Rotherham~372/5950
+150134~The Sky Academy~TA2~7HW~X~Taunton~Academy special converter~5~16~Somerset~933/5950
+150145~Hockliffe Lower School~LU7~9LL~p~Leighton Buzzard~Academy converter~4~9~Central Bedfordshire~823/2218
+150146~Kelloe Primary School~DH6~4PG~p~Kelloe~Academy converter~3~11~County Durham~840/2374
+150147~Deaf Hill Primary School~TS29~6BP~p~Trimdon Station~Academy converter~2~11~County Durham~840/2516
+150148~Paganel Primary School~B29~5TG~p~Birmingham~Academy converter~3~11~Birmingham~330/2021
+150149~Sudley Primary School~L17~6BH~p~Liverpool~Community school~4~11~Liverpool~341/2066
+150152~Batley Parish CofE Primary Academy~WF17~8PA~p~Batley~Academy sponsor led~3~11~Kirklees~382/2080
+150155~Crondall Primary School~GU10~5QG~p~Farnham~Academy converter~5~11~Hampshire~850/2046
+150156~Ditton Church of England Junior School~ME20~6AE~p~Aylesford~Academy converter~7~11~Kent~886/5208
+150157~Birch Hill Primary School and Nursery~RG12~7WW~p~Bracknell Forest~Academy converter~3~11~Bracknell Forest~867/2165
+150158~Lavant Primary School~PO18~0BW~p~Chichester~Academy converter~4~11~West Sussex~938/3021
+150159~St Michael's Church of England Primary School, Sandhurst~GU47~8HN~p~Sandhurst~Academy converter~4~11~Bracknell Forest~867/3038
+150160~Robert Kett Primary School~NR18~0LS~p~Wymondham~Academy sponsor led~4~11~Norfolk~926/2254
+150172~Gleadless Primary School~S12~2EJ~p~Sheffield~Academy converter~3~11~Sheffield~373/2036
+150173~St Joseph's Catholic Primary School, a Voluntary Academy~CW7~2JS~p~Winsford~Academy converter~3~11~Cheshire West and Chester~896/3643
+150174~Heptonstall Junior Infant and Nursery School~HX7~7NX~p~Hebden Bridge~Academy converter~4~11~Calderdale~381/2058
+150175~Earsham Church of England Primary Academy~NR35~2TF~p~Nr Bungay~Academy converter~5~11~Norfolk~926/3315
+150176~St Joseph and St Bede RC Primary School, a Voluntary Academy~BL9~6ER~p~Bury~Academy converter~3~11~Bury~351/3326
+150177~St Louis Catholic Primary School, Frome~BA11~3AP~p~Frome~Academy converter~4~11~Somerset~933/3371
+150178~St Joseph's Catholic Primary School~GU2~8YH~p~Guildford~Academy converter~2~11~Surrey~936/3932
+150179~St Ethelbert's Roman Catholic Primary School, a Voluntary Academy~BL3~5RL~p~Bolton~Academy converter~3~11~Bolton~350/3319
+150180~Grosvenor Road Primary School~M27~5LN~p~Manchester~Academy converter~3~11~Salford~355/2095
+150181~Lakey Lane Primary School~B28~8RY~p~Birmingham~Academy converter~3~11~Birmingham~330/2119
+150184~St Alban's Catholic Primary School, a Voluntary Academy~CH44~5XB~p~Wallasey~Academy converter~4~11~Wirral~344/3331
+150185~Wharton Primary School~M38~9XA~p~Salford~Academy converter~3~11~Salford~355/2051
+150186~Irlam Primary School~M44~6NA~p~Manchester~Academy converter~3~11~Salford~355/2052
+150187~James Brindley Community Primary School~M28~7HE~p~Manchester~Academy converter~3~11~Salford~355/2082
+150188~St Stephen's RC Primary School, a Voluntary Academy~M43~7NA~p~Manchester~Academy converter~3~11~Tameside~357/3323
+150189~Marston Montgomery Primary School~DE6~2FF~p~Ashbourne~Academy converter~4~11~Derbyshire~830/2169
+150190~All Saints Church of England Primary School~OX11~7QH~p~Didcot~Academy converter~3~11~Oxfordshire~931/3859
+150191~Oaktree Nursery and Primary School~SN3~2HA~p~Swindon~Academy converter~2~11~Swindon~866/2005
+150192~Covingham Park Primary School~SN3~5BD~p~Swindon~Academy converter~5~11~Swindon~866/3465
+150193~Alder Brook Primary Partnership Centre~M30~8LE~a~Salford~Academy alternative provision converter~4~11~Salford~355/1103
+150194~The Kairos Academy (KS3)~WV4~6SR~A~Wolverhampton~Academy alternative provision converter~11~13~Wolverhampton~336/1104
+150195~John Spence Community High School~NE29~9PU~s~North Shields~Academy converter~11~16~North Tyneside~392/4038
+150196~The Duchess's Community High School~NE66~2DH~s~Alnwick~Academy converter~11~18~Northumberland~929/4438
+150197~Philip Southcote School~KT15~2QH~X~Addlestone~Academy special converter~11~19~Surrey~936/7065
+150198~The Vireo Academy~WV4~6SR~A~Wolverhampton~Academy alternative provision converter~5~16~Wolverhampton~336/1102
+150199~Springwood Primary School~M27~5LP~x~Salford~Academy special converter~2~11~Salford~355/7029
+150202~Blackmoor Park Infants' School~L12~9EY~p~Liverpool~Academy sponsor led~0~7~Liverpool~341/2068
+150203~St Mary's Roman Catholic Primary School, a Voluntary Academy~SK4~1RF~p~Stockport~Academy sponsor led~3~11~Stockport~356/2031
+150204~Weston Point Primary Academy~WA7~4EQ~p~Runcorn~Academy sponsor led~4~11~Halton~876/2006
+150205~Naburn Church of England Primary School~YO19~4PP~p~York~Academy sponsor led~4~11~York~816/2033
+150206~Crowmoor Primary School~SY2~5JJ~p~Shrewsbury~Academy sponsor led~4~11~Shropshire~893/2014
+150207~Long Lane Church of England Primary School~DE6~5BJ~p~Ashbourne~Academy sponsor led~4~11~Derbyshire~830/2090
+150208~Charmouth Primary School~DT6~6LR~p~Bridport~Academy sponsor led~3~11~Dorset~838/2028
+150210~Gilmour Primary School~L19~9AR~p~Liverpool~Community school~3~11~Liverpool~341/2071
+150212~North Stainley Church of England Primary School~HG4~3HT~p~Ripon~Academy converter~4~11~North Yorkshire~815/3258
+150213~Christ Church Church of England Primary School~BD23~2AP~p~Skipton~Academy converter~4~11~North Yorkshire~815/3273
+150215~Bramley Sunnyside Junior School~S66~3QW~p~ROTHERHAM~Academy converter~7~11~Rotherham~372/2052
+150216~Milton-on-Stour Church of England Primary School~SP8~5QD~p~Gillingham~Academy converter~4~11~Dorset~838/3323
+150217~The Highfield School~SG6~3QA~s~Letchworth Garden City~Academy converter~11~18~Hertfordshire~919/4122
+150218~Luton Primary School~ME4~5AW~p~Chatham~Academy converter~3~11~Medway~887/2199
+150219~St Nicholas Church of England Primary School~SP4~0LB~p~Salisbury~Academy converter~4~11~Wiltshire~865/3355
+150220~Broad Chalke CofE Primary School~SP5~5DS~p~Salisbury~Academy converter~4~11~Wiltshire~865/3449
+150224~Hounslow Heath School~TW4~7HE~p~Hounslow~Community school~3~11~Hounslow~313/2049
+150226~Lansdown Park Academy~BS14~8SJ~A~Bristol~Academy alternative provision converter~5~16~Bristol~801/4018
+150227~Falinge Park High School~OL12~6LD~s~Rochdale~Academy converter~11~16~Rochdale~354/4086
+150228~Barwick-in-Elmet CofE Primary School and Nursery~LS15~4HL~p~Leeds~Academy converter~3~11~Leeds~383/3033
+150229~Roundhay St John's Church of England Primary School~LS8~2QJ~p~Leeds~Academy converter~3~11~Leeds~383/3329
+150230~St Matthew's Church of England Primary School~LS7~3QF~p~Leeds~Academy converter~4~11~Leeds~383/3908
+150231~Millfields Primary Academy~CW5~5HP~p~Nantwich~Academy converter~3~11~Cheshire East~895/2227
+150232~St Helen Auckland Community Primary School~DL14~9EN~p~Bishop Auckland~Academy converter~2~11~County Durham~840/2419
+150233~Stoke St Gregory Church of England Primary School~TA3~6EG~p~Taunton~Academy sponsor led~2~11~Somerset~933/2061
+150234~Gillibrand Primary School~PR7~2PJ~p~Chorley~Academy converter~4~11~Lancashire~888/2679
+150236~Brookhaven School~BL9~8LP~X~Bury~Free schools special~11~16~Bury~351/7000
+150242~The Gateway School~NN12~8AA~X~Northampton~Academy special converter~11~16~West Northamptonshire~941/7018
+150243~Horwood and Newton Tracey Community Primary School~EX31~3PU~p~Barnstaple~Academy converter~3~11~Devon~878/2231
+150244~St Cleopas' Church of England Primary Academy~L8~4RP~p~Liverpool~Academy converter~3~11~Liverpool~341/3001
+150245~Stocksbridge Junior School~S36~1AS~p~Sheffield~Academy converter~7~11~Sheffield~373/2303
+150246~Swanage Primary School~BH19~2EY~p~Swanage~Academy converter~2~11~Dorset~838/2035
+150247~Stoborough Church of England Primary School~BH20~5AD~p~Wareham~Academy converter~4~11~Dorset~838/3001
+150248~St Anne Line Catholic Infant School~SS15~5AF~p~Basildon~Academy converter~2~7~Essex~881/3451
+150249~Hickling CofE Infants Academy~NR12~0XX~p~Norwich~Academy converter~3~7~Norfolk~926/3045
+150250~Round Hill Primary School~NG9~1AE~p~Nottingham~Academy converter~4~11~Nottinghamshire~891/2901
+150251~Wilby Church of England Primary School~IP21~5LR~p~Eye~Academy converter~3~11~Suffolk~935/3109
+150252~Orford Church of England Primary School and Nursery~IP12~2LU~p~Woodbridge~Academy converter~2~11~Suffolk~935/3332
+150253~Longford Church of England Primary School~SP5~4DS~p~Salisbury~Academy converter~4~11~Wiltshire~865/3017
+150254~Alderbury and West Grimstead Church of England Primary School~SP5~3BD~p~Salisbury~Academy sponsor led~4~11~Wiltshire~865/2064
+150255~The Churchill School~CT18~7RH~p~Folkestone~Academy converter~4~11~Kent~886/2692
+150256~The Hub School~HU5~5YJ~A~Hull~Academy alternative provision converter~5~16~East Riding of Yorkshire~811/1102
+150261~Bacup and Rawtenstall Grammar School~BB4~7BJ~s~Rossendale~Academy converter~11~18~Lancashire~888/4032
+150262~Elevate Academy~TF4~3PP~A~Telford~Academy alternative provision sponsor led~14~16~Telford and Wrekin~894/1108
+150263~Vista Academy Littleport~CB6~1EW~s~Ely~Academy sponsor led~11~16~Cambridgeshire~873/4016
+150265~Fen Rivers Academy~PE30~2HU~X~King's Lynn~Academy special sponsor led~4~16~Norfolk~926/7012
+150266~The Albany~IP32~7PJ~A~Bury St. Edmunds~Academy alternative provision converter~11~16~Suffolk~935/1117
+150267~Hollington Primary School~TN38~9DS~p~St. Leonards-on-Sea~Academy converter~2~11~East Sussex~845/2031
+150268~Farringdon Community Academy~SR3~3EL~s~Sunderland~Academy converter~11~16~Sunderland~394/4006
+150274~Menorah Primary School for Boys~NW11~9SP~p~London~Voluntary aided school~3~11~Barnet~302/2061
+150276~West Row Academy~IP28~8NY~p~Bury St. Edmunds~Academy sponsor led~4~11~Suffolk~935/2231
+150277~Highworth Warneford School~SN6~7BZ~s~Swindon~Academy converter~11~16~Swindon~866/4008
+150278~Dover Christ Church Academy~CT16~2EG~s~Dover~Academy sponsor led~11~18~Kent~886/4034
+150283~Hannah Ball Academy~HP13~7JS~p~High Wycombe~Academy sponsor led~4~11~Buckinghamshire~825/2064
+150284~St Martin's CofE Primary School~SP1~2RG~p~Salisbury~Academy sponsor led~2~11~Wiltshire~865/2062
+150285~Castle Cary Community Primary School~BA7~7EH~p~Castle Cary~Academy sponsor led~4~11~Somerset~933/2063
+150286~Hawthorns Primary School~BN13~3EZ~p~Worthing~Academy sponsor led~4~11~West Sussex~938/2062
+150287~The Kairos Academy (KS4)~WV4~6SR~A~Wolverhampton~Academy alternative provision sponsor led~14~16~Wolverhampton~336/1106
+150289~Bradwell Junior School~S33~9JB~p~Hope Valley~Academy sponsor led~7~11~Derbyshire~830/2094
+150290~Hesketh-With-Becconsall All Saints CofE School~PR4~6RD~p~Preston~Academy sponsor led~3~11~Lancashire~888/2018
+150291~Bentley West Primary School~WS2~0EQ~p~Walsall~Academy sponsor led~3~11~Walsall~335/2049
+150292~Bakewell Methodist Academy~DE45~1FR~p~Bakewell~Academy sponsor led~7~11~Derbyshire~830/2096
+150299~St Joseph's Catholic primary School, a Voluntary Academy~BB18~5EN~p~Barnoldswick~Academy converter~3~11~Lancashire~888/3805
+150300~St Michael's CofE Primary School, Lyme Regis~DT7~3DY~p~Lyme Regis~Academy sponsor led~2~11~Dorset~838/2031
+150301~Sir Edmund Hillary Academy~S81~0AN~p~Worksop~Academy sponsor led~3~11~Nottinghamshire~891/2048
+150302~St Mary's Catholic Junior Academy~WA12~9QQ~p~Newton-le-Willows~Academy sponsor led~7~11~St. Helens~342/2000
+150303~Cropredy Church of England Primary School~OX17~1PU~p~Banbury~Academy sponsor led~2~11~Oxfordshire~931/2042
+150306~Scholes (Holmfirth) Junior & Infant School~HD9~1SZ~p~Holmfirth~Academy sponsor led~4~11~Kirklees~382/2092
+150307~St Anne's and St Joseph's RC Primary School, A Voluntary Academy~BB5~2AN~p~Accrington~Academy sponsor led~4~11~Lancashire~888/2023
+150308~Our Lady and St John RC High School, a Voluntary Academy~BB1~1PY~s~Blackburn~Academy sponsor led~11~16~Blackburn with Darwen~889/4006
+150309~Ark Northfield Primary School~WF9~3LY~p~Pontefract~Academy sponsor led~3~11~Wakefield~384/2043
+150311~King's Leadership Academy Wavertree~L13~1HD~s~Liverpool~Free schools~11~16~Liverpool~341/4015
+150313~St George's Church of England School, Bourton~SP8~5BN~p~Gillingham~Academy converter~2~11~Dorset~838/3005
+150318~Prendergast Ladywell School~SE4~1SA~b~Lewisham~Academy converter~4~16~Lewisham~209/4323
+150319~Prendergast School~SE4~1LE~s~London~Academy converter~11~18~Lewisham~209/4646
+150320~King Edward VI King's Norton School for Boys~B30~1DY~s~Birmingham~Academy converter~11~16~Birmingham~330/5415
+150321~Frederick Bird Academy~CV2~4QQ~p~Coventry~Academy converter~3~11~Coventry~331/2145
+150322~Thorns Primary School~DY5~2JY~p~Brierley Hill~Academy converter~5~11~Dudley~332/2067
+150323~St John's Church of England Primary School, Thornham~M24~2SB~p~Slattocks~Academy converter~4~11~Rochdale~354/3007
+150324~Throckley Primary School~NE15~9DY~p~Newcastle-upon-Tyne~Academy converter~2~11~Newcastle upon Tyne~391/2012
+150325~Newburn Manor Primary School~NE15~8PD~p~Newcastle upon Tyne~Academy converter~4~11~Newcastle upon Tyne~391/2013
+150326~West Denton Primary School~NE5~1DN~p~Newcastle-upon-Tyne~Academy converter~3~11~Newcastle upon Tyne~391/2015
+150327~Knop Law Primary School~NE5~1DS~p~Newcastle-upon-Tyne~Academy converter~4~11~Newcastle upon Tyne~391/2016
+150328~Milecastle Primary School~NE5~1LH~p~Newcastle-upon-Tyne~Academy converter~4~11~Newcastle upon Tyne~391/2017
+150329~Simonside Primary School~NE5~4LG~p~Newcastle-upon-Tyne~Academy converter~3~11~Newcastle upon Tyne~391/2021
+150330~Westerhope Primary School~NE5~1NE~p~Newcastle-upon-Tyne~Academy converter~3~11~Newcastle upon Tyne~391/2031
+150331~Spring Gardens Primary School~NE29~0HP~p~North Shields~Academy converter~2~11~North Tyneside~392/2016
+150332~Battle Hill Primary School~NE28~9DH~p~Wallsend~Academy converter~2~11~North Tyneside~392/2068
+150333~Stephenson Memorial Primary School~NE28~0AG~p~Wallsend~Academy converter~2~11~North Tyneside~392/2070
+150334~Denbigh Community Primary School~NE28~0DS~p~WALLSEND~Academy converter~3~11~North Tyneside~392/2082
+150335~Lavendon School~MK46~4HA~p~Olney~Academy converter~4~11~Milton Keynes~826/2067
+150336~Little Chalfont Primary School~HP6~6SX~p~Amersham~Academy converter~3~11~Buckinghamshire~825/2153
+150340~Beamish Primary School~DH9~0QN~p~Stanley~Academy converter~2~11~County Durham~840/2205
+150341~Castleside Primary School~DH8~9RG~p~Consett~Academy converter~2~11~County Durham~840/2266
+150342~St Catharine's Catholic Primary School~GL55~6DZ~p~Chipping Campden~Academy converter~4~11~Gloucestershire~916/3354
+150343~St Joseph's Catholic Primary School~GL10~3TY~p~Stonehouse~Academy converter~4~11~Gloucestershire~916/3356
+150344~St Thomas More Catholic Primary School~GL51~0HZ~p~Cheltenham~Academy converter~4~11~Gloucestershire~916/3359
+150345~The Catholic School of Saint Gregory the Great~GL50~3QG~p~Cheltenham~Academy converter~4~11~Gloucestershire~916/5201
+150346~Hurst Green Infant School & Nursery~RH8~0HJ~p~Oxted~Academy converter~2~7~Surrey~936/2302
+150347~Walsh CofE Junior School~GU12~6LT~p~Ash~Academy converter~7~11~Surrey~936/3054
+150348~Hadrian Park Primary School~NE28~9RT~p~Wallsend~Academy converter~2~11~North Tyneside~392/2087
+150349~Pelton Community Primary School~DH2~1EZ~p~Chester le Street~Academy converter~2~11~County Durham~840/2005
+150350~St Peter's Catholic Primary School~GL1~3PY~p~Gloucester~Academy converter~4~11~Gloucestershire~916/3370
+150351~Prendergast Vale School~SE13~7BN~b~London~Academy converter~3~16~Lewisham~209/5201
+150352~St Teresa of Lisieux Catholic Primary Academy~L11~1DB~p~Liverpool~Academy converter~3~11~Liverpool~341/3967
+150353~Arley Primary Academy~CV7~8HB~p~Coventry~Academy converter~3~11~Warwickshire~937/2012
+150354~UET Compass Academy~NR31~9LD~A~Great Yarmouth~Academy alternative provision converter~5~16~Norfolk~926/1113
+150355~Saracens Bell Lane~NW4~2AS~p~London~Academy sponsor led~2~11~Barnet~302/2066
+150358~Eastborough Academy~WF13~1NS~p~Dewsbury~Academy sponsor led~3~11~Kirklees~382/2093
+150359~Wyke Primary School~SP8~4SH~p~Gillingham~Academy sponsor led~4~11~Dorset~838/2033
+150360~St Gregory's Church of England Primary School, Marnhull~DT10~1PZ~p~Sturminster Newton~Academy sponsor led~4~11~Dorset~838/2036
+150361~Heycroft Primary School~SS9~5SJ~p~LEIGH-on-SEA~Academy sponsor led~4~11~Southend-on-Sea~882/2005
+150362~Mayfield School~PO2~0RH~b~Portsmouth~Academy sponsor led~4~16~Portsmouth~851/4007
+150363~The Burton Borough School~TF10~7DS~s~Newport~Academy sponsor led~11~16~Telford and Wrekin~894/4003
+150365~Orchards Infant School~BN12~6EN~p~Worthing~Academy sponsor led~3~7~West Sussex~938/2064
+150366~Heckmondwike Primary Academy~WF16~0AN~p~Heckmondwike~Academy sponsor led~3~11~Kirklees~382/2104
+150367~The Mallard Academy~DN4~9HU~p~Doncaster~Academy sponsor led~3~11~Doncaster~371/2021
+150368~Cranleigh Church of England Primary School~GU6~7AN~p~Guildford~Academy sponsor led~4~11~Surrey~936/2063
+150370~Clifford All Saints CofE Primary School~S11~7PQ~p~Sheffield~Academy converter~3~11~Sheffield~373/5200
+150371~Catchgate Primary School~DH9~8LX~p~Stanley~Academy converter~2~11~County Durham~840/2210
+150373~Notre Dame Catholic Academy~L5~5AF~s~Liverpool~Academy sponsor led~11~18~Liverpool~341/4016
+150374~Burrowmoor Primary Academy~PE15~9RP~p~March~Academy converter~2~11~Cambridgeshire~873/2101
+150380~South Bank University Sixth Form~SW2~1QS~c~London~Academy 16 to 19 sponsor led~16~19~Lambeth~208/4009
+150383~Kineton Green Primary School~B92~7EB~p~Solihull~Academy converter~3~11~Solihull~334/2013
+150384~Walsall Wood School~WS8~7BP~p~Walsall~Academy converter~3~11~Walsall~335/2218
+150385~Midgley School~HX2~6TX~p~Halifax~Academy converter~4~11~Calderdale~381/2065
+150386~Old Town Primary School~HX7~8RY~p~Hebden Bridge~Academy converter~4~11~Calderdale~381/2075
+150387~The Calder Learning Trust~HX7~5QN~b~Hebden Bridge~Academy converter~4~16~Calderdale~381/4022
+150388~Kennel Lane School~RG42~2EX~X~Bracknell~Academy special converter~3~19~Bracknell Forest~867/7032
+150389~Peases West Academy~DL15~9SZ~p~Crook~Academy converter~2~11~County Durham~840/2311
+150390~St Hild's College Church of England Primary School, Durham~DH1~2HZ~p~Durham~Academy converter~2~11~County Durham~840/3485
+150391~Newick Church of England Primary School~BN8~4NB~p~Lewes~Academy converter~4~11~East Sussex~845/3074
+150392~Barons Court Primary School and Nursery~SS0~7PJ~p~Westcliff-on-Sea~Academy converter~3~11~Southend-on-Sea~882/2124
+150394~Charford First School~B60~3NH~p~Bromsgrove~Academy converter~2~9~Worcestershire~885/2016
+150395~Hackness Church of England Primary School~YO13~0JN~p~Scarborough~Academy converter~4~11~North Yorkshire~815/3046
+150396~Wykeham Church of England Primary School~YO13~9QB~p~Scarborough~Academy converter~4~11~North Yorkshire~815/3130
+150397~Threshfield Primary School~BD23~5NP~p~Skipton~Academy converter~2~11~North Yorkshire~815/3277
+150398~Hinstock Primary School~TF9~2TE~p~Market Drayton~Academy converter~2~11~Shropshire~893/2054
+150399~Hodnet Primary School~TF9~3NS~p~Market Drayton~Academy converter~5~11~Shropshire~893/2055
+150400~Shrewsbury Cathedral Catholic Primary School and Nursery~SY1~2SP~p~Shrewsbury~Academy converter~3~11~Shropshire~893/3354
+150401~St Patrick's Catholic Primary School~TF1~3ER~p~Telford~Academy converter~3~11~Telford and Wrekin~894/3356
+150402~St Robert Southwell Catholic Primary School, Horsham~RH12~4LP~p~Horsham~Academy converter~4~11~West Sussex~938/3349
+150403~Oak Hill First School~B98~7JU~p~Redditch~Academy converter~3~9~Worcestershire~885/2920
+150405~Limbrick Wood Primary School~CV4~9QT~p~Coventry~Academy converter~2~11~Coventry~331/2157
+150406~Strawberry Fields Primary School~LS25~1LL~p~Leeds~Academy converter~3~11~Leeds~383/3917
+150407~Barnacre Road Primary School~PR3~2PD~p~Longridge~Academy sponsor led~4~11~Lancashire~888/2026
+150408~Long Wittenham (Church of England) Primary School~OX14~4QJ~p~Abingdon~Academy sponsor led~4~11~Oxfordshire~931/2043
+150409~St Stephen's Church of England Primary School~BL8~2DX~p~Bury~Academy sponsor led~3~11~Bury~351/2021
+150411~Bispham Spencer Academy~NG9~6GJ~p~Nottingham~Academy converter~7~11~Nottinghamshire~891/2316
+150412~Cherry Garden Primary School~BS30~6JH~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2308
+150414~Grange Primary School~TS25~3PU~p~Hartlepool~Academy converter~2~11~Hartlepool~805/2364
+150415~Moss Valley Primary Academy~M44~6GX~p~Salford~Academy sponsor led~3~11~Salford~355/2010
+150416~Woodbank Primary School~BL8~1AX~p~Bury~Academy converter~3~11~Bury~351/2014
+150418~Bordon Infant School~GU35~0JB~p~Bordon~Academy converter~4~7~Hampshire~850/2022
+150419~Barkston Ash Catholic Primary School, a Voluntary Academy~LS24~9PS~p~Tadcaster~Academy converter~4~11~North Yorkshire~815/3369
+150420~St Wilfrid's Catholic Primary School, a Voluntary Academy~HG4~2ES~p~Ripon~Academy converter~3~11~North Yorkshire~815/3372
+150421~St Andrew's Church of England Primary School~B79~0AP~p~Tamworth~Academy converter~4~11~Staffordshire~860/3043
+150422~Mary Howard Church of England Primary School~B79~9JJ~p~Tamworth~Academy converter~4~11~Staffordshire~860/3051
+150423~Hanley St Luke's Church of England Academy~ST1~3QH~p~Stoke-on-Trent~Academy converter~3~11~Stoke-on-Trent~861/3311
+150424~Dale Hall Community Primary School~IP1~4LX~p~Ipswich~Academy converter~5~11~Suffolk~935/2184
+150425~Park Aspire Alternative Provision Academy~BD5~8DB~A~Bradford~Academy alternative provision converter~4~14~Bradford~380/1103
+150426~Sherbrook Primary School~WS11~5SA~x~Cannock~Academy special converter~2~11~Staffordshire~860/7032
+150428~St George's Church of England Primary School, Langton Matravers~BH19~3HB~p~Swanage~Academy converter~2~11~Dorset~838/3331
+150429~Wrangle Primary Academy~PE22~9AS~p~Boston~Academy converter~4~11~Lincolnshire~925/5218
+150430~Lulworth and Winfrith CofE Primary School~BH20~5SA~p~Wareham~Academy converter~4~11~Dorset~838/3702
+150431~Rhodes Green CE Primary School~M24~4PU~p~Manchester~Academy sponsor led~4~11~Rochdale~354/2016
+150432~Little London Academy~LS7~1SR~p~Leeds~Academy sponsor led~2~11~Leeds~383/2037
+150434~Wellfield Academy~PR25~2TP~s~Leyland~Academy sponsor led~11~16~Lancashire~888/4033
+150435~E-ACT The Grange School~NN11~4HW~p~Daventry~Academy sponsor led~2~11~West Northamptonshire~941/2004
+150436~Newlands Community Primary School~LE9~7PA~p~Leicester~Academy converter~4~11~Leicestershire~855/2180
+150437~Glebelands School~GU6~7AN~s~Cranleigh~Academy converter~11~16~Surrey~936/4162
+150443~Monkshouse Primary Academy~PE11~1LG~p~Spalding~Academy converter~3~11~Lincolnshire~925/2114
+150444~Lake View Primary and Nursery School~NG21~0DU~p~Mansfield~Academy converter~3~11~Nottinghamshire~891/2821
+150451~Parkway Academy~PE30~4QJ~p~King's Lynn~Academy converter~7~11~Norfolk~926/2255
+150453~Hartshill Academy~CV10~0NA~s~Nuneaton~Academy converter~11~16~Warwickshire~937/4016
+150454~Nuneaton Academy~CV10~7PD~s~Nuneaton~Academy sponsor led~11~16~Warwickshire~937/4017
+150456~Withymoor Primary School~DY5~2BH~p~Brierley Hill~Academy converter~2~11~Dudley~332/2126
+150457~Gig Mill Primary School~DY8~3HL~p~Stourbridge~Academy converter~2~11~Dudley~332/2145
+150458~Castle School~WS3~2ED~X~Walsall~Academy special converter~5~18~Walsall~335/7002
+150459~Jane Lane School~WS2~0JH~X~Walsall~Academy special converter~5~16~Walsall~335/7004
+150460~Dial Park Primary School~SK2~5LB~p~Stockport~Academy converter~2~11~Stockport~356/2027
+150461~Norbury Hall Primary School~SK7~6LE~p~Stockport~Academy converter~3~11~Stockport~356/2066
+150462~Lisburne School~SK2~5GP~x~Stockport~Academy special converter~4~11~Stockport~356/7506
+150463~Norley Church of England Primary School~WA6~8JZ~p~Frodsham~Academy converter~4~11~Cheshire West and Chester~896/3105
+150464~Dodleston CofE Primary School~CH4~9NG~p~Chester~Academy converter~4~11~Cheshire West and Chester~896/3151
+150465~English Martyrs' Catholic Primary School~ME2~4JA~p~Rochester~Academy converter~4~11~Medway~887/3729
+150466~St Thomas of Canterbury RC Primary School~ME8~6JH~p~Gillingham~Academy converter~3~11~Medway~887/3732
+150467~Harlescott Junior School~SY1~4QN~p~Shrewsbury~Academy converter~7~11~Shropshire~893/2090
+150468~Sundorne Infant School and Nursery~SY1~4QN~p~Shrewsbury~Academy converter~3~7~Shropshire~893/2098
+150469~St. Peter's Church of England First School~ST14~8LH~p~Uttoxeter~Academy converter~3~9~Staffordshire~860/3084
+150470~Lache Primary School~CH4~8HX~p~Chester~Academy converter~3~11~Cheshire West and Chester~896/2729
+150471~Oakgrove School~SK8~3BU~x~Cheadle~Academy special converter~4~11~Stockport~356/7510
+150472~Willow Wood Community Nursery and Primary School~CW7~3HN~p~Winsford~Academy converter~3~11~Cheshire West and Chester~896/3817
+150473~St Joseph's Roman Catholic Primary School, Reddish, a Voluntary Academy~SK5~6BG~p~Stockport~Academy converter~3~11~Stockport~356/3530
+150474~Bedford Road Primary Academy~MK42~8QH~p~Bedford~Academy sponsor led~5~11~Bedford~822/2012
+150475~Huxley CofE Primary School~CH3~9BH~p~Chester~Academy sponsor led~5~11~Cheshire West and Chester~896/2015
+150481~Akaal Primary School~DE23~8DG~p~Derby~Free schools~2~11~Derby~831/2029
+150482~Lincoln Castle Academy~LN1~3SP~s~Lincoln~Academy converter~11~16~Lincolnshire~925/4064
+150483~The Macclesfield Academy~SK11~8JR~s~Macclesfield~Academy sponsor led~11~16~Cheshire East~895/4006
+150484~Heaton Park Primary School~M45~6TE~p~Manchester~Academy converter~3~11~Bury~351/2037
+150485~Butterstile Primary School~M25~9RJ~p~Manchester~Academy converter~3~11~Bury~351/2027
+150486~Cams Lane Primary School~M26~3SW~p~Manchester~Academy converter~4~11~Bury~351/2036
+150487~Whitefield Community Primary School~M45~6DP~p~Manchester~Academy converter~3~11~Bury~351/2041
+150488~Ribble Drive Community Primary School~M45~8TD~p~Manchester~Academy converter~4~11~Bury~351/2030
+150489~Cubert Primary School~TR8~5HE~p~Newquay~Academy converter~4~11~Cornwall~908/2400
+150490~All Saints Stibbard Church of England Primary Academy and Nursery~NR21~0LT~p~Fakenham~Academy converter~2~11~Norfolk~926/3404
+150492~Kings Oak Primary~S73~8TX~p~Barnsley~Academy converter~3~11~Barnsley~370/3324
+150493~Monksmoor Park Church of England Primary School~NN11~2PD~p~Daventry~Academy converter~3~11~West Northamptonshire~941/2239
+150494~Chantry Community Primary School~TN40~2AT~p~Bexhill-on-Sea~Academy converter~4~11~East Sussex~845/2095
+150495~Kingsbridge Primary School~TQ7~1NL~p~Kingsbridge~Academy converter~4~11~Devon~878/2425
+150496~Hady Primary School~S41~0DF~p~Chesterfield~Academy converter~3~11~Derbyshire~830/2290
+150498~Baginton Fields Academy~CV3~4EA~X~Coventry~Academy special converter~11~19~Coventry~331/7019
+150501~John Ray Infant School~CM7~1HL~p~Braintree~Academy converter~2~7~Essex~881/2669
+150505~St Mary's Catholic Infant Academy~WA12~9RX~p~St Helens~Academy sponsor led~3~7~St. Helens~342/2002
+150506~Spring Bank Primary School~LS6~1AD~p~Leeds~Academy sponsor led~4~11~Leeds~383/2038
+150507~Kirkby Thore School~CA10~1UU~p~Penrith~Academy sponsor led~3~11~Westmorland and Furness~943/2001
+150509~St James' Church of England Junior School~GL1~4JU~p~Gloucester~Academy sponsor led~7~11~Gloucestershire~916/2156
+150510~Walton-Le-Dale High School~PR5~6RN~s~Preston~Academy sponsor led~11~16~Lancashire~888/4034
+150511~Buckminster Primary School~NG33~5RZ~p~Grantham~Academy sponsor led~3~11~Leicestershire~855/2050
+150512~Carterton Primary School~OX18~3AD~p~Carterton~Academy sponsor led~3~11~Oxfordshire~931/2044
+150513~Summerlea Community Primary School~BN16~3SW~p~Littlehampton~Academy sponsor led~5~11~West Sussex~938/2065
+150514~Queen Elizabeth Sixth Form College~DL3~7AU~c~Darlington~Academy 16-19 converter~16~19~Darlington~841/8600
+150517~Barugh Green Primary School~S75~1LD~p~Barnsley~Academy converter~4~11~Barnsley~370/2052
+150518~Catshill Middle School~B61~0JW~s~Bromsgrove~Academy converter~9~13~Worcestershire~885/4402
+150519~Laceby Stanford Primary Academy~DN37~7AX~p~Grimsby~Academy converter~4~11~North East Lincolnshire~812/3068
+150520~St Francis Church of England Primary School~OX4~2QT~p~Oxford~Academy converter~3~11~Oxfordshire~931/3253
+150521~Cheswardine Primary and Nursery School~TF9~2RU~p~Market Drayton~Academy sponsor led~2~11~Shropshire~893/2015
+150522~Pooles Park Primary School~N4~3NW~p~London~Academy sponsor led~3~11~Islington~206/2004
+150524~Carlton le Willows Academy~NG4~4AA~s~Gedling~Academy converter~11~18~Nottinghamshire~891/4028
+150526~Westlands Primary School~ST5~2QY~p~Newcastle-under-Lyme~Academy converter~5~11~Staffordshire~860/2263
+150527~Apley Wood Primary Academy~TF1~6FQ~p~Telford~Academy converter~4~11~Telford and Wrekin~894/2190
+150528~Onny CofE (A) Primary School~SY7~9AW~p~Craven Arms~Academy converter~2~11~Shropshire~893/3361
+150530~Goodrich CofE Primary School~HR9~6HY~p~Ross-on-Wye~Academy converter~2~11~Herefordshire~884/3046
+150531~Lydbury North Church of England Primary School~SY7~8AU~p~~Academy converter~2~11~Shropshire~893/3322
+150533~Ardleigh St Mary's Church of England Primary Academy~CO7~7NS~p~Colchester~Academy converter~3~11~Essex~881/3030
+150535~St Cecilia's Catholic Primary School~L13~7EA~p~Liverpool~Voluntary aided school~3~11~Liverpool~341/2072
+150536~Luck Lane, A Share Primary Academy~HD3~4HA~p~Huddersfield~Academy sponsor led~4~11~Kirklees~382/2105
+150538~Alkerden Church of England Academy~DA10~1HN~b~Ebbsfleet Valley~Free schools~3~18~Kent~886/4035
+150539~SS Peter and Paul Catholic Primary School, a Voluntary Academy~CH45~9LT~p~Wallasey~Academy converter~2~11~Wirral~344/3330
+150540~Our Lady's Catholic Primary School, a Voluntary Academy~WA4~1JD~p~Warrington~Academy converter~5~11~Warrington~877/3400
+150549~Waverley Primary School~NE15~7QZ~p~Newcastle-upon-Tyne~Academy converter~3~11~Newcastle upon Tyne~391/2020
+150550~St Monica's Catholic Primary School~N1~6QN~p~London~Academy converter~2~11~Hackney~204/3553
+150551~St Anthony's Catholic Primary School~SE22~0LA~p~London~Academy converter~3~11~Southwark~210/5201
+150552~Our Lady and St Philip Neri Catholic Primary School~SE26~5SE~p~London~Academy converter~3~11~Lewisham~209/3588
+150554~St Anne's and Guardian Angels Catholic Primary School~E1~5AW~p~London~Academy converter~2~11~Tower Hamlets~211/3411
+150555~Newfield Park Primary Academy~B63~3TP~p~Halesowen~Academy converter~3~11~Dudley~332/2138
+150556~Billinge Chapel End Primary School~WN5~7TX~p~Wigan~Academy converter~2~11~St. Helens~342/2062
+150557~Ainsdale St John's Church of England Primary School~PR8~3JE~p~Southport~Academy converter~4~11~Sefton~343/3307
+150558~Irby Primary School~CH61~4UR~p~Wirral~Academy converter~2~11~Wirral~344/2224
+150560~St Bernadette's Roman Catholic Primary School, a Voluntary Academy~M45~8PT~p~Manchester~Academy converter~3~11~Bury~351/3341
+150561~St Mary's Roman Catholic Primary School, A Voluntary Academy~M26~4DG~p~Manchester~Academy converter~3~11~Bury~351/3350
+150562~Hey-with-Zion Primary School~OL4~3LQ~p~Oldham~Academy converter~3~11~Oldham~353/3012
+150563~Eastburn Primary School~BD20~8UX~p~Keighley~Academy converter~5~11~Bradford~380/2147
+150564~Hebden Royd CofE Primary School~HX7~6DS~p~Hebden Bridge~Academy converter~3~11~Calderdale~381/3319
+150568~Berry Brow Infant and Nursery Academy~HD4~7LP~p~Huddersfield~Academy converter~3~7~Kirklees~382/2004
+150569~Earlsheaton Infant School~WF12~8JF~p~Dewsbury~Academy converter~4~7~Kirklees~382/2013
+150570~Newsome Junior Academy~HD4~6JN~p~Huddersfield~Academy converter~7~11~Kirklees~382/2045
+150571~St Alban's Catholic Primary School~CB2~1EN~p~Cambridge~Academy converter~4~11~Cambridgeshire~873/3360
+150572~Bradshaw Primary School~WA4~2QN~p~Warrington~Academy converter~4~11~Warrington~877/2103
+150573~Whitehouse Primary School~TS19~0TS~p~Stockton-on-Tees~Academy converter~3~11~Stockton-on-Tees~808/2056
+150574~Palterton Primary School~S44~6UN~p~Chesterfield~Academy converter~4~11~Derbyshire~830/2213
+150575~Fishburn Primary School~TS21~4AU~p~Stockton-on-Tees~Academy converter~2~11~County Durham~840/2399
+150576~St Mary's Rickmansworth CofE Primary School~WD3~1NY~p~Rickmansworth~Academy converter~4~11~Hertfordshire~919/3359
+150577~Leyland Methodist Junior School~PR25~3ET~p~Leyland~Academy converter~7~11~Lancashire~888/3141
+150578~Leyland Methodist Infant School~PR25~3ET~p~Leyland~Academy converter~4~7~Lancashire~888/3143
+150579~Holy Family Catholic Primary School~FY1~2SD~p~Blackpool~Academy converter~4~11~Blackpool~890/3629
+150580~St William's Catholic Primary School, Pilling~PR3~6AL~p~Preston~Academy converter~2~11~Lancashire~888/3718
+150581~Wheatley Lane Methodist Primary School~BB12~9ED~p~Burnley~Academy converter~4~11~Lancashire~888/3979
+150582~Sutton Church of England Infant Acdemy~NR12~9QP~p~Norwich~Academy converter~3~7~Norfolk~926/3079
+150583~Catfield CofE Primary Academy~NR29~5DA~p~Great Yarmouth~Academy converter~3~11~Norfolk~926/3146
+150584~Christ Church Church of England Primary School~SY5~6DH~p~Shrewsbury~Academy converter~3~11~Shropshire~893/3030
+150585~Bomere Heath Church of England Primary School~SY4~3PQ~p~Shrewsbury~Academy converter~4~11~Shropshire~893/3090
+150586~St John the Baptist Church of England Primary School and Nursery~SY4~1LA~p~Shrewsbury~Academy converter~2~11~Shropshire~893/3094
+150587~St Nicholas CofE Primary School, Henstridge~BA8~0QD~p~Templecombe~Academy converter~4~11~Somerset~933/3061
+150588~Walsh CofE Infant School~GU12~6LT~p~Ash~Academy converter~5~7~Surrey~936/3002
+150589~St Martin's CofE Primary School~RH4~1HW~p~Dorking~Academy converter~4~11~Surrey~936/3016
+150590~Powell Corderoy Primary School~RH4~3DF~p~Dorking~Academy converter~4~11~Surrey~936/3044
+150591~Puttenham CofE Infant School~GU3~1AS~p~Guildford~Academy converter~5~7~Surrey~936/3381
+150592~Fishbourne CofE Primary School~PO19~3QS~p~Chichester~Academy converter~4~11~West Sussex~938/3017
+150593~Drayton Park School~MK2~3HJ~p~Milton Keynes~Academy converter~3~11~Milton Keynes~826/2351
+150594~Stanley Primary School~FY3~9UT~p~Blackpool~Academy converter~4~11~Blackpool~890/3816
+150595~Brooksward School~MK14~6JZ~p~Milton Keynes~Academy converter~4~11~Milton Keynes~826/2005
+150596~St Elizabeth Catholic Primary School~E2~9JY~p~London~Academy converter~2~11~Tower Hamlets~211/2003
+150597~Boundary Primary School~FY3~7RW~p~Blackpool~Academy converter~3~11~Blackpool~890/2835
+150598~Lincewood Primary Academy~SS16~6AZ~p~Basildon~Academy converter~3~11~Essex~881/3781
+150599~Newington Community Primary School~CT12~6HX~p~Ramsgate~Academy converter~3~11~Kent~886/3918
+150600~Park View Community Primary Academy~M40~7EJ~p~Manchester~Academy converter~3~11~Manchester~352/3506
+150601~Meole Brace Church of England Primary School and Nursery~SY3~9HG~p~Shrewsbury~Academy converter~3~11~Shropshire~893/5206
+150603~McKee College House~FY6~7AQ~A~Poulton~Academy alternative provision converter~11~16~Lancashire~888/1117
+150604~Cardinal Pole Catholic School~E9~6LG~s~London~Academy converter~11~19~Hackney~204/4714
+150605~Bonus Pastor Catholic College~BR1~5PZ~s~Bromley~Academy converter~11~16~Lewisham~209/4802
+150606~Bishop Challoner Catholic School~E1~0LB~s~London~Academy converter~11~18~Tower Hamlets~211/4726
+150607~Lytham St Annes High School~FY8~4GW~s~Lytham St. Annes~Academy converter~11~16~Lancashire~888/4137
+150609~Highfurlong School~FY3~7LS~X~Blackpool~Academy special converter~2~19~Blackpool~890/7020
+150610~Chadwick High School~LA1~2AY~A~Lancaster~Academy alternative provision converter~11~16~Lancashire~888/1121
+150611~Sir William Ramsay School~HP15~7UB~s~High Wycombe~Academy converter~11~18~Buckinghamshire~825/4017
+150612~Co-op Academy Medlock~M13~9UJ~p~Manchester~Academy sponsor led~2~11~Manchester~352/2052
+150613~The Blackpool Sixth Form College~FY3~7LR~c~Blackpool~Academy 16-19 converter~16~19~Blackpool~890/8600
+150615~Christ The King Catholic High School~PR1~4PR~s~Preston~Academy sponsor led~11~16~Lancashire~888/4035
+150616~Brunel School~TQ3~2AL~X~Paignton~Academy special sponsor led~11~16~Torbay~880/7002
+150619~St Cuthbert Mayne Voluntary Catholic Junior Academy~HP1~3EA~p~Hemel Hempstead~Academy converter~7~11~Hertfordshire~919/3386
+150620~Mill Mead Primary Academy~SG14~3AA~p~Hertford~Academy converter~3~11~Hertfordshire~919/2362
+150621~Saint Bernadette Voluntary Catholic Primary Academy~AL2~1NL~p~St Albans~Academy converter~4~11~Hertfordshire~919/3416
+150622~St Mary's Fields Academy~LE3~2DH~p~410~Academy sponsor led~3~11~Leicester~856/2011
+150623~The Richmond Primary Academy~PE25~3SH~p~Skegness~Academy sponsor led~4~11~Lincolnshire~925/2101
+150624~Stanley Common Church of England Primary School~DE7~6FS~p~Ilkeston~Academy sponsor led~4~11~Derbyshire~830/2099
+150625~North Elmham Church of England Primary Academy & Nursery~NR20~5JS~p~Dereham~Academy sponsor led~2~11~Norfolk~926/2256
+150627~Townville Academy~WF10~3QJ~p~Castleford~Academy sponsor led~3~7~Wakefield~384/2044
+150628~Hilltop Primary Academy~DE6~1NB~p~Ashbourne~Academy sponsor led~3~11~Derbyshire~830/2100
+150629~Laburnum Primary School~SG19~1HQ~p~Sandy~Academy sponsor led~3~11~Central Bedfordshire~823/2014
+150630~Holywell Primary and Nursery School~B45~9EY~p~Birmingham~Academy sponsor led~3~11~Worcestershire~885/2045
+150631~Talbot First School~ST14~8QJ~p~Uttoxeter~Academy sponsor led~3~9~Staffordshire~860/2046
+150632~Rowley Hall Primary School~B65~9HU~p~Rowley Regis~Academy sponsor led~3~11~Sandwell~333/2028
+150633~Black Horse Hill Junior School~CH48~6DR~p~Wirral~Academy converter~7~11~Wirral~344/2232
+150636~Minerva Primary School~TA1~2BU~p~Taunton~Academy sponsor led~2~11~Somerset~933/2065
+150637~Hatch Beauchamp Church of England Primary School~TA3~6SQ~p~Taunton~Academy sponsor led~2~11~Somerset~933/2066
+150638~Buckland St Mary Church of England Primary School~TA20~3SJ~p~Chard~Academy sponsor led~2~11~Somerset~933/2071
+150639~Paget Primary School~B24~0JP~p~Birmingham~Academy converter~3~11~Birmingham~330/2149
+150640~Oakfield Junior School~NE9~6JH~p~Gateshead~Academy converter~7~11~Gateshead~390/2049
+150641~Oakfield Infant School~NE9~6JH~p~Gateshead~Academy converter~4~7~Gateshead~390/2055
+150642~Woodhouse Eaves St Paul's Church of England Primary School~LE12~8SA~p~Loughborough~Academy converter~4~11~Leicestershire~855/3103
+150644~Malton School~YO17~7NH~s~Malton~Academy converter~11~18~North Yorkshire~815/4077
+150645~Arno Vale Junior School~NG5~4JF~p~Nottingham~Academy converter~7~11~Nottinghamshire~891/2200
+150646~Arnold Mill Primary and Nursery School~NG5~7AX~p~Nottingham~Academy converter~3~11~Nottinghamshire~891/2916
+150647~St Paul's Church of England Primary School~ST17~4BT~p~Stafford~Academy converter~3~11~Staffordshire~860/3149
+150648~St Aidan's Church of England Primary School~NE8~2HQ~p~Gateshead~Academy converter~3~11~Gateshead~390/2237
+150649~Yorkswood Primary School~B37~6DF~p~Birmingham~Academy sponsor led~3~11~Solihull~334/2009
+150650~St Francis RC Primary School, A Voluntary Academy~M12~5LZ~p~Manchester~Academy sponsor led~3~11~Manchester~352/2053
+150651~Wilmcote C of E Primary School~CV37~9XD~p~Stratford-upon-Avon~Academy sponsor led~3~11~Warwickshire~937/2073
+150652~Coventry Alternative Provision Academy~CV2~5BD~A~Coventry~Academy alternative provision sponsor led~11~16~Coventry~331/1110
+150653~Burstow Primary School~RH6~9PT~p~Horley~Academy converter~3~11~Surrey~936/5210
+150654~Cledford Primary & Nursery Academy~CW10~0DD~p~Middlewich~Academy converter~2~11~Cheshire East~895/3821
+150656~The John Warner School~EN11~0QF~s~Hoddesdon~Academy converter~11~18~Hertfordshire~919/4039
+150657~Waterloo Primary School~L22~0LD~p~Liverpool~Academy converter~2~11~Sefton~343/2054
+150658~Forefield Junior School~L23~9TJ~p~Liverpool~Academy converter~7~11~Sefton~343/2056
+150659~Valewood Primary School~L23~7YG~p~Liverpool~Academy converter~4~11~Sefton~343/2091
+150660~Rowan Park School~L21~0DB~X~Liverpool~Academy special converter~3~19~Sefton~343/7013
+150662~Columbia Primary School~E2~7RG~p~London~Academy converter~3~11~Tower Hamlets~211/2118
+150663~Eldon Primary School~N9~8LG~p~London~Academy converter~2~11~Enfield~308/2025
+150664~St Michael's Catholic Primary School~E6~6EE~p~London~Academy converter~3~11~Newham~316/3507
+150665~Colman Junior School~NR4~7AU~p~Norwich~Academy converter~7~11~Norfolk~926/2300
+150666~Colman Infant School~NR4~7AW~p~Norwich~Academy converter~5~7~Norfolk~926/2301
+150667~Frome Community College~BA11~2HQ~s~Frome~Academy converter~13~18~Somerset~933/4000
+150672~Brookdale Primary School~CH49~1SE~p~WIRRAL~Academy converter~2~11~Wirral~344/2227
+150674~St Joseph's Roman Catholic Primary School Ramsbottom, a Voluntary Academy~BL0~9JJ~p~Bury~Academy converter~3~11~Bury~351/3335
+150675~St Joseph's Roman Catholic Primary School Rochdale, a Voluntary Academy~OL10~2AA~p~Heywood~Academy converter~4~11~Rochdale~354/3510
+150676~Hughenden Primary School~HP14~4LR~p~High Wycombe~Academy converter~3~11~Buckinghamshire~825/2242
+150677~Blackwell First School~B60~1BN~p~Bromsgrove~Academy converter~2~9~Worcestershire~885/2022
+150678~Kingswood Primary School~KT20~7EA~p~Tadworth~Academy converter~4~11~Surrey~936/2008
+150679~Epsom Downs Community School & Early Years Centres~KT18~5RJ~p~Epsom Downs~Academy converter~3~11~Surrey~936/2951
+150680~St Peter's CofE Primary School~BN5~9PU~p~Henfield~Academy converter~4~11~West Sussex~938/3314
+150684~Queen Margaret Primary Academy~GL20~5HU~p~Tewkesbury~Academy sponsor led~4~11~Gloucestershire~916/2163
+150686~Shirwell Community Primary School~EX31~4JT~p~Barnstaple~Academy converter~4~11~Devon~878/2244
+150687~Georgeham Church of England Primary School~EX33~1JT~p~Braunton~Academy converter~2~11~Devon~878/3059
+150688~Hagbourne Church of England Primary School~OX11~9LR~p~Didcot~Academy converter~4~11~Oxfordshire~931/3249
+150689~Sexton's Manor Primary School~IP33~3HG~p~Bury St Edmunds~Academy converter~3~11~Suffolk~935/2035
+150691~Conisborough College~SE6~2SE~s~London~Academy sponsor led~11~16~Lewisham~209/4002
+150692~Oasis Academy Benson~B18~5TD~p~Birmingham~Academy sponsor led~3~11~Birmingham~330/2212
+150693~Peel Hall Primary Academy~M22~5AU~p~Manchester~Academy sponsor led~3~11~Manchester~352/2054
+150694~Alexandra Park Junior School~OL8~2BE~p~Oldham~Academy sponsor led~7~11~Oldham~353/2031
+150695~Draycott Community Primary School~DE72~3NH~p~Derby~Academy sponsor led~3~11~Derbyshire~830/2108
+150696~Newhall Junior School~DE11~0TR~p~Swadlincote~Academy sponsor led~7~11~Derbyshire~830/2110
+150698~Creswick Academy~AL7~4FL~p~Welwyn Garden City~Academy sponsor led~4~11~Hertfordshire~919/2136
+150700~Luttons Community Primary Academy~YO17~8TF~p~Malton~Academy sponsor led~3~11~North Yorkshire~815/2027
+150701~Sherburn Church of England Primary Academy~YO17~8PG~p~Malton~Academy sponsor led~2~11~North Yorkshire~815/2028
+150702~Bicton Church of England Primary School and Nursery~SY3~8EH~p~Shrewsbury~Academy sponsor led~2~11~Shropshire~893/2016
+150703~Rusper Primary School~RH12~4PR~p~Horsham~Academy sponsor led~4~11~West Sussex~938/2067
+150705~Billingshurst Primary Academy~RH14~9RE~p~Billingshurst~Academy sponsor led~4~11~West Sussex~938/2074
+150708~Summerfield Primary School~B18~4AH~p~Birmingham~Academy sponsor led~3~11~Birmingham~330/2214
+150709~Deykin Avenue Junior and Infant School~B6~7BU~p~Birmingham~Academy sponsor led~4~11~Birmingham~330/2219
+150710~Aqueduct Primary Academy~TF4~3RP~p~Telford~Academy sponsor led~4~11~Telford and Wrekin~894/2006
+150711~Oak Tree Primary School~RH15~0PZ~p~Burgess Hill~Academy sponsor led~4~11~West Sussex~938/2078
+150713~St Francis Xavier's Catholic Academy~L25~6EG~s~Liverpool~Academy converter~11~18~Liverpool~341/4017
+150714~The Olive School, Manchester~M8~0DF~p~Manchester~Free schools~4~11~Manchester~352/2055
+150715~Star Radcliffe Academy~M26~2SZ~s~Radcliffe~Free schools~11~16~Bury~351/4008
+150716~The Telford Park School~TF3~1FA~s~Telford~Academy sponsor led~11~18~Telford and Wrekin~894/4004
+150717~New Horizons Academy~NN1~2NE~A~Northampton~Free schools alternative provision~4~16~West Northamptonshire~941/1102
+150718~Wicklea Academy~BS4~4HR~p~Bristol~Academy sponsor led~7~11~Bristol~801/2126
+150719~Brailsford CofE Primary School~DE6~3BY~p~Ashbourne~Academy converter~2~11~Derbyshire~830/3017
+150720~Bradley CofE Primary School~DE6~1PG~p~Ashbourne~Academy converter~4~11~Derbyshire~830/3015
+150721~Uplands Primary School and Nursery~GU47~9BP~p~Sandhurst~Academy converter~2~11~Bracknell Forest~867/2113
+150722~Hulland CofE Primary & Nursery School~DE6~3FS~p~Ashbourne~Academy converter~2~11~Derbyshire~830/3056
+150723~Ashbourne Primary School~DE6~1EJ~p~Ashbourne~Academy converter~3~11~Derbyshire~830/2317
+150724~Horley Infant School~RH6~7JF~p~Horley~Academy converter~4~7~Surrey~936/2140
+150725~Yattendon School~RH6~7BZ~p~Horley~Academy converter~7~11~Surrey~936/5207
+150726~Gainsborough Primary & Nursery Academy~CW2~7NH~p~Crewe~Academy converter~3~11~Cheshire East~895/3810
+150727~Morley Primary School~DE7~6DF~p~Ilkeston~Academy converter~5~11~Derbyshire~830/2177
+150728~River Academy~RG1~8EQ~s~Reading~Free schools~11~18~Reading~870/4004
+150729~Hawbush Primary School~DY5~3NH~p~Brierley Hill~Academy sponsor led~2~11~Dudley~332/2016
+150730~Buswells Lodge Primary School~LE4~0PT~p~Leicester~Academy sponsor led~3~11~Leicester~856/2012
+150732~Two Bridges Academy~BS35~3JT~X~Alveston~Free schools special~2~19~South Gloucestershire~803/7005
+150734~Cringleford Prep~NR4~7FU~p~Cringleford~Free schools~4~11~Norfolk~926/2268
+150735~Pear Tree Specialist Support High School~SK8~5NW~X~Stockport~Free schools special~11~19~Stockport~356/7002
+150736~Chapel Hill Primary School & Nursery~SS16~5NQ~p~Basildon~Free schools~4~11~Essex~881/2192
+150739~Limebrook Primary School and Nursery~CM9~6NE~p~Maldon~Free schools~2~11~Essex~881/2193
+150740~Hartlepool Free School~TS25~1FF~X~Hartlepool~Free schools special~5~19~Hartlepool~805/7000
+150741~Badgemore Primary School~RG9~2HL~p~Henley-on-Thames~Academy converter~4~11~Oxfordshire~931/2513
+150742~St Luke's CofE First School~B97~4NU~p~Redditch~Academy sponsor led~4~9~Worcestershire~885/2046
+150743~Leigh Academy Hugh Christie~TN10~4PU~s~Tonbridge~Academy sponsor led~11~18~Kent~886/4036
+150744~Wellington Place Primary School~LE16~7BY~p~Market Harborough~Free schools~4~11~Leicestershire~855/2052
+150745~Wednesfield Technology Primary~WV11~1TP~p~Wolverhampton~Free schools~3~11~Wolverhampton~336/2077
+150748~Ingatestone Infant School~CM4~0DF~p~Ingatestone~Academy converter~4~7~Essex~881/2599
+150749~Ingatestone and Fryerning Church of England Junior School~CM4~0AL~p~Ingatestone~Academy converter~7~11~Essex~881/3780
+150754~Chesham Primary Academy~BL9~6PH~p~Bury~Academy sponsor led~4~11~Bury~351/2022
+150755~Countess Wear Primary School~EX2~7BS~p~Exeter~Academy sponsor led~2~11~Devon~878/2097
+150756~Burrough Green CofE Primary Academy~CB8~9NH~p~Newmarket~Academy sponsor led~4~11~Cambridgeshire~873/2102
+150757~Saint Michael CofE Primary School~PE2~8SZ~p~Peterborough~Academy sponsor led~4~11~Peterborough~874/2019
+150758~Endeavour Academy~NG5~8HN~X~Nottingham~Academy special sponsor led~3~19~Nottinghamshire~891/7005
+150762~Thomas Gray Primary School~L20~4LX~p~Bootle~Academy converter~2~11~Sefton~343/3379
+150769~Nore Academy~ME12~3AP~X~Sheerness~Free schools special~11~16~Kent~886/7007
+150771~Manor Abbey School~ST2~8LG~X~Stoke-on-Trent~Free schools special~11~16~Stoke-on-Trent~861/7001
+150772~Garden Village Primary Academy~B77~4EG~p~Tamworth~Free schools~4~11~Staffordshire~860/2047
+150773~Hopescourt School~KT12~2FQ~X~Walton-on-Thames~Free schools special~4~19~Surrey~936/7008
+150774~Crown Street Primary School~M15~4ZB~p~Manchester~Free schools~3~11~Manchester~352/2056
+150777~Myton Gardens~CV34~8DU~p~Warwick~Free schools~4~11~Warwickshire~937/2075
+150778~Hill View School~TA12~6GD~X~Martock~Free schools special~5~16~Somerset~933/7001
+150782~Hazlehurst Primary Academy~BL0~9PQ~p~Bury~Academy sponsor led~4~11~Bury~351/2023
+150783~The Wisbech Academy~PE13~2RU~s~Wisbech~Free schools~11~16~Cambridgeshire~873/4017
+150784~Beaconfields Primary School~ST16~1ZY~p~Stafford~Free schools~2~11~Staffordshire~860/2048
+150785~Whipman Woods Flying High Academy~S81~7FT~p~Worksop~Free schools~3~11~Nottinghamshire~891/2049
+150786~Dunstall Park Primary School~B78~3BQ~p~Tamworth~Free schools~3~11~Staffordshire~860/2049
+150787~Bowman Academy~LE12~9BN~X~Loughborough~Free schools special~4~16~Leicestershire~855/7009
+150788~Branston Locks Primary and Nursery School~DE13~9WU~p~Burton-on-Trent~Free schools~3~11~Staffordshire~860/2050
+150790~Co-op Academy Florence MacWilliams~ST3~6AP~s~Stoke-on-Trent~Free schools~11~18~Stoke-on-Trent~861/4009
+150791~Prestley Wood Academy~PE28~4BL~X~Alconbury Weald~Free schools special~4~19~Cambridgeshire~873/7013
+150792~Rivertree Free School~MK42~8QP~X~Bedford~Free schools special~2~19~Bedford~822/7000
+150793~Surrey Maths School~GU1~4QU~c~Guildford~Free schools 16 to 19~16~19~Surrey~936/4013
+150794~The Raise Academy~WA8~0BS~X~Widnes~Free schools special~11~16~Halton~876/7000
+150796~Willow Grove Primary School~MK45~3TE~p~Wixams~Free schools~4~11~Bedford~822/2016
+150799~St Rose's Catholic Infant School~HP1~1QW~p~Hemel Hempstead~Academy converter~2~7~Hertfordshire~919/3409
+150800~Neston Primary School~SN13~9SX~p~Neston, Corsham~Academy converter~4~11~Wiltshire~865/2031
+150801~Box Church of England Primary School~SN13~8NF~p~Corsham~Academy converter~4~11~Wiltshire~865/3013
+150802~Adwick Primary School~DN6~7SH~p~Doncaster~Academy converter~3~11~Doncaster~371/2054
+150811~New Road Academy~TF2~7AB~s~Telford~Academy sponsor led~11~16~Telford and Wrekin~894/4005
+150813~Forefield Community Infant and Nursery School~L23~9SL~p~Liverpool~Academy converter~3~7~Sefton~343/2057
+150814~Redfield Edge Primary School~BS30~9TL~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2168
+150815~The Park Primary School~BS15~9TP~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2176
+150816~Parkwall Primary School~BS30~8AA~p~Bristol~Academy converter~2~11~South Gloucestershire~803/2181
+150817~The Ridge Junior School~BS37~7AP~p~Bristol~Academy converter~7~11~South Gloucestershire~803/2188
+150818~Broadway Infant School~BS37~7AD~p~Bristol~Academy converter~2~7~South Gloucestershire~803/2231
+150819~Gillingstool Primary School~BS35~2EG~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2322
+150820~Barrs Court Primary School~BS30~7JB~p~Bristol~Academy converter~4~11~South Gloucestershire~803/2333
+150821~St Stephen's Church of England Junior School, Soundwell~BS15~1XD~p~BRISTOL~Academy converter~7~11~South Gloucestershire~803/3052
+150822~St Michael's Church of England Primary School, Winterbourne~BS36~1LG~p~Bristol~Academy converter~4~11~South Gloucestershire~803/3123
+150823~Grendon Underwood School~HP18~0SP~p~Aylesbury~Academy converter~2~11~Buckinghamshire~825/2167
+150824~Dallam Community Primary School~WA5~0JG~p~Warrington~Academy converter~2~11~Warrington~877/2015
+150825~St John Vianney's Catholic Primary School, Blackpool~FY1~6RD~p~Blackpool~Academy converter~3~11~Blackpool~890/3624
+150826~Lowe's Wong Anglican Methodist Junior School~NG25~0AA~p~Southwell~Academy converter~7~11~Nottinghamshire~891/3133
+150827~Ash Church of England Primary School~TA12~6NS~p~Martock~Academy converter~2~11~Somerset~933/3276
+150828~Balcombe Cofe Primary School~RH17~6HS~p~Haywards Heath~Academy converter~4~11~West Sussex~938/3051
+150829~Churchfields, the Village School~SN12~8HY~p~Melksham~Academy converter~4~11~Wiltshire~865/3467
+150830~Loughborough Primary School~SW9~7UA~p~London~Academy converter~2~11~Lambeth~208/2905
+150831~Raysfield Primary School~BS37~6JE~p~Bristol~Academy converter~2~11~South Gloucestershire~803/2018
+150832~Peterbrook Primary School~B90~1HR~p~Solihull~Academy sponsor led~3~11~Solihull~334/2010
+150833~De La Salle School~WA10~4QH~s~St. Helens~Academy sponsor led~11~16~St. Helens~342/4002
+150834~Waterside Academy~L30~2QQ~A~Liverpool~Academy alternative provision sponsor led~11~16~Sefton~343/1103
+150835~St Paul's Church of England Primary School~BL9~6LJ~p~Bury~Academy sponsor led~4~11~Bury~351/2024
+150836~Littleham Church of England Primary School~EX8~2QY~p~Exmouth~Academy sponsor led~2~11~Devon~878/2098
+150837~Hatherley Infant School~GL1~4PW~p~Gloucester~Academy sponsor led~4~7~Gloucestershire~916/2166
+150838~Oak Hill Church of England Primary School~GL20~8NP~p~Tewkesbury~Academy sponsor led~5~11~Gloucestershire~916/2167
+150839~The Blue Coat School Basingstoke~RG22~6HA~s~Basingstoke~Academy sponsor led~11~16~Hampshire~850/4020
+150840~Beverley Minster CE Primary School~HU17~8LA~p~Beverley~Academy sponsor led~4~11~East Riding of Yorkshire~811/2015
+150841~The Fourfields Church of England School, Sutterton~PE20~2JN~p~Boston~Academy sponsor led~5~11~Lincolnshire~925/2103
+150842~St Peter's Church of England Primary School~ST11~9EN~p~Stoke-on-Trent~Academy sponsor led~4~11~Staffordshire~860/2051
+150844~Oakview Primary School~EN7~6LB~p~Waltham Cross~Academy sponsor led~3~11~Hertfordshire~919/2138
+150846~The Sir Geoff Hurst Academy~CM1~2XT~X~Chelmsford~Free schools special~7~16~Essex~881/7008
+150848~Wembley Manor~HA9~7EU~X~Wembley, Brent~Free schools special~11~16~Brent~304/7002
+150849~St Peter's Catholic Primary School~B32~3QD~p~Birmingham~Academy converter~4~11~Birmingham~330/3385
+150850~Knotty Ash Primary School~L14~5NX~p~Liverpool~Academy converter~3~11~Liverpool~341/2086
+150851~The Grange Primary School~L30~0QS~p~Bootle~Academy converter~3~11~Sefton~343/2023
+150852~King's Lander Primary Academy~L21~8HY~p~Liverpool~Academy converter~2~11~Sefton~343/2060
+150853~Croscombe Church of England Primary School~BA5~3QL~p~Wells~Academy sponsor led~4~11~Somerset~933/2076
+150854~Carrant Brook Junior School~GL20~8RP~p~Tewkesbury~Academy sponsor led~7~11~Gloucestershire~916/2174
+150855~Doxey Academy~ST16~1EG~p~Stafford~Academy sponsor led~2~11~Staffordshire~860/2052
+150856~Willowbrook School~EX4~8NN~p~Exeter~Academy sponsor led~3~11~Devon~878/2099
+150858~Greenstone Primary School~LE67~1HQ~p~Coalville~Free schools~4~11~Leicestershire~855/2054
+150859~Horizons Therapeutic Education Trust~TA18~8LZ~A~Crewkerne~Free schools alternative provision~11~18~Somerset~933/1122
+150860~Morley Victoria Primary School~LS27~9NW~p~Leeds~Academy converter~3~11~Leeds~383/2382
+150861~St Peter's Church of England Primary School~LS9~7SG~p~Leeds~Academy converter~3~11~Leeds~383/3911
+150866~Our Lady of The Assumption Catholic Primary School, Blackpool~FY4~5DF~p~Blackpool~Academy converter~4~11~Blackpool~890/3622
+150867~Kirton Academy~DN21~4NN~s~Gainsborough~Academy converter~11~16~North Lincolnshire~813/4004
+150868~Buile Hill Academy~M6~8RD~s~Salford~Academy converter~11~16~Salford~355/4007
+150869~Walderslade School~ME5~0LE~s~Chatham~Academy converter~11~18~Medway~887/4008
+150870~Greenacre School~ME5~0LP~s~Chatham~Academy converter~11~18~Medway~887/4009
+150871~King's Academy Brune Park~PO12~3BU~s~Gosport~Academy sponsor led~11~16~Hampshire~850/4021
+150872~Meadow Bank Community School~BD4~8DX~p~Bradford~Academy sponsor led~3~11~Bradford~380/2070
+150873~Chiltern Way Academy Futures~RG22~5TH~A~Basingstoke~Academy alternative provision sponsor led~11~16~Hampshire~850/1109
+150874~Chiltern Way Academy Basingstoke~RG22~5TH~X~Basingstoke~Academy special sponsor led~9~16~Hampshire~850/7006
+150875~Pen Mill Infant and Nursery Academy~BA21~4LD~p~Yeovil~Academy converter~3~7~Somerset~933/2072
+150876~Story Wood School~B23~5AJ~p~Birmingham~Academy converter~3~11~Birmingham~330/2097
+150877~Willow Tree Primary School~WA9~4LZ~p~St Helens~Academy converter~3~11~St. Helens~342/2022
+150878~Peakirk-Cum-Glinton Cofe Primary Academy~PE6~7LR~p~Peterborough~Academy converter~4~11~Peterborough~874/3374
+150879~St Mary's Church of England Primary School~WA7~2NR~p~Runcorn~Academy converter~4~11~Halton~876/3506
+150880~Norbury CofE Primary School~DE6~2EG~p~Ashbourne~Academy converter~4~11~Derbyshire~830/3075
+150881~Milton Abbot Primary School~PL19~0PS~p~Tavistock~Academy converter~2~11~Devon~878/2614
+150882~Pimperne Church of England VC Primary School~DT11~8WF~p~Blandford Forum~Academy converter~4~11~Dorset~838/3047
+150883~Poole High School~BH15~2BW~s~Poole~Academy converter~11~18~Bournemouth, Christchurch and Poole~839/5407
+150884~Shenton Primary School~LE5~3FP~p~Leicester~Academy converter~3~11~Leicester~856/2303
+150885~Millfield Primary School~B78~3RQ~p~Tamworth~Academy converter~4~11~Staffordshire~860/2203
+150886~St Barnabas Church of England School, Market Lavington~SN10~4NT~p~Devizes~Academy converter~2~11~Wiltshire~865/3222
+150887~St Andrew's Church of England Primary School~WV6~0RH~p~Wolverhampton~Academy converter~3~11~Wolverhampton~336/2118
+150888~Clyst Heath Nursery and Community Primary School~EX2~7QT~p~Exeter~Academy converter~3~11~Devon~878/3777
+150889~London Nautical, City of London Academy~SE1~9NA~s~London~Academy sponsor led~11~18~Lambeth~208/4010
+150890~Woodchurch CofE Primary School~CH49~7LS~p~Wirral~Academy sponsor led~4~11~Wirral~344/2010
+150891~Bovey Tracey Academy~TQ13~9HZ~p~Newton Abbot~Academy sponsor led~4~11~Devon~878/2100
+150892~Cadishead Primary Academy~M44~5JD~p~Manchester~Academy sponsor led~3~11~Salford~355/2012
+150893~Westbury Leigh CofE Primary School~BA13~3UR~p~Westbury~Academy sponsor led~4~11~Wiltshire~865/2066
+150894~Oasis Academy Wattville~B21~0DP~p~Birmingham~Academy sponsor led~3~11~Birmingham~330/2221
+150904~Hebden Green Community School~CW7~4EJ~X~Winsford~Academy special converter~2~19~Cheshire West and Chester~896/7109
+150905~Bridge Junior School~LE5~3HH~p~Leicester~Academy converter~7~11~Leicester~856/2210
+150906~The Grove Primary School~BA14~0JG~p~Trowbridge~Academy converter~4~11~Wiltshire~865/2170
+150907~North Bradley CofE Primary School~BA14~0TA~p~Trowbridge~Academy converter~2~11~Wiltshire~865/3135
+150908~Southwick Church of England Primary School~BA14~9PH~p~Trowbridge~Academy converter~4~11~Wiltshire~865/3166
+150909~Studley Green Primary School~BA14~9JQ~p~Trowbridge~Academy converter~4~11~Wiltshire~865/5206
+150910~Bellefield Primary and Nursery School~BA14~8TE~p~Trowbridge~Academy converter~3~11~Wiltshire~865/3472
+150915~Berrynarbor Church of England Primary School~EX34~9SE~p~Ilfracombe~Academy converter~4~11~Devon~878/3053
+150916~West Down School~EX34~8NF~p~Ilfracombe~Academy converter~2~11~Devon~878/2249
+150917~Overleigh St Mary's Church of England Primary School~CH4~7HS~p~Chester~Academy converter~3~11~Cheshire West and Chester~896/3172
+150918~South Molton Community Primary School~EX36~3BA~p~South Molton~Academy converter~2~11~Devon~878/2245
+150919~Ashton Gate Primary School~BS3~1SZ~p~Bristol~Academy converter~4~11~Bristol~801/2004
+150922~Cheslyn Hay Primary Academy~WS6~7JQ~p~Walsall~Academy converter~2~11~Staffordshire~860/2393
+150923~All Saints Church of England Primary School and Nursery~ST18~9JU~p~Stafford~Academy sponsor led~3~11~Staffordshire~860/2053
+150929~St Joseph's Catholic Primary School~RH1~1EA~p~Redhill~Academy converter~4~11~Surrey~936/3916
+150930~St Francis Catholic Primary School~CR3~5ED~p~Caterham~Academy converter~4~11~Surrey~936/3421
+150931~Calton Primary School~GL1~5ET~p~Gloucester~Academy converter~3~11~Gloucestershire~916/2008
+150934~EKC Sheppey Secondary~ME12~2BE~s~Sheerness~Academy sponsor led~11~16~Kent~886/4037
+150935~Leigh Academy Minster~ME12~3JQ~s~Sheerness~Academy sponsor led~11~18~Kent~886/4038
+150937~St Michael's Catholic College~SE16~4UN~s~London~Academy converter~11~18~Southwark~210/4007
+150938~Dinnington High School~S25~2NZ~s~Sheffield~Academy converter~11~18~Rotherham~372/4012
+150940~Henleaze Infant School~BS9~4LG~p~Bristol~Academy converter~4~7~Bristol~801/2041
+150943~Spring Vale Primary School~WV4~6SD~p~Wolverhampton~Academy converter~3~11~Wolverhampton~336/2074
+150944~Cliffe Voluntary Controlled Primary School~YO8~6NN~p~Selby~Academy converter~4~11~North Yorkshire~815/3150
+150945~Coddington CofE Primary and Nursery School~NG24~2QA~p~Newark~Academy converter~3~11~Nottinghamshire~891/3081
+150946~Holy Trinity Church of England Primary School, Cuckfield~RH17~5BQ~p~Haywards Heath~Academy converter~4~11~West Sussex~938/3350
+150950~St Andrew's Church of England Academy~PL20~7NA~p~Yelverton~Academy converter~4~11~Devon~878/3752
+150951~Frogmore Community College~GU46~6AG~s~Yateley~Academy converter~11~16~Hampshire~850/4183
+150952~Burnham-On-Sea Infant School~TA8~1JD~p~Burnham-on-Sea~Academy converter~4~7~Somerset~933/2165
+150953~St Andrew's Church Junior School~TA8~1ER~p~Burnham-on-Sea~Academy converter~7~11~Somerset~933/3152
+150954~Blessed Dominic Barberi Catholic Primary School~B16~9ER~p~Birmingham~Academy sponsor led~3~11~Birmingham~330/2222
+150955~Jesson's Church of England Primary School~DY1~2AQ~p~Dudley~Academy sponsor led~2~11~Dudley~332/2017
+150956~Gateacre School~L25~2RW~s~Liverpool~Academy sponsor led~11~18~Liverpool~341/4018
+150959~Anston Park Junior School~S25~2QZ~p~Sheffield~Academy sponsor led~7~11~Rotherham~372/2045
+150960~Linthwaite Clough Primary School~HD7~5NJ~p~Huddersfield~Academy sponsor led~4~11~Kirklees~382/2107
+150961~Carville Academy~NE28~6AX~p~Wallsend~Academy sponsor led~3~11~North Tyneside~392/2005
+150962~St Peter's Church of England Primary School~NE28~6PY~p~Wallsend~Academy sponsor led~3~11~North Tyneside~392/2007
+150963~Hallwood Park Primary School and Nursery~WA7~2FL~p~Runcorn~Academy sponsor led~2~11~Halton~876/2007
+150964~Marpool Primary School~EX8~3QW~p~Exmouth~Academy sponsor led~3~11~Devon~878/2101
+150965~Scartho Infants' School and Nursery~DN33~2DH~p~Grimsby~Academy sponsor led~3~7~North East Lincolnshire~812/2015
+150966~Carr Hill High School~PR4~2ST~s~Preston~Academy sponsor led~11~16~Lancashire~888/4037
+150967~Stoke St Michael Primary School~BA3~5LG~p~Radstock~Academy sponsor led~2~11~Somerset~933/2075
+150969~Lady Royd Primary School~BD9~6RB~p~Bradford~Free schools~4~11~Bradford~380/2076
+150983~St Wilfrid's Catholic Primary School~RH15~9RJ~p~Burgess Hill~Academy converter~4~11~West Sussex~938/3357
+150991~Christchurch Infant School~BH23~2AE~p~Christchurch~Academy converter~5~7~Bournemouth, Christchurch and Poole~839/2241
+150992~Hampreston Church of England Voluntary Aided First School~BH21~7LX~p~Wimborne~Academy converter~5~9~Dorset~838/3325
+150999~Dollis Primary School~NW7~2BU~p~London~Academy converter~2~11~Barnet~302/2021

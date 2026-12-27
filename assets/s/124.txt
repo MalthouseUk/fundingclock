@@ -1,0 +1,176 @@
+124003~Heron Cross Primary School~ST4~4LJ~p~Stoke-on-Trent~Community school~3~11~Stoke-on-Trent~861/2066
+124024~Hillside Primary School~ST2~7AS~p~Stoke-on-Trent~Community school~3~11~Stoke-on-Trent~861/2109
+124030~Sandford Hill Primary School~ST3~5AQ~p~Stoke-on-Trent~Community school~3~11~Stoke-on-Trent~861/2116
+124040~Samuel Allsopp Primary and Nursery School~DE14~2LU~p~Burton-upon-Trent~Community school~3~11~Staffordshire~860/2132
+124054~The Croft Primary School~WS15~4AZ~p~Rugeley~Community school~4~11~Staffordshire~860/2153
+124056~Ravensmead Primary School~ST7~8QD~p~Stoke-on-Trent~Community school~3~11~Staffordshire~860/2157
+124057~Wood Lane Primary School~ST7~8PH~p~Stoke-on-Trent~Foundation school~3~11~Staffordshire~860/2158
+124061~Moor First School~ST8~7HR~p~Stoke-on-Trent~Foundation school~2~9~Staffordshire~860/2164
+124062~Squirrel Hayes First School~ST8~7DF~p~Stoke-on-Trent~Foundation school~3~9~Staffordshire~860/2166
+124067~Bridgtown Primary School~WS11~0AZ~p~Cannock~Community school~3~11~Staffordshire~860/2177
+124068~Chadsmoor Community Infants and Nursery School~WS11~6EU~p~Cannock~Community school~3~7~Staffordshire~860/2178
+124070~Five Ways Primary School~WS12~2EZ~p~Cannock~Community school~3~11~Staffordshire~860/2180
+124072~West Hill Primary School~WS12~4BH~p~Cannock~Community school~2~11~Staffordshire~860/2184
+124076~Cheadle Primary School~ST10~1EN~p~Stoke-on-Trent~Community school~3~11~Staffordshire~860/2191
+124084~St Stephen's Primary School~WS13~8NL~p~Lichfield~Community school~3~11~Staffordshire~860/2207
+124085~Fulford Primary School~ST11~9QT~p~Stoke-on-Trent~Community school~4~11~Staffordshire~860/2208
+124087~Thomas Barnes Primary School~B78~3AD~p~Tamworth~Foundation school~4~11~Staffordshire~860/2216
+124104~Longwood Primary School~B78~3NH~p~Tamworth~Foundation school~3~11~Staffordshire~860/2239
+124110~Hassell Primary School~ST5~1LF~p~Newcastle~Community school~4~11~Staffordshire~860/2251
+124115~May Bank Infants' School~ST5~0PT~p~Newcastle~Community school~5~7~Staffordshire~860/2256
+124130~Oakridge Primary School~ST17~0PR~p~Stafford~Community school~3~11~Staffordshire~860/2293
+124141~Springfields First School~ST15~0NJ~p~Stone~Community school~3~9~Staffordshire~860/2315
+124146~Endon Hall Primary School~ST9~9HH~p~Stoke-on-Trent~Community school~2~11~Staffordshire~860/2321
+124147~Ashcroft Infants' School~B79~8RU~p~Tamworth~Community school~3~7~Staffordshire~860/2322
+124150~Thomas Russell Junior School~DE13~8EU~p~Burton-on-Trent~Community school~7~11~Staffordshire~860/2326
+124151~Hayes Meadow Primary School~WS15~4EU~p~Rugeley~Community school~3~11~Staffordshire~860/2327
+124155~Florendine Primary School~B77~3DD~p~Tamworth~Community school~4~11~Staffordshire~860/2332
+124162~Glenthorne Community Primary School~WS6~7BZ~p~Walsall~Community school~2~11~Staffordshire~860/2342
+124163~Springcroft Primary School~ST11~9JS~p~Stoke-on-Trent~Community school~4~11~Staffordshire~860/2344
+124164~Pirehill First School~ST15~0AA~p~Stone~Community school~5~9~Staffordshire~860/2345
+124165~Hanbury's Farm Community Primary School~B77~2LD~p~Tamworth~Community school~2~11~Staffordshire~860/2346
+124166~Oakhill Primary School~B77~2HH~p~Tamworth~Community school~2~11~Staffordshire~860/2348
+124168~Chancel Primary School~WS15~2EW~p~Rugeley~Community school~2~11~Staffordshire~860/2355
+124171~The John Bamford Primary School~WS15~2PA~p~Rugeley~Community school~2~11~Staffordshire~860/2360
+124174~Lane Green First School~WV8~1EU~p~Wolverhampton~Community school~3~9~Staffordshire~860/2368
+124175~Jerome Primary School~WS11~9TP~p~Cannock~Community school~3~11~Staffordshire~860/2369
+124176~Amington Heath Primary School and Nursery~B77~4EN~p~Tamworth~Community school~2~11~Staffordshire~860/2370
+124177~Perton First School~WV6~7LX~p~Wolverhampton~Community school~2~9~Staffordshire~860/2372
+124183~Gorsemoor Primary School~WS12~3TG~p~Cannock~Community school~3~11~Staffordshire~860/2386
+124190~Landywood Primary School~WS6~6AQ~p~Walsall~Community school~2~11~Staffordshire~860/2394
+124192~Blakeley Heath Primary School~WV5~0JR~p~Wolverhampton~Community school~3~11~Staffordshire~860/2396
+124193~Westfield Primary School~WV5~8BH~p~Wolverhampton~Community school~2~11~Staffordshire~860/2397
+124195~Cooper Perry Primary School~ST18~9PQ~p~Stafford~Community school~3~11~Staffordshire~860/2399
+124199~St Leonard's Primary School~ST16~3TW~p~Stafford~Community school~3~11~Staffordshire~860/2403
+124202~Burton Manor Primary School~ST17~9PS~p~Stafford~Community school~3~11~Staffordshire~860/2406
+124205~Flash Ley Primary School~ST17~9DR~p~Stafford~Community school~3~11~Staffordshire~860/2409
+124207~Chase Terrace Primary School~WS7~1AH~p~Burntwood~Foundation school~3~11~Staffordshire~860/2411
+124209~Fulfen Primary School~WS7~9BJ~p~Burntwood~Community school~3~11~Staffordshire~860/2413
+124227~St Paul's CofE (C) Primary School~ST3~2RH~p~Stoke-on-Trent~Voluntary controlled school~3~11~Stoke-on-Trent~861/3016
+124232~Hugo Meynell CofE (VC) Primary School~TF9~4NU~p~Market Drayton~Voluntary controlled school~3~11~Staffordshire~860/3026
+124233~Barlaston CofE (VC) First School~ST12~9DB~p~Stoke-on-Trent~Voluntary controlled school~3~9~Staffordshire~860/3027
+124234~Berkswich CofE (VC) Primary School~ST17~0LU~p~Stafford~Voluntary controlled school~3~11~Staffordshire~860/3028
+124235~Betley CofE VC Primary School~CW3~9AX~p~Crewe~Voluntary controlled school~3~11~Staffordshire~860/3029
+124238~St Anne's CofE (VC) Primary School~ST6~8TA~p~Stoke-on-Trent~Voluntary controlled school~4~11~Staffordshire~860/3035
+124240~Chadsmoor CofE (VC) Junior School~WS11~6DR~p~Cannock~Voluntary controlled school~7~11~Staffordshire~860/3040
+124257~Christ Church CofE (C) Primary School~WS13~8AY~p~Lichfield~Voluntary controlled school~4~11~Staffordshire~860/3076
+124265~St Chad's CofE (C) Primary School~ST5~7AB~p~Newcastle~Voluntary controlled school~3~11~Staffordshire~860/3091
+124267~St Luke's CofE (C) Primary School~ST5~6QJ~p~Newcastle~Voluntary controlled school~4~11~Staffordshire~860/3093
+124268~St Margaret's CofE (VC) Junior School~ST5~0HU~p~Newcastle~Voluntary controlled school~7~11~Staffordshire~860/3094
+124269~St Chad's CofE (VC) First School~WV6~7AQ~p~Wolverhampton~Voluntary controlled school~3~9~Staffordshire~860/3098
+124274~All Saints CofE (C) First School~ST21~6RN~p~Stafford~Voluntary controlled school~5~9~Staffordshire~860/3110
+124275~St Michael's CofE (C) First School~ST15~8QB~p~Stone~Voluntary controlled school~3~9~Staffordshire~860/3112
+124278~St John's CofE (C) Primary School~DY3~4NB~p~Dudley~Voluntary controlled school~3~11~Staffordshire~860/3116
+124279~Tittensor CofE (C) First School~ST12~9HP~p~Stoke-on-Trent~Voluntary controlled school~3~9~Staffordshire~860/3117
+124289~Sir John Offley CofE (VC) Primary School~CW3~9PJ~p~Crewe~Voluntary controlled school~3~11~Staffordshire~860/3136
+124290~Baldwins Gate CofE(VC) Primary School~ST5~5DF~p~Newcastle-Under-Lyme~Voluntary controlled school~3~11~Staffordshire~860/3137
+124291~Hob Hill CE/Methodist (VC) Primary School~WS15~1ED~p~Rugeley~Voluntary controlled school~3~11~Staffordshire~860/3139
+124294~Holy Trinity CofE (C) Primary School~DE14~1SN~p~Burton-upon-Trent~Voluntary controlled school~2~11~Staffordshire~860/3144
+124309~St John's CofE (A) Primary School~ST4~6SB~p~Stoke-on-Trent~Voluntary aided school~3~11~Stoke-on-Trent~861/3303
+124343~St Michael's CofE (A) First School~ST19~5DJ~p~Stafford~Voluntary aided school~3~9~Staffordshire~860/3447
+124344~St Mary's CofE (A) First School~ST14~7LX~p~Uttoxeter~Voluntary aided school~3~9~Staffordshire~860/3449
+124345~St Leonard's CofE (A) Primary School~B79~9DX~p~Tamworth~Voluntary aided school~3~11~Staffordshire~860/3450
+124357~St Joseph's Catholic Primary School~WS14~9AN~p~Lichfield~Voluntary aided school~4~11~Staffordshire~860/3464
+124392~Paget High School~DE14~3DR~s~Burton-on-Trent~Community school~11~18~Staffordshire~860/4055
+124395~Norton Canes High School~WS11~9SP~s~Cannock~Community school~11~18~Staffordshire~860/4066
+124400~Codsall Community High School~WV8~1PQ~s~Wolverhampton~Community school~13~18~Staffordshire~860/4075
+124408~King Edward VI School~WS14~9EE~s~Lichfield~Community school~11~18~Staffordshire~860/4087
+124426~Walton Priory Middle School~ST15~0AL~s~Stone~Community school~9~13~Staffordshire~860/4142
+124437~Perton Middle School~WV6~7NR~s~Wolverhampton~Community school~9~13~Staffordshire~860/4170
+124449~Abbot Beyne School~DE15~0JL~s~Burton-on-Trent~Voluntary controlled school~11~18~Staffordshire~860/4500
+124453~Bilbrook CofE (VC) Middle School~WV8~1EU~s~Wolverhampton~Voluntary controlled school~9~13~Staffordshire~860/4517
+124464~Corbett VA CofE Primary School~DY7~5DU~p~Stourbridge~Voluntary aided school~3~11~Staffordshire~860/5202
+124467~Stafford Manor High School~ST17~9DJ~s~Stafford~Foundation school~11~16~Staffordshire~860/5402
+124496~Horton Lodge Community Special School~ST13~8RB~x~Leek~Community special school~2~11~Staffordshire~860/7003
+124508~Hednesford Valley High School~WS12~4JS~X~Hednesford~Community special school~11~19~Staffordshire~860/7023
+124518~Marshlands School~ST16~1PS~x~Stafford~Community special school~5~11~Staffordshire~860/7037
+124525~Highfield Nursery School~IP1~6DW~n~Ipswich~Local authority nursery school~2~5~Suffolk~935/1001
+124531~Bildeston Primary School~IP7~7ES~p~Ipswich~Community school~4~11~Suffolk~935/2002
+124534~Elmswell Community Primary School~IP30~9UE~p~Bury St Edmunds~Community school~3~11~Suffolk~935/2007
+124536~Pot Kiln Primary School~CO10~0DS~p~Sudbury~Community school~3~11~Suffolk~935/2009
+124537~New Cangle Community Primary School~CB9~0DU~p~Haverhill~Community school~4~11~Suffolk~935/2011
+124538~Hundon Community Primary School~CO10~8EE~p~Sudbury~Community school~4~11~Suffolk~935/2012
+124539~Lakenheath Community Primary School~IP27~9FY~p~Lakenheath~Community school~4~11~Suffolk~935/2013
+124540~Lavenham Community Primary School~CO10~9RB~p~Sudbury~Community school~4~11~Suffolk~935/2015
+124543~Nayland Primary School~CO6~4HZ~p~Nr Colchester~Community school~4~11~Suffolk~935/2020
+124550~Guildhall Feoffment Community Primary School~IP33~1RE~p~Bury St Edmunds~Community school~5~11~Suffolk~935/2032
+124552~Westgate Community Primary School and Nursery~IP33~3JX~p~Bury St Edmunds~Community school~4~11~Suffolk~935/2034
+124559~Hadleigh Community Primary School~IP7~5HQ~p~Hadleigh~Community school~3~11~Suffolk~935/2042
+124565~Paddocks Primary School~CB8~0DL~p~Newmarket~Community school~4~11~Suffolk~935/2055
+124572~Bucklesham Primary School~IP10~0AX~p~Ipswich~Community school~4~11~Suffolk~935/2066
+124577~Copdock Primary School~IP8~3HY~p~Ipswich~Community school~5~11~Suffolk~935/2071
+124578~Earl Soham Community Primary School~IP13~7SA~p~Woodbridge~Community school~4~11~Suffolk~935/2072
+124584~Grundisburgh Primary School~IP13~6XH~p~Woodbridge~Community school~5~11~Suffolk~935/2079
+124588~Holbrook Primary School~IP9~2PZ~p~Ipswich~Community school~4~11~Suffolk~935/2084
+124593~Heath Primary School, Kesgrave~IP5~1JG~p~Ipswich~Community school~3~11~Suffolk~935/2089
+124595~Bealings School~IP13~6LW~p~Woodbridge~Community school~4~11~Suffolk~935/2092
+124597~Melton Primary School~IP12~1PG~p~Woodbridge~Community school~3~11~Suffolk~935/2095
+124602~Otley Primary School~IP6~9NT~p~Ipswich~Community school~4~11~Suffolk~935/2101
+124609~Somersham Primary School~IP8~4PN~p~Ipswich~Community school~4~11~Suffolk~935/2110
+124613~Trimley St Mary Primary School~IP11~0ST~p~Felixstowe~Community school~4~11~Suffolk~935/2117
+124614~Trimley St Martin Primary School~IP11~0QL~p~Felixstowe~Community school~4~11~Suffolk~935/2118
+124618~Witnesham Primary School~IP6~9EX~p~Ipswich~Community school~4~11~Suffolk~935/2124
+124619~Woodbridge Primary School~IP12~1SS~p~Woodbridge~Community school~3~11~Suffolk~935/2125
+124625~Gorseland Primary School~IP5~3QR~p~IPSWICH~Community school~3~11~Suffolk~935/2132
+124627~Kingsfleet Primary School~IP11~9LY~p~Felixstowe~Community school~4~11~Suffolk~935/2134
+124645~Ranelagh Primary School~IP2~0AN~p~Ipswich~Community school~3~11~Suffolk~935/2157
+124654~Clifford Community Primary School & Nursery~IP4~1PJ~p~Ipswich~Community school~3~11~Suffolk~935/2166
+124675~Stratford St Mary Primary School~CO7~6YG~p~Nr Colchester~Community school~4~11~Suffolk~935/2918
+124676~Oulton Broad Primary School~NR32~3JX~p~Lowestoft~Community school~3~11~Suffolk~935/2919
+124680~Wood Ley Community Primary School~IP14~1UF~p~Stowmarket~Community school~4~11~Suffolk~935/2923
+124681~Birchwood Primary School~IP5~3SP~p~Ipswich~Community school~4~11~Suffolk~935/2924
+124682~Sebert Wood Community Primary School~IP32~7EG~p~Bury St Edmunds~Community school~3~11~Suffolk~935/2925
+124685~Sandlings Primary School~IP12~3TD~p~Woodbridge~Community school~5~11~Suffolk~935/2928
+124686~Acton Church of England Voluntary Controlled Primary School~CO10~0US~p~Sudbury~Voluntary controlled school~4~11~Suffolk~935/3000
+124688~Barnham Church of England Voluntary Controlled Primary School~IP24~2NG~p~Nr Thetford~Voluntary controlled school~5~11~Suffolk~935/3003
+124689~Barningham Church of England Voluntary Controlled Primary School~IP31~1DD~p~Bury St Edmunds~Voluntary controlled school~3~11~Suffolk~935/3004
+124690~Barrow Church of England Voluntary Controlled Primary School~IP29~5AU~p~Bury St Edmunds~Voluntary controlled school~4~11~Suffolk~935/3005
+124691~Boxford Church of England Voluntary Controlled Primary School~CO10~5NP~p~Sudbury~Voluntary controlled school~4~11~Suffolk~935/3006
+124692~Bures Church of England Voluntary Controlled Primary School~CO8~5BX~p~Bures~Voluntary controlled school~4~11~Suffolk~935/3009
+124698~Thurlow Voluntary Controlled Primary School~CB9~7HY~p~Haverhill~Voluntary controlled school~4~11~Suffolk~935/3026
+124699~Great Waldingfield Church of England Voluntary Controlled Primary School~CO10~0RR~p~Sudbury~Voluntary controlled school~4~11~Suffolk~935/3027
+124706~All Saints' Church of England Voluntary Controlled Primary School, Lawshall~IP29~4QA~p~Bury St Edmunds~Voluntary controlled school~4~11~Suffolk~935/3043
+124709~Moulton Church of England Voluntary Controlled Primary School~CB8~8PR~p~Newmarket~Voluntary controlled school~4~11~Suffolk~935/3048
+124710~Norton CEVC Primary School~IP31~3LZ~p~Bury St Edmunds~Voluntary controlled school~4~11~Suffolk~935/3049
+124712~Risby Church of England Voluntary Controlled Primary School~IP28~6RT~p~Bury St Edmunds~Voluntary controlled school~4~11~Suffolk~935/3056
+124717~Walsham-le-Willows Church of England Voluntary Controlled Primary School~IP31~3BD~p~Bury St Edmunds~Voluntary controlled school~4~11~Suffolk~935/3064
+124718~Whatfield Church of England Voluntary Controlled Primary School~IP7~6QU~p~Ipswich~Voluntary controlled school~5~11~Suffolk~935/3066
+124723~Bramford Church of England Voluntary Controlled Primary School~IP8~4AH~p~Ipswich~Voluntary controlled school~4~11~Suffolk~935/3078
+124727~Corton Church of England Voluntary Aided Primary School~NR32~5HW~p~Lowestoft~Voluntary aided school~3~11~Suffolk~935/3083
+124729~East Bergholt Church of England Voluntary Controlled Primary School~CO7~6SW~p~Nr Colchester~Voluntary controlled school~4~11~Suffolk~935/3085
+124732~Great Finborough Church of England Voluntary Controlled Primary School~IP14~3AQ~p~Stowmarket~Voluntary controlled school~4~11~Suffolk~935/3090
+124735~Kelsale Church of England Voluntary Controlled Primary School~IP17~2NP~p~Saxmundham~Voluntary controlled school~4~11~Suffolk~935/3093
+124744~Tattingstone Church of England Voluntary Controlled Primary School~IP9~2NA~p~Ipswich~Voluntary controlled school~4~11~Suffolk~935/3104
+124748~Worlingham Church of England Voluntary Controlled Primary School~NR34~7SB~p~Beccles~Voluntary controlled school~4~11~Suffolk~935/3111
+124749~Capel St Mary Church of England Voluntary Controlled Primary School~IP9~2EG~p~Ipswich~Voluntary controlled school~3~11~Suffolk~935/3112
+124751~Blundeston Church of England Voluntary Controlled Primary School~NR32~5AX~p~Lowestoft~Voluntary controlled school~4~11~Suffolk~935/3114
+124754~Bentley Church of England Voluntary Controlled Primary School~IP9~2BT~p~Ipswich~Voluntary controlled school~5~11~Suffolk~935/3117
+124757~St Gregory Church of England Voluntary Controlled Primary School~CO10~2BJ~p~Sudbury~Voluntary controlled school~3~11~Suffolk~935/3124
+124758~St Botolph's Church of England Voluntary Controlled Primary School~IP22~1DW~p~Nr Diss~Voluntary controlled school~4~11~Suffolk~935/3125
+124772~Stonham Aspal Church of England Voluntary Aided Primary School~IP14~6AF~p~Stowmarket~Voluntary aided school~5~11~Suffolk~935/3327
+124774~Sir Robert Hitcham Church of England Voluntary Aided School~IP14~6PL~p~Stowmarket~Voluntary aided school~4~11~Suffolk~935/3329
+124775~Framlingham Sir Robert Hitcham's Church of England Voluntary Aided Primary School~IP13~9EP~p~Framlingham, Woodbridge~Voluntary aided school~3~11~Suffolk~935/3330
+124781~St John's Church of England Voluntary Aided Primary School, Ipswich~IP4~4LE~p~Ipswich~Voluntary aided school~4~11~Suffolk~935/3337
+124782~St Margaret's CEVAP School, Ipswich~IP4~2BT~p~Ipswich~Voluntary aided school~4~11~Suffolk~935/3338
+124802~Thurston Community College~IP31~3PB~s~Bury St Edmunds~Community school~11~18~Suffolk~935/4024
+124840~Northgate High School~IP4~3DL~s~Ipswich~Community school~11~18~Suffolk~935/4090
+124856~King Edward VI CEVC School~IP33~3BH~s~Bury St Edmunds~Voluntary controlled school~11~16~Suffolk~935/4500
+124903~Hillside Special School~CO10~1NN~X~Sudbury~Community special school~4~19~Suffolk~935/7002
+124911~Chertsey Nursery School~KT16~9ER~n~Chertsey~Local authority nursery school~2~5~Surrey~936/1001
+124912~Dorking Nursery School~RH4~1BY~n~Dorking~Local authority nursery school~2~5~Surrey~936/1004
+124913~The Wharf Nursery School~GU7~1JG~n~Godalming~Local authority nursery school~2~5~Surrey~936/1006
+124939~Walton-on-the-Hill Primary School~KT20~7RR~p~Tadworth~Community school~5~11~Surrey~936/2012
+124946~Charlwood Village Primary School~RH6~0DA~p~Horley~Community school~5~11~Surrey~936/2056
+124952~Trumps Green Infant School~GU25~4HD~p~Virginia Water~Community school~5~7~Surrey~936/2078
+124953~Manorcroft Primary School~TW20~9LX~p~Egham~Community school~4~11~Surrey~936/2079
+124964~The Orchard Infant School~KT8~9HT~p~East Molesey~Foundation school~5~7~Surrey~936/2099
+124966~Long Ditton Infant and Nursery School~KT6~5JB~p~Surbiton~Foundation school~3~7~Surrey~936/2101
+124968~Thames Ditton Infant School~KT7~0PW~p~Thames Ditton~Foundation school~5~7~Surrey~936/2103
+124979~Shottermill Junior School~GU27~1JF~p~Haslemere~Community school~7~11~Surrey~936/2137
+124980~Shottermill Infant School~GU27~1JZ~p~Haslemere~Community school~5~7~Surrey~936/2138
+124982~Barnett Wood Infant School~KT21~2DF~p~Ashtead~Community school~5~7~Surrey~936/2149
+124983~Fetcham Village Infant School~KT22~9JU~p~Leatherhead~Community school~4~7~Surrey~936/2150
+124986~Dormansland Primary School~RH7~6PE~p~Lingfield~Community school~4~11~Surrey~936/2156
+124987~Earlswood Infant and Nursery School~RH1~6DZ~p~Redhill~Community school~3~7~Surrey~936/2209
+124994~Oatlands School~KT13~9PZ~p~Weybridge~Community school~5~7~Surrey~936/2257
+124996~Bagshot Infant School~GU19~5BP~p~Bagshot~Community school~4~7~Surrey~936/2268

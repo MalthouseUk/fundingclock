@@ -1,0 +1,555 @@
+119026~Broomhill Bank School~TN3~0TB~X~Tunbridge Wells~Foundation special school~11~19~Kent~886/7002
+119032~Valence School~TN16~1QN~X~Westerham~Foundation special school~4~19~Kent~886/7021
+119036~Bower Grove School~ME16~8NL~X~Maidstone~Foundation special school~4~16~Kent~886/7032
+119037~St Anthony's School~CT9~3RA~X~Margate~Foundation special school~7~16~Kent~886/7033
+119040~Ifield School~DA12~5JT~X~Gravesend~Foundation special school~4~19~Kent~886/7039
+119041~Foreland Fields School~CT12~6RH~X~Ramsgate~Foundation special school~3~19~Kent~886/7040
+119042~Goldwyn School~TN23~3BT~X~Ashford~Foundation special school~10~19~Kent~886/7041
+119044~The Beacon Folkestone~CT19~5DN~X~Folkestone~Foundation special school~3~19~Kent~886/7043
+119045~Rowhill School~DA3~7PW~X~Longfield~Foundation special school~5~16~Kent~886/7044
+119046~Elms School~CT17~9PS~X~Dover~Foundation special school~5~16~Kent~886/7045
+119050~Nexus Foundation Special School~TN11~8AA~X~Tonbridge~Foundation special school~2~19~Kent~886/7051
+119051~Grange Park School~TN15~7RD~X~Sevenoaks~Foundation special school~9~19~Kent~886/7052
+119052~Abbey Court Foundation Special School~ME2~3SP~X~Rochester~Community special school~3~19~Medway~887/7053
+119055~Five Acre Wood School~ME15~9QF~X~Maidstone~Foundation special school~4~19~Kent~886/7056
+119056~Stone Bay School~CT10~1EB~X~Broadstairs~Foundation special school~4~19~Kent~886/7058
+119058~The Orchard School~CT1~3QQ~X~Canterbury~Foundation special school~7~16~Kent~886/7062
+119059~St Nicholas' School~CT1~3JJ~X~Canterbury~Community special school~4~19~Kent~886/7063
+119062~Portal House School~CT15~6SS~X~Dover~Community special school~11~16~Kent~886/7067
+119064~Lee Royd Nursery School~BB5~2LH~n~Accrington~Local authority nursery school~2~4~Lancashire~888/1000
+119065~Rockwood Nursery School~BB11~3PU~n~Burnley~Local authority nursery school~2~5~Lancashire~888/1001
+119066~Duke Street Nursery School~PR7~3DU~n~Chorley~Local authority nursery school~2~5~Lancashire~888/1002
+119067~Highfield Nursery School~PR6~0SL~n~Chorley~Local authority nursery school~0~5~Lancashire~888/1003
+119070~Rosegrove Nursery School~BB12~6AJ~n~Burnley~Local authority nursery school~2~5~Lancashire~888/1007
+119071~Ightenhill Nursery School~BB12~6DY~n~Burnley~Local authority nursery school~2~5~Lancashire~888/1008
+119074~Stoneyholme Nursery School~BB12~0BU~n~BURNLEY~Local authority nursery school~2~5~Lancashire~888/1011
+119078~Bradley Nursery School~BB9~7QH~n~Nelson~Local authority nursery school~2~4~Lancashire~888/1015
+119079~Walton Lane Nursery School~BB9~8BP~n~Nelson~Local authority nursery school~3~5~Lancashire~888/1016
+119080~Moorgate Nursery School~L39~4RY~n~Ormskirk~Local authority nursery school~3~5~Lancashire~888/1018
+119083~Stoneygate Nursery School~PR1~3XU~n~Preston~Local authority nursery school~2~4~Lancashire~888/1021
+119084~Longshaw Nursery School~BB2~3NF~n~Blackburn~Local authority nursery school~2~5~Blackburn with Darwen~889/1022
+119086~Fairfield Nursery School~BB5~0LD~n~Accrington~Local authority nursery school~2~5~Lancashire~888/1024
+119088~Woodfield Nursery School~BB9~5BE~n~Nelson~Local authority nursery school~2~5~Lancashire~888/1026
+119089~Ribblesdale Nursery School~BB7~1EL~n~Clitheroe~Local authority nursery school~2~5~Lancashire~888/1027
+119090~Newtown Nursery School~BB8~0HP~n~Colne~Local authority nursery school~0~4~Lancashire~888/1028
+119091~Ashworth Nursery School~BB2~1QU~n~Blackburn~Local authority nursery school~3~4~Blackburn with Darwen~889/1029
+119092~Brunel Nursery School~BB1~1ES~n~Blackburn~Local authority nursery school~3~4~Blackburn with Darwen~889/1030
+119093~Hillside Nursery School~BB4~5NH~n~Rossendale~Local authority nursery school~2~4~Lancashire~888/1031
+119095~McMillan Nursery School~BB9~9AG~n~Nelson~Local authority nursery school~2~5~Lancashire~888/1034
+119096~Whitegate Nursery School~BB12~8TG~n~Burnley~Local authority nursery school~2~5~Lancashire~888/1035
+119097~Bacup Nursery School~OL13~8EF~n~Bacup~Local authority nursery school~2~5~Lancashire~888/1037
+119099~Turncroft Nursery School~BB3~2DN~n~Darwen~Local authority nursery school~3~4~Blackburn with Darwen~889/1039
+119100~Staghills Nursery School~BB4~7UE~n~Rossendale~Local authority nursery school~2~5~Lancashire~888/1046
+119101~Basnett Street Nursery School~BB10~3ES~n~Burnley~Local authority nursery school~3~5~Lancashire~888/1047
+119103~Stepping Stones School~LA1~4HT~a~Lancaster~Pupil referral unit~5~11~Lancashire~888/1100
+119106~Golden Hill Pupil Referral Unit~PR25~1QS~a~Leyland~Pupil referral unit~4~11~Lancashire~888/1103
+119112~Larches High School~PR1~6AA~A~Preston~Pupil referral unit~11~16~Lancashire~888/1109
+119115~Audley Junior School~BB1~1SE~p~Blackburn~Community school~7~11~Blackburn with Darwen~889/2000
+119116~Griffin Park Primary School~BB2~2PN~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2001
+119118~Intack Primary School~BB1~3HY~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2006
+119119~Longshaw Community Junior School~BB2~3NX~p~Blackburn~Community school~7~11~Blackburn with Darwen~889/2007
+119120~Lower Darwen Primary School~BB3~0RB~p~Darwen~Community school~4~11~Blackburn with Darwen~889/2008
+119121~Meadowhead Junior School~BB2~4QG~p~Blackburn~Community school~7~11~Blackburn with Darwen~889/2009
+119122~Meadowhead Community Infant School and Nursery~BB2~4TT~p~BLACKBURN~Community school~3~7~Blackburn with Darwen~889/2010
+119123~Daisyfield Primary School~BB1~5LB~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2011
+119124~Lammack Primary School~BB1~8LH~p~Blackburn~Community school~4~11~Blackburn with Darwen~889/2012
+119125~Longshaw Infant School~BB2~3NF~p~Blackburn~Community school~4~7~Blackburn with Darwen~889/2013
+119126~Carnforth Community Primary School~LA5~9LQ~p~Carnforth~Community school~4~11~Lancashire~888/2014
+119127~Roe Lee Park Primary School~BB1~9RP~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2015
+119128~Forton Primary School~PR3~0AS~p~Preston~Community school~3~11~Lancashire~888/2016
+119129~Bowerham Primary & Nursery School~LA1~4BS~p~Lancaster~Community school~2~11~Lancashire~888/2017
+119130~Lancaster Dallas Road Community Primary School~LA1~1LD~p~Lancaster~Community school~4~11~Lancashire~888/2019
+119132~Lancaster Ryelands Primary School~LA1~2RJ~p~Lancaster~Community school~4~11~Lancashire~888/2021
+119134~Willow Lane Community Primary School~LA1~5PR~p~Lancaster~Community school~4~11~Lancashire~888/2024
+119135~Morecambe Bay Community Primary School~LA4~5JL~p~Morecambe~Community school~3~11~Lancashire~888/2025
+119136~Audley Infant School~BB1~1SE~p~Blackburn~Community school~3~7~Blackburn with Darwen~889/2026
+119137~Lancaster Road Primary School~LA4~5TH~p~Morecambe~Community school~4~11~Lancashire~888/2027
+119138~Morecambe and Heysham Sandylands Community Primary School~LA3~1EJ~p~Morecambe~Community school~2~11~Lancashire~888/2028
+119139~West End Primary School~LA3~1BW~p~Morecambe~Community school~3~11~Lancashire~888/2029
+119140~Nateby Primary School~PR3~0JH~p~Preston~Community school~4~11~Lancashire~888/2030
+119141~Nether Kellet Community Primary School~LA6~1HH~p~Carnforth~Community school~4~11~Lancashire~888/2031
+119145~Kirkham and Wesham Primary School~PR4~2JP~p~Preston~Community school~4~11~Lancashire~888/2041
+119146~Ansdell Primary School~FY8~4DR~p~Lytham St Annes~Community school~4~11~Lancashire~888/2042
+119147~Stalmine Primary School~FY6~0LR~p~Poulton-le-Fylde~Community school~2~11~Lancashire~888/2045
+119148~Thornton Primary School~FY5~4JP~p~Thornton-Cleveleys~Community school~4~11~Lancashire~888/2047
+119149~Thornton Cleveleys Royles Brook Primary School~FY5~2TY~p~Thornton-Cleveleys~Community school~5~11~Lancashire~888/2048
+119152~Harris Primary School~PR2~7EE~p~Preston~Community school~3~11~Lancashire~888/2051
+119153~Kennington Primary School~PR2~8ER~p~Preston~Community school~4~11~Lancashire~888/2052
+119154~Goosnargh Whitechapel Primary School~PR3~2EP~p~Preston~Community school~4~11~Lancashire~888/2053
+119155~Lea Community Primary School~PR2~1PD~p~Preston~Community school~4~11~Lancashire~888/2054
+119156~Little Hoole Primary School~PR4~5QL~p~Preston~Community school~5~11~Lancashire~888/2055
+119158~Tarleton Community Primary School~PR4~6AT~p~Preston~Foundation school~3~11~Lancashire~888/2059
+119159~Lostock Hall Community Primary School~PR5~5AS~p~Preston~Foundation school~4~11~Lancashire~888/2060
+119160~Catforth Primary School~PR4~0HL~p~Preston~Community school~3~11~Lancashire~888/2062
+119161~Clitheroe Pendle Primary School~BB7~2AL~p~Clitheroe~Community school~5~11~Lancashire~888/2064
+119162~Great Harwood Primary School~BB6~7JQ~p~Blackburn~Community school~3~11~Lancashire~888/2067
+119163~Feniscowles Primary School~BB2~5EG~p~Blackburn~Community school~4~11~Blackburn with Darwen~889/2070
+119164~Padiham Primary School~BB12~8SJ~p~Burnley~Community school~4~11~Lancashire~888/2071
+119165~Sabden Primary School~BB7~9DZ~p~Sabden~Community school~3~11~Lancashire~888/2073
+119166~Barrowford School~BB9~6EA~p~Nelson~Community school~4~11~Lancashire~888/2074
+119168~Briercliffe Primary School~BB10~2JU~p~Burnley~Community school~5~11~Lancashire~888/2076
+119172~Park Primary School~BB8~0QJ~p~Colne~Community school~4~11~Lancashire~888/2082
+119173~Colne Primet Primary School~BB8~8JE~p~Colne~Community school~4~11~Lancashire~888/2083
+119174~West Street Community Primary School~BB8~0HW~p~Colne~Community school~3~11~Lancashire~888/2085
+119175~Bradley Primary School~BB9~7RF~p~Nelson~Community school~4~11~Lancashire~888/2087
+119176~Marsden Community Primary School~BB9~0BE~p~Nelson~Community school~5~11~Lancashire~888/2089
+119177~Lomeshaye Junior School~BB9~7SY~p~Nelson~Community school~7~11~Lancashire~888/2090
+119178~Walverden Primary School~BB9~0TL~p~Nelson~Community school~3~11~Lancashire~888/2092
+119179~Whitefield Infant School and Nursery~BB9~7HF~p~Nelson~Community school~3~7~Lancashire~888/2093
+119180~Trawden Forest Primary School~BB8~8RN~p~Colne~Community school~4~11~Lancashire~888/2094
+119181~Worsthorne Primary School~BB10~3LR~p~Burnley~Community school~4~11~Lancashire~888/2095
+119183~Accrington Hyndburn Park Primary School~BB5~1ST~p~Accrington~Community school~3~11~Lancashire~888/2097
+119184~Accrington Peel Park Primary School~BB5~6QR~p~Accrington~Foundation school~4~11~Lancashire~888/2099
+119185~Accrington Spring Hill Community Primary School~BB5~0JD~p~Accrington~Community school~4~11~Lancashire~888/2101
+119186~Clayton-le-Moors Mount Pleasant Primary School~BB5~5NH~p~Accrington~Community school~3~11~Lancashire~888/2105
+119187~Oswaldtwistle Moor End Primary School~BB5~3JG~p~Accrington~Community school~3~11~Lancashire~888/2107
+119189~Britannia Community Primary School~OL13~9TS~p~Bacup~Community school~4~11~Lancashire~888/2109
+119190~Northern Primary School~OL13~8PH~p~Bacup~Community school~5~11~Lancashire~888/2111
+119191~Bacup St Saviour's Community Primary School~OL13~9RR~p~Bacup~Community school~4~11~Lancashire~888/2112
+119192~Sharneyford Primary School~OL13~9UQ~p~Bacup~Community school~4~11~Lancashire~888/2113
+119193~Bacup Thorn Primary School~OL13~8EF~p~Bacup~Community school~4~11~Lancashire~888/2114
+119194~Haslingden Primary School~BB4~4BJ~p~Rossendale~Foundation school~4~11~Lancashire~888/2117
+119195~Helmshore Primary School~BB4~4JW~p~Rossendale~Community school~5~11~Lancashire~888/2118
+119196~Ramsbottom Stubbins Primary School~BL0~0NA~p~Bury~Community school~4~11~Lancashire~888/2121
+119198~Water Primary School~BB4~9PX~p~Rossendale~Community school~4~11~Lancashire~888/2128
+119199~Waterfoot Primary School~BB4~9DA~p~Rossendale~Community school~5~11~Lancashire~888/2129
+119200~Ashleigh Primary School~BB3~2JT~p~Darwen~Foundation school~4~11~Blackburn with Darwen~889/5204
+119201~Turton Belmont Community Primary School~BL7~8AH~p~Bolton~Community school~4~11~Blackburn with Darwen~889/2136
+119202~Anderton Primary School~PR6~9NN~p~Adlington~Community school~4~11~Lancashire~888/2140
+119205~Buckshaw Primary School~PR7~1XP~p~Chorley~Community school~2~11~Lancashire~888/2146
+119206~Coppull Primary School and Nursery~PR7~5AH~p~Chorley~Community school~2~11~Lancashire~888/2147
+119215~Burnley Lowerhouse Junior School~BB12~6LN~p~Burnley~Community school~7~11~Lancashire~888/2162
+119217~Burnley Brunshaw Primary School~BB10~4PB~p~Burnley~Community school~4~11~Lancashire~888/2164
+119220~Shadsworth Infant School~BB1~2EL~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2167
+119221~Shadsworth Junior School~BB1~2ET~p~Arran Avenue~Community school~7~11~Blackburn with Darwen~889/2168
+119222~Cedars Primary School~BB1~8HQ~p~Blackburn~Community school~3~11~Blackburn with Darwen~889/2169
+119224~Crawford Village Primary School~WN8~9QP~p~Skelmersdale~Community school~3~11~Lancashire~888/2183
+119225~Wrightington Mossy Lea Primary School~WN6~9RN~p~Wigan~Community school~4~11~Lancashire~888/2184
+119226~Brookfield Community Primary School~PR2~6TU~p~Preston~Community school~4~11~Lancashire~888/2185
+119228~Deepdale Community Primary School~PR1~6TD~p~Preston~Community school~3~11~Lancashire~888/2187
+119229~Eldon Primary School~PR1~7YE~p~Preston~Community school~3~11~Lancashire~888/2188
+119230~Brockholes Wood Community Primary School and Nursery~PR1~5TU~p~Preston~Community school~3~11~Lancashire~888/2189
+119231~Frenchwood Community Primary School~PR1~4LE~p~Preston~Community school~3~11~Lancashire~888/2190
+119232~Preston Grange Primary School~PR2~6PS~p~Preston~Community school~4~11~Lancashire~888/2191
+119233~Preston Greenlands Community Primary School~PR2~6BB~p~Preston~Community school~4~11~Lancashire~888/2192
+119234~Holme Slack Community Primary School~PR1~6HP~p~Preston~Community school~4~11~Lancashire~888/2193
+119235~Ribbleton Avenue Infant School~PR1~5RU~p~Preston~Community school~3~7~Lancashire~888/2195
+119236~Moor Nook Community Primary School~PR2~6EE~p~Preston~Community school~3~11~Lancashire~888/2196
+119237~The Roebuck School~PR2~2BN~p~Preston~Community school~3~11~Lancashire~888/2197
+119238~Ashton Primary School~PR2~1TU~p~Preston~Community school~4~11~Lancashire~888/2198
+119239~Ingol Community Primary School~PR2~3YP~p~PRESTON~Community school~4~11~Lancashire~888/2200
+119246~Layton Primary School~FY3~7DX~p~Blackpool~Community school~5~11~Blackpool~890/2208
+119250~Kelbrook Primary School~BB18~6UD~p~Barnoldswick~Community school~4~11~Lancashire~888/2214
+119251~Earby Springfield Primary School~BB18~6SJ~p~Barnoldswick~Community school~4~11~Lancashire~888/2215
+119257~Burnley Stoneyholme Community Primary School~BB12~0BN~p~Burnley~Community school~4~11~Lancashire~888/2224
+119258~Rosegrove Infant School~BB12~6HW~p~Burnley~Community school~4~7~Lancashire~888/2226
+119260~Barden Primary School~BB10~1JD~p~Burnley~Community school~4~11~Lancashire~888/2228
+119261~Heasandford Primary School~BB10~3DA~p~Burnley~Community school~4~11~Lancashire~888/2230
+119262~Whittlefield Primary School~BB12~0HL~p~Burnley~Community school~4~11~Lancashire~888/2235
+119264~Burnley Ightenhill Primary School~BB12~6ED~p~Burnley~Community school~5~11~Lancashire~888/2237
+119265~Gisburn Road Community Primary School~BB18~5LS~p~Barnoldswick~Community school~4~11~Lancashire~888/2238
+119267~Salterforth Primary School~BB18~5UD~p~Barnoldswick~Community school~4~11~Lancashire~888/2240
+119270~Gisburn Primary School~BB7~4ET~p~Clitheroe~Community school~4~11~Lancashire~888/2266
+119271~Tonacliffe Primary School~OL12~8SS~p~Whitworth~Community school~3~11~Lancashire~888/2272
+119272~Trumacar Nursery and Community Primary School~LA3~2ST~p~Morecambe~Community school~3~11~Lancashire~888/2368
+119273~Moorside Primary School~LA1~4HT~p~Lancaster~Community school~5~11~Lancashire~888/2370
+119275~Edisford Primary School~BB7~2LN~p~Clitheroe~Community school~4~11~Lancashire~888/2391
+119276~Poulton-le-Fylde Carr Head Primary School~FY6~8JB~p~Poulton-le-Fylde~Community school~5~11~Lancashire~888/2396
+119278~Kingsfold Primary School~PR1~9HJ~p~PRESTON~Community school~3~11~Lancashire~888/2405
+119279~Weeton Primary School~PR4~3HX~p~Preston~Community school~4~11~Lancashire~888/2406
+119280~Rawtenstall Balladen Community Primary School~BB4~6DX~p~Rossendale~Community school~4~11~Lancashire~888/2409
+119282~Ormskirk West End School~L39~1PA~p~Ormskirk~Community school~5~11~Lancashire~888/2415
+119283~Morecambe and Heysham Torrisholme Community Primary School~LA4~6PN~p~Morecambe~Community school~3~11~Lancashire~888/2425
+119284~Lytham St Annes Mayfield Primary School~FY8~2HQ~p~Lytham St Annes~Community school~4~11~Lancashire~888/2426
+119285~Seven Stars Primary School~PR25~1TD~p~Leyland~Community school~3~11~Lancashire~888/2427
+119286~Walton-le-Dale Community Primary School~PR5~4TD~p~Preston~Community school~3~11~Lancashire~888/2437
+119287~Aughton Town Green Primary School~L39~6SF~p~Ormskirk~Community school~5~11~Lancashire~888/2443
+119290~Northfold Community Primary School~FY5~2NL~p~Thornton-Cleveleys~Community school~4~11~Lancashire~888/2492
+119291~Clifton Primary School~FY8~3PY~p~Lytham St Annes~Community school~4~11~Lancashire~888/2497
+119292~Queen's Drive Primary School~PR2~3LA~p~Preston~Community school~4~11~Lancashire~888/2509
+119293~Whitefield Primary School~PR1~0RH~p~Preston~Community school~4~11~Lancashire~888/2514
+119294~Avondale Primary School~BB3~1NN~p~Darwen~Community school~4~11~Blackburn with Darwen~889/2515
+119296~Stanah Primary School~FY5~5JR~p~Thornton-Cleveleys~Community school~4~11~Lancashire~888/2517
+119297~Little Digmoor Primary School~WN8~9NF~p~Skelmersdale~Community school~3~11~Lancashire~888/2525
+119298~Hillside Community Primary School~WN8~6DE~p~Skelmersdale~Community school~4~11~Lancashire~888/2526
+119299~Larkholme Primary School~FY7~8QB~p~Fleetwood~Community school~4~11~Lancashire~888/2527
+119300~Garstang Community Primary School~PR3~1HT~p~Preston~Community school~4~11~Lancashire~888/2530
+119301~Poulton-le-Fylde the Breck Primary School~FY6~7HE~p~Poulton-le-Fylde~Community school~3~11~Lancashire~888/2541
+119304~Delph Side Community Primary School~WN8~6ED~p~Skelmersdale~Community school~3~11~Lancashire~888/2552
+119305~Lever House Primary School~PR25~4YR~p~Leyland~Community school~4~11~Lancashire~888/2554
+119306~Withnell Fold Primary School~PR6~8BA~p~Chorley~Community school~4~11~Lancashire~888/2564
+119307~Abbey Village Primary School~PR6~8DD~p~Chorley~Community school~4~11~Lancashire~888/2565
+119309~Euxton Primrose Hill Primary School~PR7~6BA~p~Chorley~Community school~4~11~Lancashire~888/2572
+119310~Eccleston Primary School~PR7~5RA~p~Chorley~Community school~4~11~Lancashire~888/2574
+119311~Great Wood Primary School~LA4~6UB~p~Morecambe~Community school~4~11~Lancashire~888/2576
+119313~Crawshawbooth Primary School~BB4~8AN~p~Rossendale~Community school~4~11~Lancashire~888/2595
+119314~Ormskirk Asmall Primary School~L39~3PJ~p~Ormskirk~Community school~4~11~Lancashire~888/2597
+119315~Lytham Hall Park Primary School~FY8~4QU~p~Lytham St Annes~Community school~4~11~Lancashire~888/2615
+119316~Carleton Green Community Primary School~FY6~7TF~p~Poulton-le-Fylde~Community school~2~11~Lancashire~888/2622
+119318~Clayton-le-Woods Manor Road Primary School~PR6~7JR~p~Chorley~Community school~4~11~Lancashire~888/2636
+119319~Coupe Green Primary School~PR5~0JR~p~Preston~Community school~3~11~Lancashire~888/2637
+119320~Reedley Primary School~BB10~2NE~p~Burnley~Community school~4~11~Lancashire~888/2646
+119321~Clitheroe Brookside Primary School~BB7~1NW~p~Clitheroe~Community school~5~11~Lancashire~888/2651
+119322~Caton Primary School~LA2~9NH~p~Lancaster~Community school~3~11~Lancashire~888/2653
+119323~Holland Moor Primary School~WN8~9AG~p~Skelmersdale~Community school~2~11~Lancashire~888/2656
+119325~Lancaster Lane Primary and Pre-School~PR25~5TT~p~Leyland~Community school~4~11~Lancashire~888/2684
+119326~Haslingden Broadway Primary School~BB4~4EH~p~Rossendale~Community school~5~11~Lancashire~888/2687
+119328~Burscough Village Primary School~L40~4LB~p~Ormskirk~Community school~2~11~Lancashire~888/2695
+119329~Cobbs Brow School~WN8~6SU~p~Skelmersdale~Community school~2~11~Lancashire~888/2696
+119330~Adlington Primary School~PR7~4JA~p~Chorley~Community school~5~11~Lancashire~888/2698
+119331~Clayton Brook Primary School~PR5~8HL~p~Preston~Community school~4~11~Lancashire~888/2702
+119332~Pool House Community Primary School~PR2~7BX~p~Preston~Community school~4~11~Lancashire~888/2703
+119333~Fishwick Primary School~PR1~4RH~p~Preston~Community school~4~11~Lancashire~888/2704
+119334~Crow Orchard Primary School~WN8~8QG~p~Skelmersdale~Community school~2~11~Lancashire~888/2705
+119335~Coates Lane Primary School~BB18~6EZ~p~BARNOLDSWICK~Community school~4~11~Lancashire~888/2812
+119336~Moss Side Primary School~PR26~7ST~p~Leyland~Community school~4~11~Lancashire~888/2814
+119337~Penwortham Broad Oak Primary School~PR1~9DE~p~Preston~Foundation school~4~11~Lancashire~888/2815
+119338~Westwood Primary School~PR5~8LS~p~Chorley~Community school~5~11~Lancashire~888/2817
+119339~Sherwood Primary School~PR2~9GA~p~Preston~Community school~4~11~Lancashire~888/2818
+119341~Accrington Woodnook Primary School~BB5~2HS~p~Accrington~Community school~4~11~Lancashire~888/2820
+119342~Shakespeare Primary School~FY7~7LL~p~Fleetwood~Community school~4~11~Lancashire~888/2821
+119343~Fleetwood Chaucer Community Primary School~FY7~6QN~p~Fleetwood~Community school~3~11~Lancashire~888/2822
+119344~Brookhouse Primary School~BB1~6NY~p~Blackburn~Community school~2~11~Blackburn with Darwen~889/2823
+119346~Thornton Cleveleys Manor Beach Primary School~FY5~1EU~p~Thornton-Cleveleys~Community school~4~11~Lancashire~888/2826
+119347~Morecambe and Heysham Westgate Primary School~LA4~4XF~p~Morecambe~Community school~4~11~Lancashire~888/2827
+119350~Longton Primary School~PR4~5YA~p~Preston~Foundation school~4~11~Lancashire~888/2830
+119351~Morecambe and Heysham Grosvenor Park Primary School~LA3~3RY~p~Morecambe~Community school~4~11~Lancashire~888/2831
+119352~Duke Street Primary School~PR7~3DU~p~Chorley~Community school~4~11~Lancashire~888/2835
+119354~Ribbleton Avenue Methodist Junior School~PR1~5SN~p~PRESTON~Voluntary controlled school~7~11~Lancashire~888/3001
+119355~Blackburn St Thomas' Church of England Primary School~BB1~1NE~p~Blackburn~Voluntary controlled school~3~11~Blackburn with Darwen~889/3002
+119356~St Michael With St John CofE Primary School~BB1~6LE~p~Blackburn~Voluntary controlled school~4~11~Blackburn with Darwen~889/3003
+119357~Holy Trinity VC School~BB3~2RW~p~Darwen~Voluntary controlled school~4~11~Blackburn with Darwen~889/3005
+119358~St Stephen's CofE School~PR1~8JN~p~PRESTON~Voluntary controlled school~3~11~Lancashire~888/3009
+119360~Barnoldswick Church of England Controlled Primary School~BB18~5TB~p~Barnoldswick~Voluntary controlled school~4~11~Lancashire~888/3011
+119361~Kirkland and Catterall St Helen's Church of England Voluntary Aided Primary School~PR3~0HS~p~Preston~Voluntary aided school~4~11~Lancashire~888/3016
+119362~Wray with Botton Endowed Primary School~LA2~8QE~p~Lancaster~Voluntary controlled school~4~11~Lancashire~888/3017
+119363~Cop Lane Church of England Primary School, Penwortham~PR1~9AE~p~Preston~Voluntary aided school~4~11~Lancashire~888/3018
+119364~Howick Church Endowed Primary School~PR1~0NB~p~Preston~Voluntary aided school~4~11~Lancashire~888/3019
+119366~Padiham Green Church of England Primary School~BB12~7AX~p~Padiham~Voluntary controlled school~5~11~Lancashire~888/3021
+119367~Rawtenstall St Paul's Church of England Primary School~BB4~8HW~p~Rawtenstall~Voluntary controlled school~4~11~Lancashire~888/3022
+119368~St Mary's CofE Primary School Rawtenstall~BB4~8RZ~p~ROSSENDALE~Voluntary controlled school~4~11~Lancashire~888/3023
+119369~Leyland St Andrew's Church of England Infant School~PR25~1JL~p~Preston~Voluntary controlled school~4~7~Lancashire~888/3025
+119370~Aughton Christ Church Church of England Voluntary Controlled Primary School~L39~5AS~p~Ormskirk~Voluntary controlled school~4~11~Lancashire~888/3026
+119371~Ormskirk Lathom Park Church of England Primary School~L40~5UG~p~Ormskirk~Voluntary controlled school~2~11~Lancashire~888/3029
+119372~Ormskirk Church of England Primary School~L39~2DP~p~Ormskirk~Voluntary controlled school~4~11~Lancashire~888/3031
+119374~St Bartholomew's Church of England Primary School~OL12~8TL~p~Rochdale~Voluntary controlled school~4~11~Lancashire~888/3058
+119375~Staining Church of England Voluntary Controlled Primary School~FY3~0BW~p~Blackpool~Voluntary controlled school~4~11~Lancashire~888/3075
+119376~Burscough Bridge St John's Church of England Primary School~L40~4AE~p~Ormskirk~Voluntary controlled school~4~11~Lancashire~888/3078
+119377~Westhead Lathom St James' Church of England Primary School~L40~6HL~p~Ormskirk~Voluntary controlled school~3~11~Lancashire~888/3080
+119378~Quernmore Church of England Voluntary Controlled Primary School~LA2~9EL~p~Lancaster~Voluntary controlled school~4~11~Lancashire~888/3082
+119379~Tatham Fells Church of England Voluntary Controlled Primary School~LA2~8RA~p~Lancaster~Voluntary controlled school~3~11~Lancashire~888/3084
+119380~Bamber Bridge St Aidan's Church of England Primary School~PR5~6GX~p~Preston~Voluntary controlled school~5~11~Lancashire~888/3085
+119381~Bickerstaffe CofE Primary School and Nursery~L39~0EH~p~Ormskirk~Voluntary controlled school~3~11~Lancashire~888/3087
+119382~Penwortham Middleforth Church of England Primary School~PR1~9YE~p~Preston~Voluntary controlled school~4~11~Lancashire~888/3089
+119383~Roughlee Church of England Primary School~BB9~6NX~p~Nelson~Voluntary controlled school~4~11~Lancashire~888/3094
+119384~Banks St Stephen's CofE School~PR9~8BL~p~Southport~Voluntary controlled school~2~11~Lancashire~888/3098
+119385~Edenfield Church of England Primary School~BL0~0HL~p~Bury~Voluntary controlled school~4~11~Lancashire~888/3099
+119386~St Peter's CofE Primary School~BB5~0NW~p~Accrington~Voluntary controlled school~5~11~Lancashire~888/3105
+119387~Higham St John's Church of England Primary School~BB12~9EU~p~Burnley~Voluntary controlled school~4~11~Lancashire~888/3107
+119388~Aughton St Michael's Church of England Primary School~L39~5DG~p~Ormskirk~Voluntary controlled school~4~11~Lancashire~888/3108
+119389~Read St John's CofE Primary School~BB12~7PE~p~Burnley~Voluntary controlled school~4~11~Lancashire~888/3111
+119390~Rawtenstall Newchurch Church of England Primary School~BB4~7UA~p~Rossendale~Voluntary controlled school~4~11~Lancashire~888/3113
+119391~Thornton Cleveleys Baines Endowed Voluntary Controlled Primary School~FY5~5HY~p~Thornton-Cleveleys~Voluntary controlled school~4~11~Lancashire~888/3125
+119392~Carter's Charity Voluntary Controlled Primary School, Preesall~FY6~0HH~p~Poulton-Le-Fylde~Voluntary controlled school~4~11~Lancashire~888/3126
+119393~Higher Walton Church of England Primary School~PR5~4FE~p~Preston~Voluntary controlled school~3~11~Lancashire~888/3127
+119395~Brabins Endowed School~PR3~2QD~p~Preston~Voluntary controlled school~4~11~Lancashire~888/3129
+119396~Rishton Methodist Primary School~BB1~4JF~p~Blackburn~Voluntary controlled school~3~11~Lancashire~888/3130
+119397~Barrow URC Primary School~BB7~9AZ~p~Clitheroe~Voluntary controlled school~4~11~Lancashire~888/3131
+119398~Oswaldtwistle Hippings Methodist Voluntary Controlled Primary School~BB5~3BT~p~Accrington~Voluntary controlled school~5~11~Lancashire~888/3134
+119402~Burscough Bridge Methodist School~L40~0SG~p~Ormskirk~Voluntary controlled school~5~11~Lancashire~888/3146
+119403~Holmeswood Methodist School~L40~1UD~p~Ormskirk~Voluntary controlled school~3~11~Lancashire~888/3147
+119404~Warton Archbishop Hutton's VC Primary School~LA5~9QU~p~Nr Carnforth~Voluntary controlled school~4~11~Lancashire~888/3168
+119405~Banks Methodist School~PR9~8EY~p~Southport~Voluntary controlled school~2~11~Lancashire~888/3169
+119406~Trinity Church of England/Methodist School~WN8~8PW~p~Skelmersdale~Voluntary controlled school~2~11~Lancashire~888/3179
+119407~Hapton Church of England/Methodist Primary School~BB11~5RF~p~Burnley~Voluntary controlled school~4~11~Lancashire~888/3181
+119409~Richard Durning's Endowed Primary School~L40~3SL~p~Ormskirk~Voluntary controlled school~4~11~Lancashire~888/3185
+119410~Scarisbrick St Mark's Church of England Primary School~L40~9RE~p~Ormskirk~Voluntary controlled school~3~11~Lancashire~888/3191
+119411~Bispham Endowed Church of England Primary School~FY2~0HH~p~Blackpool~Voluntary controlled school~3~11~Blackpool~890/3192
+119413~Oswaldtwistle St Andrew's Church of England Primary School~BB5~3LG~p~Accrington~Voluntary controlled school~4~11~Lancashire~888/3195
+119414~Bacup Holy Trinity Stacksteads Church of England Primary School~OL13~0QW~p~Bacup~Voluntary controlled school~3~11~Lancashire~888/3196
+119415~Balderstone St Leonard's Church of England Voluntary Aided Primary School~BB2~7LL~p~Blackburn~Voluntary aided school~2~11~Lancashire~888/3300
+119416~Fulwood, St Peter's Church of England Primary School and Nursery~PR2~9RE~p~Preston~Voluntary aided school~4~11~Lancashire~888/3301
+119417~Langho and Billington St Leonards Church of England Primary School~BB6~8AB~p~Blackburn~Voluntary aided school~4~11~Lancashire~888/3302
+119418~Chatburn Church of England Primary School~BB7~4AS~p~Clitheroe~Voluntary aided school~4~11~Lancashire~888/3303
+119419~St James' Church of England Primary School, Clitheroe~BB7~1ED~p~CLITHEROE~Voluntary aided school~4~11~Lancashire~888/3304
+119420~Great Harwood St Bartholomew's Parish Church of England Voluntary Aided Primary School~BB6~7QA~p~Blackburn~Voluntary aided school~3~11~Lancashire~888/3307
+119421~Great Harwood St John's Church of England Primary School~BB6~7ES~p~Blackburn~Voluntary aided school~5~11~Lancashire~888/3308
+119423~Livesey Saint Francis' Church of England School~BB2~5NX~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3311
+119424~Mellor St Mary Church of England Primary School~BB2~7JT~p~Blackburn~Voluntary aided school~4~11~Lancashire~888/3312
+119425~Padiham St Leonard's Voluntary Aided Church of England Primary School~BB12~8HT~p~Padiham, Burnley~Voluntary aided school~3~11~Lancashire~888/3313
+119427~Rishton St Peter and St Paul's Church of England Primary School~BB1~4DT~p~Blackburn~Voluntary aided school~4~11~Lancashire~888/3316
+119428~Simonstone St Peter's Church of England Primary School~BB12~7HR~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3319
+119429~Whalley Church of England Primary School~BB7~9SY~p~Clitheroe~Voluntary aided school~5~11~Lancashire~888/3321
+119431~Barrowford St Thomas Church of England Primary School~BB9~6QT~p~Nelson~Voluntary aided school~4~11~Lancashire~888/3323
+119432~St John's CofE Primary School, Cliviger~BB10~4SU~p~Burnley~Voluntary aided school~5~11~Lancashire~888/3324
+119433~Colne Christ Church Church of England Voluntary Aided Primary School~BB8~7AA~p~Colne~Voluntary aided school~5~11~Lancashire~888/3325
+119434~Foulridge Saint Michael and All Angels CofE Voluntary Aided Primary School~BB8~7NN~p~Colne~Voluntary aided school~4~11~Lancashire~888/3326
+119437~Nelson St Philip's Church of England Primary School~BB9~9TQ~p~Nelson~Voluntary aided school~4~11~Lancashire~888/3330
+119438~Nelson St Paul's Church of England Primary School~BB9~0PY~p~Nelson~Voluntary aided school~4~11~Lancashire~888/3331
+119439~St Stephen's Church of England Primary School~BB1~5PE~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3333
+119440~Baxenden St John's Church of England Primary School~BB5~2RQ~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3334
+119442~Green Haworth Church of England Primary School~BB5~3SQ~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3337
+119445~Accrington St John with St Augustine Church of England Primary School~BB5~6AD~p~Accrington~Voluntary aided school~5~11~Lancashire~888/3340
+119446~Accrington St Mary Magdalen's Church of England Primary School~BB5~1DW~p~Accrington~Voluntary aided school~5~11~Lancashire~888/3342
+119447~St Nicholas Church of England Primary School~BB5~4DN~p~Accrington~Voluntary aided school~5~11~Lancashire~888/3347
+119451~Oswaldtwistle St Paul's Church of England Primary School~BB5~3DD~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3355
+119452~Haslingden St James Church of England Primary School~BB4~5HQ~p~Haslingden~Voluntary aided school~3~11~Lancashire~888/3357
+119453~St John's Stonefold CofE Primary School~BB5~2SW~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3359
+119454~St Anne's Church of England Primary School~BB4~9JE~p~Rossendale~Voluntary aided school~3~11~Lancashire~888/3366
+119455~Hoddlesden St Paul's Church of England Primary School~BB3~3NH~p~Darwen~Voluntary aided school~3~11~Blackburn with Darwen~889/3373
+119458~Darwen St Peter's Church of England Primary School~BB3~2BW~p~DARWEN~Voluntary aided school~4~11~Blackburn with Darwen~889/3378
+119459~St Stephen's Tockholes CofE Primary School~BB3~0LX~p~Darwen~Voluntary aided school~4~11~Blackburn with Darwen~889/3380
+119461~Bretherton Endowed Church of England Voluntary Aided Primary School~PR26~9AH~p~Leyland~Voluntary aided school~4~11~Lancashire~888/3386
+119462~Brindle St James' Church of England Voluntary Aided Primary School~PR6~8NH~p~Chorley~Voluntary aided school~5~11~Lancashire~888/3387
+119463~Christ Church Charnock Richard CofE Primary School~PR7~5NA~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3388
+119464~Chorley All Saints Church of England Primary School and Nursery Unit~PR7~2LR~p~Chorley~Voluntary aided school~3~11~Lancashire~888/3389
+119465~Chorley, the Parish of St Laurence Church of England Primary School~PR7~1RB~p~Chorley~Voluntary aided school~5~11~Lancashire~888/3390
+119466~St George's Church of England Primary School, Chorley~PR7~3JU~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3393
+119467~Chorley St James' Church of England Primary School~PR6~0TE~p~Chorley~Voluntary aided school~3~11~Lancashire~888/3397
+119468~Clayton-le-Woods Church of England Primary School~PR6~7EU~p~Chorley~Voluntary aided school~3~11~Lancashire~888/3401
+119469~Coppull St John's Church of England Voluntary Aided Primary School~PR7~5DU~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3402
+119470~Coppull Parish Church of England Primary School~PR7~4PU~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3403
+119472~Eccleston St Mary's Church of England Primary School~PR7~5TE~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3406
+119473~Euxton Church of England Voluntary Aided Primary School~PR7~6JW~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3407
+119474~Slaidburn Brennands Endowed Primary School~BB7~3ER~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3408
+119475~Heskin Pemberton's Church of England VA Primary School~PR7~5LU~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3409
+119476~Leyland St James Church of England Primary School~PR26~7SH~p~Leyland~Voluntary aided school~2~11~Lancashire~888/3411
+119477~Mawdesley St Peter's Church of England Primary School~L40~2QT~p~Ormskirk~Voluntary aided school~5~11~Lancashire~888/3412
+119478~Whittle-le-Woods Church of England Primary School~PR6~7PS~p~CHORLEY~Voluntary aided school~4~11~Lancashire~888/3414
+119479~Downholland-Haskayne Voluntary Aided Church of England Primary School~L39~7HX~p~Ormskirk~Voluntary aided school~2~11~Lancashire~888/3419
+119480~Halsall St Cuthbert's Church of England Primary School~L39~8RR~p~Ormskirk~Voluntary aided school~4~11~Lancashire~888/3420
+119481~Burscough Lordsgate Township Church of England Primary School~L40~7RS~p~Ormskirk~Voluntary aided school~5~11~Lancashire~888/3424
+119482~Newburgh Church of England Primary School~WN8~7XB~p~Wigan~Voluntary aided school~4~11~Lancashire~888/3426
+119483~Rufford CofE School~L40~1SN~p~Ormskirk~Voluntary aided school~4~11~Lancashire~888/5206
+119484~Burnley St Peter's Church of England Primary School~BB11~2DL~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3430
+119485~Burnley Holy Trinity Church of England Primary School~BB11~4LB~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3431
+119486~Burnley St Stephen's Church of England Voluntary Aided Primary School~BB11~3EJ~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3432
+119487~St James' Lanehead Church of England Primary School~BB10~2NH~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3433
+119492~Wellfield Methodist and Anglican Church School~BB12~0JD~p~Burnley~Voluntary aided school~4~11~Lancashire~888/3440
+119493~Dalton St Michael's Church of England Primary School~WN8~7RP~p~Wigan~Voluntary aided school~4~11~Lancashire~888/3448
+119495~St Thomas the Martyr Voluntary Aided Church of England Primary School~WN8~0HX~p~Skelmersdale~Voluntary aided school~2~11~Lancashire~888/3457
+119496~Upholland Roby Mill CofE Voluntary Aided Primary School~WN8~0QR~p~Skelmersdale~Voluntary aided school~4~11~Lancashire~888/3459
+119499~St Barnabas and St Paul's Church of England Voluntary Aided Primary School~BB2~1SN~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3465
+119501~St Gabriel's Church of England Primary School~BB1~8QN~p~Blackburn~Voluntary aided school~5~11~Blackburn with Darwen~889/3467
+119502~St James' Church of England Primary School Blackburn~BB1~8EG~p~Blackburn~Voluntary aided school~2~11~Blackburn with Darwen~889/3468
+119503~St James' Church of England Primary School~BB3~0QP~p~Darwen~Voluntary aided school~4~11~Blackburn with Darwen~889/3469
+119505~St Matthew's Church of England Primary School~BB1~1DF~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3471
+119509~Rivington Foundation Primary School~BL6~7SE~p~Bolton~Foundation school~3~11~Lancashire~888/3481
+119510~Sacred Heart Roman Catholic Primary School Blackburn~BB2~6HQ~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3500
+119511~St Anne's Roman Catholic Primary School Blackburn~BB2~1LQ~p~Blackburn~Voluntary aided school~3~11~Blackburn with Darwen~889/3504
+119512~Our Lady of Perpetual Succour Roman Catholic Primary School Blackburn~BB2~3UG~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3505
+119513~St Mary's and St Joseph's Roman Catholic Primary School Blackburn~BB2~3HP~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3508
+119514~St Peter's Roman Catholic Primary School, Blackburn~BB2~2RY~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3510
+119516~St Antony's RC Primary School~BB1~2HP~p~Blackburn~Voluntary aided school~3~11~Blackburn with Darwen~889/3512
+119517~Holy Souls Roman Catholic Primary School Blackburn~BB1~8QN~p~Blackburn~Voluntary aided school~3~11~Blackburn with Darwen~889/3514
+119518~Calder Vale St John Church of England Primary School~PR3~1SR~p~Preston~Voluntary aided school~3~11~Lancashire~888/3515
+119519~Bilsborrow John Cross Church of England Primary School~PR3~0RE~p~Preston~Voluntary aided school~5~11~Lancashire~888/3516
+119521~Bolton-le-Sands Church of England Primary School~LA5~8DT~p~Carnforth~Voluntary aided school~5~11~Lancashire~888/3518
+119522~Carnforth Christ Church, Church of England, Voluntary Aided Primary School~LA5~9LJ~p~Carnforth~Voluntary aided school~4~11~Lancashire~888/3519
+119523~Arkholme Church of England Primary School~LA6~1AU~p~Carnforth~Voluntary aided school~3~11~Lancashire~888/3520
+119524~Caton St Paul's Church of England Primary School~LA2~9PJ~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3521
+119525~Cockerham Parochial CofE Primary School~LA2~0EF~p~Cockerham, Lancaster~Voluntary aided school~5~11~Lancashire~888/3522
+119526~Dolphinholme Church of England Primary School~LA2~9AN~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3524
+119527~Ellel St John the Evangelist Church of England Primary School~LA2~0JS~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3525
+119528~Garstang St Thomas' Church of England Primary School~PR3~1PB~p~Preston~Voluntary aided school~2~11~Lancashire~888/3526
+119529~St Wilfrid's Cof E Primary School~LA2~6QE~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3527
+119530~Hornby St Margaret's Church of England Primary School~LA2~8JY~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3528
+119531~Inskip St Peter's Church of England Voluntary Aided School~PR4~0TT~p~Preston~Voluntary aided school~4~11~Lancashire~888/3529
+119532~Lancaster Christ Church Church of England Primary School~LA1~3ES~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3530
+119533~Scotforth St Paul's Church of England Primary and Nursery School~LA1~4SE~p~Lancaster~Voluntary aided school~3~11~Lancashire~888/3531
+119534~Skerton St Luke's Church of England Primary School~LA1~2JH~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3533
+119535~Leck St Peter's Church of England Primary School~LA6~2JD~p~Via Carnforth~Voluntary aided school~3~11~Lancashire~888/3534
+119536~Melling St Wilfrid Church of England Primary School~LA6~2RE~p~Carnforth~Voluntary aided school~4~11~Lancashire~888/3535
+119537~Heysham St Peter's Church of England Primary School~LA3~2RF~p~Morecambe~Voluntary aided school~4~11~Lancashire~888/3536
+119538~Poulton-le-Sands Church of England Primary School~LA4~5QA~p~Morecambe~Voluntary aided school~4~11~Lancashire~888/3537
+119539~Overton St Helen's Church of England Primary School~LA3~3EZ~p~Morecambe~Voluntary aided school~5~11~Lancashire~888/3538
+119540~Cawthorne's Endowed School~LA2~9BQ~p~Lancaster~Voluntary aided school~3~11~Lancashire~888/3539
+119541~Silverdale St John's Church of England Voluntary Aided Primary School~LA5~0RF~p~Carnforth~Voluntary aided school~3~11~Lancashire~888/3542
+119542~Slyne-with-Hest, St Luke's, Church of England Primary School~LA2~6JL~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3543
+119543~Thurnham Glasson Christ Church, Church of England Primary School~LA2~0AR~p~Lancaster~Voluntary aided school~5~11~Lancashire~888/3546
+119544~St Michael's-On-Wyre Church of England Primary School & Nursery~PR3~0UA~p~St Michael's-on-Wyre, Preston~Voluntary aided school~2~11~Lancashire~888/3548
+119545~Winmarleigh Church of England Primary School~PR3~0LA~p~Preston~Voluntary aided school~4~11~Lancashire~888/3550
+119546~Yealand Church of England Primary School~LA5~9SU~p~Carnforth~Voluntary aided school~4~11~Lancashire~888/3551
+119548~Freckleton Church of England Primary School~PR4~1PJ~p~Preston~Voluntary aided school~2~11~Lancashire~888/3553
+119549~St. Anne's Copp CofE Primary School, Great Eccleston~PR3~0ZN~p~Preston~Voluntary aided school~3~11~Lancashire~888/3554
+119550~Kirkham St Michael's Church of England Primary School~PR4~2SL~p~Preston~Voluntary aided school~5~11~Lancashire~888/3557
+119551~Lytham Church of England Voluntary Aided Primary School~FY8~4HA~p~Lytham St. Annes~Voluntary aided school~4~11~Lancashire~888/3562
+119552~St Annes on Sea St Thomas' Church of England Primary School~FY8~1JN~p~Lytham St Annes~Voluntary aided school~4~11~Lancashire~888/3564
+119553~Medlar-with-Wesham Church of England Primary School~PR4~3DE~p~Preston~Voluntary aided school~4~11~Lancashire~888/3565
+119555~Pilling St John's Church of England Voluntary Aided Primary School~PR3~6HA~p~Preston~Voluntary aided school~2~11~Lancashire~888/3568
+119556~Poulton-le-Fylde St Chad's CofE Primary School~FY6~7SR~p~Poulton-le-Fylde~Voluntary aided school~5~11~Lancashire~888/3570
+119557~Carleton St Hilda's Church of England Primary School~FY6~7PE~p~Poulton-le-Fylde~Voluntary aided school~5~11~Lancashire~888/3571
+119558~Preesall Fleetwood's Charity Church of England Primary School~FY6~0NN~p~Poulton-le-Fylde~Voluntary aided school~4~11~Lancashire~888/3572
+119559~Ribby with Wrea Endowed CofE Primary School~PR4~2WQ~p~Preston~Voluntary aided school~4~11~Lancashire~888/3573
+119560~Singleton Church of England Voluntary Aided Primary School~FY6~8LN~p~Poulton-le-Fylde~Voluntary aided school~4~11~Lancashire~888/3574
+119561~Weeton St Michael's Church of England Voluntary Aided Primary School~PR4~3WD~p~Preston~Voluntary aided school~4~11~Lancashire~888/3575
+119562~Barton St Lawrence Church of England Primary School~PR3~5AS~p~Preston~Voluntary aided school~4~11~Lancashire~888/3577
+119563~Broughton-in-Amounderness Church of England Primary School~PR3~5JB~p~Preston~Voluntary aided school~3~11~Lancashire~888/3578
+119564~Goosnargh Oliverson's Church of England Primary School~PR3~2BN~p~Preston~Voluntary aided school~4~11~Lancashire~888/3579
+119565~Grimsargh St Michael's Church of England Primary School~PR2~5SD~p~Preston~Voluntary aided school~4~11~Lancashire~888/3580
+119567~Lea Neeld's Endowed Church of England Primary School~PR4~0RA~p~Preston~Voluntary aided school~4~11~Lancashire~888/3582
+119568~Longridge Church of England Primary School~PR3~3JA~p~Preston~Voluntary aided school~4~11~Lancashire~888/3583
+119569~New Longton All Saints CofE Primary School~PR4~4XA~p~Preston~Voluntary aided school~4~11~Lancashire~888/3585
+119570~Hoole St Michael CofE Primary School~PR4~5JQ~p~Preston~Voluntary aided school~3~11~Lancashire~888/3586
+119571~Ribchester St Wilfrid's Church of England Voluntary Aided Primary School~PR3~3XP~p~Preston~Voluntary aided school~4~11~Lancashire~888/3589
+119572~Samlesbury Church of England School~PR5~0UE~p~Preston~Voluntary aided school~5~11~Lancashire~888/3590
+119573~Tarleton Holy Trinity CofE Primary School~PR4~6UP~p~Preston~Voluntary aided school~4~11~Lancashire~888/3591
+119574~Tarleton Mere Brow Church of England Primary School~PR4~6JX~p~Preston~Voluntary aided school~3~11~Lancashire~888/3592
+119575~Walton-le-Dale, St Leonard's Church of England Primary School~PR5~4JL~p~Preston~Voluntary aided school~5~11~Lancashire~888/3596
+119576~Woodplumpton St Anne's CofE Primary School~PR4~0NE~p~Preston~Voluntary aided school~4~11~Lancashire~888/3597
+119577~Altham St James Church of England Primary School~BB5~5UH~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3599
+119578~St Anne's Catholic Primary School~PR25~1TL~p~Leyland~Voluntary aided school~4~11~Lancashire~888/3600
+119583~St Patrick's Catholic Primary School~LA3~2ER~p~Morecambe~Voluntary aided school~4~11~Lancashire~888/3605
+119584~St Bernadette's Catholic Primary School, Lancaster~LA1~4HT~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3607
+119585~St Catherine's Catholic Primary School~PR25~4SJ~p~Leyland~Voluntary aided school~5~11~Lancashire~888/3608
+119586~St John's Catholic Primary School, Skelmersdale~WN8~6PF~p~Skelmersdale~Voluntary aided school~4~11~Lancashire~888/3610
+119588~St James' Catholic Primary School, Skelmersdale~WN8~6TN~p~Skelmersdale~Voluntary aided school~2~11~Lancashire~888/3614
+119589~St Veronica's Roman Catholic Primary School, Helmshore~BB4~4EZ~p~~Voluntary aided school~4~11~Lancashire~888/3615
+119592~St Edmund's Catholic Primary School~WN8~8NP~p~Skelmersdale~Voluntary aided school~2~11~Lancashire~888/3618
+119594~Blackpool St Nicholas CofE Primary School~FY4~5DS~p~Blackpool~Voluntary aided school~4~11~Blackpool~890/3620
+119595~Blackpool St John's Church of England Primary School~FY1~3NX~p~Blackpool~Voluntary aided school~4~11~Blackpool~890/3621
+119602~Ashton-on-Ribble St Andrew's Church of England Primary School~PR2~1EQ~p~Preston~Voluntary aided school~5~11~Lancashire~888/3634
+119605~English Martyrs Catholic Primary School, Preston~PR1~7DR~p~Preston~Voluntary aided school~3~11~Lancashire~888/3639
+119609~St Gregory's Catholic Primary School, Preston~PR1~6HQ~p~Preston~Voluntary aided school~4~11~Lancashire~888/3646
+119612~Farington Moss St. Paul's C.E. Primary School~PR26~6PR~p~Leyland~Voluntary aided school~5~11~Lancashire~888/3666
+119613~Scorton Church of England Primary School~PR3~1AY~p~Preston~Voluntary aided school~4~11~Lancashire~888/3668
+119614~Over Kellet Wilson's Endowed Church of England Primary School~LA6~1BN~p~Carnforth~Voluntary aided school~4~11~Lancashire~888/3670
+119615~St Cuthbert's Church of England Primary School~BB3~0HY~p~Darwen~Voluntary aided school~4~11~Blackburn with Darwen~889/3675
+119619~St Mary's Catholic Primary School, Claughton-on-Brock~PR3~0PN~p~Preston~Voluntary aided school~3~11~Lancashire~888/3704
+119621~The Cathedral Catholic Primary School, Lancaster~LA1~3BT~p~Lancaster~Voluntary aided school~4~11~Lancashire~888/3706
+119622~St Mary's Catholic Primary School, Morecambe~LA4~5PS~p~Morecambe~Voluntary aided school~4~11~Lancashire~888/3707
+119633~St Francis Catholic Primary School, Goosnargh~PR3~2FJ~p~Preston~Voluntary aided school~4~11~Lancashire~888/3725
+119636~Longridge St Wilfrid's Roman Catholic Primary School~PR3~3WQ~p~Preston~Voluntary aided school~4~11~Lancashire~888/3728
+119637~St Oswald's Catholic Primary School, Longton~PR4~5EB~p~Preston~Voluntary aided school~4~11~Lancashire~888/3729
+119638~St Mary Magdalen's Catholic Primary School~PR1~9QQ~p~Preston~Voluntary aided school~3~11~Lancashire~888/3730
+119639~Our Lady and St Gerard's Roman Catholic Primary School, Lostock Hall~PR5~5TB~p~Preston~Voluntary aided school~3~11~Lancashire~888/3736
+119640~St Patrick's Roman Catholic Primary School, Walton-le-Dale~PR5~4HD~p~Preston~Voluntary aided school~4~11~Lancashire~888/3738
+119641~St Joseph's Roman Catholic Primary School, Hurst Green~BB7~9QJ~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3741
+119642~St Mary's Roman Catholic Primary School, Langho~BB6~8EQ~p~Blackburn~Voluntary aided school~3~11~Lancashire~888/3742
+119643~St Mary's Roman Catholic Primary School, Chipping~PR3~2QH~p~Preston~Voluntary aided school~3~11~Lancashire~888/3743
+119645~St Hubert's Roman Catholic Primary School, Great Harwood~BB6~7SN~p~Blackburn~Voluntary aided school~4~11~Lancashire~888/3746
+119646~St Wulstan's Roman Catholic Primary School, Great Harwood~BB6~7JQ~p~Great Harwood~Voluntary aided school~4~11~Lancashire~888/3747
+119647~St Mary's Roman Catholic Primary School, Osbaldeston~BB2~7HX~p~Blackburn~Voluntary aided school~3~11~Lancashire~888/3748
+119648~St John the Baptist Roman Catholic Primary School, Padiham~BB12~7BN~p~Burnley~Voluntary aided school~3~11~Lancashire~888/3749
+119649~St Paul's Roman Catholic Primary School, Feniscowles, Blackburn~BB2~5EP~p~Blackburn~Voluntary aided school~4~11~Blackburn with Darwen~889/3751
+119651~St Mary's Roman Catholic Primary School, Sabden~BB7~9ED~p~Clitheroe~Voluntary aided school~4~11~Lancashire~888/3753
+119654~Holy Saviour Roman Catholic Primary School, Nelson~BB9~8HD~p~Nelson~Voluntary aided school~5~11~Lancashire~888/3757
+119657~St Oswald's Roman Catholic Primary School, Accrington~BB5~0NN~p~Accrington~Voluntary aided school~3~11~Lancashire~888/3763
+119658~Sacred Heart Roman Catholic Primary School, Church~BB5~4HG~p~Accrington~Voluntary aided school~3~11~Lancashire~888/3764
+119659~St Mary's Roman Catholic Primary School, Clayton-le-Moors~BB5~5RJ~p~Accrington~Voluntary aided school~5~11~Lancashire~888/3765
+119660~St Mary's Roman Catholic Primary School, Oswaldtwistle~BB5~3AA~p~Accrington~Voluntary aided school~4~11~Lancashire~888/3766
+119661~St Joseph's Roman Catholic Primary School, Stacksteads, Bacup~OL13~8LD~p~Bacup~Voluntary aided school~3~11~Lancashire~888/3768
+119663~St Mary's Roman Catholic Primary School, Haslingden~BB4~5NP~p~Rossendale~Voluntary aided school~4~11~Lancashire~888/3771
+119664~St Peter's Roman Catholic Primary School, Newchurch~BB4~9EZ~p~Rossendale~Voluntary aided school~4~11~Lancashire~888/3775
+119665~St James-the-Less Roman Catholic Primary School, Rawtenstall~BB4~8SU~p~Rossendale~Voluntary aided school~5~11~Lancashire~888/3776
+119667~St Joseph's Roman Catholic Primary School, Darwen~BB3~2SG~p~DARWEN~Voluntary aided school~4~11~Blackburn with Darwen~889/3779
+119668~St Joseph's Catholic Primary School, Anderton~PR6~9LZ~p~Chorley~Voluntary aided school~5~11~Lancashire~888/3781
+119669~St Joseph's Catholic Primary School, Brindle~PR5~0DQ~p~Preston~Voluntary aided school~4~11~Lancashire~888/3782
+119670~Sacred Heart Catholic Primary School, Chorley~PR6~0LB~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3783
+119671~St Joseph's Catholic Primary School, Chorley~PR6~0JF~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3785
+119672~St Mary's Catholic Primary School and Nursery, Chorley~PR7~2RJ~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3786
+119673~St Gregory's Catholic Primary School, Chorley~PR7~3QG~p~Chorley~Voluntary aided school~5~11~Lancashire~888/3789
+119674~St Bede's Catholic Primary School~PR6~7EB~p~Chorley~Voluntary aided school~3~11~Lancashire~888/3790
+119675~St Oswald's Catholic Primary School, Coppull~PR7~5DH~p~Chorley~Voluntary aided school~3~11~Lancashire~888/3791
+119676~St. Mary's Catholic Primary School Euxton~PR7~6JW~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3792
+119677~Leyland St Mary's Roman Catholic Primary School~PR25~2QA~p~Leyland~Voluntary aided school~4~11~Lancashire~888/3793
+119678~St Peter and Paul's Catholic Primary School, Mawdesley~L40~3PP~p~Nr Ormskirk~Voluntary aided school~4~11~Lancashire~888/3794
+119679~St Chad's Catholic Primary School~PR6~8LL~p~Chorley~Voluntary aided school~5~11~Lancashire~888/3795
+119680~St Joseph's Catholic Primary School, Withnell~PR6~8SD~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3796
+119681~St John's Catholic Primary School, Burscough~L40~7RA~p~Burscough~Voluntary aided school~4~11~Lancashire~888/3800
+119682~Ormskirk St Anne's Catholic Primary School~L39~3LQ~p~Ormskirk~Voluntary aided school~4~11~Lancashire~888/3801
+119683~St Mary's Catholic Primary School, Scarisbrick~L40~9QE~p~Ormskirk~Voluntary aided school~4~11~Lancashire~888/3803
+119684~St Richard's Catholic Primary School, Skelmersdale~WN8~8LQ~p~Skelmersdale~Voluntary aided school~3~11~Lancashire~888/3804
+119686~Grindleton Church of England Voluntary Aided Primary School~BB7~4QS~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3807
+119687~Waddington and West Bradford Church of England Voluntary Aided Primary School~BB7~3JE~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3808
+119688~Bolton by Bowland Church of England Voluntary Aided Primary School~BB7~4NP~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3809
+119689~Thorneyholme Roman Catholic Primary School, Dunsop Bridge~BB7~3BG~p~Clitheroe~Voluntary aided school~3~11~Lancashire~888/3810
+119693~Heyhouses Endowed Church of England Primary School~FY8~3EE~p~Lytham St Annes~Voluntary aided school~4~11~Lancashire~888/3814
+119694~Our Lady and All Saints Roman Catholic Primary School, Parbold~WN8~7HD~p~Wigan~Voluntary aided school~4~11~Lancashire~888/3831
+119695~St Teresa's Catholic Primary School~WN8~0PY~p~Upholland~Voluntary aided school~3~11~Lancashire~888/3833
+119696~St Joseph's Catholic Primary School, Wrightington~WN6~9RE~p~Wigan~Voluntary aided school~4~11~Lancashire~888/3834
+119697~Our Lady and St Anselm's Roman Catholic Primary School, Whitworth~OL12~8DB~p~Rochdale~Voluntary aided school~4~11~Lancashire~888/3889
+119699~Penwortham, St Teresa's Catholic Primary School~PR1~0JH~p~Preston~Voluntary aided school~4~11~Lancashire~888/3953
+119701~Treales Church of England Primary School~PR4~3SH~p~Preston~Voluntary aided school~4~11~Lancashire~888/3976
+119704~St Mary's and St Benedict's Roman Catholic Primary School~PR5~6TA~p~Preston~Voluntary aided school~4~11~Lancashire~888/3981
+119705~Brinscall St John's CofE and Methodist Primary School~PR6~8PT~p~Chorley~Voluntary aided school~4~11~Lancashire~888/3997
+119706~St Alban's Roman Catholic Primary School Blackburn~BB1~5BN~p~Blackburn~Voluntary aided school~3~11~Blackburn with Darwen~889/3999
+119707~Ashton Community Science College~PR2~1SL~s~Preston~Community school~11~16~Lancashire~888/4000
+119714~Millfield School~FY5~5DG~s~Thornton-Cleveleys~Community school~11~16~Lancashire~888/4011
+119716~Ribblesdale School~BB7~1EJ~b~Clitheroe~Community school~4~16~Lancashire~888/4013
+119722~Alder Grange School~BB4~8HW~s~Rossendale~Community school~11~18~Lancashire~888/4030
+119753~Whitworth Community High School~OL12~8TS~s~ROCHDALE~Community school~11~16~Lancashire~888/4184
+119759~Broughton High School~PR3~5JJ~s~Preston~Community school~11~16~Lancashire~888/4232
+119765~Penwortham Girls' High School~PR1~0SR~s~Preston~Community school~11~16~Lancashire~888/4332
+119767~Haslingden High School and Sixth Form~BB4~4EY~s~Rossendale~Community school~11~18~Lancashire~888/4402
+119771~Fleetwood High School~FY7~8HE~s~FLEETWOOD~Foundation school~11~16~Lancashire~888/4408
+119773~Moor Park High School~PR1~6DT~s~Preston~Foundation school~11~16~Lancashire~888/4410
+119774~Lathom High School : A Technology College~WN8~6JN~s~Skelmersdale~Foundation school~11~16~Lancashire~888/4411
+119775~Balshaw's Church of England High School~PR25~3AH~s~Leyland~Voluntary controlled school~11~16~Lancashire~888/4500
+119779~Our Lady's Catholic High School~PR2~3SQ~s~Preston~Voluntary aided school~11~16~Lancashire~888/4606
+119780~Corpus Christi Catholic High School~PR2~8QY~s~Preston~Voluntary aided school~11~16~Lancashire~888/4609
+119784~Brownedge St Mary's Catholic High School~PR5~6PB~s~Preston~Voluntary aided school~11~16~Lancashire~888/4623
+119785~Ss John Fisher and Thomas More Roman Catholic High School~BB8~8JT~s~Colne~Voluntary aided school~11~16~Lancashire~888/4624
+119788~St Bede's Catholic High School, Lytham~FY8~4JL~s~Lytham St Annes~Voluntary aided school~11~16~Lancashire~888/4627
+119789~Saint Aidan's Church of England High School~FY6~0NP~s~Poulton-le-Fylde~Voluntary aided school~11~16~Lancashire~888/4628
+119792~St Bede's Catholic High School~L39~4TA~s~Ormskirk~Voluntary aided school~11~16~Lancashire~888/4631
+119793~St Bede's Roman Catholic High School, Blackburn~BB2~4SR~s~Blackburn~Voluntary aided school~11~16~Blackburn with Darwen~889/4632
+119794~Hutton Church of England Grammar School~PR4~5SN~s~Preston~Voluntary aided school~11~18~Lancashire~888/4685
+119798~Our Lady's Catholic College~LA1~2RX~s~Lancaster~Voluntary aided school~11~18~Lancashire~888/4717
+119799~Cardinal Allen Catholic High School, Fleetwood~FY7~8AY~s~Fleetwood~Voluntary aided school~11~16~Lancashire~888/4718
+119800~St Cecilia's RC High School~PR3~2XA~s~Preston~Voluntary aided school~11~16~Lancashire~888/4721
+119802~All Hallows Catholic High School~PR1~0LN~s~Preston~Voluntary aided school~11~16~Lancashire~888/4741
+119803~Holy Cross Catholic High School~PR7~3LS~s~Chorley~Voluntary aided school~11~16~Lancashire~888/4742
+119804~Mount Carmel Roman Catholic High School, Hyndburn~BB5~0LU~s~Accrington~Voluntary aided school~11~16~Lancashire~888/4797
+119805~Newton Bluecoat Church of England Primary School~PR4~3RT~p~Preston~Voluntary aided school~3~11~Lancashire~888/5200
+119806~St Peter's CofE Primary School Chorley~PR6~0DX~p~Chorley~Voluntary aided school~4~11~Lancashire~888/5201
+119807~Salesbury Church of England Primary School~BB1~9EQ~p~Blackburn~Voluntary aided school~3~11~Lancashire~888/5202
+119813~Baines School~FY6~8BE~s~Poulton-le-Fylde~Voluntary aided school~11~16~Lancashire~888/5404
+119814~Archbishop Temple Church of England High School~PR2~8RA~s~Preston~Voluntary aided school~11~16~Lancashire~888/5405
+119816~St Mary's Catholic High School~PR25~1BS~s~Leyland~Voluntary aided school~11~16~Lancashire~888/5407
+119861~Bleasdale School~LA5~0RG~X~Carnforth~Community special school~2~19~Lancashire~888/7007
+119866~Moorbrook School~PR2~3DB~X~Preston~Community special school~11~16~Lancashire~888/7014
+119871~Woodlands School~FY3~9HF~X~Blackpool~Community special school~2~19~Blackpool~890/7025
+119876~Morecambe Road School~LA3~3AB~X~Morecambe~Community special school~3~16~Lancashire~888/7034
+119877~Chorley Astley Park School~PR7~1JZ~X~Chorley~Community special school~4~16~Lancashire~888/7037
+119878~Great Arley School~FY5~4HH~X~Thornton-Cleveleys~Community special school~4~16~Lancashire~888/7040
+119879~Rawtenstall Cribden House Community Special School~BB4~6RX~x~Rossendale~Community special school~5~11~Lancashire~888/7044
+119883~Broadfield Specialist School~BB11~5BT~X~Burnley~Community special school~11~19~Lancashire~888/7060
+119887~Kirkham Pear Tree School~PR4~2HA~X~Preston~Community special school~2~19~Lancashire~888/7076
+119889~Mayfield School~PR7~3HN~X~Chorley~Community special school~4~19~Lancashire~888/7089
+119892~The Loyne Specialist School~LA1~2QD~X~Lancaster~Community special school~4~19~Lancashire~888/7097
+119893~The Coppice School~PR5~6GY~X~Preston~Community special school~2~19~Lancashire~888/7098
+119894~Oswaldtwistle White Ash School~BB5~4QG~x~Accrington~Community special school~2~11~Lancashire~888/7099
+119895~Brookfield School~FY6~7HE~X~Poulton-le-Fylde~Community special school~11~16~Lancashire~888/7100
+119897~Thornton-Cleveleys Red Marsh School~FY5~4HH~X~Blackpool~Community special school~2~19~Lancashire~888/7102
+119898~Hope High School~WN8~9DP~X~Skelmersdale~Community special school~11~16~Lancashire~888/7104
+119903~The Latimer Primary School~LE7~7AW~p~Leicester~Community school~4~11~Leicestershire~855/2001
+119906~Moira Primary School~DE12~6EX~p~Swadlincote~Community school~4~11~Leicestershire~855/2007
+119912~Burton-on-the-Wolds Primary School~LE12~5TB~p~Loughborough~Community school~4~11~Leicestershire~855/2019
+119913~Belvoirdale Community Primary School~LE67~3RD~p~Coalville~Community school~4~11~Leicestershire~855/2020
+119914~Ellistown Community Primary School~LE67~1EN~p~Coalville~Community school~4~11~Leicestershire~855/2023
+119916~Woodstone Community Primary School~LE67~2AH~p~Coalville~Community school~4~11~Leicestershire~855/2025
+119917~New Swannington Primary School~LE67~5DQ~p~Coalville~Community school~4~11~Leicestershire~855/2026
+119918~Griffydam Primary School~LE67~8HU~p~Coalville~Community school~4~11~Leicestershire~855/2028
+119925~Martinshaw Primary School~LE6~0BB~p~Leicester~Community school~3~11~Leicestershire~855/2042
+119926~Heather Primary School~LE67~2QP~p~Coalville~Community school~4~11~Leicestershire~855/2043
+119928~Westfield Junior School~LE10~0LT~p~Hinckley~Community school~7~11~Leicestershire~855/2045
+119929~Westfield Infant School~LE10~0JL~p~Hinckley~Community school~4~7~Leicestershire~855/2046
+119930~Barwell Infant School~LE9~8HG~p~Leicester~Community school~4~7~Leicestershire~855/2049
+119931~Ibstock Junior School~LE67~6NP~p~Ibstock~Community school~7~11~Leicestershire~855/2051
+119932~Kegworth Primary School~DE74~2DA~p~Derby~Community school~4~11~Leicestershire~855/2053
+119934~Hemington Primary School~DE74~2RB~p~Derby~Community school~4~11~Leicestershire~855/2056
+119936~Little Bowden School~LE16~8AY~p~Market Harborough~Community school~5~11~Leicestershire~855/2068
+119942~Newbold Verdon Primary School~LE9~9NG~p~Leicester~Community school~3~11~Leicestershire~855/2078
+119949~Congerstone Primary School~CV13~6NH~p~Nuneaton~Community school~4~11~Leicestershire~855/2090
+119952~Stathern Primary School~LE14~4HX~p~Melton Mowbray~Community school~4~11~Leicestershire~855/2096
+119953~Newton Burgoland Primary School~LE67~2SL~p~Coalville~Community school~4~11~Leicestershire~855/2097
+119954~Worthington School~LE65~1RQ~p~Ashby-de-la-Zouch~Community school~5~11~Leicestershire~855/2104
+119956~Blaby Thistly Meadow Primary School~LE8~4FE~p~Leicester~Community school~4~11~Leicestershire~855/2115
+119957~Thorpe Acre Junior School~LE11~4SQ~p~Loughborough~Community school~7~11~Leicestershire~855/2116
+119958~Thorpe Acre Infant School~LE11~4SQ~p~Loughborough~Community school~4~7~Leicestershire~855/2120
+119959~Elizabeth Woodville Primary School~LE6~0GT~p~Leicester~Community school~4~11~Leicestershire~855/2123
+119961~Oxley Primary School Shepshed~LE12~9LU~p~Loughborough~Community school~4~11~Leicestershire~855/2137
+119964~Burbage Junior School~LE10~2AD~p~Hinckley~Community school~7~11~Leicestershire~855/2142
+119981~Warren Hills Community Primary School~LE67~4TA~p~Coalville~Community school~2~11~Leicestershire~855/2177
+119986~Sketchley Hill Primary School Burbage~LE10~2DY~p~Hinckley~Community school~4~11~Leicestershire~855/2183

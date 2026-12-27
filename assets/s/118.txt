@@ -1,0 +1,316 @@
+118000~Bugthorpe Church of England Voluntary Controlled Primary School~YO41~1QQ~p~York~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3047
+118001~Lockington Church of England Voluntary Controlled Primary School~YO25~9SH~p~Driffield~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3048
+118002~Cherry Burton Church of England Voluntary Controlled Primary School~HU17~7RF~p~Beverley~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3049
+118003~South Cave Church of England Voluntary Controlled Primary School~HU15~2EP~p~Brough~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3050
+118004~St Barnabas CofE Primary School, Barnetby~DN38~6JD~p~Barnetby~Voluntary controlled school~5~11~North Lincolnshire~813/3055
+118005~John Harrison C of E Primary School~DN19~7AP~p~Barrow-upon-Humber~Voluntary controlled school~4~11~North Lincolnshire~813/3056
+118006~Barton St Peter's CofE Primary School~DN18~5HB~p~Barton-upon-Humber~Voluntary controlled school~4~11~North Lincolnshire~813/3057
+118007~Belton All Saints CofE Primary School~DN9~1LR~p~Doncaster~Voluntary controlled school~3~11~North Lincolnshire~813/3058
+118010~Gunness and Burringham Church of England Primary School~DN17~3LT~p~Scunthorpe~Voluntary controlled school~4~11~North Lincolnshire~813/3063
+118014~Kirmington CofE Primary School~DN39~6YP~p~Ulceby~Voluntary controlled school~3~11~North Lincolnshire~813/3067
+118016~Scunthorpe CofE Primary School~DN15~6HP~p~Scunthorpe~Voluntary controlled school~3~11~North Lincolnshire~813/3071
+118017~Stallingborough CofE Primary School~DN41~8AP~p~Grimsby~Voluntary controlled school~4~11~North East Lincolnshire~812/3072
+118020~Winterton Church of England Infants' School~DN15~9QF~p~Scunthorpe~Voluntary controlled school~3~7~North Lincolnshire~813/3075
+118022~Wroot Travis Charity Church of England Primary School~DN9~2BN~p~Doncaster~Voluntary controlled school~3~11~North Lincolnshire~813/3077
+118023~New Holland Church of England and Methodist Primary School~DN19~7RN~p~Barrow-upon-Humber~Voluntary controlled school~3~11~North Lincolnshire~813/3078
+118025~Cowick Church of England Voluntary Controlled Primary School~DN14~9DG~p~Goole~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3081
+118026~Sutton Upon Derwent Church of England Voluntary Controlled Primary School~YO41~4BN~p~York~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3082
+118028~Sledmere Church of England Voluntary Controlled Primary School~YO25~3XP~p~Driffield~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3086
+118030~St Mary's Church of England Voluntary Controlled Primary School, Beverley~HU17~7HD~p~Beverley~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3088
+118034~St Martin's Church of England Voluntary Aided Primary School, Fangfoss~YO41~5QG~p~York~Voluntary aided school~3~11~East Riding of Yorkshire~811/3316
+118038~Wootton St Andrew's CofE Primary School~DN39~6SG~p~Ulceby~Voluntary aided school~4~11~North Lincolnshire~813/3322
+118043~Eastoft Church of England Primary School~DN17~4PG~p~Scunthorpe~Voluntary aided school~3~11~North Lincolnshire~813/3330
+118044~Pollington-Balne Church of England Primary School~DN14~0DZ~p~Goole~Voluntary aided school~4~11~East Riding of Yorkshire~811/3331
+118072~Beverley High School~HU17~9EX~s~Beverley~Community school~11~18~East Riding of Yorkshire~811/4050
+118073~Longcroft School and Sixth Form College~HU17~7EJ~s~Beverley~Community school~11~18~East Riding of Yorkshire~811/4051
+118075~Withernsea High School~HU19~2EQ~s~Withernsea~Community school~11~16~East Riding of Yorkshire~811/4054
+118076~The Market Weighton School~YO43~3JF~s~Market Weighton~Community school~11~16~East Riding of Yorkshire~811/4055
+118082~Hornsea School and Language College~HU18~1DW~s~Hornsea~Community school~11~18~East Riding of Yorkshire~811/4061
+118085~Headlands School~YO16~6UR~s~Bridlington~Community school~11~18~East Riding of Yorkshire~811/4064
+118097~Frederick Gough School~DN16~3NG~s~Scunthorpe~Community school~11~16~North Lincolnshire~813/4087
+118109~Baysgarth School~DN18~6AE~s~Barton-upon-Humber~Community school~11~16~North Lincolnshire~813/4491
+118111~Bridlington School~YO16~4QU~s~Bridlington~Voluntary controlled school~11~18~East Riding of Yorkshire~811/4500
+118112~Sir John Nelthorpe School~DN20~8AA~s~Brigg~Voluntary controlled school~11~19~North Lincolnshire~813/4501
+118120~Wold Newton Foundation School~YO25~3YJ~p~Driffield~Foundation school~3~11~East Riding of Yorkshire~811/5200
+118122~Barmby Moor Church of England Primary School~YO42~4EQ~p~York~Foundation school~3~11~East Riding of Yorkshire~811/5202
+118138~Northcott School and Sixth Form College~HU7~4EL~X~Hull~Community special school~3~19~Kingston upon Hull~810/7000
+118144~Kings Mill School~YO25~6UG~X~Driffield~Community special school~2~19~East Riding of Yorkshire~811/7016
+118145~St Anne's School and Sixth Form College~HU13~9AR~X~Hessle~Community special school~2~19~East Riding of Yorkshire~811/7018
+118146~St Hugh's Special School~DN16~1NB~X~Scunthorpe~Community special school~11~16~North Lincolnshire~813/7019
+118147~St Luke's Primary School~DN16~1BN~x~Scunthorpe~Community special school~3~11~North Lincolnshire~813/7020
+118148~Riverside Special School~DN14~5JS~X~Goole~Community special school~2~19~East Riding of Yorkshire~811/7025
+118158~Gatten and Lake Primary School~PO37~7DG~p~Shanklin~Community school~2~11~Isle of Wight~921/2005
+118159~Godshill Primary School~PO38~3HJ~p~Ventnor~Community school~4~11~Isle of Wight~921/2006
+118160~Gurnard Primary School~PO31~8DS~p~Cowes~Community school~4~11~Isle of Wight~921/2007
+118161~Nettlestone Primary School~PO34~5DY~p~Seaview~Community school~3~11~Isle of Wight~921/2009
+118162~Newchurch Primary School~PO36~0NL~p~Sandown~Community school~5~11~Isle of Wight~921/2010
+118163~Barton Primary School~PO30~2AX~p~Newport~Community school~4~11~Isle of Wight~921/2012
+118164~Nine Acres Primary School~PO30~1QP~p~Newport~Community school~5~11~Isle of Wight~921/2014
+118165~Niton Primary School~PO38~2BP~p~Ventnor~Community school~5~11~Isle of Wight~921/2015
+118168~Haylands Primary School~PO33~3HA~p~Ryde~Community school~2~11~Isle of Wight~921/2021
+118169~St Helens Primary School~PO33~1XH~p~Ryde~Community school~5~11~Isle of Wight~921/2024
+118172~Wootton Community Primary School~PO33~4PT~p~Ryde~Community school~4~11~Isle of Wight~921/2029
+118173~Wroxall Primary School~PO38~3DP~p~Ventnor~Community school~2~11~Isle of Wight~921/2030
+118175~Broadlea Primary School~PO36~9PE~p~Sandown~Community school~4~11~Isle of Wight~921/2033
+118176~Binstead Primary School~PO33~3SA~p~Ryde~Community school~4~11~Isle of Wight~921/2038
+118177~Greenmount Primary School~PO33~3PT~p~Ryde~Community school~2~11~Isle of Wight~921/2039
+118178~Summerfields Primary School~PO30~2LJ~p~Newport~Community school~5~11~Isle of Wight~921/2041
+118179~Dover Park Primary School~PO33~2BN~p~Ryde, Isle of Wight~Community school~4~11~Isle of Wight~921/2042
+118180~Arreton St George's Church of England (Aided) Primary School~PO30~3AD~p~Newport~Voluntary aided school~4~11~Isle of Wight~921/3000
+118181~Bembridge Church of England Primary School~PO35~5RH~p~Bembridge~Voluntary controlled school~5~11~Isle of Wight~921/3001
+118182~Brading Church of England Controlled Primary School~PO36~0DS~p~Sandown~Voluntary controlled school~2~11~Isle of Wight~921/3003
+118183~Carisbrooke Church of England Controlled Primary School~PO30~5QT~p~Newport~Voluntary controlled school~5~11~Isle of Wight~921/3004
+118188~Shalfleet Church of England Primary School~PO30~4NN~p~Newport~Voluntary controlled school~0~11~Isle of Wight~921/3011
+118192~Brighstone Church of England Aided Primary School~PO30~4BB~p~Newport~Voluntary aided school~4~11~Isle of Wight~921/3300
+118193~Oakfield Church of England Aided Primary School, Ryde~PO33~1NE~p~Ryde~Voluntary aided school~2~11~Isle of Wight~921/3303
+118194~Freshwater & Yarmouth Church of England Aided Primary School~PO40~9AX~p~Freshwater~Voluntary aided school~2~11~Isle of Wight~921/3304
+118195~St Mary's Catholic Primary School~PO33~1LJ~p~Ryde~Voluntary aided school~2~11~Isle of Wight~921/3310
+118196~St Saviour's Catholic Primary School~PO39~0HQ~p~Totland Bay~Voluntary aided school~4~11~Isle of Wight~921/3311
+118198~Holy Cross Catholic Primary School~PO32~6AS~p~East Cowes~Voluntary aided school~5~11~Isle of Wight~921/3313
+118199~St Thomas of Canterbury Catholic Primary School~PO30~1NR~p~Newport~Voluntary aided school~5~11~Isle of Wight~921/3314
+118200~Newport Church of England Aided Primary School~PO30~5GD~p~Newport~Voluntary aided school~5~11~Isle of Wight~921/3315
+118227~St George's School~PO30~1XW~X~Newport~Community special school~11~19~Isle of Wight~921/7001
+118228~Medina House School~PO30~2HS~x~Newport Isle of Wight~Community special school~4~11~Isle of Wight~921/7003
+118229~Northfleet Nursery School~DA11~9JS~n~Gravesend~Local authority nursery school~2~5~Kent~886/1001
+118254~Crockenhill Primary School~BR8~8JG~p~~Community school~4~11~Kent~886/2088
+118255~The Anthony Roper Primary School~DA4~0AA~p~Dartford~Foundation school~4~11~Kent~886/2089
+118257~Cobham Primary School~DA12~3BN~p~Gravesend~Community school~4~11~Kent~886/2094
+118258~Cecil Road Primary and Nursery School~DA11~7BT~p~Gravesend~Foundation school~3~11~Kent~886/2095
+118262~Higham Primary School~ME3~7JL~p~Rochester~Community school~4~11~Kent~886/2109
+118264~Lawn Primary School~DA11~9HB~p~Gravesend~Foundation school~3~11~Kent~886/2116
+118266~Bean Primary School~DA2~8AW~p~Dartford~Community school~4~11~Kent~886/2120
+118271~Capel Primary School~TN12~6RP~p~Tonbridge~Community school~4~11~Kent~886/2128
+118272~Dunton Green Primary School~TN13~2UP~p~Sevenoaks~Community school~4~11~Kent~886/2130
+118273~Hadlow Primary School~TN11~0EH~p~Tonbridge~Community school~4~11~Kent~886/2132
+118277~Kemsing Primary School~TN15~6PU~p~Sevenoaks~Community school~5~11~Kent~886/2136
+118278~Leigh Primary School~TN11~8QP~p~Tonbridge~Community school~4~11~Kent~886/2137
+118279~Otford Primary School~TN14~5PG~p~Sevenoaks~Community school~5~11~Kent~886/2138
+118280~Pembury School~TN2~4EB~p~Tunbridge Wells~Community school~4~11~Kent~886/2139
+118282~Sandhurst Primary School~TN18~5JE~p~Cranbrook~Community school~5~11~Kent~886/2142
+118283~Weald Community Primary School~TN14~6PY~p~Sevenoaks~Community school~5~11~Kent~886/2147
+118285~Slade Primary School and Attached Unit for Children with Hearing Impairment~TN9~1HR~p~Tonbridge~Community school~4~11~Kent~886/2155
+118286~Sussex Road Community Primary School~TN9~2TP~p~Tonbridge~Community school~5~11~Kent~886/2156
+118288~Boughton Monchelsea Primary School~ME17~4HP~p~Maidstone~Community school~4~11~Kent~886/2161
+118289~East Farleigh Primary School~ME15~0LY~p~Maidstone~Community school~4~11~Kent~886/2163
+118290~East Peckham Primary School~TN12~5LH~p~Tonbridge~Community school~4~11~Kent~886/2164
+118291~Headcorn Primary School~TN27~9QT~p~Headcorn~Community school~4~11~Kent~886/2165
+118292~Hollingbourne Primary School~ME17~1UA~p~Maidstone~Community school~4~11~Kent~886/2166
+118294~Lenham Primary School~ME17~2LL~p~Maidstone~Community school~4~11~Kent~886/2168
+118295~Platts Heath Primary School~ME17~2NH~p~Maidstone~Community school~4~11~Kent~886/2169
+118297~Brunswick House Primary School~ME16~0QQ~p~Maidstone~Community school~5~11~Kent~886/2171
+118301~North Borough Junior School~ME14~2BP~p~Maidstone~Community school~7~11~Kent~886/2175
+118302~Park Way Primary School~ME15~7AH~p~Maidstone~Community school~4~11~Kent~886/2176
+118307~Mereworth Community Primary School~ME18~5ND~p~Maidstone~Community school~5~11~Kent~886/2185
+118308~Offham Primary School~ME19~5NX~p~West Malling~Community school~4~11~Kent~886/2187
+118309~Plaxtol Primary School~TN15~0QD~p~Sevenoaks~Community school~4~11~Kent~886/2188
+118310~Ryarsh Primary School~ME19~5LS~p~West Malling~Community school~4~11~Kent~886/2189
+118311~Shipbourne School~TN11~9PB~p~Tonbridge~Community school~4~11~Kent~886/2190
+118314~Sutton Valence Primary School~ME17~3HT~p~Maidstone~Community school~4~11~Kent~886/2193
+118317~Greenvale Primary School~ME4~5UP~p~Chatham~Community school~3~11~Medway~887/2198
+118320~New Road Primary School~ME4~5QN~p~Chatham~Community school~3~11~Medway~887/2202
+118329~Balfour Infant School~ME1~2QT~p~Rochester~Community school~5~7~Medway~887/2215
+118330~Crest Infant School~ME1~2QA~p~Rochester~Community school~4~7~Medway~887/2216
+118336~Eastling Primary School~ME13~0BA~p~Faversham~Community school~4~11~Kent~886/2226
+118337~Ethelbert Road Primary School~ME13~8SQ~p~Faversham~Community school~4~11~Kent~886/2227
+118338~Davington Primary School~ME13~7EQ~p~Faversham~Community school~5~11~Kent~886/2228
+118341~Lower Halstow Primary School~ME9~7ES~p~Sittingbourne~Community school~4~11~Kent~886/2231
+118346~Rodmersham School~ME9~0PS~p~Sittingbourne~Community school~4~11~Kent~886/2239
+118348~Rose Street Primary School~ME12~1AW~p~Sheerness~Community school~3~11~Kent~886/2245
+118354~Canterbury Road Primary School~ME10~4SE~p~Sittingbourne~Community school~4~11~Kent~886/2254
+118356~Blean Primary School~CT2~9ED~p~Canterbury~Community school~3~11~Kent~886/2258
+118359~Herne Bay Infant School~CT6~5SH~p~Herne Bay~Community school~3~7~Kent~886/2263
+118361~Hoath Primary School~CT3~4LA~p~Canterbury~Community school~4~11~Kent~886/2265
+118363~Westmeads Community Infant School~CT5~1NA~p~Whitstable~Community school~2~7~Kent~886/2268
+118364~Whitstable Junior School~CT5~1DB~p~Whitstable~Foundation school~7~11~Kent~886/2269
+118365~Aldington Primary School~TN25~7EE~p~Ashford~Foundation school~4~11~Kent~886/2270
+118369~Victoria Road Primary School~TN23~7HQ~p~Ashford~Community school~5~11~Kent~886/2275
+118370~Willesborough Infant School~TN24~0JZ~p~Ashford~Foundation school~4~7~Kent~886/2276
+118371~Willesborough Junior School~TN24~0JU~p~Ashford~Foundation school~7~11~Kent~886/5226
+118372~Bethersden Primary School~TN26~3AH~p~Ashford~Community school~4~11~Kent~886/2278
+118373~Brook Community Primary School~TN25~5PB~p~Ashford~Foundation school~4~11~Kent~886/2279
+118374~Challock Primary School~TN25~4BU~p~Ashford~Foundation school~4~11~Kent~886/2280
+118375~Great Chart Primary School~TN23~5LB~p~ASHFORD~Community school~4~11~Kent~886/2282
+118377~Mersham Primary School~TN25~6NU~p~Ashford~Foundation school~4~11~Kent~886/2285
+118381~Smeeth Community Primary School~TN25~6RX~p~Ashford~Foundation school~4~11~Kent~886/2289
+118385~Hawkinge Primary School~CT18~7BN~p~Folkestone~Foundation school~4~11~Kent~886/2298
+118387~Sellindge Primary School~TN25~6JY~p~Ashford~Community school~4~11~Kent~886/2300
+118393~River Primary School~CT17~0PP~p~Dover~Community school~4~11~Kent~886/2312
+118398~Langdon Primary School~CT15~5JQ~p~Dover~Community school~4~11~Kent~886/2318
+118399~Eythorne Elvington Community Primary School~CT15~4AN~p~Dover~Community school~5~11~Kent~886/2320
+118400~Lydden Primary School~CT15~7LA~p~Dover~Community school~4~11~Kent~886/2321
+118401~Preston Primary School~CT3~1HB~p~Canterbury~Community school~4~11~Kent~886/2322
+118403~Wingham Primary School~CT3~1BD~p~Canterbury~Community school~4~11~Kent~886/2326
+118405~St Mildred's Primary Infant School~CT10~2BX~p~Broadstairs~Foundation school~4~7~Kent~886/2328
+118406~Callis Grange Nursery and Infant School~CT10~3DG~p~Broadstairs~Community school~3~7~Kent~886/2329
+118414~Ellington Infant School~CT11~0QH~p~Ramsgate~Community school~5~7~Kent~886/2340
+118416~Priory Infant School~CT11~9XT~p~Ramsgate~Community school~4~7~Kent~886/2345
+118423~Hempstead Junior School~ME7~3HJ~p~Gillingham~Community school~7~11~Medway~887/2403
+118436~Shears Green Junior School~DA11~7JB~p~Gravesend~Foundation school~7~11~Kent~886/2431
+118438~West Minster Primary School~ME12~1ET~p~Sheerness~Community school~2~11~Kent~886/2434
+118449~Aycliffe Community Primary School~CT17~9HJ~p~Dover~Community school~4~11~Kent~886/2454
+118453~Riverhead Infants' School~TN13~2AS~p~Riverhead~Community school~5~7~Kent~886/2459
+118456~Claremont Primary School~TN2~5EB~p~Tunbridge Wells~Community school~5~11~Kent~886/2465
+118459~Whitfield Aspen School~CT16~3LJ~p~Dover~Community school~4~11~Kent~886/2471
+118461~St Paul's Infant School~ME14~2BS~p~Maidstone~Community school~4~7~Kent~886/2474
+118465~Langton Green Primary School~TN3~0JG~p~Tunbridge Wells~Community school~4~11~Kent~886/2482
+118468~Bishops Down Primary and Nursery School~TN4~9SU~p~Tunbridge Wells~Community school~3~11~Kent~886/2490
+118479~Singlewell Primary School~DA12~5TY~p~Gravesend~Community school~5~11~Kent~886/2509
+118480~Cheriton Primary School~CT20~3EP~p~Folkestone~Foundation school~4~11~Kent~886/2510
+118484~Brookfield Infant School~ME20~6PY~p~Aylesford~Community school~5~7~Kent~886/2514
+118487~Vigo Village School~DA13~0RL~p~Gravesend~Community school~4~11~Kent~886/2519
+118488~Madginford Primary School~ME15~8LH~p~Maidstone~Community school~4~11~Kent~886/2520
+118490~Palmarsh Primary School~CT21~6NE~p~Hythe~Community school~4~11~Kent~886/2524
+118491~Painters Ash Primary School~DA11~8EL~p~Gravesend~Foundation school~4~11~Kent~886/2525
+118493~Tunbury Primary School~ME5~9HY~p~Chatham~Community school~4~11~Kent~886/2530
+118495~St Margaret's-at-Cliffe Primary School~CT15~6SS~p~Dover~Community school~4~11~Kent~886/2532
+118501~Stocks Green Primary School~TN11~9AE~p~Tonbridge~Community school~5~11~Kent~886/2539
+118505~Sandgate Primary School~CT20~3QU~p~Folkestone~Community school~4~11~Kent~886/2545
+118511~Sandling Primary School~ME14~2JG~p~Maidstone~Community school~4~11~Kent~886/2552
+118515~Capel-le-Ferne Primary School~CT18~7HB~p~Folkestone~Community school~4~11~Kent~886/2559
+118516~Lunsford Primary School~ME20~6PY~p~Aylesford~Community school~4~11~Kent~886/2562
+118524~Kingswood Primary School~ME17~3QF~p~Maidstone~Community school~4~11~Kent~886/2578
+118526~Senacre Wood Primary School~ME15~8QQ~p~Maidstone~Community school~4~11~Kent~886/2586
+118534~Bromstone Primary School, Broadstairs~CT10~2PW~p~Broadstairs~Foundation school~4~11~Kent~886/2603
+118536~Parkside Community Foundation Primary School~CT1~1EP~p~Canterbury~Foundation school~4~11~Kent~886/2607
+118541~High Firs Primary School~BR8~8NR~p~Swanley~Community school~4~11~Kent~886/2615
+118548~Sandwich Junior School~CT13~0AS~p~Sandwich~Community school~7~11~Kent~886/2627
+118551~Sevenoaks Primary School~TN13~3LB~p~Sevenoaks~Community school~4~11~Kent~886/2632
+118555~Hempstead Infant School~ME7~3QG~p~Gillingham~Community school~4~7~Medway~887/2638
+118558~Swalecliffe Community Primary School~CT5~2PH~p~Whitstable~Foundation school~4~11~Kent~886/2643
+118566~Broadwater Down Primary School~TN2~5RP~p~Tunbridge Wells~Community school~4~11~Kent~886/2651
+118568~West Borough Primary School~ME16~8TL~p~Maidstone~Community school~3~11~Kent~886/2653
+118575~Long Mead Community Primary School~TN10~3JU~p~Tonbridge~Foundation school~2~11~Kent~886/2662
+118576~St Peter's Infant School~ME1~2HU~p~Rochester~Community school~4~7~Medway~887/2665
+118585~King's Farm Primary School~DA12~5JT~p~Gravesend~Community school~3~11~Kent~886/2674
+118590~St Pauls' Church of England Voluntary Controlled Primary School~BR8~7PJ~p~Swanley Village~Voluntary controlled school~4~11~Kent~886/3010
+118592~Fawkham Church of England Voluntary Controlled Primary School~DA3~8NA~p~LONGFIELD~Voluntary controlled school~5~11~Kent~886/3015
+118597~Benenden Church of England Primary School~TN17~4EH~p~Cranbrook~Voluntary controlled school~4~11~Kent~886/3022
+118598~Bidborough Church of England Voluntary Controlled Primary School~TN3~0UE~p~Tunbridge Wells~Voluntary controlled school~4~11~Kent~886/3023
+118600~Cranbrook Church of England Primary School~TN17~3JZ~p~Cranbrook~Voluntary controlled school~4~11~Kent~886/3027
+118601~Goudhurst and Kilndown Church of England Primary School~TN17~1DZ~p~Cranbrook~Voluntary controlled school~5~11~Kent~886/3029
+118602~Hawkhurst Church of England Primary School~TN18~4JJ~p~Cranbrook~Voluntary controlled school~4~11~Kent~886/3032
+118603~Hildenborough Church of England Primary School~TN11~9HY~p~Tonbridge~Voluntary controlled school~4~11~Kent~886/3033
+118604~Lamberhurst St Mary's CofE (Voluntary Controlled) Primary School~TN3~8EJ~p~Tunbridge Wells~Voluntary controlled school~4~11~Kent~886/3034
+118606~St John's Church of England Primary School, Sevenoaks~TN13~3XD~p~Sevenoaks~Voluntary controlled school~4~11~Kent~886/3037
+118607~Speldhurst Church of England Voluntary Aided Primary School~TN3~0NP~p~Tunbridge Wells~Voluntary aided school~4~11~Kent~886/3042
+118608~Sundridge and Brasted Church of England Voluntary Controlled Primary School~TN14~6EA~p~Sevenoaks~Voluntary controlled school~4~11~Kent~886/3043
+118611~St John's Church of England Primary School~TN4~9EW~p~Tunbridge Wells~Voluntary controlled school~4~11~Kent~886/3050
+118614~St Peter's Church of England Primary School~TN2~5BW~p~Tunbridge Wells~Voluntary controlled school~4~11~Kent~886/3053
+118615~Crockham Hill Church of England Voluntary Controlled Primary School~TN8~6RP~p~Edenbridge~Voluntary controlled school~4~11~Kent~886/3054
+118616~Churchill Church of England Voluntary Controlled Primary School~TN16~1EZ~p~Westerham~Voluntary controlled school~5~11~Kent~886/3055
+118617~St Peter's Church of England Primary School~ME20~7BE~p~Aylesford~Voluntary controlled school~4~11~Kent~886/3057
+118619~Bredhurst Church of England Voluntary Controlled Primary School~ME7~3JY~p~Gillingham~Voluntary controlled school~4~11~Kent~886/3061
+118620~Burham Church of England Primary School~ME1~3SY~p~Rochester~Voluntary controlled school~4~11~Kent~886/3062
+118622~Harrietsham Church of England Primary School~ME17~1JZ~p~Maidstone~Voluntary controlled school~4~11~Kent~886/3067
+118623~Leeds and Broomfield Church of England Primary School~ME17~1RL~p~Maidstone~Voluntary controlled school~4~11~Kent~886/3069
+118625~Maidstone, St Michael's Church of England Junior School~ME16~8ER~p~Maidstone~Voluntary controlled school~7~11~Kent~886/3072
+118626~St Michael's Church of England Infant School Maidstone~ME16~8ER~p~Maidstone~Voluntary controlled school~5~7~Kent~886/3073
+118629~Thurnham Church of England Infant School~ME14~4BL~p~Maidstone~Voluntary controlled school~5~7~Kent~886/3081
+118630~Trottiscliffe Church of England Primary School~ME19~5EB~p~West Malling~Voluntary controlled school~4~11~Kent~886/3082
+118631~Ulcombe Church of England Primary School~ME17~1DU~p~Maidstone~Voluntary controlled school~4~11~Kent~886/3083
+118632~Wateringbury Church of England Primary School~ME18~5EA~p~Maidstone~Voluntary aided school~4~11~Kent~886/3084
+118634~Wouldham, All Saints Church of England Voluntary Controlled Primary School~ME1~3GE~p~Rochester~Voluntary controlled school~4~11~Kent~886/3088
+118635~St George's Church of England Voluntary Controlled Primary School~TN15~7DL~p~Sevenoaks~Voluntary controlled school~4~11~Kent~886/3089
+118636~St Margaret's, Collier Street Church of England Voluntary Controlled School~TN12~9RR~p~Tonbridge~Voluntary controlled school~4~11~Kent~886/3090
+118637~Laddingford St Mary's Church of England Voluntary Controlled Primary School~ME18~6BL~p~Maidstone~Voluntary controlled school~3~11~Kent~886/3091
+118638~Yalding, St Peter and St Paul Church of England Voluntary Controlled Primary School~ME18~6DP~p~Maidstone~Voluntary controlled school~5~11~Kent~886/3092
+118641~St Helen's Church of England Primary School, Cliffe~ME3~7PU~p~Rochester~Voluntary controlled school~4~11~Medway~887/3096
+118643~St Nicholas CEVC Primary School~ME2~3HU~p~Rochester~Voluntary controlled school~4~11~Medway~887/3102
+118646~Ospringe Church of England Primary School~ME13~8TX~p~Faversham~Voluntary controlled school~4~11~Kent~886/3108
+118647~Hernhill Church of England Primary School~ME13~9JG~p~Faversham~Voluntary controlled school~5~11~Kent~886/3109
+118649~Newington Church of England Primary School~ME9~7LB~p~Sittingbourne~Voluntary controlled school~2~11~Kent~886/3111
+118653~Barham Church of England Primary School~CT4~6NX~p~CANTERBURY~Voluntary controlled school~4~11~Kent~886/3120
+118654~Bridge and Patrixbourne Church of England Primary School~CT4~5JX~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3122
+118655~Chislet Church of England Primary School~CT3~4DU~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3123
+118657~Littlebourne Church of England Primary School~CT3~1XS~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3126
+118659~St Alphege Church of England Infant School~CT5~1DA~p~Whitstable~Voluntary controlled school~3~7~Kent~886/3129
+118663~Brabourne Church of England Primary School~TN25~5LQ~p~Ashford~Voluntary controlled school~5~11~Kent~886/3136
+118664~Brookland Church of England Primary School~TN29~9QR~p~Romney Marsh~Voluntary controlled school~4~11~Kent~886/3137
+118665~Chilham, St Mary's Church of England Primary School~CT4~8DE~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3138
+118666~High Halden Church of England Primary School~TN26~3JB~p~Ashford~Voluntary controlled school~4~11~Kent~886/3139
+118672~Woodchurch Church of England Primary School~TN26~3QJ~p~Ashford~Voluntary controlled school~4~11~Kent~886/3145
+118675~Folkestone, St Martin's Church of England Primary School~CT20~3JJ~p~Folkestone~Voluntary controlled school~4~11~Kent~886/3149
+118676~Folkestone, St Peter's Church of England Primary School~CT19~6AL~p~Folkestone~Voluntary controlled school~5~11~Kent~886/3150
+118678~Seabrook Church of England Primary School~CT21~5RL~p~Hythe~Voluntary controlled school~5~11~Kent~886/3153
+118679~Lyminge Church of England Primary School~CT18~8JA~p~Folkestone~Voluntary controlled school~4~11~Kent~886/3154
+118680~Lympne Church of England Primary School~CT21~4JG~p~Hythe~Voluntary controlled school~4~11~Kent~886/3155
+118681~Stelling Minnis Church of England Primary School~CT4~6DU~p~Canterbury~Voluntary controlled school~5~11~Kent~886/3158
+118682~Stowting Church of England Primary School~TN25~6BE~p~Ashford~Voluntary controlled school~4~11~Kent~886/3159
+118683~Selsted Church of England Primary School~CT15~7HH~p~Dover~Voluntary controlled school~4~11~Kent~886/3160
+118685~Eastry Church of England Primary School~CT13~0LR~p~Sandwich~Voluntary controlled school~4~11~Kent~886/3167
+118686~Goodnestone Church of England Primary School~CT3~1PQ~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3168
+118688~Nonington Church of England Primary School~CT15~4LB~p~Dover~Voluntary controlled school~4~11~Kent~886/3171
+118691~Shepherdswell Church of England Primary School~CT15~7LH~p~DOVER~Voluntary controlled school~4~11~Kent~886/3175
+118693~Birchington Church of England Primary School~CT7~0AS~p~Birchington~Voluntary controlled school~5~11~Kent~886/3178
+118694~Margate, Holy Trinity and St John's Church of England Primary School~CT9~1LU~p~Margate~Voluntary controlled school~4~11~Kent~886/3179
+118695~St Saviour's Church of England Junior School~CT8~8LD~p~Westgate on Sea~Voluntary controlled school~7~11~Kent~886/3181
+118698~St Nicholas At Wade Church of England Primary School~CT7~0PY~p~Birchington~Voluntary controlled school~5~11~Kent~886/3186
+118701~Frittenden Church of England Primary School~TN17~2DD~p~Cranbrook~Voluntary controlled school~4~11~Kent~886/3198
+118702~Egerton Church of England Primary School~TN27~9DR~p~Ashford~Voluntary controlled school~4~11~Kent~886/3199
+118704~St Lawrence Church of England Primary School~TN15~0LN~p~Sevenoaks~Voluntary controlled school~5~11~Kent~886/3201
+118705~Boughton-under-Blean and Dunkirk Primary School~ME13~9AW~p~Faversham~Voluntary controlled school~5~11~Kent~886/3282
+118706~Lady Joanna Thornhill Endowed Primary School~TN25~5EA~p~Ashford~Voluntary controlled school~5~11~Kent~886/3284
+118707~St Peter's Methodist Primary School~CT1~2DH~p~Canterbury~Voluntary controlled school~4~11~Kent~886/3289
+118709~St Matthew's High Brooms Church of England Voluntary Controlled Primary School~TN4~9DY~p~Tunbridge Wells~Voluntary controlled school~4~11~Kent~886/3294
+118710~Herne Church of England Infant and Nursery School~CT6~7AH~p~Herne Bay~Voluntary controlled school~3~7~Kent~886/3295
+118711~Langafel Church of England Voluntary Controlled Primary School~DA3~7PW~p~Longfield~Voluntary controlled school~4~11~Kent~886/3296
+118712~Southborough CofE Primary School~TN4~0JY~p~Tunbridge Wells~Voluntary controlled school~5~11~Kent~886/3297
+118713~St Katharine's Knockholt Church of England Voluntary Aided Primary School~TN14~7LS~p~Sevenoaks~Voluntary aided school~4~11~Kent~886/3303
+118715~Chevening, St Botolph's Church of England Voluntary Aided Primary School~TN13~2SA~p~Sevenoaks~Voluntary aided school~5~11~Kent~886/3307
+118716~Colliers Green Church of England Primary School~TN17~2LR~p~Cranbrook~Voluntary aided school~4~11~Kent~886/3308
+118717~Sissinghurst Voluntary Aided Church of England Primary School~TN17~2BH~p~Cranbrook~Voluntary aided school~4~11~Kent~886/3309
+118718~Hever Church of England Voluntary Aided Primary School~TN8~7NH~p~Edenbridge~Voluntary aided school~4~11~Kent~886/3312
+118720~Penshurst Church of England Voluntary Aided Primary School~TN11~8BX~p~Tonbridge~Voluntary aided school~4~11~Kent~886/3314
+118721~Lady Boswell's Church of England Voluntary Aided Primary School, Sevenoaks~TN13~3RW~p~Sevenoaks~Voluntary aided school~5~11~Kent~886/3317
+118722~Ide Hill Church of England Primary School~TN14~6JT~p~Sevenoaks~Voluntary aided school~4~11~Kent~886/3318
+118724~St Barnabas CofE VA Primary School~TN1~2EY~p~Tunbridge Wells~Voluntary aided school~4~11~Kent~886/3320
+118725~St James' Church of England Voluntary Aided Primary School~TN2~3PR~p~Tunbridge Wells~Voluntary aided school~4~11~Kent~886/3322
+118726~Hunton Church of England Primary School~ME15~0SJ~p~Maidstone~Voluntary aided school~4~11~Kent~886/3323
+118728~Platt Church of England Voluntary Aided Primary School~TN15~8FH~p~Sevenoaks~Voluntary aided school~4~11~Kent~886/3325
+118730~Bapchild and Tonge Church of England Primary School and Nursery~ME9~9NL~p~Sittingbourne~Voluntary aided school~2~11~Kent~886/3328
+118734~Hartlip Endowed Church of England Primary School~ME9~7TL~p~Sittingbourne~Voluntary aided school~4~11~Kent~886/3332
+118735~Tunstall Church of England (Aided) Primary School~ME10~1YG~p~Sittingbourne~Voluntary aided school~4~11~Kent~886/3337
+118736~Herne Church of England Junior School~CT6~7AL~p~Herne Bay~Voluntary aided school~7~11~Kent~886/3338
+118737~Whitstable and Seasalter Endowed Church of England Junior School~CT5~1AY~p~Whitstable~Voluntary aided school~7~11~Kent~886/3339
+118738~Ashford, St Mary's Church of England Primary School~TN23~1ND~p~Ashford~Voluntary aided school~4~11~Kent~886/3340
+118740~Wittersham Church of England Primary School~TN30~7EA~p~Tenterden~Voluntary aided school~4~11~Kent~886/3346
+118741~Elham Church of England Primary School~CT4~6TT~p~Canterbury~Voluntary aided school~4~11~Kent~886/3347
+118745~Ash Cartwright and Kelsey Church of England Primary School~CT3~2JD~p~Canterbury~Voluntary aided school~3~11~Kent~886/3351
+118748~Dover, St Mary's Church of England Primary School~CT16~1QX~p~Dover~Voluntary aided school~4~11~Kent~886/3356
+118750~St Peter-in-Thanet CofE Junior School~CT10~3EP~p~Broadstairs~Voluntary aided school~7~11~Kent~886/3360
+118751~Ramsgate, Holy Trinity Church of England Primary School~CT10~1RR~p~Broadstairs~Voluntary aided school~4~11~Kent~886/3364
+118754~St Mary's Church of England Voluntary Aided Primary School~BR8~7BU~p~Swanley~Voluntary aided school~2~11~Kent~886/3373
+118764~St Ethelbert's Catholic Primary School and Nursery~CT11~7LS~p~Ramsgate~Voluntary aided school~3~11~Kent~886/3722
+118765~St Anselm's Catholic Primary School~DA1~5EA~p~Dartford~Voluntary aided school~5~11~Kent~886/3728
+118768~Our Lady's Catholic Primary School, Dartford~DA1~2HX~p~Dartford~Voluntary aided school~4~11~Kent~886/3733
+118777~St Thomas' Catholic Primary School, Canterbury~CT1~1NE~p~Canterbury~Voluntary aided school~5~11~Kent~886/3749
+118779~St Augustine of Canterbury Catholic Primary School~ME8~9NP~p~Gillingham~Voluntary aided school~4~11~Medway~887/3752
+118782~St Mary's Catholic Primary School~ME7~1YH~p~Gillingham~Voluntary aided school~3~11~Medway~887/3755
+118785~Dartford Science & Technology College~DA1~2LY~s~Dartford~Foundation school~11~18~Kent~886/4026
+118788~Northfleet School for Girls~DA11~8AQ~s~Gravesend~Foundation school~11~18~Kent~886/4040
+118789~Tunbridge Wells Girls' Grammar School~TN4~9UJ~s~Tunbridge Wells~Foundation school~11~18~Kent~886/4043
+118790~Tunbridge Wells Grammar School for Boys~TN4~9XB~s~Tunbridge Wells~Community school~11~18~Kent~886/4045
+118806~Dover Grammar School for Girls~CT16~2PZ~s~Dover~Community school~11~18~Kent~886/4109
+118835~Maidstone Grammar School~ME15~7BT~s~Maidstone~Foundation school~11~18~Kent~886/4522
+118836~Maidstone Grammar School for Girls~ME16~0SF~s~Maidstone~Foundation school~11~18~Kent~886/4523
+118840~Simon Langton Girls' Grammar School~CT1~3EW~s~Canterbury~Voluntary controlled school~11~18~Kent~886/4534
+118843~The Judd School~TN9~2PN~s~Tonbridge~Voluntary aided school~11~18~Kent~886/4622
+118846~Snodland CofE Primary School~ME6~5HL~p~Snodland~Voluntary aided school~4~11~Kent~886/5200
+118847~Borough Green Primary School~TN15~8JZ~p~Sevenoaks~Foundation school~4~11~Kent~886/5201
+118849~Roseacre Junior School~ME14~4BL~p~Maidstone~Foundation school~7~11~Kent~886/5203
+118852~Herne Bay Junior School~CT6~5DA~p~Herne Bay~Foundation school~7~11~Kent~886/5206
+118858~Ditton Infant School~ME20~6EB~p~Aylesford~Foundation school~4~7~Kent~886/5212
+118859~Holy Trinity Church of England Primary School, Dartford~DA1~5AF~p~Dartford~Voluntary aided school~4~11~Kent~886/5213
+118864~Greatstone Primary School~TN28~8SY~p~New Romney~Foundation school~2~11~Kent~886/5218
+118867~Wincheap Foundation Primary School~CT1~3SD~p~Canterbury~Foundation school~4~11~Kent~886/5221
+118869~Brookfield Junior School~ME20~6PY~p~Aylesford~Community school~7~11~Kent~886/5223
+118871~Harcourt Primary School~CT19~4NE~p~Folkestone~Foundation school~4~11~Kent~886/5225
+118879~Thamesview School~DA12~4LF~s~Gravesend~Foundation school~11~18~Kent~886/5407
+118884~Simon Langton Grammar School for Boys~CT4~7AS~s~Canterbury~Foundation school~11~18~Kent~886/5412
+118897~The Malling School~ME19~6DH~s~West Malling~Foundation school~11~18~Kent~886/5425
+118898~The Archbishop's School~CT2~7AP~s~Canterbury~Foundation school~11~18~Kent~886/5426
+118908~St John Fisher Catholic Comprehensive School~ME1~2FA~s~Rochester~Voluntary aided school~11~18~Medway~887/5436
+118919~St George's Church of England Foundation School~CT10~2LH~b~Broadstairs~Foundation school~4~19~Kent~886/5447
+118928~Northfleet Technology College~DA11~8BG~s~Gravesend~Foundation school~11~18~Kent~886/5456
+118931~Dover Grammar School for Boys~CT17~0DQ~s~Dover~Foundation school~11~18~Kent~886/5459
+118933~St John's Catholic Comprehensive~DA12~2JW~s~Gravesend~Voluntary aided school~11~18~Kent~886/5461

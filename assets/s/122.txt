@@ -1,0 +1,239 @@
+122002~West Haddon Endowed Church of England Primary School~NN6~7AN~p~Northampton~Voluntary controlled school~2~11~West Northamptonshire~941/3077
+122003~Whittlebury Church of England Primary School~NN12~8XH~p~Towcester~Voluntary controlled school~4~11~West Northamptonshire~941/3080
+122007~Yardley Gobion Church of England Primary School~NN12~7UL~p~Towcester~Voluntary controlled school~4~11~West Northamptonshire~941/3088
+122011~Brigstock Latham's Church of England Primary School~NN14~3HD~p~Kettering~Voluntary controlled school~4~11~North Northamptonshire~940/3200
+122012~King's Cliffe Endowed Primary School~PE8~6XS~p~Peterborough~Voluntary controlled school~4~11~North Northamptonshire~940/3201
+122013~Clipston Endowed Voluntary Controlled Primary School~LE16~9RU~p~Market Harborough~Voluntary controlled school~4~11~West Northamptonshire~941/3202
+122017~St Andrew's Ceva Primary School~NN3~5EN~p~Northampton~Voluntary aided school~4~11~West Northamptonshire~941/3304
+122025~Little Houghton Church of England Primary~NN7~1AF~p~Northampton~Voluntary aided school~3~11~West Northamptonshire~941/3326
+122027~Newbottle and Charlton Church of England Primary School~OX17~3DN~p~Banbury~Voluntary aided school~4~11~West Northamptonshire~941/3331
+122031~Tiffield Church of England Voluntary Aided Primary School~NN12~8AB~p~Towcester~Voluntary aided school~4~11~West Northamptonshire~941/3340
+122040~St Mary's Catholic Primary School, Aston-le-Walls~NN11~6UF~p~Daventry~Voluntary aided school~3~11~West Northamptonshire~941/3400
+122045~St Patrick's Catholic Primary School, Corby~NN18~9NT~p~Corby~Voluntary aided school~3~11~North Northamptonshire~940/3406
+122048~The Bliss Charity School~NN7~3LE~p~Northampton~Voluntary aided school~4~11~West Northamptonshire~941/3500
+122066~The Latimer Arts College~NN15~6SW~s~Kettering~Foundation school~11~18~North Northamptonshire~940/4055
+122069~Delapre Primary School~NN4~8JA~p~Northampton~Community school~4~11~West Northamptonshire~941/2014
+122076~Bridgewater Primary School~NN3~3AF~p~Northampton~Community school~3~11~West Northamptonshire~941/2010
+122086~Millway Primary School~NN5~6ES~p~Northampton~Community school~4~11~West Northamptonshire~941/2016
+122096~All Saints CofE VA Primary School~NN2~7AJ~p~Northampton~Voluntary aided school~4~11~West Northamptonshire~941/2001
+122102~Moulton Primary School~NN3~7SW~p~Northampton~Foundation school~4~11~West Northamptonshire~941/5200
+122108~Millbrook Infant School~NN15~5BZ~p~Kettering~Foundation school~4~7~North Northamptonshire~940/5206
+122109~Millbrook Junior School~NN15~5DP~p~Kettering~Foundation school~7~11~North Northamptonshire~940/5207
+122112~Stanion Church of England (Aided) Primary School~NN14~1BY~p~Kettering~Voluntary aided school~4~11~North Northamptonshire~940/5210
+122160~Fairfields School~NN2~6JN~x~Northampton~Community special school~3~11~West Northamptonshire~941/7014
+122170~Acomb First School~NE46~4PL~p~Hexham~Community school~4~9~Northumberland~929/2002
+122171~Allendale Primary School~NE47~9PS~p~Allendale~Community school~2~11~Northumberland~929/2009
+122173~Amble Links Primary School~NE65~0SA~p~Morpeth~Community school~2~11~Northumberland~929/2018
+122174~King Edwin Primary School~NE65~0ND~p~Amble~Community school~2~11~Northumberland~929/2019
+122176~Bedlington West End Primary School~NE22~6EB~p~Bedlington~Community school~3~11~Northumberland~929/2030
+122177~Bedlington Station Primary School~NE22~7JQ~p~Bedlington~Community school~3~11~Northumberland~929/2032
+122178~Stakeford Primary School~NE62~5TZ~p~Choppington~Community school~2~11~Northumberland~929/2033
+122179~Cambois Primary School~NE24~1RD~p~Blyth~Community school~2~11~Northumberland~929/2035
+122180~Choppington Primary School~NE62~5RR~p~Choppington~Community school~3~11~Northumberland~929/2037
+122181~Stead Lane Primary School~NE22~5JS~p~Bedlington~Community school~3~11~Northumberland~929/2041
+122183~Bellingham Primary School~NE48~2EL~p~Hexham~Foundation school~4~8~Northumberland~929/2043
+122185~Spittal Community Primary School~TD15~1RD~p~Berwick-upon-Tweed~Community school~4~11~Northumberland~929/2046
+122186~Tweedmouth West Primary School~TD15~2HS~p~Berwick-upon-Tweed~Community school~4~11~Northumberland~929/2047
+122187~Prior Park Primary School~TD15~2DB~p~Berwick-upon-Tweed~Community school~3~11~Northumberland~929/2050
+122191~Eastlea Primary School~NE23~3ST~p~Cramlington~Community school~3~11~Northumberland~929/2074
+122193~Beaconhill Community Primary School~NE23~8EH~p~Cramlington~Community school~3~11~Northumberland~929/2076
+122194~Cramlington Shanklea Primary School~NE23~1RQ~p~Cramlington~Community school~2~11~Northumberland~929/2077
+122195~Holywell Village First School~NE25~0LN~p~Whitley Bay~Community school~3~9~Northumberland~929/2091
+122196~Broomhill Primary School~NE65~9UT~p~Morpeth~Community school~2~11~Northumberland~929/2098
+122197~Red Row Primary School~NE61~5AS~p~Morpeth~Community school~2~11~Northumberland~929/2101
+122198~Ellington Primary School~NE61~5HL~p~Morpeth~Community school~3~11~Northumberland~929/2103
+122199~Linton Primary School~NE61~5SG~p~Morpeth~Community school~2~11~Northumberland~929/2105
+122202~Stamfordham Primary School~NE18~0NA~p~Newcastle-upon-Tyne~Community school~2~11~Northumberland~929/2138
+122203~Hexham First School~NE46~1JD~p~Hexham~Community school~3~9~Northumberland~929/2142
+122210~Morpeth First School~NE61~2AP~p~Morpeth~Community school~3~9~Northumberland~929/2185
+122214~Seahouses Primary School~NE68~7YF~p~Seahouses~Community school~4~11~Northumberland~929/2207
+122215~Otterburn Primary School~NE19~1JF~p~~Community school~3~11~Northumberland~929/2209
+122216~Pegswood Primary School~NE61~6XG~p~Morpeth~Community school~3~11~Northumberland~929/2212
+122221~Rothbury First School~NE65~7PG~p~Morpeth~Community school~3~9~Northumberland~929/2224
+122222~Beaufront First School~NE46~4LY~p~Hexham~Community school~4~9~Northumberland~929/2227
+122223~Seaton Delaval First School~NE25~0EP~p~Whitley Bay~Community school~3~9~Northumberland~929/2228
+122224~New Hartley First School~NE25~0RD~p~Whitley Bay~Community school~3~9~Northumberland~929/2229
+122225~Seghill First School~NE23~7SB~p~Cramlington~Community school~3~9~Northumberland~929/2232
+122226~Greenhaugh Primary School~NE48~1LX~p~Hexham~Community school~4~11~Northumberland~929/2234
+122227~Slaley First School~NE47~0AA~p~~Community school~3~9~Northumberland~929/2236
+122228~Stannington First School~NE61~6HJ~p~Morpeth~Community school~3~9~Northumberland~929/2239
+122232~Cambo First School~NE61~4BE~p~Morpeth~Community school~4~9~Northumberland~929/2246
+122233~Kielder Primary School and Nursery~NE48~1HQ~p~Hexham~Community school~2~11~Northumberland~929/2254
+122234~Seaton Sluice First School~NE26~4BX~p~Whitley Bay~Community school~3~9~Northumberland~929/2268
+122236~Glendale Primary School (Prev. Wooler First School)~NE71~6QG~p~Wooler~Community school~2~11~Northumberland~929/2277
+122240~Swarland Primary School~NE65~9JP~p~Morpeth~Community school~4~11~Northumberland~929/2293
+122242~The Sele First School~NE46~3QZ~p~Hexham~Community school~3~9~Northumberland~929/2299
+122243~Mowbray Primary School~NE62~5HQ~p~Choppington~Community school~3~11~Northumberland~929/2323
+122244~Belford Primary School~NE70~7QD~p~Belford~Community school~2~11~Northumberland~929/2325
+122247~Ringway Primary School~NE62~5YP~p~Choppington~Community school~4~11~Northumberland~929/2370
+122248~Scremerston First School~TD15~2RB~p~Berwick-upon-Tweed~Community school~4~11~Northumberland~929/2372
+122254~Horton Grange Primary School~NE24~4RE~p~Blyth~Community school~2~11~Northumberland~929/2397
+122258~New Delaval Primary School~NE24~4DA~p~Blyth~Community school~2~11~Northumberland~929/2407
+122261~Newsham Primary School~NE24~4NX~p~Blyth~Community school~3~11~Northumberland~929/2415
+122264~Hipsburn Primary School~NE66~3PX~p~Alnwick~Community school~3~11~Northumberland~929/2525
+122266~Burnside Primary School~NE23~1XZ~p~Cramlington~Community school~2~11~Northumberland~929/2527
+122268~Hareside Primary School~NE23~6BL~p~Cramlington~Community school~3~11~Northumberland~929/2529
+122269~Cramlington Northburn Primary School~NE23~3QS~p~Cramlington~Community school~3~11~Northumberland~929/2530
+122271~Berwick St Mary's Church of England Primary School~TD15~1SP~p~Berwick-upon-Tweed~Voluntary controlled school~2~11~Northumberland~929/3046
+122272~Chollerton Church of England Aided First School~NE48~4AA~p~Hexham~Voluntary aided school~2~9~Northumberland~929/3065
+122273~Felton Church of England Primary School~NE65~9PY~p~Morpeth~Voluntary controlled school~3~11~Northumberland~929/3095
+122279~Whittingham Church of England Primary School~NE66~4UP~p~Alnwick~Voluntary controlled school~2~11~Northumberland~929/3264
+122281~Bedlington Whitley Memorial Church of England Primary School~NE22~5DE~p~Bedlington~Voluntary aided school~3~11~Northumberland~929/3333
+122282~Holy Trinity Church of England Primary School~TD15~1NB~p~Berwick-upon-Tweed~Voluntary aided school~3~11~Northumberland~929/3346
+122283~Longhorsley St Helen's Church of England Aided First School~NE65~8UT~p~Morpeth~Voluntary aided school~3~9~Northumberland~929/3347
+122285~Broomhaugh (VA) Church of England First School~NE44~6DR~p~Riding Mill~Voluntary aided school~5~9~Northumberland~929/3355
+122287~Corbridge (VA) Church of England First School~NE45~5JQ~p~Corbridge~Voluntary aided school~3~9~Northumberland~929/3367
+122291~Hugh Joicey Church of England Primary School, Ford~TD15~2QA~p~Berwick-upon-Tweed~Voluntary aided school~4~11~Northumberland~929/3411
+122293~Whitley Chapel Church of England First School~NE47~0HB~p~Hexham~Voluntary aided school~3~9~Northumberland~929/3443
+122294~Holy Island Church of England Primary School~TD15~2SQ~p~Berwick-upon-Tweed~Voluntary aided school~3~11~Northumberland~929/3447
+122295~Humshaugh Church of England First School~NE46~4AA~p~Hexham~Voluntary aided school~2~9~Northumberland~929/3454
+122299~Tritlington Church of England First School~NE61~3DU~p~Morpeth~Voluntary aided school~3~9~Northumberland~929/3542
+122302~Whalton Church of England Aided Primary School~NE61~3XH~p~Morpeth~Voluntary aided school~4~11~Northumberland~929/3560
+122326~Corbridge Middle School~NE45~5HX~s~Corbridge~Community school~9~13~Northumberland~929/4079
+122328~Haydon Bridge High School~NE47~6LR~s~Hexham~Foundation school~11~18~Northumberland~929/4130
+122334~Seaton Sluice Middle School~NE26~4JS~s~Whitley Bay~Community school~9~13~Northumberland~929/4161
+122335~Whytrig Middle School~NE25~0FW~s~Whitley Bay~Community school~9~13~Northumberland~929/4162
+122350~Bellingham Middle School and Sports College~NE48~2EN~s~Hexham~Foundation school~9~13~Northumberland~929/4361
+122363~Coquet Community School~NE65~0NG~s~Morpeth~Community school~11~19~Northumberland~929/4439
+122374~Seaton Valley High School~NE25~0FW~s~Seaton Delaval~Community school~13~18~Northumberland~929/5400
+122382~Cleaswell Hill School~NE62~5DJ~X~Choppington~Community special school~4~19~Northumberland~929/7003
+122383~Cramlington Hillcrest School~NE23~1DY~X~Cramlington~Community special school~11~18~Northumberland~929/7006
+122384~Barndale School~NE66~1DQ~X~Alnwick~Community special school~4~19~Northumberland~929/7010
+122385~The Grove Special School~TD15~2EN~X~Berwick-upon-Tweed~Community special school~2~19~Northumberland~929/7012
+122388~The Dales School~NE24~4RE~x~Blyth~Community special school~4~11~Northumberland~929/7021
+122389~Collingwood School & Media Arts College~NE61~2HA~X~Morpeth~Community special school~2~19~Northumberland~929/7022
+122404~Annesley Primary and Nursery School~NG17~9BW~p~Nottingham~Community school~3~11~Nottinghamshire~891/2010
+122414~Carrington Primary and Nursery School~NG5~2BF~p~Nottingham~Community school~3~11~Nottingham~892/2057
+122416~Dunkirk Primary and Nursery School~NG7~2LE~p~Nottingham~Community school~3~11~Nottingham~892/2061
+122426~Melbury Primary School~NG8~4AU~p~Nottingham~Community school~3~11~Nottingham~892/2079
+122427~Middleton Primary and Nursery School~NG8~1FG~p~Nottingham~Community school~3~11~Nottingham~892/2080
+122440~Nettleworth Infant and Nursery School~NG19~8LD~p~Mansfield~Community school~3~7~Nottinghamshire~891/2093
+122441~Leas Park Junior School~NG19~8LD~p~Mansfield~Community school~7~11~Nottinghamshire~891/2094
+122442~Heathfield Primary and Nursery School~NG5~1JU~p~Nottingham~Community school~3~11~Nottingham~892/2095
+122452~John T Rice Infant and Nursery School~NG19~0LL~p~Mansfield~Community school~3~7~Nottinghamshire~891/2107
+122453~Newlands Junior School~NG19~0LN~p~Mansfield~Community school~7~11~Nottinghamshire~891/2108
+122456~Walter Halls Primary and Early Years School~NG3~5HS~p~Nottingham~Community school~3~11~Nottingham~892/2117
+122463~Croft Primary School~NG17~5FJ~p~Sutton-in-Ashfield~Community school~5~11~Nottinghamshire~891/2126
+122465~Southwold Primary School and Early Years' Centre~NG8~1QD~p~Nottingham~Community school~3~11~Nottingham~892/2128
+122468~Priestsic Primary and Nursery School~NG17~4BB~p~Sutton-in-Ashfield~Community school~3~11~Nottinghamshire~891/2140
+122474~Rise Park Primary and Nursery School~NG5~5EL~p~Nottingham~Community school~3~11~Nottingham~892/2151
+122476~Crabtree Farm Primary School~NG6~8AX~p~Nottingham~Community school~3~11~Nottingham~892/2153
+122480~Welbeck Primary School~NG2~1NT~p~Nottingham~Community school~3~11~Nottingham~892/2157
+122481~Mellers Primary School~NG7~3HJ~p~Nottingham~Community school~3~11~Nottingham~892/2158
+122486~Haydn Primary School~NG5~2JU~p~Nottingham~Community school~3~11~Nottingham~892/2163
+122488~Healdswood Infants' and Nursery School~NG17~3FQ~p~Sutton-in-Ashfield~Community school~3~7~Nottinghamshire~891/2165
+122490~Dalestorth Primary and Nursery School~NG17~4JA~p~Sutton-in-Ashfield~Community school~3~11~Nottinghamshire~891/2167
+122493~Hempshill Hall Primary School~NG6~7AT~p~Nottingham~Community school~3~11~Nottingham~892/2170
+122496~Hetts Lane Infant and Nursery School~NG20~0AS~p~Mansfield~Community school~3~7~Nottinghamshire~891/2174
+122497~Eastlands Junior School (Welbeck Federation of Schools)~NG20~9PA~p~Mansfield~Community school~7~11~Nottinghamshire~891/2175
+122498~Netherfield Infant School (Welbeck Federation of Schools)~NG20~9PA~p~Mansfield~Community school~3~7~Nottinghamshire~891/2176
+122501~Sherwood Junior School~NG20~0JT~p~Mansfield~Community school~7~11~Nottinghamshire~891/2180
+122511~Woodthorpe Infant School~NG5~4JG~p~Nottingham~Community school~4~7~Nottinghamshire~891/2202
+122516~Coppice Farm Primary School~NG5~7LS~p~Nottingham~Community school~4~11~Nottinghamshire~891/2213
+122520~Pinewood Infant and Nursery School~NG5~8BU~p~Nottingham~Community school~3~7~Nottinghamshire~891/2223
+122525~Mapperley Plains Primary and Nursery School~NG3~5LD~p~Nottingham~Community school~3~11~Nottinghamshire~891/2228
+122530~Standhill Infants' School~NG4~1JL~p~Nottingham~Community school~5~7~Nottinghamshire~891/2237
+122531~Priory Junior School~NG4~3LE~p~Nottingham~Community school~7~11~Nottinghamshire~891/2238
+122532~Phoenix Infant and Nursery School~NG4~4EL~p~Nottingham~Community school~3~7~Nottinghamshire~891/2239
+122535~Westdale Infant and Nursery~NG3~6ET~p~Nottingham~Community school~3~7~Nottinghamshire~891/2248
+122536~Bramcote Hills Primary School~NG9~3GE~p~Nottingham~Community school~4~11~Nottinghamshire~891/2271
+122540~Beeston Rylands Junior School~NG9~1LJ~p~Nottingham~Community school~7~11~Nottinghamshire~891/2282
+122541~Trent Vale Infant School~NG9~1LP~p~Nottingham~Community school~3~7~Nottinghamshire~891/2286
+122545~Eskdale Junior School~NG9~5NA~p~Nottingham~Community school~7~11~Nottinghamshire~891/2299
+122546~Albany Junior School~NG9~8HR~p~Nottingham~Community school~7~11~Nottinghamshire~891/2300
+122547~Albany Infant and Nursery School~NG9~8PD~p~Nottingham~Community school~3~7~Nottinghamshire~891/2301
+122551~William Lilley Infant and Nursery School~NG9~7FS~p~Nottingham~Community school~2~7~Nottinghamshire~891/2308
+122555~Toton Banks Road Infant and Nursery School~NG9~6HE~p~Nottingham~Community school~3~7~Nottinghamshire~891/2317
+122556~Hallcroft Infant and Nursery School~DN22~7QH~p~Retford~Community school~3~7~Nottinghamshire~891/2346
+122561~Glade Hill Primary & Nursery School~NG5~5TA~p~Nottingham~Community school~3~11~Nottingham~892/2360
+122566~Brinsley Primary and Nursery School~NG16~5AZ~p~Nottingham~Community school~3~11~Nottinghamshire~891/2395
+122571~Lawrence View Primary and Nursery School~NG16~3FP~p~Nottingham~Community school~3~11~Nottinghamshire~891/2406
+122575~Larkfields Junior School~NG16~1EP~p~Nottingham~Foundation school~7~11~Nottinghamshire~891/2416
+122578~Bagthorpe Primary School~NG16~5HB~p~Nottingham~Community school~5~11~Nottinghamshire~891/2436
+122579~Holly Hill Primary and Nursery School~NG16~6AW~p~Nottingham~Community school~3~11~Nottinghamshire~891/2440
+122580~Jacksdale Primary and Nursery School~NG16~5JU~p~Nottingham~Community school~3~11~Nottinghamshire~891/2444
+122581~Westwood Infant and Nursery School~NG16~5JA~p~Nottingham~Community school~2~7~Nottinghamshire~891/2450
+122584~Beardall Fields Primary and Nursery School~NG15~8HY~p~Nottingham~Community school~3~11~Nottinghamshire~891/2464
+122585~Broomhill Junior School~NG15~6AJ~p~Nottingham~Community school~7~11~Nottinghamshire~891/2466
+122586~Butler's Hill Infant and Nursery School~NG15~6AJ~p~Nottingham~Community school~3~7~Nottinghamshire~891/2470
+122587~Edgewood Primary and Nursery School~NG15~6HX~p~Nottingham~Community school~3~11~Nottinghamshire~891/2471
+122589~Leen Mills Primary School~NG15~8BZ~p~Nottingham~Community school~4~11~Nottinghamshire~891/2490
+122596~Lady Bay Primary School~NG2~5BD~p~Nottingham~Community school~4~11~Nottinghamshire~891/2560
+122597~Jesse Gray Primary School~NG2~7DD~p~Nottingham~Community school~4~11~Nottinghamshire~891/2565
+122598~West Bridgford Infant School~NG2~6BP~p~Nottingham~Community school~4~7~Nottinghamshire~891/2568
+122600~West Bridgford Junior School~NG2~6DB~p~Nottingham~Community school~7~11~Nottinghamshire~891/2574
+122603~Redlands Primary and Nursery School~S80~1TH~p~Worksop~Community school~3~11~Nottinghamshire~891/2611
+122612~Chuter Ede Primary School~NG24~3PQ~p~Newark~Community school~5~11~Nottinghamshire~891/2674
+122615~Beckingham Primary School~DN10~4QN~p~Doncaster~Community school~4~11~Nottinghamshire~891/2679
+122621~Carnarvon Primary School~NG13~8EH~p~Nottingham~Community school~4~11~Nottinghamshire~891/2693
+122625~Manor Park Infant and Nursery School~NG14~6JZ~p~Nottingham~Community school~3~7~Nottinghamshire~891/2700
+122627~Ramsden Primary School~S81~9DY~p~Worksop~Community school~3~11~Nottinghamshire~891/2704
+122628~Clarborough Primary School~DN22~9JZ~p~Retford~Community school~3~11~Nottinghamshire~891/2705
+122631~John Blow Primary School~NG23~7PT~p~Newark~Community school~4~11~Nottinghamshire~891/2718
+122636~Lantern Lane Primary and Nursery School~LE12~6QN~p~Loughborough~Community school~3~11~Nottinghamshire~891/2731
+122638~East Markham Primary School~NG22~0RG~p~Newark~Community school~3~11~Nottinghamshire~891/2734
+122639~King Edwin Primary and Nursery School~NG21~9NS~p~Mansfield~Community school~3~11~Nottinghamshire~891/2737
+122640~Elkesley Primary and Nursery School~DN22~8AQ~p~Retford~Community school~3~11~Nottinghamshire~891/2741
+122641~Everton Primary School~DN10~5BJ~p~Doncaster~Community school~3~11~Nottinghamshire~891/2742
+122644~Gotham Primary School~NG11~0JS~p~Nottingham~Community school~5~11~Nottinghamshire~891/2748
+122645~Queen Eleanor Primary School~NG23~7EQ~p~Newark~Community school~3~11~Nottinghamshire~891/2751
+122650~Willow Brook Primary School~NG12~5BB~p~Nottingham~Community school~5~11~Nottinghamshire~891/2768
+122654~Lambley Primary School~NG4~4QF~p~Nottingham~Community school~4~11~Nottinghamshire~891/2775
+122655~Mattersey Primary School~DN10~5ED~p~Doncaster~Community school~3~11~Nottinghamshire~891/2779
+122656~Misson Primary School~DN10~6EB~p~Doncaster~Community school~2~11~Nottinghamshire~891/2781
+122657~Misterton Primary and Nursery School~DN10~4EH~p~Doncaster~Community school~3~11~Nottinghamshire~891/2784
+122658~Newstead Primary and Nursery School~NG15~0BB~p~Nottingham~Community school~3~11~Nottinghamshire~891/2787
+122659~Abbey Gates Primary School~NG15~9BN~p~Nottingham~Community school~3~11~Nottinghamshire~891/2788
+122662~North Clifton Primary School~NG23~7AP~p~Newark~Community school~3~11~Nottinghamshire~891/2793
+122669~Radcliffe-on-Trent Infant and Nursery School~NG12~2FU~p~Nottingham~Community school~3~7~Nottinghamshire~891/2810
+122670~Radcliffe-on-Trent Junior School~NG12~2FS~p~Nottingham~Community school~7~11~Nottinghamshire~891/2812
+122671~Rampton Primary School~DN22~0JB~p~Retford~Community school~2~11~Nottinghamshire~891/2813
+122675~James Peacock Infant and Nursery School~NG11~6DS~p~Nottingham~Community school~3~7~Nottinghamshire~891/2822
+122678~Sutton-On-Trent Primary and Nursery School~NG23~6PD~p~Newark~Community school~3~11~Nottinghamshire~891/2829
+122680~Walkeringham Primary School~DN10~4LL~p~Doncaster~Community school~3~11~Nottinghamshire~891/2844
+122681~Willoughby Primary School~LE12~6SS~p~Loughborough~Community school~4~11~Nottinghamshire~891/2850
+122702~Claremont Primary and Nursery School~NG5~1BH~p~Nottingham~Community school~3~11~Nottingham~892/2894
+122717~Morven Park Primary and Nursery School~NG17~7BT~p~Nottingham~Community school~3~11~Nottinghamshire~891/2913
+122722~Orchard Primary School and Nursery~NG17~8JY~p~Nottingham~Community school~2~11~Nottinghamshire~891/2918
+122729~Prospect Hill Infant and Nursery School~S81~0LR~p~Worksop~Community school~3~7~Nottinghamshire~891/2925
+122730~Prospect Hill Junior School~S81~0LR~p~Worksop~Community school~7~11~Nottinghamshire~891/2926
+122731~Church Vale Primary School and Foundation Unit~NG20~0TE~p~Mansfield~Community school~3~11~Nottinghamshire~891/2927
+122732~Carr Hill Primary and Nursery School~DN22~6SW~p~Retford~Community school~3~11~Nottinghamshire~891/2928
+122733~Forest Fields Primary and Nursery School~NG7~6GQ~p~Nottingham~Community school~3~11~Nottingham~892/2929
+122734~Heatherley Primary School~NG19~0PY~p~Mansfield~Community school~3~11~Nottinghamshire~891/2930
+122741~St Edmund's CofE (C) Primary & Nursery School~NG19~9JU~p~Mansfield Woodhouse~Voluntary controlled school~3~11~Nottinghamshire~891/3004
+122742~St Andrew's CofE Primary and Nursery School~NG17~3DW~p~Sutton-in-Ashfield~Voluntary controlled school~3~11~Nottinghamshire~891/3008
+122743~All Hallows CofE Primary School~NG4~3JZ~p~Nottingham~Voluntary controlled school~4~11~Nottinghamshire~891/3018
+122746~Underwood Church of England Primary School~NG16~5GN~p~Nottingham~Voluntary controlled school~5~11~Nottinghamshire~891/3032
+122749~Ranby CofE Primary School~DN22~8HZ~p~Retford~Voluntary controlled school~3~11~Nottinghamshire~891/3061
+122751~Bunny CofE Primary and Nursery School~NG11~6QW~p~Nottingham~Voluntary controlled school~3~11~Nottinghamshire~891/3072
+122752~St Wilfrid's CofE Primary School~NG14~6FG~p~Nottingham~Voluntary controlled school~4~11~Nottinghamshire~891/3073
+122756~Costock CofE Primary School~LE12~6XD~p~Loughborough~Voluntary controlled school~4~11~Nottinghamshire~891/3084
+122757~Cuckney CofE Primary School~NG20~9NB~p~Mansfield~Voluntary controlled school~4~11~Nottinghamshire~891/3087
+122758~Dunham-on-Trent CofE Primary School~NG22~0UL~p~Newark~Voluntary controlled school~5~11~Nottinghamshire~891/3088
+122767~St Peter's CofE Junior School~NG11~6GB~p~Nottingham~Voluntary controlled school~7~11~Nottinghamshire~891/3126
+122770~Trowell CofE Primary School~NG9~3QD~p~Notts~Voluntary controlled school~5~11~Nottinghamshire~891/3143
+122771~Walesby CofE Primary School~NG22~9PB~p~Newark~Voluntary controlled school~4~11~Nottinghamshire~891/3145
+122772~North Wheatley Church of England Primary School~DN22~9DH~p~Retford~Voluntary controlled school~3~11~Nottinghamshire~891/3287
+122788~Bramcote CofE Primary School~NG9~3HE~p~Nottingham~Voluntary aided school~4~11~Nottinghamshire~891/3370
+122792~Christ Church C of E Primary School~NG24~3XB~p~Newark-on-Trent~Voluntary aided school~3~11~Nottinghamshire~891/3450
+122793~St Luke's CofE (Aided) Primary School~S81~8PW~p~Worksop~Voluntary aided school~4~11~Nottinghamshire~891/3494
+122796~The Primary School of St Mary and St Martin~S81~8ER~p~Worksop~Voluntary aided school~3~11~Nottinghamshire~891/3514
+122799~All Saints Anglican/Methodist Primary School~NG23~5NP~p~Newark~Voluntary aided school~3~11~Nottinghamshire~891/3539
+122802~St Peter's CofE Primary and Nursery School~DN10~4QT~p~Doncaster~Voluntary aided school~3~11~Nottinghamshire~891/3548
+122806~Lowdham CofE Primary School~NG14~7BE~p~Nottingham~Voluntary aided school~5~11~Nottinghamshire~891/3566
+122808~Sturton CofE Primary School~DN22~9HQ~p~Retford~Voluntary aided school~3~11~Nottinghamshire~891/3586
+122809~Sutton-Cum-Lound CofE School~DN22~8PP~p~Retford~Voluntary aided school~4~11~Nottinghamshire~891/3592
+122854~Chilwell School~NG9~5AL~s~Nottingham~Foundation school~11~18~Nottinghamshire~891/4121
+122953~Carlton Digby School~NG3~6DS~X~Nottingham~Community special school~4~18~Nottinghamshire~891/7019
+122955~St Giles School~DN22~7NJ~X~Retford~Community special school~3~18~Nottinghamshire~891/7021
+122964~Rosehill School~NG3~2FE~X~Nottingham~Community special school~4~19~Nottingham~892/7035
+122967~Comper Nursery School~OX4~3AJ~n~Oxford~Local authority nursery school~2~4~Oxfordshire~931/1005
+122968~Headington Quarry Nursery School~OX3~8LH~n~Oxford~Local authority nursery school~2~5~Oxfordshire~931/1006
+122969~Grandpont Nursery School~OX1~4QH~n~Oxford~Local authority nursery school~2~4~Oxfordshire~931/1010
+122970~Slade Nursery School~OX3~8QQ~n~Oxford~Local authority nursery school~2~5~Oxfordshire~931/1011
+122972~Lydalls Nursery School~OX11~7HX~n~Didcot~Local authority nursery school~3~5~Oxfordshire~931/1017
+122983~Wheatley Nursery School~OX33~1NN~n~Oxford~Local authority nursery school~3~5~Oxfordshire~931/1031
+122994~Orchard Fields Community School~OX16~0QT~p~Banbury~Community school~2~11~Oxfordshire~931/2055
+122996~Queensway School~OX16~9NF~p~Banbury~Community school~4~11~Oxfordshire~931/2057
+122997~The Grange Community Primary School~OX16~9YA~p~Banbury~Community school~4~11~Oxfordshire~931/2058

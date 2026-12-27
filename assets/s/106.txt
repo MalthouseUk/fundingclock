@@ -1,0 +1,282 @@
+106015~Hollywood Park Nursery School~SK3~0BJ~n~Stockport~Local authority nursery school~2~5~Stockport~356/1002
+106018~Reddish Vale Nursery School~SK5~7EU~n~Stockport~Local authority nursery school~2~4~Stockport~356/1005
+106021~Freshfield Nursery School - The Learning Together Federation~SK4~3NB~n~Stockport~Local authority nursery school~2~5~Stockport~356/1008
+106022~The Pendlebury Centre~SK3~0RJ~A~Stockport~Pupil referral unit~11~16~Stockport~356/1100
+106023~Moat House~SK4~1SZ~A~Stockport~Pupil referral unit~13~18~Stockport~356/1101
+106027~Banks Lane Infant School~SK1~4PR~p~Stockport~Community school~3~7~Stockport~356/2005
+106028~Banks Lane Junior School~SK1~4PR~p~Stockport~Community school~7~11~Stockport~356/2006
+106032~Bridge Hall Primary School~SK3~8LX~p~Stockport~Community school~3~11~Stockport~356/2012
+106034~Broadstone Hall Primary School~SK4~5JD~p~Stockport~Community school~3~11~Stockport~356/2015
+106036~Brookside Primary School~SK6~8DB~p~Stockport~Community school~4~11~Stockport~356/2017
+106038~Cheadle Village Primary School~SK8~1BB~p~Cheadle~Community school~3~11~Stockport~356/2021
+106045~Etchells Primary School~SK8~3DL~p~Cheadle~Community school~3~11~Stockport~356/2030
+106046~Fairway Primary School~SK2~5DR~p~Stockport~Community school~3~11~Stockport~356/2032
+106048~Great Moor Infant School~SK2~7DG~p~Stockport~Community school~3~7~Stockport~356/2037
+106049~Great Moor Junior School~SK2~7DG~p~Stockport~Community school~7~11~Stockport~356/2038
+106050~Greave Primary School~SK6~1HR~p~Stockport~Community school~5~11~Stockport~356/2039
+106052~Hursthead Infant School~SK8~7PZ~p~Cheadle~Community school~4~7~Stockport~356/2046
+106054~Ladybridge Primary School~SK8~2JF~p~Cheadle~Community school~3~11~Stockport~356/2048
+106055~Ladybrook Primary School~SK7~2LT~p~Stockport~Community school~3~11~Stockport~356/2049
+106056~Lark Hill Primary School~SK3~9PH~p~Stockport~Community school~2~11~Stockport~356/2052
+106057~Ludworth Primary School~SK6~5DU~p~Stockport~Community school~4~11~Stockport~356/2053
+106059~Mersey Vale Primary School~SK4~2BZ~p~Stockport~Community school~3~11~Stockport~356/2058
+106062~Bramhall Park Primary School~SK7~3ET~p~Stockport~Community school~2~11~Stockport~356/2063
+106071~Prospect Vale Primary School~SK8~3RJ~p~Cheadle~Community school~3~11~Stockport~356/2079
+106073~Oak Tree Primary School~SK8~5HH~p~Stockport~Community school~3~11~Stockport~356/2081
+106074~Abingdon Primary School~SK5~7ET~p~Stockport~Community school~4~11~Stockport~356/2082
+106076~Rose Hill Primary School~SK6~6DW~p~Stockport~Community school~3~11~Stockport~356/2084
+106079~Thorn Grove Primary School~SK8~7LD~p~Cheadle~Community school~3~11~Stockport~356/2087
+106080~The Learning Together Federation Tithe Barn Primary School and Freshfield Nursery School~SK4~3NG~p~Stockport~Community school~4~11~Stockport~356/2088
+106081~Torkington Primary School~SK7~6NR~p~Stockport~Community school~3~11~Stockport~356/2089
+106082~Vernon Park Primary School~SK1~2NF~p~Stockport~Community school~3~11~Stockport~356/2090
+106083~Warren Wood Primary School~SK2~5XU~p~Stockport~Community school~3~11~Stockport~356/2091
+106084~Whitehill Primary School~SK4~1PB~p~Stockport~Community school~3~11~Stockport~356/2092
+106089~Pownall Green Primary School~SK7~2EB~p~Stockport~Community school~4~11~Stockport~356/2103
+106090~Moss Hey Primary School~SK7~1DS~p~Stockport~Community school~4~11~Stockport~356/2104
+106091~Cale Green Primary School~SK3~8JG~p~Stockport~Community school~3~11~Stockport~356/2105
+106093~Lum Head Primary School~SK8~4RR~p~Cheadle~Community school~3~11~Stockport~356/2107
+106094~Outwood Primary School~SK8~3ND~p~Cheadle~Community school~3~11~Stockport~356/2108
+106097~Lane End Primary School~SK8~7AL~p~Stockport~Community school~4~11~Stockport~356/2111
+106098~Didsbury Road Primary School~SK4~3HB~p~Stockport~Community school~3~11~Stockport~356/2112
+106100~Arden Primary School~SK6~2EX~p~Stockport~Community school~3~11~Stockport~356/2114
+106102~All Saints Church of England Primary School Marple~SK6~7BQ~p~Stockport~Voluntary controlled school~4~11~Stockport~356/3000
+106103~All Saints Church of England Primary School Stockport~SK4~1ND~p~Stockport~Voluntary controlled school~3~11~Stockport~356/3001
+106105~St John's Church of England Primary School~SK4~3DG~p~Stockport~Voluntary controlled school~5~11~Stockport~356/3005
+106106~St Mary's Church of England Primary School~SK5~7DR~p~Stockport~Voluntary controlled school~5~11~Stockport~356/3006
+106108~St Paul's Church of England Primary School Brinnington~SK5~8AA~p~Stockport~Voluntary controlled school~3~11~Stockport~356/3008
+106109~St Thomas' Church of England Primary School Stockport~SK1~3PJ~p~Stockport~Voluntary controlled school~3~11~Stockport~356/3009
+106111~Cheadle Catholic Infant School~SK8~6DB~p~Cheadle~Voluntary aided school~3~7~Stockport~356/3500
+106112~Cheadle Catholic Junior School~SK8~6DB~p~Cheadle~Voluntary aided school~7~11~Stockport~356/3501
+106113~North Cheshire Jewish Primary School~SK8~4RZ~p~Cheadle~Voluntary aided school~4~11~Stockport~356/3505
+106114~Our Lady's Catholic Primary School~SK3~9HX~p~Stockport~Voluntary aided school~5~11~Stockport~356/3506
+106115~St Ambrose Catholic Primary School~SK3~8LQ~p~Stockport~Voluntary aided school~3~11~Stockport~356/3507
+106116~St Bernadette's Catholic Primary School~SK5~8AR~p~Stockport~Voluntary aided school~3~11~Stockport~356/3509
+106125~St Peter's Catholic Primary School~SK7~5PL~p~Stockport~Voluntary aided school~5~11~Stockport~356/3518
+106127~St Simon's Catholic Primary School~SK7~4LH~p~Stockport~Voluntary aided school~3~11~Stockport~356/3520
+106128~St Thomas' Church of England Primary School Heaton Chapel~SK4~4QG~p~Stockport~Voluntary aided school~3~11~Stockport~356/3521
+106135~Stockport School~SK2~6BW~s~Stockport~Community school~11~16~Stockport~356/4034
+106139~Bramhall High School~SK7~2JT~s~Stockport~Community school~11~16~Stockport~356/4038
+106142~St James' Catholic High School~SK8~6PZ~s~Cheadle~Voluntary aided school~11~16~Stockport~356/4600
+106143~Harrytown Catholic High School~SK6~3BU~s~Stockport~Voluntary aided school~11~16~Stockport~356/4601
+106168~Valley School~SK7~1EN~x~Stockport~Community special school~2~11~Stockport~356/7504
+106172~Castle Hill High School~SK2~5DS~X~Stockport~Community special school~11~18~Stockport~356/7508
+106173~Heaton School~SK4~4RE~X~Stockport~Community special school~11~19~Stockport~356/7509
+106189~Stalyhill Junior School~SK15~2TD~p~Stalybridge~Community school~7~11~Tameside~357/2019
+106190~Arlies Primary School~SK15~1HQ~p~Stalybridge~Community school~3~11~Tameside~357/2020
+106193~Broadbent Fold Primary School and Nursery~SK16~5DP~p~Dukinfield~Community school~3~11~Tameside~357/2025
+106201~The Heys Primary School~OL6~9NS~p~Ashton-under-Lyne~Community school~3~11~Tameside~357/2037
+106203~Audenshaw Primary School~M34~5NG~p~Manchester~Community school~4~11~Tameside~357/2039
+106206~Russell Scott Primary School~M34~3LQ~p~Manchester~Community school~3~11~Tameside~357/2042
+106207~Fairfield Road Primary School~M43~6AF~p~Manchester~Community school~3~11~Tameside~357/2045
+106210~Livingstone Primary School~OL5~0AP~p~Ashton-under-Lyne~Community school~3~11~Tameside~357/2051
+106222~Stalyhill Infant School~SK15~2TR~p~Stalybridge~Community school~5~7~Tameside~357/2073
+106228~St John's CofE Primary School, Dukinfield~SK16~5JA~p~Dukinfield~Voluntary controlled school~3~11~Tameside~357/3003
+106229~Hurst Knoll St James' Church of England Primary School~OL6~8JS~p~Ashton-under-Lyne~Voluntary controlled school~4~11~Tameside~357/3019
+106234~Milton St John's CofE Primary School~OL5~0BN~p~Ashton-under-Lyne~Voluntary controlled school~3~11~Tameside~357/3026
+106235~Micklehurst All Saints CofE Primary School~OL5~9DR~p~Ashton-under-Lyne~Voluntary controlled school~3~11~Tameside~357/3027
+106242~St Raphael's Catholic Primary School~SK15~3JL~p~Stalybridge~Voluntary aided school~3~11~Tameside~357/3310
+106244~Holy Trinity CofE Primary School~OL6~7DU~p~Ashton-under-Lyne~Voluntary aided school~3~11~Tameside~357/3312
+106245~St Peter's CofE Primary School~OL7~0NB~p~Ashton-under-Lyne~Voluntary aided school~4~11~Tameside~357/3313
+106247~St Mary's CofE Primary School~M43~7BR~p~Manchester~Voluntary aided school~3~11~Tameside~357/3316
+106249~Canon Burrows CofE Primary School~OL7~9ND~p~Ashton-under-Lyne~Voluntary aided school~3~11~Tameside~357/3319
+106252~St Mary's RC Primary School~M34~2AR~p~Manchester~Voluntary aided school~3~11~Tameside~357/3322
+106270~St Damian's RC Science College~OL6~8BH~s~Ashton-under-Lyne~Voluntary aided school~11~16~Tameside~357/4602
+106271~St Thomas More RC College~M34~6AF~s~Manchester~Voluntary aided school~11~16~Tameside~357/4603
+106283~Navigation Primary School~WA14~1NG~p~Altrincham~Community school~3~11~Trafford~358/2000
+106284~Oldfield Brow Primary School~WA14~4LE~p~Altrincham~Community school~3~11~Trafford~358/2002
+106285~Stamford Park Primary School~WA15~9JB~p~Altrincham~Community school~3~11~Trafford~358/2003
+106288~Heyes Lane Primary School~WA15~6BZ~p~Altrincham~Community school~3~11~Trafford~358/2006
+106289~Broadheath Primary School~WA14~5JQ~p~Altrincham~Community school~3~11~Trafford~358/2007
+106290~Broomwood Primary School~WA15~7JU~p~Altrincham~Community school~2~11~Trafford~358/2008
+106293~Well Green Primary School~WA15~8QA~p~Altrincham~Community school~3~11~Trafford~358/2011
+106294~Willows Primary School~WA15~6PP~p~Altrincham~Community school~3~11~Trafford~358/2012
+106295~Cloverlea Primary School~WA15~7NQ~p~Altrincham~Community school~3~11~Trafford~358/2013
+106298~Springfield Primary School~M33~7XS~p~Sale~Community school~3~11~Trafford~358/2019
+106299~Woodheys Primary School~M33~4PG~p~Sale~Community school~3~11~Trafford~358/2021
+106300~Worthington Primary School~M33~2JJ~p~Sale~Community school~3~11~Trafford~358/2022
+106301~Brooklands Primary School~M33~3SY~p~Sale~Community school~3~11~Trafford~358/2023
+106303~Firs Primary School~M33~5EL~p~Sale~Community school~3~11~Trafford~358/2025
+106304~Wellfield Junior School~M33~5QX~p~Sale~Community school~7~11~Trafford~358/2026
+106308~Moorlands Junior School~M33~2LP~p~Sale~Community school~7~11~Trafford~358/2033
+106312~Templemoor Infant and Nursery School~M33~2EG~p~Sale~Community school~3~7~Trafford~358/2037
+106313~Wellfield Infant and Nursery School~M33~5QW~p~Sale~Community school~3~7~Trafford~358/2039
+106315~Urmston Primary School~M41~5AH~p~Manchester~Community school~3~11~Trafford~358/2041
+106316~Davyhulme Primary School~M41~0RX~p~Manchester~Community school~3~11~Trafford~358/2042
+106318~Flixton Primary School~M41~5QL~p~Manchester~Community school~4~11~Trafford~358/2044
+106321~Gorse Hill Primary School~M32~0PF~p~Manchester~Community school~3~11~Trafford~358/2047
+106322~Kings Road Primary School~M16~0GR~p~Manchester~Community school~3~11~Trafford~358/2049
+106323~Moss Park Primary School~M32~9HR~p~Manchester~Community school~4~11~Trafford~358/2050
+106325~Seymour Park Community Primary School~M16~9QE~p~Manchester~Community school~3~11~Trafford~358/2052
+106327~Victoria Park Junior School~M32~0XZ~p~Manchester~Community school~7~11~Trafford~358/2056
+106328~Victoria Park Infant School~M32~8BU~p~Manchester~Community school~3~7~Trafford~358/2057
+106329~Highfield Primary School~M41~9PA~p~Manchester~Community school~3~11~Trafford~358/2058
+106332~Woodhouse Primary School~M41~7WW~p~Manchester~Community school~3~11~Trafford~358/2061
+106337~St Matthew's CofE Primary School~M32~9AN~p~Manchester~Voluntary controlled school~3~11~Trafford~358/3005
+106338~Bowdon CofE Primary School~WA14~3EX~p~Altrincham~Voluntary aided school~4~11~Trafford~358/3301
+106340~St Hugh's Catholic Primary School~WA15~6TQ~p~Altrincham~Voluntary aided school~3~11~Trafford~358/3304
+106341~Altrincham CofE (Aided) Primary School~WA14~4DS~p~Altrincham~Voluntary aided school~4~11~Trafford~358/3305
+106343~St Anne's CofE Primary School~M33~3ES~p~Sale~Voluntary aided school~3~11~Trafford~358/3307
+106344~St Mary's CofE Primary School~M33~6SA~p~Sale~Voluntary aided school~3~11~Trafford~358/3308
+106345~Holy Family Catholic Primary School~M33~2JA~p~Sale~Voluntary aided school~3~11~Trafford~358/3309
+106347~All Saints' Catholic Primary School~M33~5NW~p~Sale~Voluntary aided school~3~11~Trafford~358/3311
+106349~St Mary's CofE Primary School~M41~5TJ~p~Manchester~Voluntary aided school~3~11~Trafford~358/3313
+106350~St Michael's CofE (Aided) Primary School~M41~6JB~p~Manchester~Voluntary aided school~3~11~Trafford~358/3314
+106353~St Hugh of Lincoln RC Primary School~M32~9PD~p~Stretford~Voluntary aided school~3~11~Trafford~358/3319
+106355~St Teresa's RC Primary School~M16~0GQ~p~Manchester~Voluntary aided school~3~11~Trafford~358/3324
+106359~St Margaret Ward Catholic Primary School~M33~4GY~p~Sale~Voluntary aided school~3~11~Trafford~358/3330
+106360~St Alphonsus RC Primary School~M16~7PT~p~Manchester~Voluntary aided school~4~11~Trafford~358/3331
+106365~Lostock High School~M32~9PL~s~Manchester~Community school~11~16~Trafford~358/4015
+106368~Stretford Grammar School~M32~8JB~s~Manchester~Foundation school~11~18~Trafford~358/4025
+106370~Stretford High School~M32~0XA~s~Manchester~Foundation school~11~16~Trafford~358/4028
+106376~Blessed Thomas Holford Catholic College~WA15~8HT~s~Altrincham~Voluntary aided school~11~18~Trafford~358/5403
+106391~Brentwood School~M33~4GY~X~Sale~Community special school~11~19~Trafford~358/7001
+106394~Delamere School~M41~6AP~x~Manchester~Community special school~2~11~Trafford~358/7005
+106397~Hindley Nursery School~WN2~4LG~n~Wigan~Local authority nursery school~2~5~Wigan~359/1000
+106398~Douglas Valley Nursery School~WN1~3SU~n~Wigan~Local authority nursery school~2~5~Wigan~359/1003
+106399~Beech Hill Community Primary School~WN6~7PT~p~Wigan~Community school~3~11~Wigan~359/2000
+106402~Woodfield Primary School~WN1~2NT~p~Wigan~Community school~4~11~Wigan~359/2007
+106403~Marsh Green Primary School~WN5~0EF~p~Wigan~Community school~2~11~Wigan~359/2009
+106404~Wigan Worsley Mesnes Community Primary School~WN3~5HN~p~Wigan~Community school~3~11~Wigan~359/2010
+106405~Mab's Cross Primary School~WN1~1XL~p~Wigan~Community school~4~11~Wigan~359/2013
+106407~Winstanley Community Primary School~WN3~6JP~p~Wigan~Community school~3~11~Wigan~359/2017
+106412~Orrell Newfold Community Primary School~WN5~7BD~p~Wigan~Community school~3~11~Wigan~359/2026
+106417~Britannia Bridge Primary School~WN3~4SD~p~Wigan~Community school~3~11~Wigan~359/2033
+106418~Leigh Central Primary School~WN7~1UY~p~Leigh~Community school~4~11~Wigan~359/2034
+106421~Lowton Junior and Infant School~WA3~2AW~p~Warrington~Foundation school~4~11~Wigan~359/2039
+106422~Newton Westpark Primary School~WN7~5JY~p~Leigh~Community school~4~11~Wigan~359/2040
+106424~R L Hughes Primary School~WN4~9QL~p~Wigan~Community school~3~11~Wigan~359/2043
+106425~Meadowbank Primary School~M46~0HX~p~Manchester~Community school~3~11~Wigan~359/2045
+106427~Wood Fold Primary School~WN6~0TS~p~Wigan~Community school~4~11~Wigan~359/2047
+106428~Lowton West Primary School~WA3~2ED~p~Warrington~Community school~4~11~Wigan~359/2049
+106429~Shevington Vale Primary School~WN6~9JP~p~Wigan~Community school~2~11~Wigan~359/2050
+106430~Nicol Mere School~WN4~8DF~p~Wigan~Community school~4~11~Wigan~359/2051
+106431~Gilded Hollins Community School~WN7~3PQ~p~Leigh~Community school~4~11~Wigan~359/2053
+106433~Garrett Hall Primary School~M29~7EY~p~Manchester~Community school~3~11~Wigan~359/2058
+106436~Millbrook Primary School~WN6~8DL~p~Wigan~Community school~3~11~Wigan~359/2062
+106438~Bryn St Peter's CofE Primary School~WN4~0DL~p~Wigan~Voluntary controlled school~4~11~Wigan~359/3010
+106441~Hindsford CofE Primary School~M46~9BL~p~Manchester~Voluntary controlled school~4~11~Wigan~359/3015
+106443~Chowbent Primary School~M46~9FP~p~Manchester~Voluntary controlled school~4~11~Wigan~359/3023
+106447~St Mary's CofE Primary School~WN2~3NX~p~Wigan~Voluntary controlled school~4~11~Wigan~359/3029
+106448~St Thomas' CofE Primary School, Leigh~WN7~2AS~p~Leigh~Voluntary aided school~4~11~Wigan~359/3030
+106449~Wigan St Andrew's CofE Junior and Infant School~WN6~7AU~p~Wigan~Voluntary aided school~4~11~Wigan~359/3300
+106451~St John's CofE Primary School~WN5~0DT~p~Wigan~Voluntary aided school~4~11~Wigan~359/3308
+106459~St Mary and St John Catholic Primary School~WN1~1XL~p~Wigan~Voluntary aided school~4~11~Wigan~359/3326
+106460~St Patrick's Catholic Primary School~WN1~3RZ~p~Wigan~Voluntary aided school~3~11~Wigan~359/3329
+106461~Sacred Heart Catholic Primary School~WN6~7RH~p~WIGAN~Voluntary aided school~3~11~Wigan~359/3331
+106463~St Aidan's Catholic Primary School, Wigan~WN3~6EE~p~Wigan~Voluntary aided school~3~11~Wigan~359/3336
+106464~St Catharine's CofE Primary School~WN1~3LP~p~Wigan~Voluntary aided school~4~11~Wigan~359/3338
+106465~St Thomas CofE Primary School~WN4~8PQ~p~Wigan~Voluntary aided school~4~11~Wigan~359/3350
+106468~Standish Lower Ground St Anne's CofE Primary School~WN6~8JP~p~Wigan~Voluntary aided school~4~11~Wigan~359/3358
+106470~Bickershaw CofE Primary School~WN2~4AE~p~Wigan~Voluntary aided school~4~11~Wigan~359/3361
+106471~Hindley All Saints CofE Primary School~WN2~3QS~p~Wigan~Voluntary aided school~3~11~Wigan~359/3362
+106472~Castle Hill St Philip's CofE Primary School~WN2~4DH~p~Wigan~Voluntary aided school~4~11~Wigan~359/3363
+106476~Ince CofE Primary School~WN2~2AL~p~Wigan~Voluntary aided school~3~11~Wigan~359/3367
+106478~St Michael's CofE Primary School, Howe Bridge~M46~0PA~p~Greater Manchester~Voluntary aided school~4~11~Wigan~359/3370
+106481~Westleigh St Paul's CofE Primary School~WN7~5JN~p~Leigh~Voluntary aided school~4~11~Wigan~359/3373
+106482~St Stephen's CofE Primary School~M29~7BT~p~Manchester~Voluntary aided school~3~11~Wigan~359/3374
+106484~St John's CofE Primary School Mosley Common~M28~1AE~p~Manchester~Voluntary aided school~4~11~Wigan~359/3376
+106485~St Luke's CofE Primary School~WA3~2PW~p~Warrington~Voluntary aided school~4~11~Wigan~359/3377
+106486~Lowton St Mary's CofE (Voluntary Aided) Primary School~WA3~1EW~p~WARRINGTON~Voluntary aided school~3~11~Wigan~359/3378
+106487~St Thomas CofE Junior and Infant School~WA3~3TH~p~Warrington~Voluntary aided school~4~11~Wigan~359/3379
+106488~St Oswald's Catholic Primary School~WN4~9AZ~p~Wigan~Voluntary aided school~4~11~Wigan~359/3382
+106490~Our Lady's RC Primary School Wigan~WN2~1RU~p~Wigan~Voluntary aided school~4~11~Wigan~359/3386
+106491~Holy Family RC Primary School, New Springs, Wigan~WN2~1EL~p~Wigan~Voluntary aided school~4~11~Wigan~359/3387
+106492~St James' Catholic Primary School Orrell~WN5~7AA~p~Wigan~Voluntary aided school~4~11~Wigan~359/3388
+106493~St Marie's Catholic Primary School Standish~WN6~0LF~p~Wigan~Voluntary aided school~4~11~Wigan~359/3389
+106494~St Benedict's Catholic Primary School Hindley~WN2~3DG~p~Wigan~Voluntary aided school~4~11~Wigan~359/3390
+106497~St William's Catholic Primary School~WN2~2DG~p~Wigan~Voluntary aided school~3~11~Wigan~359/3394
+106498~St Richard's Roman Catholic Primary School Atherton~M46~0HA~p~Manchester~Voluntary aided school~4~11~Wigan~359/3396
+106499~Sacred Heart RC Primary School~M46~9BN~p~Manchester~Voluntary aided school~4~11~Wigan~359/3397
+106501~St Joseph's Catholic Primary School Leigh~WN7~2PW~p~Leigh~Voluntary aided school~4~11~Wigan~359/3400
+106502~Sacred Heart Catholic Primary School Leigh~WN7~1UX~p~Leigh~Voluntary aided school~4~11~Wigan~359/3403
+106503~Twelve Apostles Catholic Primary School~WN7~5JS~p~Select~Voluntary aided school~4~11~Wigan~359/3405
+106504~Holy Family Catholic Primary School~M28~1AG~p~Manchester~Voluntary aided school~4~11~Wigan~359/3406
+106505~All Saints Catholic Primary School, Golborne, Wigan~WA3~3LU~p~Warrington~Voluntary aided school~3~11~Wigan~359/3407
+106506~St Gabriel's Catholic Primary School~WN7~2XG~p~Leigh~Voluntary aided school~3~11~Wigan~359/3411
+106507~St Catherine's Catholic Primary School, Lowton~WA3~2PQ~p~Warrington~Voluntary aided school~4~11~Wigan~359/3412
+106508~St Bernadette's Catholic Primary School~WN6~8BD~p~Wigan~Voluntary aided school~4~11~Wigan~359/3413
+106509~St Wilfrids Catholic Primary School~WN4~8SJ~p~Wigan~Voluntary aided school~3~11~Wigan~359/3414
+106510~St Ambrose Barlow Catholic Primary School~M29~7DY~p~Manchester~Voluntary aided school~4~11~Wigan~359/3415
+106512~Christ Church CofE Primary School, Pennington~WN7~4HB~p~Leigh~Voluntary aided school~4~11~Wigan~359/3419
+106515~St Philip's CofE Primary School, Atherton~M46~9FD~p~Manchester~Voluntary aided school~4~11~Wigan~359/3423
+106516~Leigh St Mary's CofE Primary School~WN7~1YE~p~Leigh~Voluntary aided school~4~11~Wigan~359/3424
+106517~Leigh St John's CofE Primary~WN7~1RY~p~Leigh~Voluntary aided school~5~11~Wigan~359/3425
+106518~Aspull Church Primary School~WN2~1QT~p~Wigan~Voluntary aided school~4~11~Wigan~359/3426
+106521~Cansfield High School~WN4~9TP~s~Wigan~Community school~11~16~Wigan~359/4015
+106523~Bedford High School~WN7~2LU~s~Leigh~Community school~11~16~Wigan~359/4019
+106525~Golborne High School~WA3~3EL~s~Warrington~Foundation school~11~16~Wigan~359/4022
+106529~Shevington High School~WN6~8AB~s~Wigan~Community school~11~16~Wigan~359/4027
+106534~The Deanery Church of England High School and Sixth Form College~WN1~1HQ~s~Wigan~Voluntary aided school~11~18~Wigan~359/4608
+106535~St John Fisher Catholic High School~WN6~7RN~s~Wigan~Voluntary aided school~11~16~Wigan~359/4609
+106537~St Peter's Catholic High School~WN5~8NU~s~Wigan~Voluntary aided school~11~16~Wigan~359/4614
+106538~St Mary's Catholic High School~M29~7EE~s~Manchester~Voluntary aided school~11~18~Wigan~359/4615
+106540~St Edmund Arrowsmith Catholic High School, Ashton-in-Makerfield~WN4~9PF~s~Wigan~Voluntary aided school~11~16~Wigan~359/4805
+106543~Hope School~WN3~6SP~X~Wigan~Community special school~2~19~Wigan~359/7002
+106557~Burton Road Primary School~S71~2AA~p~Barnsley~Community school~3~11~Barnsley~370/2009
+106564~Shawlands Primary School~S70~6JL~p~Barnsley~Community school~3~11~Barnsley~370/2024
+106579~Lacewood Primary School~S63~8DA~p~Rotherham~Community school~3~11~Barnsley~370/2057
+106582~Keresforth Primary School~S75~3NU~p~Barnsley~Community school~3~11~Barnsley~370/2066
+106584~Oxspring Primary School~S36~8YW~p~Sheffield~Community school~4~11~Barnsley~370/2075
+106586~Millhouse Primary School~S36~9LN~p~Sheffield~Community school~4~11~Barnsley~370/2077
+106587~Springvale Primary School~S36~6HJ~p~Barnsley~Community school~3~11~Barnsley~370/2078
+106588~Thurlstone Primary School~S36~9RD~p~Sheffield~Community school~4~11~Barnsley~370/2079
+106602~Silkstone Primary School~S75~4LR~p~Barnsley~Community school~4~11~Barnsley~370/2107
+106603~Gawber Primary School~S75~2RJ~p~Barnsley~Community school~5~11~Barnsley~370/2109
+106611~Joseph Locke Primary School~S70~6JL~p~Barnsley~Community school~3~11~Barnsley~370/2123
+106620~Birkwood Primary School~S72~8HG~p~Barnsley~Community school~3~11~Barnsley~370/2132
+106621~Cherry Dale Primary School~S72~8AA~p~Barnsley~Community school~3~11~Barnsley~370/2133
+106626~Thurgoland Church of England (Voluntary Controlled) Primary School~S35~7AL~p~Sheffield~Voluntary controlled school~4~11~Barnsley~370/3004
+106627~Cawthorne Church of England Voluntary Controlled Primary School~S75~4HB~p~Barnsley~Voluntary controlled school~5~11~Barnsley~370/3007
+106629~Brierley Church of England Voluntary Controlled Primary School~S72~9EJ~p~Barnsley~Voluntary controlled school~3~11~Barnsley~370/3011
+106632~Holy Rood Catholic Primary School~S70~6JL~p~Barnsley~Voluntary aided school~3~11~Barnsley~370/3304
+106637~Tankersley St Peter's CofE (Aided) Primary School~S75~3DA~p~Barnsley~Voluntary aided school~3~11~Barnsley~370/3313
+106653~Penistone Grammar School~S36~7BX~s~Sheffield~Community school~11~18~Barnsley~370/4027
+106666~The Levett School~DN5~7SB~A~Doncaster~Pupil referral unit~5~16~Doncaster~371/1103
+106676~Arksey Primary School~DN5~0TE~p~Doncaster~Community school~4~11~Doncaster~371/2063
+106677~Toll Bar Primary School~DN5~0QR~p~Doncaster~Community school~3~11~Doncaster~371/2067
+106703~Scawsby Saltersgate Infant School~DN5~8NQ~p~Doncaster~Community school~3~7~Doncaster~371/2121
+106707~Sprotbrough Orchard Infant School~DN5~7RN~p~Doncaster~Community school~3~7~Doncaster~371/2129
+106718~Stainforth Kirton Lane Primary School~DN7~5BG~p~Doncaster~Community school~3~11~Doncaster~371/2148
+106722~Copley Junior School~DN5~7SD~p~Doncaster~Community school~7~11~Doncaster~371/2157
+106725~Tickhill Estfeld Primary School~DN11~9JA~p~Doncaster~Community school~4~11~Doncaster~371/2161
+106726~Windhill Primary School~S64~0PQ~p~Mexborough~Community school~2~11~Doncaster~371/2163
+106728~Park Primary School~DN2~4JP~p~Doncaster~Community school~3~11~Doncaster~371/2165
+106737~Bawtry Mayflower Primary School~DN10~6PU~p~Doncaster~Community school~3~11~Doncaster~371/2175
+106746~Hayfield Lane Primary School~DN9~3NB~p~Doncaster~Community school~3~11~Doncaster~371/2184
+106747~Scawthorpe Sunnyfields Primary School~DN5~9EW~p~Doncaster~Community school~3~11~Doncaster~371/2185
+106750~Thorne King Edward Primary School~DN8~4BY~p~Doncaster~Community school~3~11~Doncaster~371/2188
+106751~Bentley New Village Primary School~DN5~0NU~p~Doncaster~Community school~3~11~Doncaster~371/2190
+106756~Warmsworth Primary School~DN4~9RG~p~Doncaster~Community school~3~11~Doncaster~371/2195
+106762~St Francis Xavier Catholic Primary School~DN4~0JN~p~Doncaster~Voluntary aided school~3~11~Doncaster~371/3302
+106767~Branton St Wilfrid's Church of England Primary School~DN3~3NB~p~Doncaster~Voluntary aided school~4~11~Doncaster~371/3312
+106769~St Joseph and St Teresa's Catholic Primary School~DN6~7QN~p~Doncaster~Voluntary aided school~3~11~Doncaster~371/3314
+106770~Our Lady of Perpetual Help Catholic Primary School~DN5~0RP~p~Doncaster~Voluntary aided school~3~11~Doncaster~371/3315
+106773~St Mary's Catholic Primary School, Edlington~DN12~1DL~p~Doncaster~Voluntary aided school~3~11~Doncaster~371/3318
+106777~Tickhill St Mary's Church of England Primary and Nursery School~DN11~9LZ~p~Doncaster~Voluntary aided school~3~11~Doncaster~371/3323
+106826~Arnold Nursery School~S65~2LY~n~Rotherham~Local authority nursery school~2~5~Rotherham~372/1000
+106827~Rawmarsh Nursery School~S62~6AD~n~Rotherham~Local authority nursery school~2~5~Rotherham~372/1001
+106828~Aughton Early Years Centre~S26~3XH~n~Sheffield~Local authority nursery school~2~5~Rotherham~372/1002
+106833~Badsley Primary School~S65~2QS~p~Rotherham~Community school~4~11~Rotherham~372/2004
+106834~Blackburn Primary School~S61~2BU~p~Rotherham~Community school~5~11~Rotherham~372/2005
+106835~Broom Valley Community School~S60~2QU~p~Rotherham~Community school~3~11~Rotherham~372/2006
+106845~Kimberworth Community Primary School~S61~1HE~p~Rotherham~Community school~2~11~Rotherham~372/2022
+106849~Thornhill Primary School~S61~1TD~p~Rotherham~Community school~3~11~Rotherham~372/2029
+106851~Herringthorpe Infant School~S65~2JW~p~Rotherham~Community school~3~7~Rotherham~372/2034
+106858~Sitwell Nursery & Infant School~S60~3LA~p~Rotherham~Community school~3~7~Rotherham~372/2042
+106859~Aston Fence Junior and Infant School~S13~9ZD~p~Sheffield~Community school~4~11~Rotherham~372/2050
+106875~Rawmarsh Rosehill Junior School~S62~5QH~p~Rotherham~Community school~7~11~Rotherham~372/2070
+106876~Rawmarsh Ryecroft Infant School~S62~5QW~p~Rotherham~Community school~5~7~Rotherham~372/2071
+106883~Wales Primary School~S26~5QG~p~Sheffield~Community school~4~11~Rotherham~372/2081
+106895~Bramley Sunnyside Infant School~S66~3QW~p~Rotherham~Community school~3~7~Rotherham~372/2094
+106907~Todwick Primary School~S26~1HJ~p~Sheffield~Community school~4~11~Rotherham~372/2106
+106910~Rawmarsh Thorogate Junior and Infant School~S62~7HS~p~Rotherham~Community school~4~11~Rotherham~372/2110
+106942~Our Lady and St Joseph's Catholic Primary School~S63~7HG~p~Rotherham~Voluntary aided school~3~11~Rotherham~372/3337
+106944~St Joseph's Catholic Primary School~S62~6JY~p~Rotherham~Voluntary aided school~5~11~Rotherham~372/3339
+106973~Broomhall Nursery School~S10~2DN~n~Sheffield~Local authority nursery school~3~5~Sheffield~373/1000
+106975~Grace Owen Nursery School~S2~5QD~n~Sheffield~Local authority nursery school~2~5~Sheffield~373/1002
+106987~Brightside Nursery Infant School~S9~1AS~p~Sheffield~Community school~3~7~Sheffield~373/2014
+106988~Carter Knowle Junior School~S7~2DY~p~Sheffield~Community school~7~11~Sheffield~373/2023
+106996~Intake Primary School~S12~2AR~p~Sheffield~Foundation school~5~11~Sheffield~373/2063
+106997~Lowfield Community Primary School~S2~4NJ~p~Sheffield~Community school~5~11~Sheffield~373/2070
+106998~Lydgate Junior School~S10~5DP~p~Sheffield~Community school~7~11~Sheffield~373/2071
+106999~Lydgate Infant School~S10~5FQ~p~Sheffield~Community school~5~7~Sheffield~373/2072

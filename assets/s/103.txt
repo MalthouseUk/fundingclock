@@ -1,0 +1,339 @@
+103005~Stanley Park Junior School~SM5~3JL~p~Carshalton~Foundation school~7~11~Sutton~319/5201
+103009~The John Fisher School~CR8~3YP~s~Purley~Voluntary aided school~11~18~Sutton~319/5402
+103013~St Philomena's Catholic High School for Girls~SM5~3PS~s~Carshalton~Voluntary aided school~11~18~Sutton~319/5406
+103025~Sherwood Foundation School~SM6~7NP~X~Wallington~Foundation special school~2~19~Sutton~319/7002
+103027~Low Hall Nursery School~E17~8BE~n~London~Local authority nursery school~2~5~Waltham Forest~320/1000
+103028~Church Hill Nursery School~E17~9SB~n~London~Local authority nursery school~2~5~Waltham Forest~320/1002
+103030~Acacia Nursery~E11~3HF~n~London~Local authority nursery school~2~5~Waltham Forest~320/1004
+103032~Chase Lane Primary School~E4~8LA~p~London~Community school~3~11~Waltham Forest~320/2001
+103036~Whitehall Primary School~E4~6ES~p~London~Community school~3~11~Waltham Forest~320/2006
+103044~Downsell Primary School~E15~2BS~p~London~Community school~2~11~Waltham Forest~320/2017
+103048~Newport School~E10~6PJ~p~London~Community school~3~11~Waltham Forest~320/2023
+103052~Chapel End Infant School and Early Years Centre~E17~4LN~p~London~Community school~2~7~Waltham Forest~320/2028
+103053~Edinburgh Primary School~E17~8QR~p~London~Community school~4~11~Waltham Forest~320/2030
+103054~Greenleaf Primary School~E17~6QW~p~London~Community school~3~11~Waltham Forest~320/2031
+103059~Handsworth Primary School~E4~9PJ~p~London~Community school~4~11~Waltham Forest~320/2045
+103060~Thorpe Hall Primary School~E17~4DP~p~London~Community school~3~11~Waltham Forest~320/2049
+103061~The Winns Primary School~E17~5ET~p~London~Community school~3~11~Waltham Forest~320/2050
+103069~Oakhill Primary School~IG8~9PY~p~Woodford Green~Community school~4~11~Waltham Forest~320/2062
+103070~Henry Maynard Primary School~E17~9JE~p~London~Community school~3~11~Waltham Forest~320/2064
+103072~South Grove Primary School~E17~8PW~p~London~Community school~3~11~Waltham Forest~320/2066
+103073~Dawlish Primary School~E10~6NN~p~London~Community school~4~11~Waltham Forest~320/2067
+103074~Gwyn Jones Primary School~E11~1EU~p~London~Community school~3~11~Waltham Forest~320/2069
+103075~George Tomlinson Primary School~E11~4QN~p~London~Community school~3~11~Waltham Forest~320/2072
+103077~Mission Grove Primary School~E17~7EJ~p~London~Community school~3~11~Waltham Forest~320/2074
+103078~Coppermill Primary School~E17~6PB~p~London~Community school~3~11~Waltham Forest~320/2075
+103079~Stoneydown Park School~E17~6JY~p~London~Community school~3~11~Waltham Forest~320/2076
+103080~Buxton School~E11~3NN~b~London~Foundation school~3~16~Waltham Forest~320/4000
+103081~Parkside Primary School~E4~6RE~p~Chingford~Community school~3~11~Waltham Forest~320/2078
+103082~The Jenny Hammond Primary School~E11~3JH~p~London~Community school~4~11~Waltham Forest~320/2079
+103084~Chingford CofE Primary School~E4~7EY~p~London~Voluntary controlled school~4~11~Waltham Forest~320/3001
+103085~St Mary's Catholic Primary School~E4~7BJ~p~London~Voluntary aided school~4~11~Waltham Forest~320/3300
+103086~St Joseph's Catholic Junior School~E10~5DX~p~London~Voluntary aided school~7~11~Waltham Forest~320/3301
+103088~St Patrick's Catholic Primary School~E17~7DP~p~London~Voluntary aided school~3~11~Waltham Forest~320/5200
+103090~St Joseph's Catholic Infant School~E10~7BL~p~London~Voluntary aided school~2~7~Waltham Forest~320/3305
+103094~Frederick Bremer School~E17~4EY~s~London~Community school~11~16~Waltham Forest~320/4060
+103097~Heathcote School & Science College~E4~6ES~s~London~Community school~11~18~Waltham Forest~320/4063
+103100~Willowfield School~E17~6ND~s~London~Community school~11~16~Waltham Forest~320/4066
+103101~Leytonstone School~E11~1JD~s~London~Community school~11~16~Waltham Forest~320/4069
+103103~Walthamstow School for Girls~E17~9RZ~s~London~Community school~11~16~Waltham Forest~320/4072
+103105~Kelmscott School~E17~8DN~s~London~Community school~11~16~Waltham Forest~320/4075
+103106~Holy Family Catholic School~E17~3EA~s~London~Voluntary aided school~11~18~Waltham Forest~320/4603
+103120~Bordesley Green East Nursery School~B33~8QB~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1001
+103121~Brearley Nursery School~B19~3XJ~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1002
+103122~Garretts Green Nursery School~B26~2JL~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1006
+103123~Perry Beeches Nursery School~B42~2PX~n~Birmingham~Local authority nursery school~3~5~Birmingham~330/1008
+103124~St Thomas Centre Nursery School~B15~2AF~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1009
+103125~Highfield Nursery School~B8~3QF~n~Birmingham~Local authority nursery school~0~5~Birmingham~330/1010
+103126~Marsh Hill Nursery School~B23~7HG~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1012
+103127~West Heath Nursery School~B31~3HB~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1014
+103128~Goodway Nursery School~B44~8RL~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1015
+103129~Kings Norton Nursery School~B38~8SY~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1016
+103130~Allens Croft Nursery School~B14~6RP~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1017
+103131~Rubery Nursery School~B45~9PB~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1018
+103132~Washwood Heath Nursery School~B8~2SY~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1019
+103133~Weoley Castle Nursery School~B29~5QD~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1020
+103134~Highters Heath Nursery School~B14~4BH~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1021
+103135~Gracelands Nursery School~B11~1ED~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1022
+103136~Jakeman Nursery School~B12~9NX~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1023
+103137~Lillian De Lissa Nursery School~B5~7LX~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1024
+103138~Bloomsbury Nursery School~B7~5BX~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1025
+103139~Featherstone Nursery School~B23~6AU~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1026
+103140~Adderley Nursery School~B8~1HN~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1027
+103141~Newtown Nursery School~B19~2NS~n~Birmingham~Local authority nursery school~0~5~Birmingham~330/1028
+103142~Shenley Fields Nursery School~B31~1BU~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1038
+103144~Castle Vale Nursery School~B35~6DU~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1048
+103145~Osborne Nursery School~B23~6UB~n~Birmingham~Local authority nursery school~2~4~Birmingham~330/1049
+103146~City of Birmingham School~B11~4LX~A~Birmingham~Pupil referral unit~5~16~Birmingham~330/1100
+103150~Edith Cadbury Nursery School~B29~5LB~n~Birmingham~Local authority nursery school~2~5~Birmingham~330/1802
+103157~Shaw Hill Primary School~B8~3AN~p~Birmingham~Community school~3~11~Birmingham~330/2008
+103159~Adderley Primary School~B8~1DZ~p~Birmingham~Community school~4~11~Birmingham~330/2010
+103162~Barford Primary School~B16~0EF~p~Birmingham~Community school~3~11~Birmingham~330/2014
+103163~Beeches Primary School~B42~2PY~p~Birmingham~Community school~4~11~Birmingham~330/2016
+103172~Bordesley Green Primary School~B9~5XX~p~Birmingham~Community school~3~11~Birmingham~330/2030
+103178~Cherry Orchard Primary School~B20~2LB~p~Birmingham~Community school~3~11~Birmingham~330/2040
+103188~Colmore Junior School~B14~6AJ~p~Birmingham~Community school~7~11~Birmingham~330/2053
+103189~Colmore Infant and Nursery School~B14~6AJ~p~Birmingham~Community school~3~7~Birmingham~330/2054
+103190~Cotteridge Primary School~B30~2HT~p~Birmingham~Community school~3~11~Birmingham~330/2055
+103192~Anderton Park Primary School~B12~8BL~p~Birmingham~Community school~3~11~Birmingham~330/2062
+103193~Regents Park Community Primary School~B10~0NJ~p~Birmingham~Community school~3~11~Birmingham~330/2063
+103200~George Dixon Primary School~B17~8LE~p~Birmingham~Community school~4~11~Birmingham~330/2079
+103201~Gilbertstone Primary School~B26~1EH~p~Birmingham~Community school~3~11~Birmingham~330/2081
+103205~Grendon Primary School~B14~4RB~p~Birmingham~Community school~4~11~Birmingham~330/2087
+103208~Gunter Primary School~B24~0RU~p~Birmingham~Community school~4~11~Birmingham~330/2091
+103209~Hall Green Junior School~B28~9AJ~p~Birmingham~Community school~7~11~Birmingham~330/2092
+103210~Hall Green Infant School~B28~0AR~p~Birmingham~Community school~3~7~Birmingham~330/2093
+103214~Hawthorn Primary School~B44~8QR~p~Birmingham~Community school~3~11~Birmingham~330/2099
+103217~Ward End Primary School~B8~2RA~p~Birmingham~Community school~3~11~Birmingham~330/2108
+103221~Kingsland Primary School (NC)~B44~9NA~p~Birmingham~Community school~3~11~Birmingham~330/2115
+103227~Lozells Junior and Infant School and Nursery~B19~2EP~p~Birmingham~Community school~3~11~Birmingham~330/2127
+103228~Lyndon Green Junior School~B26~1LU~p~Birmingham~Community school~7~11~Birmingham~330/2128
+103229~Lyndon Green Infant School~B26~1LZ~p~Birmingham~Community school~5~7~Birmingham~330/2129
+103233~Marsh Hill Primary School~B23~7HY~p~Birmingham~Community school~4~11~Birmingham~330/2133
+103237~Nelson Primary School~B1~2PJ~p~Birmingham~Community school~3~11~Birmingham~330/2142
+103241~Park Hill Primary School~B13~8BB~p~Birmingham~Community school~4~11~Birmingham~330/2150
+103243~Allens Croft Primary School~B14~6RP~p~Birmingham~Community school~4~11~Birmingham~330/2153
+103246~Raddlebarn Primary School~B29~7TD~p~Birmingham~Community school~4~11~Birmingham~330/2157
+103247~Redhill Primary School~B25~8HQ~p~Birmingham~Community school~4~11~Birmingham~330/2159
+103248~Rednal Hill Junior School~B45~8QY~p~Birmingham~Community school~7~11~Birmingham~330/2160
+103249~Rednal Hill Infant School~B45~8QY~p~Birmingham~Community school~3~7~Birmingham~330/2161
+103252~Severne Junior Infant and Nursery School~B27~7HR~p~Birmingham~Community school~3~11~Birmingham~330/2169
+103255~Sladefield Infant School~B8~2TJ~p~Birmingham~Community school~4~7~Birmingham~330/2174
+103256~Somerville Primary (NC) School~B10~9EN~p~Birmingham~Community school~3~11~Birmingham~330/2176
+103257~Stanville Primary School~B26~3YN~p~Birmingham~Community school~3~11~Birmingham~330/2178
+103261~St Benedict's Primary School~B10~9DP~p~Birmingham~Community school~4~11~Birmingham~330/2183
+103262~Stechford Primary School~B33~8SJ~p~Birmingham~Community school~4~11~Birmingham~330/2184
+103263~Colebourne Primary School~B34~6BJ~p~Birmingham~Community school~3~11~Birmingham~330/2185
+103265~Ladypool Primary School~B11~1QT~p~Birmingham~Community school~3~11~Birmingham~330/2189
+103266~Sundridge Primary School~B44~9NY~p~Birmingham~Community school~4~11~Birmingham~330/2190
+103268~Thornton Primary School~B8~2LQ~p~Birmingham~Community school~7~11~Birmingham~330/2192
+103279~World's End Junior School~B32~2SA~p~Birmingham~Community school~7~11~Birmingham~330/2225
+103281~Yardley Wood Community Primary School~B14~4ER~p~Birmingham~Community school~3~11~Birmingham~330/2227
+103289~Bellfield Primary School (NC)~B31~1PT~p~Birmingham~Community school~3~11~Birmingham~330/2239
+103295~Welsh House Farm Community School and Special Needs Resources Base~B32~2NG~p~Birmingham~Community school~3~11~Birmingham~330/2245
+103298~Chilcote Primary School~B28~0PB~p~Birmingham~Community school~3~11~Birmingham~330/2251
+103300~Blakesley Hall Primary School~B33~8TH~p~Birmingham~Community school~4~11~Birmingham~330/2254
+103310~Woodgate Primary School~B32~3PN~p~Birmingham~Community school~4~11~Birmingham~330/2278
+103315~Cofton Primary School~B31~4ST~p~Birmingham~Foundation school~4~11~Birmingham~330/2289
+103317~William Murdoch Primary School~B21~9NT~p~Birmingham~Community school~3~11~Birmingham~330/2293
+103318~Featherstone Primary School~B23~6PR~p~Birmingham~Community school~4~11~Birmingham~330/2294
+103320~Glenmead Primary School~B44~8UQ~p~Birmingham~Community school~4~11~Birmingham~330/2296
+103324~Arden Primary School~B11~4SF~p~Birmingham~Community school~3~11~Birmingham~330/2300
+103326~Water Mill Primary School~B29~6TS~p~Birmingham~Community school~4~11~Birmingham~330/2306
+103328~Welford Primary School~B20~2BL~p~Birmingham~Community school~3~11~Birmingham~330/2308
+103332~Chad Vale Primary School~B15~3JU~p~Birmingham~Community school~4~11~Birmingham~330/2312
+103337~World's End Infant and Nursery School~B32~2SA~p~Birmingham~Community school~3~7~Birmingham~330/2317
+103339~Kitwell Primary School~B32~4DL~p~Birmingham~Community school~4~11~Birmingham~330/2321
+103341~Boldmere Junior School~B73~5SD~p~Sutton Coldfield~Community school~7~11~Birmingham~330/2401
+103342~Boldmere Infant School and Nursery~B73~5SD~p~Sutton Coldfield~Community school~3~7~Birmingham~330/2402
+103345~Minworth Junior and Infant School~B76~9BU~p~SUTTON COLDFIELD~Community school~4~11~Birmingham~330/2406
+103349~Wylde Green Primary School~B73~5JL~p~Sutton Coldfield~Community school~4~11~Birmingham~330/2412
+103351~Moor Hall Primary School~B75~6RE~p~Sutton Coldfield~Foundation school~5~11~Birmingham~330/2416
+103353~Maney Hill Primary School~B72~1JU~p~Sutton Coldfield~Community school~4~11~Birmingham~330/2420
+103356~Penns Primary School~B72~1BS~p~Sutton Coldfield~Community school~5~11~Birmingham~330/2425
+103368~Kingsthorne Primary School~B44~0BX~p~Birmingham~Community school~3~11~Birmingham~330/2441
+103372~Woodcock Hill Primary School~B31~1BS~p~Birmingham~Community school~4~11~Birmingham~330/2445
+103381~Elms Farm Community Primary School~B33~0PJ~p~Birmingham~Community school~3~11~Birmingham~330/2454
+103383~Bells Farm Primary School~B14~5QP~p~Birmingham~Community school~4~11~Birmingham~330/2456
+103384~Nelson Mandela School~B12~8EH~p~Birmingham~Community school~3~11~Birmingham~330/2457
+103388~Little Sutton Primary School~B75~5NL~p~Sutton Coldfield~Foundation school~4~11~Birmingham~330/2462
+103390~Coppice Primary School~B75~6TJ~p~Sutton Coldfield~Foundation school~5~11~Birmingham~330/2464
+103391~Calshot Primary School~B42~2BY~p~Birmingham~Community school~3~11~Birmingham~330/2465
+103392~Grove School~B21~9HB~p~Birmingham~Community school~3~11~Birmingham~330/2466
+103395~New Hall Primary School~B75~7NQ~p~Sutton Coldfield~Community school~4~11~Birmingham~330/2469
+103397~Christ Church CofE Controlled Primary School and Nursery~B11~1LF~p~Birmingham~Voluntary controlled school~3~11~Birmingham~330/3002
+103398~Moseley Church of England Primary School~B13~9EH~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3003
+103401~St James Church of England Primary School, Handsworth~B21~8NH~p~Birmingham~Voluntary controlled school~4~11~Birmingham~330/3010
+103404~St Matthew's CofE Primary School~B7~4JR~p~Birmingham~Voluntary controlled school~4~11~Birmingham~330/3016
+103406~St Saviour's C of E Primary School~B8~1JB~p~Birmingham~Voluntary controlled school~4~11~Birmingham~330/3019
+103410~St Mary's Church of England Primary School~B29~6NU~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3025
+103421~Holy Family Catholic Primary School~B10~0HT~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3317
+103423~Christ The King Catholic Primary School~B44~0QN~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3319
+103424~Corpus Christi Catholic Primary School~B33~8BL~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3320
+103425~English Martyrs' Catholic Primary School~B11~3JW~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3321
+103430~Our Lady of Lourdes Catholic Primary School~B13~0EU~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3328
+103433~St Catherine of Siena Catholic Primary School~B15~2AY~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3331
+103434~St Anne's Catholic Primary School~B12~0ER~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3335
+103438~St Mary's Catholic Primary School~B17~0DN~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3344
+103439~St Patrick and St Edmund's Catholic Primary School~B18~7QW~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3346
+103443~Our Lady and St Rose of Lima Catholic Primary School~B29~5DY~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3351
+103444~King David Primary School~B13~8EY~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3352
+103445~Bournville Village Primary~B30~1JY~p~Birmingham~Voluntary aided school~5~11~Birmingham~330/3353
+103447~St Edward's Catholic Primary School~B29~7PN~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3355
+103453~St Margaret Mary RC Junior and Infant School~B23~7AB~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3361
+103455~St Dunstan's Catholic Primary School~B14~7LP~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3363
+103458~St Gerard's Catholic Primary School~B35~6LB~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3367
+103460~St Bernadette's Catholic Primary School~B25~8QL~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3372
+103462~St Bernard's Catholic Primary School~B13~9QE~p~Birmingham~Voluntary aided school~5~11~Birmingham~330/3375
+103463~St Jude's Catholic Primary School~B14~5PD~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3377
+103466~St Alban's Catholic Primary School~B14~5AL~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3381
+103467~St Martin de Porres Catholic Primary School~B13~9DN~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3382
+103470~St Cuthbert's RC Junior and Infant (NC) School~B8~2PS~p~Birmingham~Voluntary aided school~3~11~Birmingham~330/3386
+103478~SS John and Monica Catholic Primary School~B13~8DW~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3410
+103479~Holly Hill Methodist CofE Infant School~B45~0EU~p~Birmingham~Voluntary aided school~3~7~Birmingham~330/3411
+103483~Hodge Hill Girls' School~B36~8EY~s~Birmingham~Community school~11~16~Birmingham~330/4015
+103486~Kings Heath Secondary School~B13~0QP~s~Birmingham~Community school~11~16~Birmingham~330/4063
+103493~Bordesley Green Girls' School & Sixth Form~B9~4TR~s~Birmingham~Community school~11~18~Birmingham~330/4115
+103497~Queensbridge School~B13~8QB~s~Birmingham~Foundation school~11~16~Birmingham~330/4173
+103498~Selly Park Girls' School~B29~7PH~s~Birmingham~Community school~11~16~Birmingham~330/4177
+103501~Wheelers Lane Technology College~B13~0SF~s~Birmingham~Community school~11~16~Birmingham~330/4193
+103503~Hodge Hill College~B36~8HB~s~Birmingham~Community school~11~16~Birmingham~330/4201
+103509~Holte School~B19~2EP~s~Birmingham~Community school~11~18~Birmingham~330/4223
+103519~Moseley School and Sixth Form~B13~9UU~s~Birmingham~Foundation school~11~18~Birmingham~330/4245
+103531~St Paul's School for Girls~B16~9SL~s~Birmingham~Voluntary aided school~11~18~Birmingham~330/4606
+103534~St John Wall Catholic School~B21~8HH~s~Birmingham~Voluntary aided school~11~16~Birmingham~330/4625
+103539~Cardinal Wiseman Catholic School~B44~9SR~s~Birmingham~Voluntary aided school~11~16~Birmingham~330/4801
+103543~Walmley Junior School~B76~1JB~p~Sutton Coldfield~Foundation school~7~11~Birmingham~330/5202
+103544~Walmley Infant School~B76~1JB~p~Sutton Coldfield~Foundation school~3~7~Birmingham~330/5203
+103560~Bishop Challoner Catholic College~B14~7EG~s~Birmingham~Voluntary aided school~11~18~Birmingham~330/5413
+103563~Colmers School and Sixth Form College~B45~9NY~s~Birmingham~Foundation school~11~19~Birmingham~330/5416
+103598~Prenton Primary School~CH43~0RQ~p~Prenton~Community school~4~11~Wirral~344/3374
+103600~Hamilton School~B21~8AH~X~Birmingham~Foundation special school~4~15~Birmingham~330/7006
+103601~Victoria School~B31~1LD~X~Birmingham~Community special school~2~19~Birmingham~330/7009
+103603~Longwill A Primary School for Deaf Children~B31~1LD~X~Birmingham~Foundation special school~2~12~Birmingham~330/7012
+103605~Uffculme School~B13~8QG~X~Birmingham~Community special school~4~19~Birmingham~330/7014
+103606~Baskerville School~B17~9TS~X~Birmingham~Foundation special school~11~19~Birmingham~330/7016
+103611~Braidwood School for the Deaf~B36~8AF~X~Birmingham~Foundation special school~11~19~Birmingham~330/7030
+103613~Selly Oak Trust School~B29~6HZ~X~Birmingham~Foundation special school~11~19~Birmingham~330/7033
+103614~Priestley Smith School~B42~2PY~X~Birmingham~Community special school~2~19~Birmingham~330/7034
+103615~The Dame Ellen Pinsent School~B13~0RW~x~Birmingham~Foundation special school~5~11~Birmingham~330/7035
+103622~The Pines Special School~B23~7EY~X~Birmingham~Foundation special school~3~16~Birmingham~330/7045
+103623~Springfield House Community Special School~B93~0AJ~x~Solihull~Community special school~4~11~Birmingham~330/7047
+103625~Fox Hollies School~B13~8QB~X~Birmingham~Foundation special school~11~19~Birmingham~330/7050
+103626~Cherry Oak School~B29~6PB~x~Birmingham~Community special school~3~11~Birmingham~330/7051
+103630~Langley School~B75~6TJ~x~Sutton Coldfield~Foundation special school~4~11~Birmingham~330/7060
+103632~Lindsworth School~B30~3QA~X~Birmingham~Community special school~8~16~Birmingham~330/7062
+103633~Hillfields Nursery School~CV1~5GR~n~Coventry~Local authority nursery school~2~5~Coventry~331/1007
+103639~Hollyfast Primary School~CV6~2AH~p~Coventry~Community school~2~11~Coventry~331/2008
+103641~Earlsdon Primary School~CV5~6FZ~p~Coventry~Community school~4~11~Coventry~331/2013
+103642~Edgewick Community Primary School~CV6~5GP~p~Coventry~Community school~3~11~Coventry~331/2015
+103643~Gosford Park Primary School~CV1~2SF~p~Coventry~Community school~3~11~Coventry~331/2021
+103648~Longford Park Primary School~CV6~7AT~p~Coventry~Community school~3~11~Coventry~331/2150
+103652~St Christopher Primary School~CV5~9JG~p~Coventry~Community school~3~11~Coventry~331/2054
+103655~Whitley Abbey Primary School~CV3~4DE~p~Coventry~Community school~3~11~Coventry~331/2068
+103656~Allesley Hall Primary School~CV5~9NG~p~Coventry~Community school~4~11~Coventry~331/2076
+103658~Ernesford Grange Primary School~CV3~2HN~p~Coventry~Community school~2~11~Coventry~331/2078
+103662~Allesley Primary School~CV5~9FY~p~Coventry~Community school~3~11~Coventry~331/2084
+103663~Grangehurst Primary School~CV6~6JN~p~Coventry~Community school~4~11~Coventry~331/2091
+103664~Grange Farm Primary School~CV3~6NF~p~Coventry~Community school~4~11~Coventry~331/2092
+103665~Eastern Green Junior School~CV5~7EG~p~Coventry~Community school~7~11~Coventry~331/2095
+103666~Park Hill Primary School~CV5~7LR~p~Coventry~Community school~3~11~Coventry~331/2101
+103667~Cannon Park Primary School~CV4~7PS~p~Coventry~Community school~4~11~Coventry~331/2107
+103671~Sowe Valley Primary School~CV3~2QX~p~Coventry~Community school~4~11~Coventry~331/2118
+103672~Broad Heath Community Primary School~CV6~5DP~p~Coventry~Community school~3~11~Coventry~331/2149
+103673~Joseph Cash Primary School~CV6~3FS~p~Coventry~Community school~2~11~Coventry~331/2121
+103674~Whoberley Hall Primary School~CV5~8AJ~p~Coventry~Community school~3~11~Coventry~331/2122
+103676~Holbrook Primary School~CV6~6FR~p~Coventry~Community school~3~11~Coventry~331/2125
+103679~Stoke Primary School~CV2~4LF~p~Coventry~Community school~3~11~Coventry~331/2129
+103680~Coundon Primary School~CV6~1FQ~p~Coventry~Community school~3~11~Coventry~331/2130
+103681~Aldermoor Farm Primary School~CV3~1DP~p~Coventry~Community school~3~11~Coventry~331/2131
+103682~Ravensdale Primary School~CV2~5GQ~p~Coventry~Community school~2~11~Coventry~331/2132
+103684~Stoke Heath Primary School~CV2~4PR~p~Coventry~Community school~2~11~Coventry~331/2152
+103685~Whitmore Park Primary School~CV6~2HG~p~Coventry~Community school~3~11~Coventry~331/2135
+103686~Stivichall Primary School~CV3~6PY~p~Coventry~Community school~4~11~Coventry~331/2136
+103690~John Gulson Primary School~CV1~4HB~p~Coventry~Community school~3~11~Coventry~331/2140
+103691~Manor Park Primary School~CV3~5EZ~p~Coventry~Community school~3~11~Coventry~331/2141
+103692~Templars Primary School~CV4~9DA~p~Coventry~Community school~3~11~Coventry~331/2142
+103696~Wyken Croft Primary School~CV2~3AA~p~Coventry~Community school~2~11~Coventry~331/2146
+103697~Moseley Primary School~CV6~1AB~p~Coventry~Community school~2~11~Coventry~331/2147
+103698~John Shelton Community Primary School~CV6~4JP~p~Coventry~Community school~2~11~Coventry~331/2151
+103702~All Saints Church of England Primary School~CV1~2AF~p~Coventry~Voluntary controlled school~3~11~Coventry~331/3008
+103703~St Andrew's Church of England Infant School~CV5~7BX~p~Coventry~Voluntary controlled school~4~7~Coventry~331/3009
+103711~St Osburg's Catholic Primary School~CV1~4AP~p~Coventry~Voluntary aided school~3~11~Coventry~331/3406
+103712~Our Lady of the Assumption Catholic Primary School~CV4~9LB~p~Coventry~Voluntary aided school~3~11~Coventry~331/3408
+103719~St Anne's Catholic Primary School~CV3~3AD~p~Coventry~Voluntary aided school~3~11~Coventry~331/3418
+103724~All Souls' Catholic Primary School~CV5~8ED~p~Coventry~Voluntary aided school~3~11~Coventry~331/3433
+103726~Holy Family Catholic Primary School~CV6~2GU~p~Coventry~Voluntary aided school~3~11~Coventry~331/3435
+103760~Sherbourne Fields School~CV6~1PR~X~Coventry~Community special school~5~19~Coventry~331/7009
+103763~Tiverton School~CV3~4DE~x~Coventry~Community special school~3~11~Coventry~331/7017
+103766~Netherton Park Nursery School~DY2~9QF~n~Dudley~Local authority nursery school~2~4~Dudley~332/1000
+103776~Brierley Hill Primary School~DY5~2TD~p~Brierley Hill~Community school~3~11~Dudley~332/2023
+103777~Brockmoor Primary School~DY5~3UZ~p~Brierley Hill~Community school~3~11~Dudley~332/2024
+103778~Brook Primary School~DY8~5YN~p~Stourbridge~Community school~3~11~Dudley~332/2029
+103779~Maidensbridge Primary School~DY6~0HX~p~Kingswinford~Community school~2~11~Dudley~332/2035
+103780~Mount Pleasant Primary School~DY5~2YN~p~Brierley Hill~Community school~3~11~Dudley~332/2036
+103781~Dawley Brook Primary School~DY6~9BP~p~Kingswinford~Community school~3~11~Dudley~332/2043
+103784~Red Hall Primary School~DY3~2PA~p~Dudley~Community school~3~11~Dudley~332/2052
+103790~Crestwood Park Primary School~DY6~8RP~p~Kingswinford~Community school~5~11~Dudley~332/2072
+103791~Peters Hill Primary School~DY5~2QH~p~Brierley Hill~Community school~3~11~Dudley~332/2075
+103792~Blanford Mere Primary School~DY6~7EA~p~Kingswinford~Community school~4~11~Dudley~332/2077
+103800~Wollescote Primary School~DY9~8YA~p~Stourbridge~Community school~3~11~Dudley~332/2111
+103801~Caslon Primary Community School~B63~2ES~p~Halesowen~Community school~2~11~Dudley~332/2112
+103805~The Ridge Primary School~DY8~3NF~p~Stourbridge~Community school~3~11~Dudley~332/2122
+103806~Amblecote Primary School~DY8~4DQ~p~Stourbridge~Community school~3~11~Dudley~332/2123
+103807~Hurst Green Primary School~B62~9NZ~p~Halesowen~Community school~5~11~Dudley~332/2124
+103810~Cotwall End Primary School~DY3~3YG~p~Dudley~Community school~5~11~Dudley~332/2130
+103813~Russells Hall Primary School~DY1~2NX~p~Dudley~Community school~4~11~Dudley~332/2136
+103814~Howley Grange Primary School~B62~0HS~p~Halesowen~Community school~4~11~Dudley~332/2137
+103818~Ashwood Park Primary School~DY8~5DJ~p~Stourbridge~Community school~3~11~Dudley~332/2141
+103819~Bromley Hills Primary School~DY6~8LW~p~Kingswinford~Community school~4~11~Dudley~332/2142
+103821~Roberts Primary School~DY3~2AZ~p~Dudley~Community school~3~11~Dudley~332/2144
+103823~Wrens Nest Primary School~DY1~3NX~p~Dudley~Community school~2~11~Dudley~332/2146
+103827~Straits Primary School~DY3~3EE~p~Dudley~Community school~5~11~Dudley~332/2150
+103828~Belle Vue Primary School~DY8~5BZ~p~Stourbridge~Community school~3~11~Dudley~332/2151
+103829~Dingle Community Primary School~DY6~8PF~p~Kingswinford~Community school~5~11~Dudley~332/2152
+103830~Quarry Bank Primary School~DY5~2AD~p~Brierley Hill~Community school~3~11~Dudley~332/2153
+103832~Glynne Primary School~DY6~9TH~p~Kingswinford~Community school~3~11~Dudley~332/2155
+103836~St Mark's CofE Primary School~DY5~4DZ~p~Brierley Hill~Voluntary controlled school~3~11~Dudley~332/3008
+103839~Oldswinford C of E Primary School~DY8~2JQ~p~Stourbridge~Voluntary controlled school~4~11~Dudley~332/3050
+103840~St Margaret's At Hasbury CofE Primary School~B63~4QD~p~Halesowen~Voluntary controlled school~4~11~Dudley~332/3052
+103846~Cradley CofE Primary School~B63~2UL~p~Halesowen~Voluntary aided school~4~11~Dudley~332/3350
+103847~Halesowen CofE Primary School~B63~3BB~p~Halesowen~Voluntary aided school~4~11~Dudley~332/3352
+103850~Our Lady and St Kenelm RC School~B63~4AR~p~Halesowen~Voluntary aided school~4~11~Dudley~332/3357
+103851~St James's CofE Primary School~DY8~4RU~p~Stourbridge~Voluntary aided school~4~11~Dudley~332/3358
+103854~Summerhill School~DY6~9XE~s~Kingswinford~Community school~11~16~Dudley~332/4020
+103855~The Dormston School~DY3~1SN~s~Dudley~Community school~11~16~Dudley~332/4023
+103869~Alder Coppice Primary School~DY3~3PS~p~Dudley~Foundation school~4~11~Dudley~332/5200
+103870~Old Swinford Hospital~DY8~1QX~s~Stourbridge~Voluntary aided school~11~18~Dudley~332/5400
+103877~Sutton School~DY1~2DU~X~Dudley~Foundation special school~11~16~Dudley~332/7001
+103881~Halesbury School~B62~9DR~X~Halesowen~Foundation special school~4~19~Dudley~332/7005
+103882~Rosewood School~WV14~8XJ~X~Bilston~Community special school~9~16~Dudley~332/7008
+103883~Pens Meadow School~DY5~4LN~X~Pensnett~Community special school~2~19~Dudley~332/7009
+103887~Albright Education Centre~DY4~7NR~A~Tipton~Pupil referral unit~5~18~Sandwell~333/1100
+103895~Hamstead Primary School~B43~5BE~p~Birmingham~Community school~3~11~Sandwell~333/2015
+103905~Hargate Primary School~B71~1PG~p~West Bromwich~Community school~3~11~Sandwell~333/2041
+103906~Albert Pritchard Infant School~WS10~9QG~p~Wednesbury~Foundation school~3~7~Sandwell~333/2042
+103908~Moorlands Primary School~B71~2NZ~p~West Bromwich~Foundation school~5~11~Sandwell~333/2046
+103909~Old Park Primary School~WS10~9LX~p~Wednesbury~Foundation school~3~11~Sandwell~333/2047
+103910~Park Hill Primary School~WS10~0TJ~p~Wednesbury~Foundation school~3~11~Sandwell~333/2048
+103913~Wood Green Junior School~WS10~9BW~p~Wednesbury~Foundation school~7~11~Sandwell~333/2051
+103914~Burnt Tree Primary School~B69~2LN~p~Oldbury~Community school~3~11~Sandwell~333/2054
+103915~Great Bridge Primary School~DY4~7DE~p~Tipton~Community school~3~11~Sandwell~333/2056
+103919~Ocker Hill Infant School~DY4~0DS~p~Tipton~Community school~3~7~Sandwell~333/2060
+103922~Whitecrest Primary School~B43~6HQ~p~Birmingham~Community school~3~11~Sandwell~333/2070
+103923~Eaton Valley Primary School~B71~4BU~p~West Bromwich~Community school~3~11~Sandwell~333/2072
+103925~Glebefields Primary School~DY4~0SX~p~Tipton~Community school~3~11~Sandwell~333/2075
+103929~Abbey Junior School~B67~5LT~p~Smethwick~Community school~7~11~Sandwell~333/2101
+103930~Abbey Infant School~B67~5LR~p~Smethwick~Community school~3~7~Sandwell~333/2102
+103932~Annie Lennard Primary School~B67~6LE~p~Smethwick~Community school~3~11~Sandwell~333/2104
+103933~Bearwood Primary School~B66~4HB~p~Smethwick~Community school~3~11~Sandwell~333/2105
+103934~Bleakhouse Primary School~B68~9DS~p~Oldbury~Community school~4~11~Sandwell~333/2108
+103936~Brickhouse Primary School~B65~8HS~p~Rowley Regis~Foundation school~3~11~Sandwell~333/2112
+103937~Cape Primary School~B66~4SH~p~Smethwick~Community school~3~11~Sandwell~333/2113
+103941~Crocketts Community Primary School~B67~7DW~p~Smethwick~Community school~2~11~Sandwell~333/2123
+103945~Grace Mary Primary School~B69~1LD~p~Oldbury~Community school~2~11~Sandwell~333/2127
+103946~Highfields Primary School~B65~0DA~p~Rowley Regis~Community school~5~11~Sandwell~333/2128
+103950~Oakham Primary School~B69~1SG~p~Oldbury~Community school~3~11~Sandwell~333/2136
+103952~Old Hill Primary School~B64~6DR~p~Cradley Heath~Foundation school~3~11~Sandwell~333/2138
+103953~Perryfields Primary School~B68~0QY~p~Oldbury~Community school~4~11~Sandwell~333/2140
+103954~Reddal Hill Primary School~B64~6HT~p~Cradley Heath~Community school~3~11~Sandwell~333/2141
+103957~Temple Meadow Primary School~B64~6RH~p~Cradley Heath~Foundation school~3~11~Sandwell~333/2148
+103960~Tividale Hall Primary School~B69~1TR~p~Oldbury~Community school~3~11~Sandwell~333/2151
+103968~Lyng Primary School~B70~7SQ~p~West Bromwich~Community school~3~11~Sandwell~333/2162
+103969~Lodge Primary School~B70~8PN~p~West Bromwich~Community school~3~11~Sandwell~333/2163
+103970~Joseph Turner Primary School~DY4~0RN~p~Tipton~Community school~3~11~Sandwell~333/2164
+103972~Grove Vale Primary School~B43~6AL~p~Birmingham~Community school~3~11~Sandwell~333/2166
+103974~Yew Tree Primary School~WS5~4DX~p~Walsall~Community school~3~11~Sandwell~333/2169
+103976~Brandhall Primary School~B68~0SH~p~Oldbury~Community school~3~11~Sandwell~333/2171
+103977~Hall Green Primary School~B71~2JQ~p~West Bromwich~Community school~3~11~Sandwell~333/2172
+103978~Langley Primary School~B69~4QB~p~Oldbury~Community school~3~11~Sandwell~333/2173
+103979~Ryders Green Primary School~B70~9UJ~p~West Bromwich~Community school~3~11~Sandwell~333/2174
+103981~Blackheath Primary School~B65~9NF~p~Rowley Regis~Community school~3~11~Sandwell~333/2176
+103982~Ferndale Primary School~B43~5QF~p~Birmingham~Community school~3~11~Sandwell~333/2177
+103983~Causeway Green Primary School~B68~8LX~p~Oldbury~Community school~3~11~Sandwell~333/2178
+103984~Rood End Primary School~B68~8SQ~p~Oldbury~Community school~3~11~Sandwell~333/2179
+103986~Holy Trinity CofE Primary School~B70~6NF~p~West Bromwich~Voluntary controlled school~3~11~Sandwell~333/3002
+103987~St Martin's CofE Primary School~DY4~7PG~p~Tipton~Voluntary controlled school~4~11~Sandwell~333/3003
+103989~St Mary Magdalene CofE Voluntary Controlled Primary School~B71~1RP~p~West Bromwich~Voluntary controlled school~3~11~Sandwell~333/3005
+103990~All Saints CofE Primary School~B71~1QN~p~West Bromwich~Voluntary aided school~3~11~Sandwell~333/3301
+103995~St Margaret's CofE Primary School~B43~7AP~p~Birmingham~Voluntary aided school~3~11~Sandwell~333/3307

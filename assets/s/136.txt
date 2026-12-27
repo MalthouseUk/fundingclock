@@ -1,0 +1,667 @@
+136008~Queensgate Foundation Primary~PO32~6PA~p~East Cowes~Foundation school~4~11~Isle of Wight~921/2043
+136013~The Bay Church of England School~PO36~9BA~b~Sandown~Voluntary controlled school~4~16~Isle of Wight~921/2044
+136016~All Saints' Academy, Cheltenham~GL51~0WH~s~Cheltenham~Academy sponsor led~11~19~Gloucestershire~916/6905
+136027~Oasis Academy Oldham~OL8~4JZ~s~Oldham~Academy sponsor led~11~16~Oldham~353/6905
+136028~Dagenham Park CofE School~RM10~9QH~s~Dagenham~Voluntary controlled school~11~19~Barking and Dagenham~301/4704
+136032~E-ACT North Birmingham Academy~B44~0HF~s~Birmingham~Academy sponsor led~11~19~Birmingham~330/6909
+136035~Children's Support Service~SS11~7JZ~A~Wickford~Pupil referral unit~5~16~Essex~881/1120
+136042~Maltby Academy~S66~8AB~s~Rotherham~Academy sponsor led~11~19~Rotherham~372/6905
+136044~St George's Academy~NG34~7PP~s~Sleaford~Academy sponsor led~11~18~Lincolnshire~925/6909
+136056~Millfields Church of England (Controlled) Primary School~CH62~9EB~p~Wirral~Voluntary controlled school~3~11~Wirral~344/3375
+136058~St Peter and St Paul CofE Primary School~DN16~3FX~p~Scunthorpe~Foundation school~4~11~North Lincolnshire~813/2181
+136061~Outwoods Primary School~CV9~1EH~p~Atherstone~Community school~3~11~Warwickshire~937/2083
+136062~Holy Family Catholic Primary School~L8~6QB~p~Liverpool~Voluntary aided school~3~11~Liverpool~341/2176
+136066~Watermore Primary School~BS36~2LE~p~Frampton Cotterell~Community school~4~11~South Gloucestershire~803/2011
+136074~Coopers Edge School~GL3~4DY~p~Brockworth~Foundation school~4~11~Gloucestershire~916/2185
+136076~River View Community Primary School~M7~1QZ~p~Salford~Community school~3~11~Salford~355/2041
+136078~Barncroft Primary School~PO9~3HN~p~Havant~Community school~2~11~Hampshire~850/2107
+136079~Willow Tree Primary School~M6~5TJ~p~Salford~Community school~3~11~Salford~355/2042
+136080~Holy Family VA RC Primary School~M6~5WX~p~Salford~Voluntary aided school~3~11~Salford~355/2043
+136085~Bedford Academy~MK42~9TR~s~Bedford~Academy sponsor led~11~18~Bedford~822/6905
+136087~St Vincent's Catholic Primary School~WA15~8EY~p~Altrincham~Voluntary aided school~4~11~Trafford~358/3332
+136090~Drapers' Academy~RM3~9XR~s~Romford~Academy sponsor led~11~18~Havering~311/6905
+136091~The Phoenix Collegiate~B71~2BX~s~West Bromwich~Foundation school~11~18~Sandwell~333/4028
+136094~Trinity Academy Halifax~HX2~9TZ~s~Halifax~Academy sponsor led~11~16~Calderdale~381/6905
+136102~Co-op Academy Stoke-On-Trent~ST6~4LD~s~Stoke-on-Trent~Academy sponsor led~11~16~Stoke-on-Trent~861/6905
+136105~Manchester Communication Academy~M40~8NT~s~Manchester~Academy sponsor led~11~16~Manchester~352/6913
+136106~The Eastbourne Academy~BN22~9RQ~s~Eastbourne~Academy sponsor led~11~16~East Sussex~845/6905
+136107~Brompton Academy~ME7~5HT~s~Gillingham~Academy sponsor led~11~18~Medway~887/6906
+136108~The Victory Academy~ME4~5JB~s~Chatham~Academy sponsor led~11~18~Medway~887/6907
+136114~Woodlands Meed~RH15~9EY~X~Burgess Hill~Foundation special school~2~19~West Sussex~938/7013
+136115~E-ACT the Oldham Academy North~OL2~5BF~s~Oldham~Academy sponsor led~11~16~Oldham~353/6906
+136118~Kensington Primary School~L7~2QG~p~Liverpool~Community school~3~11~Liverpool~341/2242
+136119~The Academy of St Nicholas~L19~5NY~s~Liverpool~Academy sponsor led~11~19~Liverpool~341/6908
+136120~The Bishop of Winchester Academy~BH8~9PW~s~Bournemouth~Academy sponsor led~11~18~Bournemouth, Christchurch and Poole~839/6905
+136124~Holy Spirit Catholic and Church of England Primary School~CH46~2RP~p~Wirral~Voluntary aided school~2~11~Wirral~344/3363
+136125~The Bourne Academy~BH10~5HS~s~Bournemouth~Academy sponsor led~11~18~Bournemouth, Christchurch and Poole~839/6906
+136126~Sidney Stringer Academy~CV1~5LY~s~Coventry~Academy sponsor led~11~18~Coventry~331/6906
+136127~Shirebrook Academy~NG20~8QF~s~Mansfield~Academy sponsor led~11~16~Derbyshire~830/6905
+136128~Knole Academy~TN13~3LE~s~Sevenoaks~Academy sponsor led~11~19~Kent~886/6905
+136135~Kearsley Academy~BL4~8HY~s~Bolton~Academy sponsor led~11~16~Bolton~350/6907
+136136~Landau Forte Academy, Amington~B77~4FF~s~Tamworth~Academy sponsor led~11~16~Staffordshire~860/6905
+136137~Skinners' Academy~N4~1SY~s~London~Academy sponsor led~11~19~Hackney~204/6909
+136141~The Sutton Academy~WA9~5AU~s~St Helens~Academy sponsor led~11~18~St. Helens~342/6905
+136142~All Saints Church of England Academy~PL5~3NE~s~Plymouth~Academy sponsor led~11~16~Plymouth~879/6905
+136145~Ormiston Sir Stanley Matthews Academy~ST3~3JD~s~Stoke-on-Trent~Academy sponsor led~11~16~Stoke-on-Trent~861/6906
+136146~North Shore Academy~TS20~2AY~s~Stockton-on-Tees~Academy sponsor led~11~16~Stockton-on-Tees~808/6906
+136147~Lift Aylward~N18~1NB~s~London~Academy sponsor led~11~19~Enfield~308/6907
+136152~King Edward VI Sheldon Heath Academy~B26~2RZ~s~Birmingham~Academy sponsor led~11~18~Birmingham~330/6906
+136156~Havant Academy~PO9~5JD~s~Havant~Academy sponsor led~11~16~Hampshire~850/6905
+136161~The Forge Secondary Short Stay School~B98~8HF~A~Redditch~Pupil referral unit~11~16~Worcestershire~885/1121
+136163~Hebburn Lakes Primary School~NE31~2SL~p~Hebburn~Community school~3~11~South Tyneside~393/3319
+136164~Brighton Aldridge Community Academy~BN1~9PW~s~Brighton~Academy sponsor led~11~19~Brighton and Hove~846/6905
+136172~Hammersmith Academy~W12~9JD~s~London~Academy sponsor led~11~18~Hammersmith and Fulham~205/6906
+136174~Co-op Academy Manchester~M9~0WQ~s~Manchester~Academy sponsor led~11~16~Manchester~352/6914
+136177~Duke of York's Royal Military School~CT15~5EQ~s~Dover~Academy sponsor led~11~18~Kent~886/6918
+136178~Harton Primary School~NE34~6PF~p~South Shields~Community school~3~11~South Tyneside~393/3320
+136183~Sarum Academy~SP2~9HS~s~Salisbury~Academy sponsor led~11~16~Wiltshire~865/6906
+136184~The Winsford Academy~CW7~2BT~s~Winsford~Academy sponsor led~11~16~Cheshire West and Chester~896/6906
+136185~Ormiston Bolingbroke Academy~WA7~6EP~s~Runcorn~Academy sponsor led~11~19~Halton~876/6905
+136186~Ormiston Victory Academy~NR5~0PX~s~Norwich~Academy sponsor led~11~18~Norfolk~926/6907
+136187~Ormiston Venture Academy~NR31~7JJ~s~Gorleston~Academy sponsor led~11~16~Norfolk~926/6908
+136191~Heston Primary School~TW5~0QR~p~Hounslow~Community school~3~11~Hounslow~313/3944
+136192~Cleethorpes Academy~DN35~9NX~s~Cleethorpes~Academy sponsor led~11~16~North East Lincolnshire~812/6908
+136194~The Priory Ruskin Academy~NG31~8ED~s~Grantham~Academy sponsor led~11~19~Lincolnshire~925/6910
+136195~Colchester Academy~CO4~3JL~s~Colchester~Academy sponsor led~11~16~Essex~881/6911
+136197~The John Wallis Church of England Academy~TN23~3HG~b~Ashford~Academy sponsor led~0~19~Kent~886/6919
+136198~Carlton Keighley~BD20~6EB~s~Keighley~Academy sponsor led~11~16~Bradford~380/6909
+136200~Dartmouth Academy~TQ6~9HW~b~Dartmouth~Academy sponsor led~3~19~Devon~878/6905
+136201~Malcolm Arnold Academy~NN2~6JW~s~Northampton~Academy sponsor led~11~18~West Northamptonshire~941/6910
+136202~King's Lynn Academy~PE30~4QG~s~King's Lynn~Academy sponsor led~11~16~Norfolk~926/6909
+136203~The Quest Academy~CR2~8HD~s~South Croydon~Academy sponsor led~11~18~Croydon~306/6910
+136204~The Thetford Academy~IP24~1LH~s~Thetford~Academy sponsor led~11~19~Norfolk~926/6910
+136205~Leigh Academy Wilmington~DA2~7DR~s~Wilmington~Academy sponsor led~11~19~Kent~886/6920
+136208~Lift Richmond Park~SW14~8RG~s~London~Academy sponsor led~11~18~Richmond upon Thames~318/6907
+136213~Harborne Academy~B15~3JL~s~Birmingham~Academy sponsor led~11~16~Birmingham~330/6910
+136217~Skegness Academy~PE25~2QH~s~Skegness~Academy sponsor led~11~19~Lincolnshire~925/6911
+136222~Stockbridge Village Primary School~L28~1AB~p~Stockbridge Village~Community school~3~11~Knowsley~340/3365
+136223~Hodge Clough Primary School~OL1~4JX~p~Oldham~Community school~3~11~Oldham~353/3509
+136232~Rufford Primary and Nursery School~NG6~8LE~p~Bulwell~Community school~3~11~Nottingham~892/3332
+136241~Queen Emma Primary School~CB1~8QY~p~Cambridge~Foundation school~4~11~Cambridgeshire~873/3946
+136251~Goat Lees Primary School~TN24~9RR~p~Ashford~Foundation school~4~11~Kent~886/3920
+136252~Keelman's Way School~NE31~1QY~X~Hebburn~Foundation special school~2~19~South Tyneside~393/7007
+136261~Oxford Spires Academy~OX4~2AU~s~Oxford~Academy sponsor led~11~19~Oxfordshire~931/6907
+136266~Arthur Mellows Village College~PE6~7JX~s~Peterborough~Academy converter~11~18~Peterborough~874/5417
+136267~Chadwell Heath Academy~RM6~4RS~s~Romford~Academy converter~11~18~Redbridge~317/5400
+136268~Waltham Toll Bar Academy~DN36~4RZ~s~Grimsby~Academy converter~11~18~North East Lincolnshire~812/4078
+136269~St Buryan Primary School~TR19~6BB~p~Penzance~Academy converter~2~11~Cornwall~908/5201
+136270~Westlands Primary School~ME10~1XN~p~Sittingbourne~Academy converter~4~11~Kent~886/3912
+136271~Hartismere School~IP23~7BL~s~Eye~Academy converter~11~18~Suffolk~935/4036
+136272~Westcliff High School for Boys Academy~SS0~0BP~s~Westcliff-on-Sea~Academy converter~11~18~Southend-on-Sea~882/5401
+136273~Audenshaw School~M34~5NB~s~Manchester~Academy converter~11~16~Tameside~357/5400
+136274~Barnby Road Academy Primary and Nursery school~NG24~1RU~p~Newark~Academy converter~3~11~Nottinghamshire~891/2921
+136275~The Premier Academy~MK2~3AH~p~Milton Keynes~Academy converter~4~11~Milton Keynes~826/2133
+136276~Watford Grammar School for Boys~WD18~7JF~s~Watford~Academy converter~11~18~Hertfordshire~919/5401
+136277~Healing Academy~DN41~7QD~s~Grimsby~Academy converter~11~16~North East Lincolnshire~812/4084
+136278~The Fallibroome Academy~SK10~4AF~s~Macclesfield~Academy converter~11~18~Cheshire East~895/5401
+136279~Brine Leas School~CW5~7DY~s~Nantwich~Academy converter~11~18~Cheshire East~895/4220
+136280~Broadclyst Community Primary School~EX5~3JG~p~Exeter~Academy converter~2~11~Devon~878/2004
+136281~Kemnal Technology College~DA14~5AA~s~Sidcup~Academy converter~11~18~Bromley~305/5406
+136283~Heckmondwike Grammar School~WF16~0AH~s~Heckmondwike~Academy converter~11~18~Kirklees~382/5401
+136285~Seaton Academy~CA14~1NP~p~Workington~Academy converter~3~7~Cumberland~942/2130
+136286~Westlands School~ME10~1PF~s~Sittingbourne~Academy converter~11~18~Kent~886/5434
+136287~Uffculme School~EX15~3AG~s~Cullompton~Academy converter~11~16~Devon~878/5405
+136289~Watford Grammar School for Girls~WD18~0AE~s~Watford~Academy converter~11~19~Hertfordshire~919/5403
+136290~Queen Elizabeth's School, Barnet~EN5~4DQ~s~Barnet~Academy converter~11~18~Barnet~302/5401
+136291~George Spencer Academy~NG9~7EW~s~Nottingham~Academy converter~11~18~Nottinghamshire~891/5401
+136292~The Cotswold Academy~GL54~2BD~s~Cheltenham~Academy converter~11~18~Gloucestershire~916/5410
+136293~Goddard Park Community Primary School~SN3~2QN~p~Swindon~Academy converter~3~11~Swindon~866/2212
+136295~Holyrood Academy~TA20~1JL~s~Chard~Academy converter~11~18~Somerset~933/4274
+136296~Hardenhuish School~SN14~6RJ~s~Chippenham~Academy converter~11~18~Wiltshire~865/5414
+136297~Urmston Grammar Academy~M41~5UG~s~Manchester~Academy converter~11~18~Trafford~358/5405
+136298~The Charter School North Dulwich~SE24~9JH~s~London~Academy converter~11~18~Southwark~210/4318
+136299~Northampton School for Boys~NN1~5RT~s~Northampton~Academy converter~11~18~West Northamptonshire~941/5404
+136301~Brinsworth Academy~S60~5EJ~s~Rotherham~Academy converter~11~18~Rotherham~372/4024
+136302~The Canterbury Academy~CT2~8QA~s~Canterbury~Academy converter~11~19~Kent~886/5421
+136303~Park Hall Infant Academy~WS5~3HF~p~Walsall~Academy converter~3~7~Walsall~335/5200
+136304~Orchards Academy~BR8~7TE~s~Swanley~Academy converter~11~18~Kent~886/4031
+136305~Highsted Grammar School~ME10~4PT~s~Sittingbourne~Academy converter~11~18~Kent~886/4080
+136306~Sir Thomas Rich's School~GL2~0LF~s~Gloucester~Academy converter~11~18~Gloucestershire~916/4001
+136307~Highdown School and Sixth Form Centre~RG4~8LR~s~Reading~Academy converter~11~18~Reading~870/4020
+136308~Ashmole Academy~N14~5RJ~s~London~Academy converter~11~18~Barnet~302/5406
+136309~Kingsdale Foundation School~SE21~8SQ~s~London~Academy converter~11~19~Southwark~210/4265
+136310~Tudor Grange Academy, Solihull~B91~3PD~s~Solihull~Academy converter~11~18~Solihull~334/4014
+136311~Somervale Secondary School~BA3~2JD~s~Radstock~Academy converter~11~18~Bath and North East Somerset~800/4133
+136312~Trenance Learning Academy~TR7~2LU~p~Newquay~Academy converter~4~7~Cornwall~908/2409
+136313~The Rochester Grammar School~ME1~3BY~s~Rochester~Academy converter~11~18~Medway~887/5445
+136315~Queen Elizabeth's Grammar Alford - A Selective Academy~LN13~9HY~s~Alford~Academy converter~11~18~Lincolnshire~925/5401
+136316~Forest Academy~IP27~0FP~p~Brandon~Academy converter~3~11~Suffolk~935/2003
+136318~Sandy Hill Academy~PL25~3AT~p~St Austell~Academy converter~3~11~Cornwall~908/2448
+136319~Denbigh High School~LU3~1HE~s~Luton~Academy converter~11~16~Luton~821/4104
+136320~St Patricks Church of England Primary Academy~B94~6DE~p~Solihull~Academy converter~3~11~Solihull~334/3313
+136321~Torquay Boys' Grammar School~TQ2~7EL~s~Torquay~Academy converter~11~18~Torbay~880/5401
+136322~Samuel Ward Academy~CB9~0LD~s~Haverhill~Academy converter~11~18~Suffolk~935/4102
+136323~John Taylor High School~DE13~8AZ~s~Burton-on-Trent~Academy converter~11~18~Staffordshire~860/4061
+136324~Fulston Manor School~ME10~4EG~s~Sittingbourne~Academy converter~11~18~Kent~886/5414
+136325~R A Butler Infant School~CB11~3DG~p~Saffron Walden~Academy converter~5~7~Essex~881/5263
+136326~Green Lane Primary Academy~LS25~2JX~p~Leeds~Academy converter~3~11~Leeds~383/2396
+136327~Kingsmead School~EN1~1YQ~s~Enfield~Academy converter~11~18~Enfield~308/4015
+136328~R A Butler Junior School~CB11~3DG~p~Saffron Walden~Academy converter~7~11~Essex~881/5264
+136329~Guru Nanak Sikh Academy~UB4~0LT~b~Hayes~Academy converter~4~18~Hillingdon~312/4654
+136331~Wales High School~S26~5QQ~s~Sheffield~Academy converter~11~18~Rotherham~372/4025
+136332~Crosshall Infant School~PE19~7GG~p~St Neots~Academy converter~3~7~Cambridgeshire~873/5203
+136333~Arden~B93~0PT~s~Solihull~Academy converter~11~18~Solihull~334/4017
+136334~Beths Grammar School~DA5~1NE~s~Bexley~Academy converter~11~18~Bexley~303/5403
+136335~Norton Hill Academy~BA3~4AD~s~Radstock~Academy converter~11~18~Bath and North East Somerset~800/4128
+136336~Ivybridge Community College~PL21~0JA~s~Ivybridge~Academy converter~11~18~Devon~878/4184
+136337~Fort Pitt Grammar School~ME4~6TJ~s~Chatham~Academy converter~11~18~Medway~887/4069
+136338~Cleves School~KT13~9TS~p~Weybridge~Academy converter~7~11~Surrey~936/5221
+136339~Crosshall Junior School~PE19~7GG~p~St Neots~Academy converter~7~11~Cambridgeshire~873/5204
+136340~Sandbach High School and Sixth Form College~CW11~3NT~s~Sandbach~Academy converter~11~18~Cheshire East~895/4123
+136341~Lampton Academy~TW3~4EP~s~Hounslow~Academy converter~11~18~Hounslow~313/4027
+136342~King Harold Business & Enterprise Academy~EN9~1LF~s~Waltham Abbey~Academy converter~11~16~Essex~881/5415
+136343~Garforth Academy~LS25~1LJ~s~Leeds~Academy converter~11~18~Leeds~383/4112
+136344~The Canterbury Primary School~CT2~8PT~p~Canterbury~Academy converter~4~11~Kent~886/2654
+136345~Lark Rise Academy~LU6~3PT~p~Dunstable~Academy converter~3~11~Central Bedfordshire~823/2217
+136347~John Henry Newman Catholic College~B37~5GA~s~Birmingham~Academy sponsor led~11~18~Solihull~334/4661
+136348~Gosforth Junior High Academy~NE3~1EE~s~Newcastle-upon-Tyne~Academy converter~9~13~Newcastle upon Tyne~391/4303
+136349~Leigh Academy Tonbridge~TN9~2PH~s~Tonbridge~Academy converter~11~18~Kent~886/5455
+136350~Caistor Grammar School~LN7~6QJ~s~Market Rasen~Academy converter~11~18~Lincolnshire~925/5406
+136351~Meopham Community Academy~DA13~0JW~p~Gravesend~Academy converter~2~11~Kent~886/2656
+136352~Gosforth Academy~NE3~2JH~s~Newcastle-upon-Tyne~Academy converter~13~18~Newcastle upon Tyne~391/4429
+136353~Pate's Grammar School~GL51~0HG~s~Cheltenham~Academy converter~11~18~Gloucestershire~916/5403
+136354~Bourne Abbey Church of England Primary Academy~PE10~9EP~p~Bourne~Academy converter~2~11~Lincolnshire~925/3510
+136355~Darrick Wood School~BR6~8ER~s~Orpington~Academy converter~11~18~Bromley~305/5418
+136356~Martham Academy and Nursery~NR29~4PR~p~Great Yarmouth~Academy converter~2~11~Norfolk~926/2006
+136357~Queen Elizabeth School~LA6~2HJ~s~~Academy converter~11~18~Westmorland and Furness~943/5411
+136358~Branston Community Academy~LN4~1LH~s~Lincoln~Academy converter~11~18~Lincolnshire~925/5418
+136359~Dartford Grammar School~DA1~2HW~s~Dartford~Academy converter~11~18~Kent~886/5406
+136361~Redhill Academy~NG5~8GX~s~Nottingham~Academy converter~11~18~Nottinghamshire~891/4084
+136362~Roger Ascham Primary School~E17~5HU~p~London~Academy converter~3~11~Waltham Forest~320/2040
+136364~Yardley Primary School~E4~7PH~p~London~Academy converter~3~11~Waltham Forest~320/2007
+136365~Hambleton Primary Academy~FY6~9BZ~p~Poulton-le-Fylde~Academy converter~2~11~Lancashire~888/2040
+136366~Colyton Grammar School~EX24~6HN~s~Colyton~Academy converter~11~18~Devon~878/5400
+136367~Kingsbridge Academy~TQ7~1PL~s~Kingsbridge~Academy converter~11~18~Devon~878/4110
+136368~Parkstone Grammar School~BH17~7EP~s~Poole~Academy converter~11~18~Bournemouth, Christchurch and Poole~839/5403
+136369~Bexley Grammar School~DA16~2BL~s~Welling~Academy converter~11~18~Bexley~303/4000
+136374~Wigmore Primary School~HR6~9UN~p~Leominster~Academy converter~2~11~Herefordshire~884/2159
+136375~The Greetland Academy~HX4~8JB~p~Halifax~Academy converter~4~11~Calderdale~381/2049
+136376~Park Road Academy Primary School~WA14~5AP~p~Altrincham~Academy converter~4~11~Trafford~358/2005
+136377~Wellington School~WA15~7RH~s~Altrincham~Academy converter~11~18~Trafford~358/5400
+136378~Wellacre Technology Academy~M41~6AP~s~Manchester~Academy converter~11~16~Trafford~358/4016
+136379~Highworth Grammar School~TN24~8UD~s~Ashford~Academy converter~11~18~Kent~886/4092
+136380~Oreston Community Academy~PL9~7JY~p~Plymouth~Academy converter~3~11~Plymouth~879/2693
+136381~Lancaster Girls' Grammar School~LA1~1SF~s~Lancaster~Academy converter~11~18~Lancashire~888/5402
+136382~Chatham & Clarendon Grammar School~CT11~7PS~s~Ramsgate~Academy converter~11~18~Kent~886/5462
+136383~Bodmin College~PL31~1DD~s~Bodmin~Academy converter~11~18~Cornwall~908/4154
+136384~Newquay Junior Academy~TR7~2NL~p~Newquay~Academy converter~7~11~Cornwall~908/2406
+136386~Whitburn Church of England Academy~SR6~7EF~s~Sunderland~Academy converter~11~18~South Tyneside~393/4605
+136388~Churston Ferrers Grammar School Academy~TQ5~0LN~s~Brixham~Academy converter~11~18~Torbay~880/4116
+136389~Lavington School~SN10~4EB~s~Devizes~Academy converter~11~18~Wiltshire~865/5402
+136390~Clitheroe Royal Grammar School~BB7~2DJ~s~Clitheroe~Academy converter~11~18~Lancashire~888/5403
+136391~South Wilts Grammar School~SP1~3JJ~s~Salisbury~Academy converter~11~18~Wiltshire~865/5412
+136392~The Morley Academy~LS27~0PD~s~Leeds~Academy converter~11~18~Leeds~383/4101
+136393~St Stephen's Junior School~CT2~7AD~p~Canterbury~Academy converter~7~11~Kent~886/2608
+136394~Outwood Academy City Fields~WF1~4SF~s~Wakefield~Academy converter~11~16~Wakefield~384/4009
+136395~Lever Edge Primary Academy~BL3~3HP~p~Bolton~Academy converter~1~11~Bolton~350/2018
+136396~The Broxbourne School~EN10~7FU~s~Broxbourne~Academy converter~11~18~Hertfordshire~919/4101
+136398~The King's (The Cathedral) School~PE1~2UE~b~Peterborough~Academy converter~7~18~Peterborough~874/5404
+136399~John Kyrle High School and Sixth Form Centre Academy~HR9~7ET~s~Ross-on-Wye~Academy converter~11~18~Herefordshire~884/4428
+136401~Mulberry Academy Hastings~TN35~5DN~s~Hastings~Academy sponsor led~11~16~East Sussex~845/4612
+136402~Beit Shvidler Primary School~HA8~8NX~p~Edgware~Voluntary aided school~3~11~Barnet~302/3524
+136405~Wigmore School~HR6~9UW~s~Leominster~Academy converter~11~19~Herefordshire~884/4046
+136406~Ninestiles, an Academy~B27~7QG~s~Birmingham~Academy converter~11~18~Birmingham~330/5411
+136407~Pilgrims' Cross CofE Aided Primary School~SP11~6TY~p~Andover~Voluntary aided school~4~11~Hampshire~850/3673
+136411~Birkenhead Park School~CH43~4UY~s~Birkenhead~Academy sponsor led~11~16~Wirral~344/4798
+136412~Chelmsford County High School for Girls~CM1~1RW~s~Chelmsford~Academy converter~11~18~Essex~881/5410
+136413~Hillyfield Primary Academy~E17~6ED~p~London~Academy converter~3~11~Waltham Forest~320/2018
+136414~The de Ferrers Academy~DE13~0LL~s~Burton-on-Trent~Academy converter~11~18~Staffordshire~860/4176
+136415~William Farr CofE Comprehensive School~LN2~3JB~s~Lincoln~Academy converter~11~18~Lincolnshire~925/5415
+136416~Debenham High School~IP14~6BL~s~Stowmarket~Academy converter~11~16~Suffolk~935/4504
+136417~Tonbridge Grammar School~TN9~2JR~s~Tonbridge~Academy converter~11~18~Kent~886/5443
+136418~The Compton School~N12~0QG~s~London~Academy converter~11~18~Barnet~302/4215
+136419~Dr Challoner's Grammar School~HP6~5HA~s~Amersham~Academy converter~11~18~Buckinghamshire~825/4504
+136420~Upton Court Grammar School~SL3~7PR~s~Slough~Academy converter~11~18~Slough~871/5408
+136421~Hope Academy~WA12~0AQ~s~Newton-le-Willows~Academy sponsor led~11~16~St. Helens~342/4803
+136423~Drumbeat School and ASD Service~BR1~5LE~X~London~Community special school~4~19~Lewisham~209/7183
+136431~George Carey Church of England Primary School~IG11~0FJ~p~Barking~Voluntary aided school~3~11~Barking and Dagenham~301/3507
+136439~Priorslee Academy~TF2~9RS~p~Telford~Academy converter~3~11~Telford and Wrekin~894/2181
+136440~Harper Bell Seventh-day Adventist School~B12~0EJ~p~Birmingham~Voluntary aided school~4~11~Birmingham~330/3436
+136441~The Flitch Green Academy~CM6~3GG~p~Dunmow~Academy converter~4~11~Essex~881/3832
+136442~Linton Village College~CB21~4JB~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/5416
+136443~Southend High School for Boys~SS0~0RG~s~Southend-on-Sea~Academy converter~11~18~Southend-on-Sea~882/5446
+136444~Southend High School for Girls~SS2~4UZ~s~Southend-on-Sea~Academy converter~11~18~Southend-on-Sea~882/5428
+136445~Christ the Saviour Church of England Primary School~W5~2AA~p~London~Voluntary aided school~3~11~Ealing~307/3513
+136447~The Priory Primary School~RG26~5QD~p~Tadley~Academy converter~4~11~Hampshire~850/5201
+136448~Kendrick School~RG1~5BN~s~Reading~Academy converter~11~18~Reading~870/5413
+136449~Reading School~RG1~5LW~s~Reading~Academy converter~11~18~Reading~870/5401
+136450~Platanos College~SW9~0AL~s~London~Academy converter~11~19~Lambeth~208/4322
+136451~The Academy at Shotton Hall~SR8~1AU~s~Peterlee~Academy converter~11~16~County Durham~840/4215
+136453~Ipswich Academy~IP3~0SP~s~Ipswich~Academy sponsor led~11~18~Suffolk~935/4606
+136454~Oakgrove School~MK10~9JQ~b~Milton Keynes~Academy converter~3~19~Milton Keynes~826/4703
+136455~Weald of Kent Grammar School~TN9~2JP~s~Tonbridge~Academy converter~11~18~Kent~886/4046
+136456~Rainham School for Girls~ME8~0BX~s~Gillingham~Academy converter~11~18~Medway~887/4199
+136457~Churchend Primary Academy~RG30~4HP~p~Reading~Academy converter~3~11~Reading~870/2031
+136458~Altrincham Grammar School for Boys~WA14~2RS~s~Altrincham~Academy converter~11~18~Trafford~358/5404
+136459~The Polesworth School~B78~1QT~s~Tamworth~Academy converter~11~18~Warwickshire~937/4112
+136460~St Joseph's College~ST4~5NT~s~Stoke-on-Trent~Academy converter~11~18~Stoke-on-Trent~861/5901
+136462~Ossett Academy and Sixth Form College~WF5~0DG~s~Ossett~Academy converter~11~19~Wakefield~384/4023
+136463~Comberton Village College~CB23~7DU~s~Cambridge~Academy converter~11~18~Cambridgeshire~873/5406
+136464~Orion Coopers~BR7~5PS~s~Chislehurst~Academy converter~11~18~Bromley~305/5401
+136465~Herne Bay High School~CT6~7NS~s~Herne Bay~Academy converter~11~18~Kent~886/5448
+136466~Bishop Justus CofE School~BR2~8HZ~s~Bromley~Academy converter~11~18~Bromley~305/4604
+136467~Chislehurst School for Girls~BR7~6HE~s~Chislehurst~Academy converter~11~18~Bromley~305/5408
+136468~Denbigh School~MK5~6EX~s~Milton Keynes~Academy converter~11~19~Milton Keynes~826/5410
+136469~Prince Henry's High School~WR11~4QH~s~Evesham~Academy converter~13~18~Worcestershire~885/5403
+136470~Sharnbrook Academy~MK44~1JL~s~Bedford~Academy converter~11~18~Bedford~822/5402
+136471~Lincroft Academy~MK43~7RE~s~Bedford~Academy converter~11~16~Bedford~822/5404
+136474~Balcarras School~GL53~8QF~s~Cheltenham~Academy converter~11~18~Gloucestershire~916/5408
+136479~Charles Read Academy~NG33~4NT~s~Grantham~Academy converter~11~16~Lincolnshire~925/4017
+136480~Nicholas Hawksmoor Primary School~NN12~6JA~p~Towcester~Academy converter~4~11~West Northamptonshire~941/2214
+136481~Wymondham College~NR18~9SZ~s~Wymondham~Academy converter~11~18~Norfolk~926/5400
+136482~Hockerill Anglo-European College~CM23~5HX~s~Bishop's Stortford~Academy converter~11~18~Hertfordshire~919/5427
+136483~Oldfield School~BA1~9AB~s~Bath~Academy converter~11~18~Bath and North East Somerset~800/5401
+136484~The Royal Grammar School, High Wycombe~HP13~6QT~s~High Wycombe~Academy converter~11~18~Buckinghamshire~825/5404
+136486~Town End Academy~SR5~4NX~p~Sunderland~Academy converter~2~11~Sunderland~394/2081
+136487~Bexhill Academy~SR5~4PJ~p~Sunderland~Academy converter~2~11~Sunderland~394/2083
+136488~Sponne School~NN12~6DJ~s~Towcester~Academy converter~11~18~West Northamptonshire~941/4004
+136489~Guilsborough Academy~NN6~8QE~s~Northampton~Academy converter~11~18~West Northamptonshire~941/4042
+136490~Westcliff High School for Girls~SS0~0BS~s~Westcliff-on-Sea~Academy converter~11~18~Southend-on-Sea~882/5423
+136491~De Aston School~LN8~3RF~s~Market Rasen~Academy converter~11~18~Lincolnshire~925/4514
+136492~Bradworthy Primary Academy~EX22~7RT~p~Holsworthy~Academy converter~5~11~Devon~878/2213
+136493~Teignmouth Primary School~TQ14~9BB~p~Teignmouth~Academy converter~3~11~Devon~878/3774
+136494~Teign School~TQ12~3JG~s~Newton Abbot~Academy converter~11~18~Devon~878/5402
+136495~Teignmouth Community School, Exeter Road~TQ14~9HZ~s~Teignmouth~Academy converter~11~18~Devon~878/4120
+136496~Devonport High School for Boys~PL1~5QP~s~Plymouth~Academy converter~11~18~Plymouth~879/5406
+136497~Harrogate Grammar School~HG2~0DZ~s~Harrogate~Academy converter~11~18~North Yorkshire~815/4200
+136498~Sale Grammar School~M33~3NH~s~Sale~Academy converter~11~18~Trafford~358/4029
+136499~Amherst School~TN13~2AX~p~Sevenoaks~Academy converter~7~11~Kent~886/2141
+136500~Bishop Wordsworth's Church of England Grammar School~SP1~2ED~s~Salisbury~Academy converter~11~18~Wiltshire~865/5413
+136501~Sir Roger Manwood's School~CT13~9JX~s~Sandwich~Academy converter~11~18~Kent~886/5428
+136502~North Huddersfield Trust School~HD2~1DJ~s~Huddersfield~Foundation school~11~16~Kirklees~382/4801
+136505~The Ecclesbourne School~DE56~4GS~s~Belper~Academy converter~11~18~Derbyshire~830/5401
+136506~Torquay Girls' Grammar School~TQ2~7DY~s~Torquay~Academy converter~11~18~Torbay~880/4114
+136511~Whitechapel Church of England Primary School~BD19~6HR~p~Cleckheaton~Voluntary controlled school~4~11~Kirklees~382/3412
+136512~Whitley Park Primary and Nursery School~RG2~7RB~p~Reading~Community school~2~11~Reading~870/3361
+136515~Springwood High School~PE30~4AW~s~King's Lynn~Academy converter~11~18~Norfolk~926/4081
+136516~Newport Girls' High School Academy~TF10~7HL~s~Newport~Academy converter~11~18~Telford and Wrekin~894/4364
+136517~Ravens Wood School~BR2~8HP~s~Bromley~Academy converter~11~19~Bromley~305/5403
+136518~Mottram St Andrew Primary Academy~SK10~4QL~p~Macclesfield~Academy converter~3~11~Cheshire East~895/5201
+136519~Haydon School~HA5~2LX~s~Pinner~Academy converter~11~18~Hillingdon~312/5401
+136521~Langley Grammar School~SL3~7QS~s~Langley~Academy converter~11~18~Slough~871/5405
+136522~Cranford Community College~TW5~9PD~s~Hounslow~Academy converter~11~18~Hounslow~313/4029
+136523~Bodriggy Academy~TR27~4DR~p~Hayle~Academy converter~3~11~Cornwall~908/2229
+136524~Camborne Science and International Academy~TR14~7PP~s~Camborne~Academy converter~11~18~Cornwall~908/4158
+136525~Hurworth School~DL2~2JG~s~Darlington~Academy converter~11~16~Darlington~841/4221
+136526~The Queen Katherine School~LA9~6PJ~s~Kendal~Academy converter~11~19~Westmorland and Furness~943/5404
+136527~Cirencester Deer Park School~GL7~1XB~s~Cirencester~Academy converter~11~16~Gloucestershire~916/5420
+136528~Hillside Primary School~GL4~6HE~p~Gloucester~Academy converter~2~11~Gloucestershire~916/5200
+136530~Catmose College~LE15~6RP~s~Oakham~Academy converter~11~16~Rutland~857/5406
+136531~Weydon School~GU9~8UG~s~Farnham~Academy converter~11~16~Surrey~936/4151
+136532~Ashperton Primary Academy~HR8~2SE~p~Ledbury~Academy converter~4~11~Herefordshire~884/2005
+136533~Newquay Tretherras~TR7~3BH~s~Newquay~Academy converter~11~18~Cornwall~908/4165
+136534~Glyn School~KT17~1NB~s~Epsom~Academy converter~11~18~Surrey~936/5404
+136536~Holly Meadows School~PE32~1BW~p~King's Lynn~Community school~5~11~Norfolk~926/3433
+136538~Trinity Church of England School, Belvedere~DA17~6HT~s~Belvedere~Academy converter~11~18~Bexley~303/4603
+136539~Eaton Bray Academy~LU6~2DT~p~Dunstable~Academy converter~2~11~Central Bedfordshire~823/2042
+136540~Orion Ravensbourne~BR2~9EH~s~Bromley~Academy converter~11~18~Bromley~305/5413
+136542~Hartwell Primary School~NN7~2HL~p~Northampton~Academy converter~4~11~West Northamptonshire~941/3035
+136543~The Bishops' Blue Coat Church of England High School~CH3~5XF~s~Chester~Academy converter~11~18~Cheshire West and Chester~896/4623
+136544~Manor Church of England Academy~YO26~6PA~s~York~Academy converter~11~16~York~816/4602
+136545~Charles Darwin School~TN16~3AU~s~Westerham~Academy converter~11~18~Bromley~305/5409
+136547~Trinity Academy Whitehill~HX2~9RL~p~Halifax~Academy converter~2~11~Calderdale~381/2031
+136548~Brookfield Community School~S40~3NS~s~Chesterfield~Academy converter~11~18~Derbyshire~830/4196
+136549~Belgrave St Bartholomew's Academy~ST3~4TP~p~Stoke-on-Trent~Academy converter~3~11~Stoke-on-Trent~861/2001
+136551~Newstead Wood School~BR6~9SA~s~Orpington~Academy converter~11~18~Bromley~305/5405
+136552~Goldington Academy~MK41~9BX~s~Bedford~Academy converter~11~16~Bedford~822/4000
+136553~Delamere CofE Primary Academy~CW6~0ST~p~Tarporley~Academy converter~4~11~Cheshire West and Chester~896/3128
+136554~Dame Alice Owen's School~EN6~2DU~s~Potters Bar~Academy converter~11~18~Hertfordshire~919/5407
+136555~Debden Park High School~IG10~2BQ~s~Loughton~Academy converter~11~18~Essex~881/4001
+136556~Plympton Academy~PL7~2RS~s~Plymouth~Academy converter~11~18~Plymouth~879/4178
+136557~Hele's School~PL7~4LT~s~Plymouth~Academy converter~11~18~Plymouth~879/4179
+136558~Coombe Dean School~PL9~8ES~s~Plymouth~Academy converter~11~18~Plymouth~879/4181
+136559~Redborne Upper School and Community College~MK45~2NU~s~Bedford~Academy converter~13~18~Central Bedfordshire~823/4003
+136560~Woodland Middle School Academy~MK45~1NP~s~Bedford~Academy converter~9~13~Central Bedfordshire~823/4117
+136561~Ashburton Primary School~TQ13~7DW~p~Newton Abbot~Academy converter~4~11~Devon~878/2401
+136562~Buckfastleigh Primary School~TQ11~0DD~p~Buckfastleigh~Academy converter~4~11~Devon~878/2409
+136563~Widecombe-in-the-Moor Primary~TQ13~7TB~p~Newton Abbot~Academy converter~4~11~Devon~878/2463
+136564~Whitehorse Manor Infant School~CR7~8SB~p~Thornton Heath~Academy converter~3~7~Croydon~306/2048
+136565~Whitehorse Manor Junior School~CR7~8SB~p~Thornton Heath~Academy converter~7~11~Croydon~306/2047
+136566~Ecclesbourne Primary School~CR7~7FA~p~Thornton Heath~Academy converter~3~11~Croydon~306/3419
+136567~Penair School~TR1~1TN~s~Truro~Academy converter~11~16~Cornwall~908/4166
+136568~Plymstock School~PL9~9AZ~s~Plymouth~Academy converter~11~18~Plymouth~879/4180
+136569~South Dartmoor Community College~TQ13~7EW~s~Ashburton~Academy converter~11~18~Devon~878/4108
+136570~Queen Elizabeth's Grammar School~ME13~7BQ~s~Faversham~Academy converter~11~18~Kent~886/5449
+136571~Hartsdown Academy~CT9~5RE~s~Margate~Academy converter~11~18~Kent~886/4172
+136572~The Roseland Academy~TR2~5SE~s~Truro~Academy converter~11~16~Cornwall~908/4162
+136573~Penrice Academy~PL25~3NR~s~St Austell~Academy converter~11~16~Cornwall~908/4156
+136574~Corfe Hills School~BH18~9BG~s~Broadstone~Academy converter~13~18~Bournemouth, Christchurch and Poole~839/5410
+136575~Saltash Community School~PL12~4AY~s~Saltash~Academy converter~11~18~Cornwall~908/4143
+136576~The Brittons Academy~RM13~7BB~s~Rainham~Academy converter~11~16~Havering~311/4003
+136577~The King John School~SS7~1RQ~s~Benfleet~Academy converter~11~18~Essex~881/5403
+136578~The Crypt School~GL2~5AE~s~Gloucester~Academy converter~11~18~Gloucestershire~916/5404
+136579~Harris Academy Benfleet~SS7~5RN~s~Benfleet~Academy converter~11~19~Essex~881/5418
+136580~Swavesey Village College~CB24~4RS~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/4007
+136581~Valley Park School~ME14~5DT~s~Maidstone~Academy converter~11~18~Kent~886/4249
+136582~Invicta Grammar School~ME14~5DS~s~Maidstone~Academy converter~11~18~Kent~886/4058
+136583~Towers School and Sixth Form Centre~TN24~9AL~s~Ashford~Academy converter~11~19~Kent~886/4196
+136584~King Ethelbert School~CT7~9BL~s~Birchington~Academy converter~11~18~Kent~886/4120
+136585~Dane Court Grammar School~CT10~2RT~s~Broadstairs~Academy converter~11~18~Kent~886/5460
+136586~Langley Park School for Boys~BR3~3BP~s~Beckenham~Academy converter~11~18~Bromley~305/5402
+136587~Ashlawn School~CV22~5ET~s~Rugby~Academy converter~11~18~Warwickshire~937/4241
+136588~Devonport High School for Girls~PL2~3DL~s~Plymouth~Academy converter~11~18~Plymouth~879/4152
+136589~Bartley Green School~B32~3QJ~s~Birmingham~Academy converter~11~16~Birmingham~330/4108
+136590~Kings Norton Girls' School~B30~1HW~s~Birmingham~Academy converter~11~18~Birmingham~330/5414
+136592~King Edward VI Lordswood School for Girls~B17~8QB~s~Birmingham~Academy converter~11~18~Birmingham~330/4060
+136593~Fairfield High School for Girls~M43~6AB~s~Manchester~Academy converter~11~16~Tameside~357/5402
+136594~Holcombe Grammar School~ME4~6JB~s~Chatham~Academy converter~11~18~Medway~887/4068
+136595~Rugby High School~CV22~7RE~s~Rugby~Academy converter~11~18~Warwickshire~937/5406
+136597~Mount Hawke Academy~TR4~8BA~p~Truro~Academy converter~4~11~Cornwall~908/2313
+136598~Trevithick Learning Academy~TR14~7RH~p~Camborne~Academy converter~2~11~Cornwall~908/2743
+136599~East Wickham Primary Academy~DA16~3BP~p~Welling~Academy converter~3~11~Bexley~303/2005
+136600~The Coopers' Company and Coborn School~RM14~3HS~s~Upminster~Academy converter~11~18~Havering~311/5402
+136601~Weare Academy First School~BS26~2JS~p~Axbridge~Academy converter~2~9~Somerset~933/3240
+136602~St Margaret's Academy~TQ1~4PA~p~Torquay~Academy converter~4~11~Torbay~880/2456
+136603~Bennett Memorial Diocesan School~TN4~9SH~s~Tunbridge Wells~Academy converter~11~18~Kent~886/5464
+136604~Brighouse High School~HD6~2NY~s~Brighouse~Academy converter~11~18~Calderdale~381/5406
+136605~William de Ferrers School~CM3~5JU~s~Chelmsford~Academy converter~11~18~Essex~881/5427
+136606~Rickmansworth School~WD3~3AQ~s~Rickmansworth~Academy converter~11~18~Hertfordshire~919/5400
+136608~The Knights Templar School~SG7~6DZ~s~Baldock~Academy converter~11~18~Hertfordshire~919/4016
+136609~Sandringham School~AL4~9NX~s~St Albans~Academy converter~11~18~Hertfordshire~919/4197
+136610~Soham Village College~CB7~5AA~s~Ely~Academy converter~11~16~Cambridgeshire~873/5415
+136611~The Corsham School~SN13~9DF~s~Corsham~Academy converter~11~18~Wiltshire~865/4066
+136612~Exmouth Community College~EX8~3AF~s~Exmouth~Academy converter~11~18~Devon~878/4012
+136613~Airedale Academy~WF10~3JU~s~Castleford~Academy converter~11~18~Wakefield~384/4026
+136614~Pool Academy~TR15~3PZ~s~Redruth~Academy converter~11~16~Cornwall~908/4163
+136615~The Tiffin Girls' School~KT2~5PL~s~Kingston upon Thames~Academy converter~11~18~Kingston upon Thames~314/4010
+136616~Wood Green Academy~WS10~9QU~s~Wednesbury~Academy converter~11~18~Sandwell~333/4024
+136617~Archbishop Holgate's School, A Church of England Academy~YO10~5ZA~s~York~Academy converter~11~18~York~816/4500
+136618~Windsor High School and Sixth Form~B63~4BB~s~Halesowen~Academy converter~11~18~Dudley~332/5404
+136619~Ryders Hayes School~WS3~4HX~p~Walsall~Academy converter~2~11~Walsall~335/2224
+136620~Shire Oak Academy~WS9~9PA~s~Walsall~Academy converter~11~18~Walsall~335/5402
+136621~Wilson's School~SM6~9JW~s~Wallington~Academy converter~11~18~Sutton~319/5400
+136622~Alcester Grammar School~B49~5ED~s~Alcester~Academy converter~11~18~Warwickshire~937/5407
+136623~Chosen Hill School~GL3~2PL~s~Gloucester~Academy converter~11~18~Gloucestershire~916/5412
+136624~Walton Academy~NG31~7JR~s~Grantham~Academy converter~11~18~Lincolnshire~925/4019
+136625~Davenant Foundation School~IG10~2LD~s~Loughton~Academy converter~11~18~Essex~881/5426
+136626~Stoke Damerel Community College~PL3~4BD~s~Plymouth~Academy converter~11~18~Plymouth~879/4190
+136628~The West Bridgford School~NG2~7FA~s~Nottingham~Academy converter~11~18~Nottinghamshire~891/4328
+136629~Uppingham Community College~LE15~9TJ~s~Uppingham~Academy converter~11~16~Rutland~857/5404
+136630~Corsham Primary School~SN13~9YW~p~Corsham~Academy converter~4~11~Wiltshire~865/2028
+136631~Swakeleys School for Girls~UB10~0EJ~s~Uxbridge~Academy converter~11~18~Hillingdon~312/5410
+136632~Sheldon School~SN14~6HJ~s~Chippenham~Academy converter~11~18~Wiltshire~865/5404
+136633~Castleford Academy~WF10~4JQ~s~Castleford~Academy converter~11~16~Wakefield~384/4015
+136634~West Park School~DE21~7BT~s~Derby~Academy converter~11~16~Derby~831/5412
+136635~Yealmpton Primary School~PL8~2HF~p~Plymouth~Academy converter~4~11~Devon~878/2626
+136636~Parkside Community College~CB1~1EH~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/4027
+136637~Maiden Erlegh School~RG6~7HS~s~Reading~Academy converter~11~18~Wokingham~872/4053
+136638~Clyst Vale Community College~EX5~3AJ~s~Exeter~Academy converter~11~16~Devon~878/4009
+136639~Kingsmead Academy~TA4~2NE~s~Taunton~Academy converter~11~16~Somerset~933/4355
+136640~The Mountbatten School~SO51~5SY~s~Romsey~Academy converter~11~16~Hampshire~850/4015
+136641~Freemantle Church of England Community Academy~SO15~3BQ~p~Southampton~Academy converter~3~11~Southampton~852/3202
+136642~King Edward VI Grammar School, Chelmsford~CM1~3SX~s~Chelmsford~Academy converter~11~18~Essex~881/5411
+136643~Bohunt School~GU30~7NY~s~Liphook~Academy converter~11~18~Hampshire~850/5407
+136644~Hayes School~BR2~7DB~s~Bromley~Academy converter~11~18~Bromley~305/5407
+136645~Christleton High School~CH3~7AD~s~Chester~Academy converter~11~18~Cheshire West and Chester~896/4149
+136646~Queen Elizabeth's~EX17~3LU~s~Crediton~Academy converter~11~18~Devon~878/4003
+136647~Kennet School~RG19~4LL~s~Thatcham~Academy converter~11~18~West Berkshire~869/4042
+136648~Hayes School~TQ4~5PJ~p~Paignton~Academy converter~2~11~Torbay~880/5200
+136649~Twynham School~BH23~1JF~s~Christchurch~Academy converter~11~19~Bournemouth, Christchurch and Poole~839/4177
+136650~Coleridge Community College~CB1~3RJ~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/4031
+136651~Challney High School for Boys~LU4~9TJ~s~Luton~Academy converter~11~16~Luton~821/4102
+136652~The Arnewood School~BH25~6RS~s~New Milton~Academy converter~11~18~Hampshire~850/5402
+136653~Alderman Jacobs School~PE7~1XJ~p~Peterborough~Academy converter~3~11~Cambridgeshire~873/2087
+136654~Wildern School~SO30~4EJ~s~Southampton~Academy converter~11~16~Hampshire~850/4127
+136655~Congleton High School~CW12~4NS~s~Congleton~Academy converter~11~18~Cheshire East~895/4226
+136656~Claremont High School~HA3~0UH~s~Harrow~Academy converter~11~18~Brent~304/5400
+136657~Ringwood School Academy~BH24~1SE~s~Ringwood~Academy converter~11~18~Hampshire~850/5403
+136658~East Barnet School~EN4~8PU~s~Barnet~Academy converter~11~18~Barnet~302/4212
+136659~Shiphay Learning Academy~TQ2~7NF~p~Torquay~Academy converter~2~11~Torbay~880/2468
+136660~Queen's Park Academy~MK40~4HA~p~Bedford~Academy converter~2~11~Bedford~822/2014
+136661~Yesoiday Hatorah Boys Academy~M25~0JW~p~Manchester~Academy converter~3~11~Bury~351/5201
+136662~Sir Joseph Williamson's Mathematical School~ME1~3EL~s~Rochester~Academy converter~11~18~Medway~887/4530
+136663~Abbs Cross Academy and Arts College~RM12~4YB~s~Hornchurch~Academy converter~11~16~Havering~311/5401
+136664~Skipton Girls' High School~BD23~1QL~s~Skipton~Academy converter~11~18~North Yorkshire~815/4518
+136665~Dulwich Hamlet Junior School~SE21~7AL~p~London~Academy converter~7~11~Southwark~210/2169
+136666~Denmark Road High School~GL1~3JN~s~Gloucester~Academy converter~11~18~Gloucestershire~916/4002
+136667~South Hunsley School and Sixth Form College~HU14~3HS~s~North Ferriby~Academy converter~11~18~East Riding of Yorkshire~811/4056
+136668~Lipson Co-operative Academy~PL4~7PG~s~Plymouth~Academy converter~11~18~Plymouth~879/4187
+136669~Brampton Manor Academy~E6~3SQ~s~London~Academy converter~11~18~Newham~316/4031
+136670~Leverington Primary Academy~PE13~5DE~p~Wisbech~Academy converter~4~11~Cambridgeshire~873/2072
+136671~Kirkbie Kendal School~LA9~7EQ~s~Kendal~Academy converter~11~18~Westmorland and Furness~943/5400
+136672~The Hayfield School~DN9~3HG~s~Doncaster~Academy converter~11~16~Doncaster~371/5400
+136673~The King's School~EX11~1RA~s~Ottery St Mary~Academy converter~11~18~Devon~878/4005
+136674~The Mirfield Free Grammar~WF14~9EZ~s~Mirfield~Academy converter~11~18~Kirklees~382/4040
+136675~Rossington All Saints Academy~DN11~0BZ~s~Doncaster~Academy sponsor led~11~16~Doncaster~371/4608
+136677~Bottisham Village College~CB25~9DL~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/4002
+136680~Ormiston Horizon Academy~ST6~6JZ~s~Stoke on Trent~Academy sponsor led~11~16~Stoke-on-Trent~861/4712
+136681~Discovery Academy~ST2~0GA~s~Stoke-on-Trent~Academy sponsor led~11~16~Stoke-on-Trent~861/4714
+136684~The Buckinghamshire Primary Pupil Referral Unit~HP19~9NS~a~Aylesbury~Pupil referral unit~4~11~Buckinghamshire~825/1112
+136708~Hans Price Academy~BS23~3QP~s~Weston-super-Mare~Academy sponsor led~11~16~North Somerset~802/4145
+136709~Bullers Wood School~BR7~5LJ~s~Chislehurst~Academy converter~11~18~Bromley~305/5400
+136711~Queensmead School~HA4~0LS~s~Ruislip~Academy converter~11~18~Hillingdon~312/5403
+136712~Lowbrook Academy~SL6~3AR~p~Maidenhead~Academy converter~5~11~Windsor and Maidenhead~868/2186
+136713~Robert Bloomfield Academy~SG17~5BU~s~Shefford~Academy converter~9~13~Central Bedfordshire~823/4034
+136714~Gonville Academy~CR7~6DL~p~Thornton Heath~Academy converter~3~11~Croydon~306/2019
+136715~Thornden School~SO53~2DW~s~Eastleigh~Academy converter~11~16~Hampshire~850/4175
+136716~The Long Eaton School~NG10~3NP~s~Nottingham~Academy converter~11~18~Derbyshire~830/4052
+136717~Hodgson Academy~FY6~7EU~s~Poulton-Le-Fylde~Academy converter~11~16~Lancashire~888/4010
+136718~Aston Academy~S26~4SF~s~Sheffield~Academy converter~11~18~Rotherham~372/4021
+136719~The Burgate School and Sixth Form~SP6~1EZ~s~Fordingbridge~Academy converter~11~18~Hampshire~850/5401
+136720~Welling School~DA16~1LB~s~Welling~Academy converter~11~18~Bexley~303/4021
+136721~Bishop Creighton Academy~PE1~5DB~p~Peterborough~Academy converter~4~11~Peterborough~874/2288
+136722~Backwell School~BS48~3BX~s~Bristol~Academy converter~11~18~North Somerset~802/4129
+136723~Wycombe High School~HP11~1TB~s~High Wycombe~Academy converter~11~18~Buckinghamshire~825/4503
+136724~Fernwood School~NG8~2FT~s~Nottingham~Academy converter~11~16~Nottingham~892/4064
+136725~Cheltenham Bournside School and Sixth Form Centre~GL51~3EF~s~Cheltenham~Academy converter~11~18~Gloucestershire~916/5418
+136726~Chalfont St Peter CofE Academy~SL9~9SS~p~Gerrards Cross~Academy converter~7~11~Buckinghamshire~825/3322
+136727~Oakwood Park Grammar School~ME16~8AH~s~Maidstone~Academy converter~11~18~Kent~886/5422
+136728~Norton School~YO17~9PT~s~Malton~Academy converter~11~16~North Yorkshire~815/4152
+136729~Honywood School~CO6~1PZ~s~Colchester~Academy converter~11~16~Essex~881/4400
+136730~Shenley Brook End School~MK5~7ZT~s~Milton Keynes~Academy converter~11~19~Milton Keynes~826/4097
+136731~Ripley St Thomas Church of England Academy~LA1~4RS~s~Lancaster~Academy converter~11~18~Lancashire~888/4689
+136732~Queen Elizabeth Grammar School Penrith~CA11~7EG~s~Penrith~Academy converter~11~18~Westmorland and Furness~943/5401
+136734~Buttsbury Primary School~CM12~0QR~p~Billericay~Academy converter~4~11~Essex~881/5238
+136735~St Edward's College~L12~1LF~s~Liverpool~Academy converter~11~18~Liverpool~341/5900
+136736~South Craven School~BD20~7RL~s~Keighley~Academy converter~11~18~North Yorkshire~815/4210
+136737~Wood End Primary School~UB5~4LB~p~Northolt~Academy converter~3~11~Ealing~307/5200
+136742~Lancaster Royal Grammar School~LA1~3EF~s~Lancaster~Academy converter~11~18~Lancashire~888/5401
+136743~Manchester Secondary PRU~M21~7JJ~A~Chorlton~Pupil referral unit~11~16~Manchester~352/1105
+136745~North Durham Academy~DH9~0TW~s~Stanley~Academy sponsor led~11~16~County Durham~840/4000
+136750~West London Free School~W6~9LP~s~London~Free schools~11~18~Hammersmith and Fulham~205/4000
+136753~Lift Ryde~PO33~3LN~s~Ryde~Academy sponsor led~11~18~Isle of Wight~921/4001
+136754~Oakfield School~LE12~9DB~A~Shepshed~Pupil referral unit~5~16~Leicestershire~855/1102
+136755~Pewley Down Infant School~GU1~3PT~p~Guildford~Voluntary aided school~4~7~Surrey~936/2001
+136756~Overton Grange School~SM2~6TQ~s~Sutton~Academy converter~11~18~Sutton~319/4019
+136757~Stour Valley Community School~CO10~8PJ~s~Sudbury~Free schools~11~16~Suffolk~935/4001
+136758~West Hatch High School~IG7~5BT~s~Chigwell~Academy converter~11~18~Essex~881/5405
+136759~King's Caple Primary Academy~HR1~4TZ~p~Hereford~Academy converter~4~11~Herefordshire~884/2094
+136760~Charlestown Primary School~PL25~3PB~p~St Austell~Academy converter~4~11~Cornwall~908/2449
+136761~Lord Scudamore Primary Academy~HR4~0AS~p~Hereford~Academy converter~2~11~Herefordshire~884/2061
+136762~The Violet Way Academy~DE15~9ES~p~Burton-on-Trent~Academy converter~4~7~Staffordshire~860/2141
+136763~Highcliffe School~BH23~4QD~s~Christchurch~Academy converter~11~19~Bournemouth, Christchurch and Poole~839/5406
+136764~Winchcombe School~GL54~5LB~s~Cheltenham~Academy converter~11~16~Gloucestershire~916/5417
+136765~Sutton Primary Academy~HR1~3SZ~p~HEREFORD~Academy converter~2~11~Herefordshire~884/2154
+136766~Linslade School~LU7~2PA~s~Leighton Buzzard~Academy converter~9~13~Central Bedfordshire~823/4077
+136767~Ribston Hall High School~GL1~5LE~s~Gloucester~Academy converter~11~18~Gloucestershire~916/5400
+136768~Uxbridge High School~UB8~2PR~s~Uxbridge~Academy converter~11~18~Hillingdon~312/5404
+136770~King James I Academy Bishop Auckland~DL14~7JZ~s~Bishop Auckland~Academy converter~11~18~County Durham~840/4178
+136771~John Hampden Grammar School~HP11~1SZ~s~High Wycombe~Academy converter~11~18~Buckinghamshire~825/4009
+136772~Cleeve School~GL52~8AE~s~Cheltenham~Academy converter~11~18~Gloucestershire~916/4024
+136773~Queen Mary's Grammar School~WS1~2PG~s~Walsall~Academy converter~11~18~Walsall~335/5404
+136774~Minehead Middle School~TA24~5RH~s~Minehead~Academy converter~9~13~Somerset~933/4290
+136775~Sawston Village College~CB22~3BP~s~Cambridge~Academy converter~11~16~Cambridgeshire~873/5408
+136776~Saffron Walden County High School~CB11~4UH~s~Saffron Walden~Academy converter~11~18~Essex~881/5408
+136777~Queen Mary's High School~WS4~2AE~s~Walsall~Academy converter~11~18~Walsall~335/5403
+136778~Sutton Coldfield Grammar School for Girls~B73~5PT~s~Sutton Coldfield~Academy converter~11~18~Birmingham~330/4300
+136779~The Heath School~WA7~4SY~s~Runcorn~Academy converter~11~16~Halton~876/4103
+136780~St Anselm's College~CH43~1UQ~s~Prenton~Academy converter~11~18~Wirral~344/5900
+136781~Sir William Borlase's Grammar School~SL7~2BR~s~Marlow~Academy converter~11~18~Buckinghamshire~825/4505
+136782~Thomas Mills High School & Sixth Form~IP13~9HE~s~Woodbridge~Academy converter~11~18~Suffolk~935/4040
+136783~The Kings of Wessex Academy~BS27~3AQ~s~Cheddar~Academy converter~13~18~Somerset~933/4583
+136784~Eaglesfield Paddle CofE Primary Academy~CA13~0QY~p~Cockermouth~Academy converter~0~11~Cumberland~942/5209
+136785~Cheam High School~SM3~8PW~s~Sutton~Academy converter~11~18~Sutton~319/5403
+136786~Studley High School~B80~7QX~s~Studley~Academy converter~11~16~Warwickshire~937/5408
+136787~Sutton Grammar School~SM1~4AS~s~Sutton~Academy converter~11~18~Sutton~319/5404
+136788~The North Halifax Grammar School~HX2~9SU~s~Halifax~Academy converter~11~18~Calderdale~381/5400
+136789~Wallington High School for Girls~SM6~0PH~s~Wallington~Academy converter~11~18~Sutton~319/5405
+136790~Fosse Way Academy~LN6~8DU~p~Lincoln~Academy converter~3~11~Lincolnshire~925/2057
+136791~West Somerset College~TA24~6AY~s~Minehead~Academy converter~13~19~Somerset~933/4291
+136792~Olney Infant Academy~MK46~5AD~p~Olney~Academy converter~4~7~Milton Keynes~826/2082
+136793~Tower Road Academy~PE21~9PX~p~Boston~Academy converter~4~11~Lincolnshire~925/5221
+136794~Regis Manor Primary School~ME10~2HW~p~Sittingbourne~Academy converter~3~11~Kent~886/2249
+136795~Nonsuch High School for Girls~SM3~8AB~s~Sutton~Academy converter~11~18~Sutton~319/5401
+136796~Westbourne Primary School~SM1~2NT~p~Sutton~Academy converter~3~11~Sutton~319/2045
+136797~Carshalton High School for Girls~SM5~2QX~s~Carshalton~Academy converter~11~18~Sutton~319/4002
+136798~Wallington County Grammar School~SM6~7PH~s~Wallington~Academy converter~11~18~Sutton~319/5407
+136799~Carshalton Boys Sports College~SM5~1RW~s~Carshalton~Academy converter~11~19~Sutton~319/4000
+136800~Greenshaw High School~SM1~3DY~s~Sutton~Academy converter~11~18~Sutton~319/4007
+136801~Preston Muslim Girls High School~PR1~5BY~s~Preston~Voluntary aided school~11~16~Lancashire~888/4001
+136802~Trumpington Meadows Primary School~CB2~9AY~p~Cambridge~Foundation school~4~11~Cambridgeshire~873/2000
+136803~John Masefield High School~HR8~2HF~s~Ledbury~Academy converter~11~18~Herefordshire~884/4058
+136804~Trinity Church School~BA3~3DE~p~Bath~Academy converter~2~11~Bath and North East Somerset~800/3447
+136806~Chester Blue Coat Church of England Primary School~CH1~4HG~p~Chester~Voluntary aided school~3~11~Cheshire West and Chester~896/5205
+136807~St Luke's Church of England School~NW3~7SU~p~London~Free schools~4~11~Camden~202/2000
+136808~Eden Primary~N10~1NR~p~London~Free schools~4~11~Haringey~309/2011
+136809~Cranford Primary School~TW4~6LB~p~Hounslow~Community school~3~11~Hounslow~313/2004
+136810~Mosspits Lane Primary School~L15~6UN~p~Liverpool~Community school~4~11~Liverpool~341/2007
+136813~Woolton Primary School~L25~5NN~p~Liverpool~Community school~3~11~Liverpool~341/2009
+136814~Thorndown Primary School~PE27~6SE~p~St Ives~Community school~4~11~Cambridgeshire~873/2001
+136821~The Free School Norwich~NR1~3NX~p~Norwich~Free schools~4~11~Norfolk~926/2020
+136822~Bristol Free School~BS10~6NJ~s~Bristol~Free schools~11~19~Bristol~801/4001
+136824~St Peter's CofE Academy~ST4~2RR~s~Stoke-on-Trent~Academy sponsor led~11~16~Stoke-on-Trent~861/4000
+136826~Leeds East Academy~LS14~6HA~s~Leeds~Academy sponsor led~11~16~Leeds~383/4000
+136827~Copleston High School~IP4~5HD~s~Ipswich~Academy converter~11~18~Suffolk~935/4092
+136828~Collingwood College~GU15~4AE~s~Camberley~Academy converter~11~18~Surrey~936/5401
+136829~Arnold Academy~MK45~4JZ~s~Bedford~Academy converter~9~13~Central Bedfordshire~823/4040
+136830~Elmlea Junior School~BS9~3UF~p~Bristol~Academy converter~7~11~Bristol~801/2112
+136831~Trewirgie Junior School~TR15~2QN~p~Redruth~Academy converter~7~11~Cornwall~908/2222
+136832~Thomas Knyvett College~TW15~3DU~s~Ashford~Academy converter~11~16~Surrey~936/4464
+136833~Howard of Effingham School~KT24~5JR~s~Leatherhead~Academy converter~11~18~Surrey~936/4036
+136834~Farlingaye High School~IP12~4JX~s~Woodbridge~Academy converter~11~18~Suffolk~935/4076
+136836~Reid Street Primary School~DL3~6EX~p~Darlington~Academy converter~3~11~Darlington~841/2663
+136838~Hummersknott Academy~DL3~8AR~s~Darlington~Academy converter~11~16~Darlington~841/4288
+136839~Ansford Academy~BA7~7JJ~s~Castle Cary~Academy converter~11~16~Somerset~933/4250
+136841~Wedmore First School Academy~BS28~4BS~p~Wedmore~Academy converter~2~9~Somerset~933/2250
+136842~Walton High~MK7~7WH~s~Milton Keynes~Academy converter~11~19~Milton Keynes~826/4000
+136844~The Hazeley Academy~MK8~0PT~s~Milton Keynes~Academy converter~11~19~Milton Keynes~826/4704
+136845~Sir Henry Floyd Grammar School~HP21~8PE~s~Aylesbury~Academy converter~11~18~Buckinghamshire~825/4065
+136846~Aylesbury High School~HP21~7SX~s~Aylesbury~Academy converter~11~18~Buckinghamshire~825/4058
+136847~Leigh Academy Mascalls~TN12~6LT~s~Tonbridge~Academy converter~11~18~Kent~886/5439
+136848~Brookside Community Primary School~BA16~0PR~p~Street~Academy converter~3~11~Somerset~933/2113
+136850~Poole Grammar School~BH17~9JU~s~Poole~Academy converter~11~18~Bournemouth, Christchurch and Poole~839/5409
+136851~Bishop Fox's School~TA1~3HQ~s~Taunton~Academy converter~11~16~Somerset~933/4100
+136852~Penryn College~TR10~8PZ~s~Penryn~Academy converter~11~16~Cornwall~908/4149
+136853~Oxley Park Academy~MK4~4TA~p~Milton Keynes~Academy converter~3~11~Milton Keynes~826/3388
+136855~Moulsham Infant School~CM2~9DG~p~Chelmsford~Academy converter~4~7~Essex~881/2200
+136856~Gordano School~BS20~7QR~s~Bristol~Academy converter~11~18~North Somerset~802/4135
+136857~Bovingdon Primary Academy~HP3~0HL~p~Hemel Hempstead~Academy converter~3~11~Hertfordshire~919/2003
+136858~The Highcrest Academy~HP13~7NQ~s~High Wycombe~Academy converter~11~18~Buckinghamshire~825/4001
+136859~Cliffe Woods Primary School~ME3~8UJ~p~Rochester~Academy converter~4~11~Medway~887/2588
+136861~Harris Academy Billericay~CM12~9LH~s~Billericay~Academy converter~11~18~Essex~881/5468
+136862~St Columb Major Academy~TR9~6RW~p~St Columb~Academy converter~4~11~Cornwall~908/2431
+136863~Moulsham High School~CM2~9ES~s~Chelmsford~Academy converter~11~18~Essex~881/4480
+136864~Rainham Mark Grammar School~ME8~7AJ~s~Gillingham~Academy converter~11~18~Medway~887/5420
+136865~Southwater Junior Academy~RH13~9JH~p~Horsham~Academy converter~7~11~West Sussex~938/2134
+136866~Southwater Infant Academy~RH13~9JH~p~Horsham~Academy converter~5~7~West Sussex~938/2136
+136867~Pilton Community College~EX31~1RB~s~Barnstaple~Academy converter~11~16~Devon~878/4060
+136868~The King Edmund School~SS4~1TL~s~Rochford~Academy converter~11~19~Essex~881/5421
+136869~St Columb Minor Academy~TR7~3JF~p~Newquay~Academy converter~4~11~Cornwall~908/2454
+136871~North Kesteven Academy~LN6~9AG~s~Lincoln~Academy converter~11~18~Lincolnshire~925/5412
+136873~Mounts Bay Academy~TR18~3JT~s~Penzance~Academy converter~11~16~Cornwall~908/4172
+136874~Stroud High School~GL5~4HF~s~Stroud~Academy converter~11~18~Gloucestershire~916/5402
+136875~St Martin's School Brentwood~CM13~2HG~s~Brentwood~Academy converter~11~18~Essex~881/5433
+136876~King's Academy Prospect~RG30~4EX~s~Reading~Academy converter~11~18~Reading~870/5410
+136877~Queens' School~WD23~2TY~s~Bushey~Academy converter~11~18~Hertfordshire~919/5410
+136878~Toot Hill School~NG13~8BL~s~Nottingham~Academy converter~11~18~Nottinghamshire~891/4404
+136879~St Hilary School~TR20~9DR~p~Penzance~Academy converter~5~11~Cornwall~908/2017
+136880~The Holt School~RG41~1EE~s~Wokingham~Academy converter~11~18~Wokingham~872/4047
+136881~Trewirgie Infants' School~TR15~2SZ~p~Redruth~Academy converter~3~7~Cornwall~908/2223
+136882~Aston Manor Academy~B6~4PZ~s~Birmingham~Academy converter~11~18~Birmingham~330/4220
+136883~Chestnut Grove Academy~SW12~8JZ~s~London~Academy converter~11~19~Wandsworth~212/4328
+136884~Aylesbury Grammar School~HP21~7RP~s~Aylesbury~Academy converter~11~18~Buckinghamshire~825/4500
+136885~Barr Beacon School~WS9~0RF~s~Walsall~Academy converter~11~18~Walsall~335/5406
+136886~Erasmus Darwin Academy~WS7~3QW~s~Burntwood~Academy converter~11~18~Staffordshire~860/5404
+136887~Chesterton Community College~CB4~3NY~s~Cambridge~Academy converter~11~18~Cambridgeshire~873/4029
+136888~South Farnham School~GU9~8DY~p~Farnham~Academy converter~4~11~Surrey~936/2479
+136889~St Bede Academy~BL3~3LJ~p~Bolton~Academy converter~3~11~Bolton~350/3368
+136890~Christopher Whitehead Language College~WR2~4AF~s~Worcester~Academy converter~11~18~Worcestershire~885/4432
+136891~The Piggott School~RG10~8DS~b~Reading~Academy converter~4~18~Wokingham~872/4505
+136892~Eden Park Primary & Nursery School~TQ5~9NH~p~Brixham~Academy converter~2~11~Torbay~880/3751
+136893~St Michael's Church of England High School~PR7~1RS~s~Chorley~Academy converter~11~16~Lancashire~888/4686
+136894~Preston School Academy~BA21~3JD~s~Yeovil~Academy converter~11~16~Somerset~933/4455
+136895~Co-op Academy Oldershaw~CH45~4RJ~s~Wallasey~Academy converter~11~18~Wirral~344/4067
+136896~Rossett School~HG2~9JP~s~Harrogate~Academy converter~11~18~North Yorkshire~815/4217
+136897~The Chantry School~WR6~6QA~s~Worcester~Academy converter~11~16~Worcestershire~885/4435
+136898~Haybridge High School and Sixth Form~DY8~2XS~s~Stourbridge~Academy converter~11~18~Worcestershire~885/4010
+136899~Parmiter's School~WD25~0UU~s~Watford~Academy converter~11~18~Hertfordshire~919/5404
+136900~St Wilfrid's Church of England Academy~BB2~2JR~s~Blackburn~Academy converter~11~18~Blackburn with Darwen~889/5406
+136901~St Clement Danes School~WD3~6EW~s~Rickmansworth~Academy converter~11~18~Hertfordshire~919/5421
+136902~Keswick School~CA12~5QB~s~Keswick~Academy converter~11~18~Cumberland~942/5414
+136903~The Petersfield School~GU32~3LU~s~Petersfield~Academy converter~11~16~Hampshire~850/5418
+136904~Great Baddow High School~CM2~9RZ~s~Chelmsford~Academy converter~11~18~Essex~881/4390
+136905~Ilkley Grammar School~LS29~8TR~s~Ilkley~Academy converter~11~18~Bradford~380/4502
+136906~George Abbot School~GU1~1XX~s~Guildford~Academy converter~11~18~Surrey~936/4456
+136907~Myton School~CV34~6PJ~s~Warwick~Academy converter~11~18~Warwickshire~937/5403
+136908~Fairfax~B75~7JT~s~Sutton Coldfield~Academy converter~11~18~Birmingham~330/5410
+136909~Heart of England School~CV7~7FW~s~Coventry~Academy converter~11~18~Solihull~334/4030
+136910~Tiffin School~KT2~6RL~s~Kingston upon Thames~Academy converter~11~18~Kingston upon Thames~314/5400
+136911~Royal Wootton Bassett Academy~SN4~7HG~s~Swindon~Academy converter~11~18~Wiltshire~865/4067
+136912~Honiton Community College~EX14~1QT~s~Honiton~Academy converter~11~16~Devon~878/4004
+136913~Crispin School Academy~BA16~0AD~s~Street~Academy converter~11~16~Somerset~933/4283
+136914~Glenthorne High School~SM3~9PS~s~Sutton~Academy converter~11~18~Sutton~319/4011
+136915~Warren Road Primary School~BR6~6JF~p~Orpington~Academy converter~4~11~Bromley~305/2056
+136916~The Castle School~TA1~5AU~s~Taunton~Academy converter~11~19~Somerset~933/4358
+136917~Haygrove School~TA6~7HW~s~Bridgwater~Academy converter~11~16~Somerset~933/4309
+136918~Hadleigh High School~IP7~5HU~s~Ipswich~Academy converter~11~16~Suffolk~935/4017
+136919~Ilsington Church of England Primary School~TQ13~9RE~p~Newton Abbot~Academy converter~2~11~Devon~878/3110
+136920~Hayes Primary School~BR2~7LQ~p~Bromley~Academy converter~4~11~Bromley~305/5205
+136921~Cottingham High School~HU16~5PX~s~Cottingham~Academy converter~11~16~East Riding of Yorkshire~811/4058
+136922~Yavneh College~WD6~1HL~s~Borehamwood~Academy converter~11~18~Hertfordshire~919/4802
+136923~St Augustine Academy~ME16~8AE~s~Maidstone~Academy sponsor led~11~16~Kent~886/4000
+136924~Woodrush High School~B47~5JW~s~Wythall~Academy converter~11~18~Worcestershire~885/4017
+136925~Pershore High School~WR10~2BX~s~Pershore~Academy converter~11~18~Worcestershire~885/4030
+136926~The Redstart Primary School~TA20~1SD~p~Chard~Academy converter~2~11~Somerset~933/2329
+136927~Droitwich Spa High School and Sixth Form Centre~WR9~0AA~s~Droitwich Spa~Academy converter~12~18~Worcestershire~885/4005
+136930~Krishna Avanti Primary School~LE5~6HN~p~Leicester~Free schools~4~11~Leicester~856/2001
+136931~King's Hedges Nursery School~CB4~2HU~n~Cambridge~Local authority nursery school~2~4~Cambridgeshire~873/1000
+136932~Willow Bank Primary School~SE2~9XB~p~London~Academy sponsor led~4~11~Bexley~303/2020
+136934~Aldborough Primary School~IG3~8HZ~p~Ilford~Free schools~4~11~Redbridge~317/2000
+136938~Etz Chaim Jewish Primary School~NW7~4SL~p~London~Free schools~3~11~Barnet~302/2001
+136941~Penistone St John's Voluntary Aided Primary School~S36~6BS~p~Sheffield~Voluntary aided school~3~11~Barnsley~370/2000
+136944~Birmingham Ormiston Academy~B4~7QD~s~Birmingham~Academy sponsor led~14~19~Birmingham~330/4000
+136948~Weston Favell Academy~NN3~3EZ~s~Northampton~Academy sponsor led~11~18~West Northamptonshire~941/4000
+136951~Langley Hall Primary Academy~SL3~8GW~p~Langley~Free schools~4~11~Slough~871/2000
+136952~Woodpecker Hall Primary Academy~N9~8DR~p~London~Free schools~2~11~Enfield~308/2000
+136957~Brunel Primary & Nursery Academy~PL12~6DX~p~Saltash~Academy converter~2~11~Cornwall~908/2754
+136958~Caistor Yarborough Academy~LN7~6QZ~s~Market Rasen~Academy converter~11~16~Lincolnshire~925/4049
+136959~The Cheadle Academy~ST10~1LH~s~Stoke-on-Trent~Academy converter~11~18~Staffordshire~860/4153
+136960~Chipping Campden School~GL55~6HU~s~Chipping Campden~Academy converter~11~18~Gloucestershire~916/5414
+136961~Christ Church Academy~ST15~8JD~s~Stone~Academy converter~9~13~Staffordshire~860/4612
+136962~Feversham Girls' Secondary Academy~BD3~0LT~s~Bradford~Academy converter~11~18~Bradford~380/4613
+136963~Finham Park School~CV3~6EA~s~Coventry~Academy converter~11~18~Coventry~331/4037
+136964~Great Marlow School~SL7~1JE~s~Marlow~Academy converter~11~18~Buckinghamshire~825/5409
+136965~Flixton Girls School~M41~5DR~s~Manchester~Academy converter~11~16~Trafford~358/4014
+136966~Hayesfield Girls School~BA2~3LA~s~Bath~Academy converter~11~18~Bath and North East Somerset~800/4107
+136967~Holy Cross Catholic Primary School, Harlow~CM18~6JJ~p~Harlow~Academy converter~5~11~Essex~881/5278
+136968~John Spendluffe Foundation Technology College~LN13~9BL~s~Alford~Academy converter~11~16~Lincolnshire~925/4048
+136969~Kesgrave High School~IP5~2PB~s~Ipswich~Academy converter~11~18~Suffolk~935/4099
+136970~Oakfield Academy~BA11~4JF~s~Frome~Academy converter~9~13~Somerset~933/4257
+136971~Park View School~DH3~3QA~s~Chester le Street~Academy converter~11~18~County Durham~840/4047
+136972~Queen Elizabeth's Grammar School~DE6~1EP~s~Ashbourne~Academy converter~11~18~Derbyshire~830/4500
+136973~Roundwood Park School~AL5~3AE~s~Harpenden~Academy converter~11~18~Hertfordshire~919/4070
+136974~Sawtry Village Academy~PE28~5TQ~s~Huntingdon~Academy converter~11~18~Cambridgeshire~873/5403
+136975~Signhills Academy~DN35~0DN~p~Cleethorpes~Academy converter~7~11~North East Lincolnshire~812/2176
+136976~Southfield School for Girls~NN15~6HE~s~Kettering~Academy converter~11~18~North Northamptonshire~940/5400
+136977~St Helen's Catholic Junior School~CM15~9BY~p~Brentwood~Academy converter~7~11~Essex~881/5253
+136978~Stratford School Academy~E7~9PR~s~London~Academy converter~11~16~Newham~316/5400
+136979~The Marches School~SY11~2AR~s~Oswestry~Academy converter~11~18~Shropshire~893/4437
+136980~St Joseph's Catholic College~SN3~3LR~s~Swindon~Academy converter~11~16~Swindon~866/5409
+136981~Holy Cross Catholic Primary School~SN3~1AR~p~Swindon~Academy converter~4~11~Swindon~866/5211
+136982~St Peter's Catholic High School and Sixth Form Centre~GL4~0DD~s~Gloucester~Academy converter~11~18~Gloucestershire~916/4600
+136983~Suckley Primary School~WR6~5DE~p~Worcester~Academy converter~4~11~Worcestershire~885/2153
+136984~Great Malvern Primary School~WR14~2BY~p~Malvern~Academy converter~3~11~Worcestershire~885/2105
+136985~Sir William Romney's School~GL8~8AE~s~Tetbury~Academy converter~11~16~Gloucestershire~916/5428
+136986~The Coleshill School~B46~3EX~s~Birmingham~Academy converter~11~18~Warwickshire~937/4233
+136987~Co-op Academy Swinton~M27~6JU~s~Manchester~Academy converter~11~16~Salford~355/4050
+136988~Abbey Infants' School~DL3~8JA~p~Darlington~Academy converter~4~7~Darlington~841/2666
+136989~Abbey Junior School~DL3~8NN~p~Darlington~Academy converter~7~11~Darlington~841/2647
+136990~Bury St Edmunds County High School~IP32~6RF~s~Bury St Edmunds~Academy converter~11~16~Suffolk~935/4000
+136991~Henley In Arden School~B95~6AF~s~Henley-in-Arden~Academy converter~11~16~Warwickshire~937/4108
+136992~Longsands Academy~PE19~1LQ~s~St Neots~Academy converter~11~18~Cambridgeshire~873/5411
+136994~Alderbrook School~B91~1SN~s~Solihull~Academy converter~11~18~Solihull~334/4015
+136995~Beverley Grammar School~HU17~8NF~s~Beverley~Academy converter~11~18~East Riding of Yorkshire~811/4625
+136996~Bournemouth School for Girls~BH8~9UJ~s~Bournemouth~Academy converter~11~18~Bournemouth, Christchurch and Poole~839/5405
+136997~Bowland High~BB7~4QS~s~Clitheroe~Academy converter~11~16~Lancashire~888/4041
+136998~Bungay High School~NR35~1RW~s~Bungay~Academy converter~11~16~Suffolk~935/4075
+136999~Charlton Kings Infants' School~GL53~8AY~p~Cheltenham~Academy converter~3~7~Gloucestershire~916/5207

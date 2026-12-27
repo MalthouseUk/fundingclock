@@ -1,0 +1,458 @@
+116000~Freegrounds Junior School~SO30~0GG~p~Southampton~Community school~7~11~Hampshire~850/2267
+116001~Merton Junior School~RG24~9HB~p~Basingstoke~Community school~7~11~Hampshire~850/2268
+116002~Heatherside Infant School~GU52~7TH~p~Fleet~Community school~4~7~Hampshire~850/2269
+116003~Fleet Infant School~GU52~7LQ~p~Fleet~Community school~4~7~Hampshire~850/2270
+116004~Merton Infant School and Nursery~RG24~9HB~p~Basingstoke~Community school~2~7~Hampshire~850/2271
+116005~Castle Hill Primary School~RG23~8BN~p~Basingstoke~Community school~4~11~Hampshire~850/2272
+116006~Bishop's Waltham Junior School~SO32~1EP~p~Southampton~Community school~7~11~Hampshire~850/2273
+116007~Hiltingbury Junior School~SO53~5NP~p~Eastleigh~Community school~7~11~Hampshire~850/2274
+116009~Crofton Hammond Infant School~PO14~2DE~p~Fareham~Community school~4~7~Hampshire~850/2276
+116010~Heatherside Junior School~GU52~7TH~p~Fleet~Community school~7~11~Hampshire~850/2278
+116012~Sarisbury Infant School~SO31~7BJ~p~Southampton~Community school~5~7~Hampshire~850/2282
+116013~Bishopswood Junior School~RG26~3NA~p~Tadley~Community school~7~11~Hampshire~850/2283
+116014~The Knights Enham Junior School~SP10~4BS~p~Andover~Community school~7~11~Hampshire~850/2284
+116015~Manor Field Junior School~RG22~4DH~p~Basingstoke~Community school~7~11~Hampshire~850/2285
+116016~Kempshott Junior School~RG22~5LL~p~Basingstoke~Community school~7~11~Hampshire~850/2286
+116019~Ranvilles Junior School~PO14~3BN~p~Fareham~Community school~7~11~Hampshire~850/2289
+116020~Tweseldown Infant School~GU52~8DW~p~Fleet~Community school~4~7~Hampshire~850/2290
+116021~Liss Infant School~GU33~7LQ~p~Liss~Community school~4~7~Hampshire~850/2291
+116022~Purbrook Junior School~PO7~5NQ~p~Waterlooville~Community school~7~11~Hampshire~850/2297
+116023~Marnel Community Infant School~RG24~9PT~p~Basingstoke~Community school~4~7~Hampshire~850/2298
+116024~Foxhills Infant School~SO40~7ED~p~Southampton~Community school~4~7~Hampshire~850/2299
+116025~The Butts Primary School~GU34~1PW~p~Alton~Community school~4~11~Hampshire~850/2300
+116026~Knights Enham Nursery and Infant School~SP10~4BS~p~Andover~Community school~2~7~Hampshire~850/2301
+116027~Bursledon Junior School(CA)~SO31~8BZ~p~Southampton~Community school~7~11~Hampshire~850/2304
+116028~Ranvilles Infant School~PO14~3BN~p~Fareham~Community school~4~7~Hampshire~850/2306
+116030~Northern Infant School~PO16~8DG~p~Fareham~Community school~5~7~Hampshire~850/2309
+116031~Poulner Infant School and Nursery~BH24~3LA~p~Ringwood~Community school~2~7~Hampshire~850/2310
+116033~Park Gate Primary School~SO31~6LX~p~Southampton~Community school~4~11~Hampshire~850/2313
+116034~South Wonston Primary School~SO21~3EH~p~Winchester~Community school~2~11~Hampshire~850/2314
+116035~Bishopswood Infant School~RG26~3NA~p~Tadley~Community school~5~7~Hampshire~850/2315
+116036~Kempshott Infant School~RG22~5LL~p~Basingstoke~Community school~4~7~Hampshire~850/2316
+116037~Wootey Junior School~GU34~2JA~p~Alton~Community school~7~11~Hampshire~850/2317
+116038~Roman Way Primary School~SP10~5JY~p~Andover~Community school~4~11~Hampshire~850/2318
+116039~Old Basing Infant School~RG24~7DL~p~Basingstoke~Community school~4~7~Hampshire~850/2319
+116040~Rucstall Primary School~RG21~3EX~p~Basingstoke~Community school~4~11~Hampshire~850/2320
+116041~Castle Hill Infant School~RG23~8BN~p~BASINGSTOKE~Community school~4~7~Hampshire~850/2321
+116042~Scantabout Primary School~SO53~2NR~p~Eastleigh~Community school~4~11~Hampshire~850/2322
+116043~Denmead Junior School~PO7~6PH~p~Waterlooville~Community school~7~11~Hampshire~850/2323
+116044~Tavistock Infant School~GU51~4EB~p~Fleet~Community school~4~7~Hampshire~850/2324
+116045~Hook Junior School~RG27~9NN~p~Hook~Community school~7~11~Hampshire~850/2325
+116046~Oliver's Battery Primary and Nursery School~SO22~4HP~p~Winchester~Community school~2~11~Hampshire~850/2326
+116047~Oakley Infant School~RG23~7JZ~p~Basingstoke~Community school~5~7~Hampshire~850/2328
+116048~Cupernham Infant School~SO51~7JT~p~Romsey~Community school~4~7~Hampshire~850/2329
+116049~Calmore Infant School~SO40~2ZZ~p~Southampton~Community school~4~7~Hampshire~850/2330
+116051~Lymington Junior School~SO41~9GP~p~Lymington~Community school~7~11~Hampshire~850/2332
+116052~Mengham Junior School~PO11~9ET~p~Hayling Island~Community school~7~11~Hampshire~850/2335
+116053~Bidbury Junior School~PO9~3EF~p~Havant~Community school~7~11~Hampshire~850/2336
+116054~Velmead Junior School~GU52~7LG~p~Fleet~Community school~7~11~Hampshire~850/2339
+116055~Manor Field Infant School~RG22~4DH~p~Basingstoke~Community school~5~7~Hampshire~850/2341
+116056~Liphook Infant School~GU30~7QE~p~Liphook~Community school~4~7~Hampshire~850/2342
+116057~Chalk Ridge Primary School~RG22~4ER~p~Basingstoke~Community school~4~11~Hampshire~850/2344
+116058~Crofton Hammond Junior School~PO14~2DE~p~Fareham~Community school~7~11~Hampshire~850/2345
+116059~Potley Hill Primary School~GU46~6AG~p~Yateley~Community school~5~11~Hampshire~850/2346
+116060~Kings Copse Primary School~SO30~0PQ~p~Southampton~Community school~4~11~Hampshire~850/2347
+116061~Netley Abbey Junior School~SO31~5EL~p~Southampton~Community school~7~11~Hampshire~850/2348
+116063~Balksbury Infant School~SP10~3QP~p~Andover~Community school~4~7~Hampshire~850/2354
+116065~Petersgate Infant School~PO8~0JU~p~Waterlooville~Community school~4~7~Hampshire~850/2357
+116067~Springwood Junior School~PO7~8ED~p~Waterlooville~Community school~7~11~Hampshire~850/2361
+116068~Fordingbridge Junior School~SP6~1HJ~p~Fordingbridge~Community school~7~11~Hampshire~850/2367
+116069~Fordingbridge Infant School~SP6~1HJ~p~Fordingbridge~Community school~4~7~Hampshire~850/2372
+116070~Netley Abbey Infant School~SO31~5EL~p~Southampton~Community school~5~7~Hampshire~850/2373
+116071~Greenfields Junior School~RG27~8DQ~p~Hook~Community school~7~11~Hampshire~850/2376
+116072~Shakespeare Junior School~SO50~4JT~p~Eastleigh~Community school~7~11~Hampshire~850/2377
+116073~Marchwood Junior School~SO40~4ZH~p~Southampton~Community school~7~11~Hampshire~850/2378
+116074~Colden Common Primary School~SO50~6HW~p~Eastleigh~Community school~4~11~Hampshire~850/2382
+116075~Mayhill Junior School~RG29~1NB~p~Hook~Community school~7~11~Hampshire~850/2383
+116076~Woolton Hill Junior School~RG20~9XE~p~Newbury~Community school~7~11~Hampshire~850/2384
+116078~Norwood Primary & Pre-School~SO50~5JL~p~Eastleigh~Community school~3~11~Hampshire~850/2387
+116079~Red Barn Community Primary School~PO16~8HJ~p~Fareham~Community school~4~11~Hampshire~850/2388
+116080~Newlands Primary School~GU46~6EY~p~Yateley~Community school~5~11~Hampshire~850/2389
+116082~Four Lanes Infant School~RG24~8PQ~p~Basingstoke~Community school~4~7~Hampshire~850/2392
+116083~Castle Primary School~PO16~9QQ~p~Fareham~Community school~4~11~Hampshire~850/2395
+116084~Bidbury Infant School~PO9~3EF~p~Havant~Community school~4~7~Hampshire~850/2396
+116088~Bevois Town Primary School~SO14~6RU~p~Southampton~Foundation school~4~11~Southampton~852/2405
+116089~Bitterne Manor Primary and Nursery School~SO18~1DP~p~Southampton~Foundation school~3~11~Southampton~852/2406
+116090~Bitterne Park Primary & Nursery School - Part of the Learning Federation Partnership of Schools~SO18~1NX~p~Southampton~Community school~2~11~Southampton~852/2407
+116092~Mount Pleasant Juniors~SO14~0WZ~p~Southampton~Foundation school~7~11~Southampton~852/2409
+116093~Mount Pleasant Infants~SO14~0DY~p~Southampton~Foundation school~3~7~Southampton~852/2410
+116102~St Denys Primary School~SO17~2ND~p~Southampton~Foundation school~4~11~Southampton~852/2423
+116103~St John's Primary and Nursery School~SO14~2AU~p~Southampton~Foundation school~3~11~Southampton~852/2424
+116109~Swaythling Primary School~SO17~3SZ~p~Southampton~Foundation school~4~11~Southampton~852/2431
+116116~Banister Primary School~SO15~2LS~p~Southampton~Foundation school~4~11~Southampton~852/2440
+116117~Mansbridge Primary School~SO18~2LX~p~Southampton~Foundation school~4~11~Southampton~852/2441
+116123~Redbridge Primary School~SO16~9BB~p~Southampton~Foundation school~4~11~Southampton~852/2448
+116127~Moorlands Primary School~SO18~5RJ~p~Southampton~Foundation school~4~11~Southampton~852/2455
+116134~Townhill Junior School~SO18~2NX~p~Southampton~Foundation school~7~11~Southampton~852/2463
+116137~Hatch Warren Infant School~RG22~4PQ~p~Basingstoke~Community school~4~7~Hampshire~850/2470
+116138~Oakwood Primary School~SO16~8FD~p~Southampton~Foundation school~4~11~Southampton~852/2471
+116140~Cove Junior School~GU14~9SA~p~Farnborough~Community school~7~11~Hampshire~850/2510
+116141~Cove Infant School~GU14~9DP~p~Farnborough~Community school~4~7~Hampshire~850/2511
+116142~Tower Hill Primary School~GU14~0BW~p~Farnborough~Community school~4~11~Hampshire~850/2512
+116143~Marlborough Infant School~GU11~2HR~p~Aldershot~Community school~4~7~Hampshire~850/2516
+116144~South Farnborough Infant School~GU14~6JU~p~Farnborough~Community school~5~7~Hampshire~850/2517
+116145~North Farnborough Infant School~GU14~8AJ~p~Farnborough~Community school~4~7~Hampshire~850/2519
+116146~Manor Junior School~GU14~9DX~p~Farnborough~Community school~7~11~Hampshire~850/2520
+116147~Grange Community Junior School~GU14~8TA~p~Farnborough~Community school~7~11~Hampshire~850/2521
+116149~Talavera Junior School~GU11~1RG~p~Aldershot~Community school~7~11~Hampshire~850/2523
+116150~Manor Infant School~GU14~9DX~p~Farnborough~Community school~5~7~Hampshire~850/2524
+116151~Talavera Infant School~GU11~1RG~p~Aldershot~Community school~4~7~Hampshire~850/2526
+116154~Parsonage Farm Nursery and Infant School~GU14~9TT~p~Farnborough~Community school~3~7~Hampshire~850/2530
+116155~South Farnborough Junior School~GU14~6PL~p~Farnborough~Community school~7~11~Hampshire~850/2531
+116157~Guillemont Junior School~GU14~9ES~p~Farnborough~Community school~7~11~Hampshire~850/2533
+116158~Pinewood Infant School~GU14~9LE~p~Farnborough~Community school~5~7~Hampshire~850/2534
+116162~Elson Junior School~PO12~4EX~p~Gosport~Community school~7~11~Hampshire~850/2606
+116163~Elson Infant School~PO12~4EU~p~Gosport~Community school~4~7~Hampshire~850/2607
+116164~Lee-on-the-Solent Junior School~PO13~9DL~p~Lee-on-the-Solent~Community school~7~11~Hampshire~850/2610
+116165~Haselworth Primary School~PO12~1SQ~p~Gosport~Community school~5~11~Hampshire~850/2612
+116168~Rowner Infant School~PO13~0DH~p~Gosport~Community school~4~7~Hampshire~850/2617
+116169~Alverstoke Community Infant and Pre-School~PO12~2LH~p~Gosport~Community school~2~7~Hampshire~850/2618
+116170~Grange Junior School~PO13~9RX~p~Gosport~Community school~7~11~Hampshire~850/2619
+116171~Grange Infant School~PO13~9TS~p~Gosport~Community school~5~7~Hampshire~850/2620
+116172~Alver Valley Junior School~PO13~8AA~p~Gosport~Community school~7~11~Hampshire~850/2621
+116174~Alver Valley Infant and Nursery School~PO13~8AA~p~Gosport~Community school~3~7~Hampshire~850/2623
+116175~Peel Common Primary School~PO13~0QD~p~Gosport~Community school~4~11~Hampshire~850/2624
+116176~Gomer Infant School~PO12~2RP~p~Gosport~Community school~4~7~Hampshire~850/2625
+116177~Brockhurst Primary School~PO12~4SL~p~Gosport~Community school~4~11~Hampshire~850/2627
+116180~Lee-On-the-Solent Infant and Nursery School~PO13~9DY~p~Lee-on-the-Solent~Community school~3~7~Hampshire~850/2630
+116182~Bramble Infant School and Nursery~PO4~0DT~p~Southsea~Community school~2~7~Portsmouth~851/2637
+116187~Devonshire Infant School~PO4~0AG~p~Southsea~Community school~4~7~Portsmouth~851/2648
+116192~Cumberland Infant School~PO4~9HJ~p~Southsea~Community school~2~7~Portsmouth~851/2665
+116195~Medina Primary School~PO6~3NH~p~Portsmouth~Community school~4~11~Portsmouth~851/2673
+116200~Southsea Infant School~PO5~2SR~p~Southsea~Community school~4~7~Portsmouth~851/2680
+116221~Fernhurst Junior School~PO4~0AG~p~Southsea~Community school~7~11~Portsmouth~851/2714
+116223~Craneswater Junior School~PO4~0PX~p~Southsea~Community school~7~11~Portsmouth~851/2716
+116224~Orchard Lea Infant School~PO15~6BJ~p~Fareham~Community school~4~7~Hampshire~850/2717
+116225~Orchard Lea Junior School~PO15~6BJ~p~Fareham~Community school~7~11~Hampshire~850/2718
+116226~Manor Infant and Nursery School~PO1~5QR~p~Portsmouth~Community school~2~7~Portsmouth~851/2719
+116228~Hook Infant School~RG27~9NR~p~Hook~Community school~4~7~Hampshire~850/2723
+116231~Kings Furlong Junior School~RG21~8YJ~p~Basingstoke~Community school~7~11~Hampshire~850/2726
+116232~Fairfields Primary School~RG21~3DH~p~Basingstoke~Community school~4~11~Hampshire~850/2727
+116233~Park Primary School~GU11~3SL~p~Aldershot~Community school~4~11~Hampshire~850/2728
+116234~Alderwood School~GU12~4RZ~b~Aldershot~Community school~4~16~Hampshire~850/2729
+116237~Park View Primary School~RG22~6RT~p~Basingstoke~Community school~2~11~Hampshire~850/2732
+116241~Harestock Primary School~SO22~6LU~p~Winchester~Community school~5~11~Hampshire~850/2736
+116242~Weeke Primary School~SO22~6DR~p~Winchester~Community school~4~11~Hampshire~850/2737
+116243~Hazel Wood Infant School~SO40~8WU~p~Southampton~Community school~4~7~Hampshire~850/2739
+116244~Hart Plain Junior School~PO8~8SA~p~Waterlooville~Community school~7~11~Hampshire~850/2740
+116246~Southwood Infant School~GU14~0NE~p~Farnborough~Community school~4~7~Hampshire~850/2742
+116247~Four Lanes Community Junior School~RG24~8PQ~p~Basingstoke~Community school~7~11~Hampshire~850/2749
+116248~Queen's Inclosure Primary School~PO7~8NT~p~Waterlooville~Community school~4~11~Hampshire~850/2750
+116249~Berrywood Primary School~SO30~2TL~p~Southampton~Community school~4~11~Hampshire~850/2752
+116251~Fairisle Infant and Nursery School~SO16~8BY~p~Southampton~Foundation school~2~7~Southampton~852/2754
+116253~Fairisle Junior School~SO16~8BY~p~Southampton~Foundation school~7~11~Southampton~852/2757
+116255~Hatch Warren Junior School~RG22~4PQ~p~Basingstoke~Community school~7~11~Hampshire~850/2761
+116256~Nightingale Primary School~SO50~9JW~p~Eastleigh~Community school~4~11~Hampshire~850/2763
+116258~Portsdown Primary School~PO6~3JL~p~Portsmouth~Community school~2~11~Portsmouth~851/2765
+116260~Emsworth Primary School~PO10~7LX~p~Emsworth~Community school~4~11~Hampshire~850/2767
+116262~Shirley Warren Primary & Nursery School~SO16~6AY~p~Southampton~Foundation school~2~11~Southampton~852/2770
+116263~Mason Moor Primary School, Nursery & Specialist Bases~SO16~4AS~p~Southampton~Community school~2~11~Southampton~852/2771
+116265~Morelands Primary School~PO7~5QL~p~Waterlooville~Community school~4~11~Hampshire~850/2774
+116266~Abbotts Ann Church of England Primary School~SP11~7FE~p~Andover~Voluntary controlled school~4~11~Hampshire~850/3000
+116267~Saint Lawrence Church of England Primary School~GU34~2BY~p~Alton~Voluntary controlled school~4~11~Hampshire~850/3001
+116269~Andover Church of England Primary School~SP10~1EP~p~Andover~Voluntary controlled school~4~11~Hampshire~850/3004
+116270~Barton Stacey Church of England Primary School~SO21~3RY~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3009
+116271~Binsted Church of England Primary School~GU34~4NX~p~Alton~Voluntary controlled school~4~11~Hampshire~850/3012
+116273~Botley Church of England Controlled Primary School~SO30~2EA~p~Southampton~Voluntary controlled school~4~11~Hampshire~850/3014
+116275~Breamore Church of England Primary School~SP6~2EF~p~Fordingbridge~Voluntary controlled school~4~11~Hampshire~850/3018
+116276~Brockenhurst Church of England Primary School & Pre-School~SO42~7RX~p~Brockenhurst~Voluntary controlled school~2~11~Hampshire~850/3019
+116277~Bursledon Church of England Infant School~SO31~8BZ~p~Southampton~Voluntary controlled school~5~7~Hampshire~850/3020
+116278~Bramley Church of England Primary School~RG26~5AH~p~Tadley~Voluntary controlled school~4~11~Hampshire~850/3022
+116279~Bentley Church of England Primary School~GU10~5JP~p~Farnham~Voluntary controlled school~4~11~Hampshire~850/3023
+116280~Catherington Church of England Infant School~PO8~0TD~p~Waterlooville~Voluntary controlled school~4~7~Hampshire~850/3027
+116281~Chawton Church of England Primary School~GU34~1SG~p~Alton~Voluntary controlled school~4~11~Hampshire~850/3029
+116282~Copythorne CofE Infant School~SO40~2PB~p~Southampton~Voluntary controlled school~4~7~Hampshire~850/3032
+116283~Durley Church of England Controlled Primary School~SO32~2AR~p~Southampton~Voluntary controlled school~4~11~Hampshire~850/3040
+116284~East Meon Church of England Controlled Primary School~GU32~1NR~p~Petersfield~Voluntary controlled school~4~11~Hampshire~850/3046
+116285~Ecchinswell and Sydmonton Church of England Primary School~RG20~4UA~p~Newbury~Voluntary controlled school~4~11~Hampshire~850/3050
+116286~St James Church of England Controlled Primary School~PO10~7PX~p~Emsworth~Voluntary controlled school~4~11~Hampshire~850/3052
+116288~Four Marks Church of England Primary School~GU34~5AS~p~Alton~Voluntary controlled school~4~11~Hampshire~850/3061
+116289~Froxfield Church of England Primary and Pre-School~GU32~1EG~p~Petersfield~Voluntary controlled school~2~11~Hampshire~850/3062
+116290~Grayshott Church of England Controlled Primary School~GU26~6LR~p~Hindhead~Voluntary controlled school~4~11~Hampshire~850/3067
+116292~Horndean Church of England Junior School~PO8~9NW~p~Waterlooville~Voluntary controlled school~7~11~Hampshire~850/3081
+116293~Hurstbourne Tarrant Church of England Primary School~SP11~0AX~p~Andover~Voluntary controlled school~4~11~Hampshire~850/3082
+116294~Hyde Church of England Primary School~SP6~2QL~p~Fordingbridge~Voluntary controlled school~4~11~Hampshire~850/3083
+116295~Kingsclere Church of England Primary School~RG20~5RE~p~Newbury~Voluntary controlled school~4~11~Hampshire~850/3088
+116296~King's Somborne Church of England Primary School~SO20~6PN~p~Stockbridge~Voluntary controlled school~4~11~Hampshire~850/3089
+116297~St John the Baptist Church of England Primary School~PO14~4NH~p~Fareham~Voluntary controlled school~4~11~Hampshire~850/3095
+116298~Long Sutton Church of England Primary School~RG29~1ST~p~Long Sutton~Voluntary controlled school~4~11~Hampshire~850/3096
+116299~Marchwood Church of England Infant School~SO40~4ZE~p~Southampton~Voluntary controlled school~4~7~Hampshire~850/3100
+116300~Medstead Church of England Primary School~GU34~5LG~p~Alton~Voluntary controlled school~4~11~Hampshire~850/3101
+116301~Meonstoke Church of England Infant School~SO32~3NJ~p~Southampton~Voluntary controlled school~4~7~Hampshire~850/3102
+116302~Netley Marsh Church of England Infant School~SO40~7GY~p~Southampton~Voluntary controlled school~4~7~Hampshire~850/3110
+116303~Nursling Church of England Primary School~SO16~0XH~p~Southampton~Voluntary controlled school~4~11~Hampshire~850/3112
+116304~Otterbourne Church of England Primary School~SO21~2EQ~p~Otterbourne, Winchester~Voluntary controlled school~4~11~Hampshire~850/3118
+116305~Overton Church of England Primary School~RG25~3ES~p~Basingstoke~Voluntary controlled school~3~11~Hampshire~850/3119
+116306~Oakley Church of England Junior School~RG23~7JZ~p~Basingstoke~Voluntary controlled school~7~11~Hampshire~850/3120
+116307~Pennington Church of England Primary School~SO41~8HX~p~Lymington~Voluntary controlled school~4~11~Hampshire~850/3124
+116308~Preston Candover Church of England Primary School~RG25~2EE~p~Basingstoke~Voluntary controlled school~4~11~Hampshire~850/3126
+116309~Ringwood Church of England Infant School~BH24~1LG~p~Ringwood~Voluntary controlled school~5~7~Hampshire~850/3132
+116310~Rowlands Castle St John's Church of England Controlled Primary School~PO9~6BB~p~Rowland's Castle~Voluntary controlled school~4~11~Hampshire~850/3136
+116311~Rownhams St John's Church of England Primary School~SO16~8AD~p~Southampton~Voluntary controlled school~4~11~Hampshire~850/3137
+116312~Ropley CofE Primary School~SO24~0DS~p~Alresford~Voluntary controlled school~4~11~Hampshire~850/3138
+116313~Sarisbury Church of England Junior School~SO31~7AP~p~Southampton~Voluntary controlled school~7~11~Hampshire~850/3142
+116314~St John the Baptist Church of England Primary School~SO32~2LY~p~Southampton~Voluntary controlled school~4~11~Hampshire~850/3143
+116315~Sherborne St John Church of England Primary School~RG24~9HT~p~Basingstoke~Voluntary controlled school~4~11~Hampshire~850/3144
+116316~South Baddesley Church of England Primary School & Nursery~SO41~5RP~p~LYMINGTON~Voluntary controlled school~3~11~Hampshire~850/3146
+116317~Sparsholt Church of England Primary School~SO21~2NR~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3147
+116318~St Luke's Church of England Primary School~SO41~6AE~p~Lymington~Voluntary controlled school~4~11~Hampshire~850/3149
+116319~Steep Church of England Voluntary Controlled Primary School~GU32~2DE~p~Petersfield~Voluntary controlled school~4~11~Hampshire~850/3150
+116320~Twyford St Mary's Church of England Primary School~SO21~1QQ~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3156
+116321~Vernham Dean Gillum's Church of England Primary School~SP11~0JY~p~Andover~Voluntary controlled school~4~11~Hampshire~850/3163
+116322~West Meon Church of England Voluntary Controlled Primary School~GU32~1LF~p~Petersfield~Voluntary controlled school~4~11~Hampshire~850/3168
+116323~West Tytherley Church of England Primary School~SP5~1JX~p~Salisbury~Voluntary controlled school~4~11~Hampshire~850/3169
+116324~Whitchurch Church of England Primary School~RG28~7LS~p~Whitchurch~Voluntary controlled school~4~11~Hampshire~850/3170
+116325~Wickham Church of England Primary School~PO17~5HU~p~Fareham~Voluntary controlled school~4~11~Hampshire~850/3171
+116326~All Saints Church of England Primary School~SO23~0PS~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3172
+116327~Western Church of England Primary School~SO22~5AR~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3176
+116328~St Thomas' Church of England Infant School, Woolton Hill~RG20~9XF~p~Newbury~Voluntary controlled school~3~7~Hampshire~850/3177
+116329~St Bede Church of England Primary School~SO23~7DD~p~Winchester~Voluntary controlled school~4~11~Hampshire~850/3181
+116330~Liphook Church of England Controlled Junior School~GU30~7QE~p~Liphook~Voluntary controlled school~7~11~Hampshire~850/3183
+116331~Saint James' Church of England Primary School~SO30~3EG~p~Southampton~Voluntary controlled school~5~11~Hampshire~850/3184
+116332~St Michael's Church of England Controlled Infant School~GU11~3PU~p~Aldershot~Voluntary controlled school~5~7~Hampshire~850/3185
+116333~St Michael's Church of England Controlled Junior School~GU11~3SS~p~Aldershot~Voluntary controlled school~7~11~Hampshire~850/3186
+116334~Leesland Church of England Controlled Junior School~PO12~3QF~p~Gosport~Voluntary controlled school~7~11~Hampshire~850/3190
+116335~Leesland Church of England Controlled Infant School~PO12~3NL~p~Gosport~Voluntary controlled school~5~7~Hampshire~850/3191
+116336~Newtown Church of England Voluntary Controlled Primary School~PO12~1JD~p~Gosport~Voluntary controlled school~4~11~Hampshire~850/3192
+116337~Rowledge Church of England Controlled Primary School~GU10~4BW~p~Farnham~Voluntary controlled school~4~11~Hampshire~850/3196
+116338~Bartley Church of England Junior School~SO40~2HR~p~Southampton~Voluntary controlled school~7~11~Hampshire~850/3197
+116339~Bitterne Church of England Primary School~SO19~7BX~p~Southampton~Voluntary controlled school~4~11~Southampton~852/3200
+116342~St Mark's Church of England School~SO15~5TE~b~Southampton~Voluntary controlled school~4~16~Southampton~852/3203
+116343~St Mary's Church of England Primary School & Nursery~SO14~1LU~p~Southampton~Voluntary controlled school~2~11~Southampton~852/3205
+116344~St Jude's CofE Primary School~PO1~2NZ~p~Portsmouth~Voluntary controlled school~4~11~Portsmouth~851/3212
+116345~Whitewater Church of England Primary School~RG27~9BG~p~Hook~Voluntary controlled school~4~11~Hampshire~850/3213
+116346~St George's Beneficial Church of England (Voluntary Controlled) Primary School~PO1~3BN~p~Portsmouth~Voluntary controlled school~3~11~Portsmouth~851/3214
+116348~Amport Church of England Primary School~SP11~8BA~p~Andover~Voluntary aided school~4~11~Hampshire~850/3300
+116349~Appleshaw St Peter's CofE Primary School~SP11~9HR~p~Andover~Voluntary aided school~4~11~Hampshire~850/3301
+116350~St Mary's Church of England Voluntary Aided Junior School~RG24~7DE~p~Basingstoke~Voluntary aided school~7~11~Hampshire~850/3305
+116351~St Mary's Bentworth Church of England Primary School~GU34~5RE~p~Alton~Voluntary aided school~4~11~Hampshire~850/3308
+116352~St Matthew's Church of England Aided Primary School~GU33~6BN~p~Liss~Voluntary aided school~4~11~Hampshire~850/3310
+116353~William Gilpin Church of England Primary School~SO41~5QG~p~Lymington~Voluntary aided school~4~11~Hampshire~850/3311
+116354~Compton All Saints Church of England Primary School~SO21~2AS~p~Winchester~Voluntary aided school~4~11~Hampshire~850/3318
+116355~Dogmersfield Church of England Primary School~RG27~8SS~p~Hook~Voluntary aided school~4~11~Hampshire~850/3321
+116356~St Martin's East Woodhay Church of England (Aided) Primary School~RG20~0AF~p~Newbury~Voluntary aided school~4~11~Hampshire~850/3325
+116357~Charles Kingsley's Church of England Primary School~RG27~0LX~p~Hook~Voluntary aided school~5~11~Hampshire~850/3326
+116358~All Saints Church of England Aided Junior School~GU51~5AJ~p~Fleet~Voluntary aided school~7~11~Hampshire~850/3330
+116360~Andrews' Endowed Church of England Primary School~GU34~4EL~p~Alton~Voluntary aided school~4~11~Hampshire~850/3344
+116361~John Keble Church of England Primary School~SO21~2LA~p~Winchester~Voluntary aided school~4~11~Hampshire~850/3345
+116362~St Alban's Church of England Aided Primary School~PO9~2JX~p~Havant~Voluntary aided school~4~11~Hampshire~850/3346
+116363~Lockerley Church of England Endowed Primary School~SO51~0JG~p~Romsey~Voluntary aided school~4~11~Hampshire~850/3356
+116364~Longparish Church of England Primary School~SP11~6PB~p~Andover~Voluntary aided school~4~11~Hampshire~850/3357
+116365~Lymington Church of England Infant School~SO41~9GP~p~Lymington~Voluntary aided school~5~7~Hampshire~850/3358
+116366~St Michael and All Angels CofE Infant School~SO43~7BB~p~Lyndhurst~Voluntary aided school~4~7~Hampshire~850/3360
+116368~Romsey Abbey Church of England Primary School~SO51~8EP~p~Romsey~Voluntary aided school~4~11~Hampshire~850/3382
+116369~Silchester Church of England Primary School~RG7~2NJ~p~Reading~Voluntary aided school~4~11~Hampshire~850/3389
+116371~Swanmore Church of England Aided Primary School~SO32~2PA~p~Southampton~Voluntary aided school~4~11~Hampshire~850/3392
+116372~Upham Church of England Aided Primary School~SO32~1JD~p~Southampton~Voluntary aided school~4~11~Hampshire~850/3395
+116373~Clatford Church of England Primary School~SP11~7RE~p~Andover~Voluntary aided school~4~11~Hampshire~850/3396
+116374~St Faith's Church of England Primary School~SO23~9QB~p~Winchester~Voluntary aided school~4~11~Hampshire~850/3399
+116375~Kimpton, Thruxton and Fyfield Church of England Primary School~SP11~8NT~p~Andover~Voluntary aided school~4~11~Hampshire~850/3401
+116376~St Jude's Catholic Primary School~PO14~1ND~p~Fareham~Voluntary aided school~3~11~Hampshire~850/3404
+116377~St Thomas More's Catholic Primary School, Havant~PO9~3DR~p~Havant~Voluntary aided school~2~11~Hampshire~850/3407
+116378~Our Lady and St Joseph Catholic Primary School - the Learning Federation Partnership of Schools~SO41~8GY~p~Lymington~Voluntary aided school~4~11~Hampshire~850/3409
+116380~St Bede's Catholic Primary School~RG24~9DX~p~Basingstoke~Voluntary aided school~4~11~Hampshire~850/3415
+116381~St Peter's Catholic Primary School, Winchester~SO22~4JB~p~Winchester~Voluntary aided school~2~11~Hampshire~850/3417
+116382~St John the Baptist Catholic Primary School, Andover~SP10~3PF~p~Andover~Voluntary aided school~4~11~Hampshire~850/3418
+116383~St Swithun Wells Catholic Primary School, Chandlers Ford~SO53~2JP~p~Eastleigh~Voluntary aided school~4~11~Hampshire~850/3419
+116385~St John's Cathedral Catholic Primary School~PO1~1PX~p~Portsmouth~Voluntary aided school~3~11~Portsmouth~851/3422
+116386~St Swithun's Catholic Primary School~PO5~2RG~p~Southsea~Voluntary aided school~2~11~Portsmouth~851/3423
+116387~Western Downland Church of England Aided Primary School~SP6~3NA~p~Fordingbridge~Voluntary aided school~2~11~Hampshire~850/3426
+116388~St Peter's Church of England Aided Junior School~GU14~7AP~p~Farnborough~Voluntary aided school~7~11~Hampshire~850/3500
+116390~St Patrick's Catholic Primary School~GU14~7BW~p~Farnborough~Voluntary aided school~2~11~Hampshire~850/3551
+116391~St Bernadette's Catholic Primary School~GU14~8LS~p~Farnborough~Voluntary aided school~4~11~Hampshire~850/3553
+116392~Alverstoke Church of England Aided Junior School~PO12~2JS~p~Gosport~Voluntary aided school~7~11~Hampshire~850/3600
+116393~St John's, Gosport Church of England Voluntary Aided Primary School~PO12~4JH~p~Gosport~Voluntary aided school~4~11~Hampshire~850/3602
+116394~St Mary's Catholic Primary School~PO12~3NB~p~Gosport~Voluntary aided school~4~11~Hampshire~850/3650
+116395~Highfield Church of England Primary School~SO17~1PX~p~Southampton~Voluntary aided school~4~11~Southampton~852/3655
+116397~Holy Family Catholic Primary School - Part of the Learning Federation Partnership of Schools~SO16~9LP~p~Southampton~Voluntary aided school~4~11~Southampton~852/3657
+116398~St Patrick's Catholic Primary School~SO19~2JE~p~Southampton~Voluntary aided school~4~11~Southampton~852/3658
+116399~Selborne Church of England Primary School~GU34~3JA~p~Alton~Voluntary aided school~2~11~Hampshire~850/3660
+116400~St John's Church of England Voluntary Aided Primary School~RG21~3JU~p~Basingstoke~Voluntary aided school~4~11~Hampshire~850/3661
+116402~St Francis Church of England Primary School~SO53~4ST~p~Eastleigh~Voluntary aided school~4~11~Hampshire~850/3663
+116403~Crookham Church of England Aided Infant School~GU52~6PU~p~Fleet~Voluntary aided school~4~7~Hampshire~850/3666
+116405~John Hanson Community School~SP10~3PB~s~Andover~Community school~11~16~Hampshire~850/4001
+116407~The Westgate School~SO22~5AZ~b~Winchester~Community school~4~16~Hampshire~850/4012
+116411~The Toynbee School~SO53~2PL~s~Eastleigh~Community school~11~16~Hampshire~850/4113
+116412~Court Moor School~GU52~7RY~s~Fleet~Community school~11~16~Hampshire~850/4117
+116413~The Hamble School~SO31~4NE~s~Southampton~Community school~11~16~Hampshire~850/4119
+116418~Portchester Community School~PO16~9BD~s~Fareham~Community school~11~16~Hampshire~850/4133
+116419~Brookfield Community School~SO31~7DU~s~Southampton~Community school~11~16~Hampshire~850/4136
+116422~The Hurst School~RG26~5NL~s~Tadley~Community school~11~16~Hampshire~850/4144
+116423~The Hayling College~PO11~0NU~s~Hayling Island~Foundation school~11~16~Hampshire~850/4147
+116424~Swanmore College~SO32~2RB~s~Southampton~Community school~11~16~Hampshire~850/4149
+116428~Crookhorn College~PO7~5UD~s~Waterlooville~Foundation school~11~16~Hampshire~850/4159
+116430~The Clere School~RG20~9HP~s~Newbury~Community school~11~16~Hampshire~850/4162
+116431~Harrow Way Community School~SP10~3RH~s~Andover~Community school~11~16~Hampshire~850/4163
+116432~Cranbourne~RG21~3NP~s~Basingstoke~Community school~11~16~Hampshire~850/4164
+116433~Yateley School~GU46~6NW~s~Yateley~Community school~11~18~Hampshire~850/4166
+116436~Calthorpe Park School~GU51~5JA~s~Fleet~Community school~11~16~Hampshire~850/4171
+116437~Horndean Technology College~PO8~9PQ~s~Waterlooville~Community school~11~16~Hampshire~850/4173
+116438~Henry Beaufort School~SO22~6JJ~s~Winchester~Community school~11~16~Hampshire~850/4174
+116440~The Vyne Community School~RG21~5PB~s~Basingstoke~Community school~11~16~Hampshire~850/4180
+116445~Crestwood Community School~SO50~4FZ~s~Eastleigh~Community school~11~16~Hampshire~850/4191
+116446~Cove School~GU14~9RN~s~Farnborough~Foundation school~11~16~Hampshire~850/4203
+116448~The Wavell School~GU14~6BH~s~Farnborough~Community school~11~16~Hampshire~850/4206
+116453~Redbridge Community School~SO16~9RJ~s~Southampton~Foundation school~11~16~Southampton~852/4270
+116458~Bitterne Park School~SO18~1BU~s~Southampton~Foundation school~11~18~Southampton~852/4278
+116465~Woodlands Community College~SO18~5FW~s~Southampton~Foundation school~11~16~Southampton~852/4306
+116466~The Henry Cort Community College~PO15~6PH~s~Fareham~Community school~11~16~Hampshire~850/4307
+116468~Kings' School~SO22~5PN~s~Winchester~Community school~11~16~Hampshire~850/4310
+116469~Cantell School~SO16~3GJ~s~Southampton~Foundation school~11~16~Southampton~852/4311
+116473~Park Community School~PO9~4BU~b~Havant~Community school~4~16~Hampshire~850/4316
+116475~Warblington School~PO9~2RR~s~Havant~Community school~11~16~Hampshire~850/4318
+116478~Bishop Challoner Catholic Secondary School~RG22~6SR~s~Basingstoke~Voluntary aided school~11~16~Hampshire~850/4604
+116482~Abbotswood Junior School~SO40~8EB~p~Southampton~Foundation school~7~11~Hampshire~850/5202
+116483~Calmore Junior School~SO40~2ZZ~p~Southampton~Foundation school~7~11~Hampshire~850/5203
+116486~Hordle CofE (VA) Primary School~SO41~0FB~p~Lymington~Voluntary aided school~2~11~Hampshire~850/5206
+116487~St Paul's Catholic Primary School~PO6~4JD~p~Portsmouth~Voluntary aided school~3~11~Portsmouth~851/5207
+116488~Ashley Junior School~BH25~5FN~p~New Milton~Foundation school~7~11~Hampshire~850/5208
+116490~Mill Rythe Infant School~PO11~0PA~p~Hayling Island~Foundation school~5~7~Hampshire~850/5210
+116502~Testbourne Community School~RG28~7JF~s~Whitchurch~Foundation school~11~16~Hampshire~850/5410
+116504~Applemore College~SO45~4RQ~s~Southampton~Foundation school~11~16~Hampshire~850/5412
+116505~St Edmund's Catholic School~PO1~1RX~s~Portsmouth~Voluntary aided school~11~16~Portsmouth~851/5413
+116506~Purbrook Park School~PO7~5DS~s~Waterlooville~Foundation school~11~16~Hampshire~850/5414
+116507~Saint George Catholic Voluntary Aided College Southampton~SO16~3DQ~s~Southampton~Voluntary aided school~11~16~Southampton~852/5415
+116511~Osborne School~SO23~7GA~X~Winchester~Community special school~11~19~Hampshire~850/5950
+116600~Riverside Community Special School~PO7~5QD~x~Waterlooville~Community special school~3~11~Hampshire~850/7009
+116603~Lakeside School~SO53~2DW~X~Eastleigh~Community special school~10~16~Hampshire~850/7014
+116604~Norman Gate School~SP10~1JZ~x~Andover~Community special school~2~11~Hampshire~850/7015
+116605~Maple Ridge School~RG21~5SX~x~Basingstoke~Community special school~4~11~Hampshire~850/7016
+116607~Heathfield Special School~PO14~3BN~x~Fareham~Community special school~3~11~Hampshire~850/7018
+116609~Icknield School~SP11~6LT~X~Andover~Community special school~3~19~Hampshire~850/7020
+116611~Rachel Madocks School~PO8~9XP~X~Waterlooville~Community special school~2~19~Hampshire~850/7023
+116614~Limington House School~RG22~6PS~X~Basingstoke~Community special school~4~19~Hampshire~850/7026
+116617~Baycroft School~PO14~2AE~X~Fareham~Community special school~11~16~Hampshire~850/7032
+116618~St Francis Special School~PO14~3BN~X~Fareham~Community special school~2~19~Hampshire~850/7033
+116620~Springwell School~SO19~6DH~x~Southampton~Community special school~4~11~Southampton~852/7035
+116622~The Cedar School~SO16~0XN~X~Southampton~Community special school~2~16~Southampton~852/7037
+116624~The Polygon School~SO15~2FH~X~Southampton~Foundation special school~11~16~Southampton~852/7039
+116625~Vermont School~SO16~7LT~x~Southampton~Foundation special school~5~11~Southampton~852/7040
+116633~The Waterloo School~PO7~7JJ~x~Waterlooville~Community special school~5~11~Hampshire~850/7051
+116634~Saxon Wood School~RG24~9NH~x~Basingstoke~Community special school~2~11~Hampshire~850/7053
+116635~Wolverdene Special School~SP10~2AF~x~Andover~Community special school~6~11~Hampshire~850/7067
+116637~Oak Lodge School~SO45~4RQ~X~Southampton~Community special school~11~16~Hampshire~850/7070
+116639~Glenwood School~PO10~7NN~X~Emsworth~Community special school~11~16~Hampshire~850/7072
+116640~Samuel Cody School~GU14~8SN~X~Farnborough~Community special school~4~16~Hampshire~850/7073
+116641~The Mark Way School~SP10~1HR~X~Andover~Community special school~11~16~Hampshire~850/7075
+116642~Shepherds Down Special School~SO21~2AJ~x~Winchester~Community special school~4~11~Hampshire~850/7076
+116645~Almeley Primary School~HR3~6LH~p~Hereford~Community school~2~11~Herefordshire~884/2001
+116646~Crown Meadow First School & Nursery~B48~7TA~p~Birmingham~Community school~2~9~Worcestershire~885/2002
+116650~Ashton-under-Hill First School~WR11~7SW~p~Evesham~Community school~3~10~Worcestershire~885/2006
+116656~Broadway First School~WR12~7BD~p~Broadway~Community school~4~10~Worcestershire~885/2013
+116660~Finstall First School~B60~2HS~p~Bromsgrove~Community school~4~9~Worcestershire~885/2017
+116661~Lickey End First School~B60~1JG~p~Bromsgrove~Community school~2~9~Worcestershire~885/2018
+116663~Millfields First School~B61~7BS~p~Bromsgrove~Community school~4~9~Worcestershire~885/2020
+116668~Clifford Primary School~HR3~5HA~p~Clifford~Community school~4~11~Herefordshire~884/2031
+116669~Clifton upon Teme Primary School~WR6~6DE~p~Worcester~Community school~4~11~Worcestershire~885/2032
+116670~Dodford First School~B61~9AW~p~Bromsgrove~Community school~3~9~Worcestershire~885/2034
+116671~Westlands First School~WR9~9EQ~p~Droitwich~Community school~2~9~Worcestershire~885/2035
+116672~Chawson First School~WR9~8BW~p~Droitwich~Community school~3~9~Worcestershire~885/2036
+116673~Swan Lane First School~WR11~4QA~p~Evesham~Community school~4~10~Worcestershire~885/2041
+116676~Flyford Flavell Primary School~WR7~4BS~p~Worcester~Community school~4~11~Worcestershire~885/5201
+116677~Garway Primary School~HR2~8RQ~p~Hereford~Community school~4~11~Herefordshire~884/2053
+116678~Hagley Primary School~DY9~0NS~p~Stourbridge~Community school~3~11~Worcestershire~885/2055
+116679~Broadlands Primary School~HR1~1HY~p~Hereford~Community school~2~11~Herefordshire~884/2056
+116680~Hampton Dene Primary School~HR1~1RT~p~Hereford~Community school~3~11~Herefordshire~884/2057
+116686~Trinity Primary School~HR4~0NU~p~Hereford~Community school~4~11~Herefordshire~884/2071
+116701~Kington Primary School~HR5~3AL~p~Kington~Community school~2~11~Herefordshire~884/2096
+116702~Ledbury Primary School~HR8~2BE~p~Ledbury~Community school~2~11~Herefordshire~884/2098
+116705~Longtown Community Primary School~HR2~0LE~p~Hereford~Community school~4~11~Herefordshire~884/2101
+116707~Luston Primary School~HR6~0EA~p~Leominster~Community school~4~11~Herefordshire~884/2103
+116708~Madley Primary School~HR2~9PH~p~Hereford~Community school~4~11~Herefordshire~884/2104
+116714~Michaelchurch Escley Primary School~HR2~0PT~p~Hereford~Community school~4~11~Herefordshire~884/2116
+116715~Pebworth First School~CV37~8XA~p~Stratford-upon-Avon~Community school~4~10~Worcestershire~885/2118
+116716~Abbey Park Primary School~WR10~1DF~p~Pershore~Community school~2~12~Worcestershire~885/2119
+116718~Peterchurch Primary School~HR2~0RP~p~Hereford~Community school~4~11~Herefordshire~884/2122
+116721~Batchley First and Nursery School~B97~6PD~p~Redditch~Community school~3~9~Worcestershire~885/2128
+116729~Tenacres First School~B98~0PB~p~Redditch~Community school~4~9~Worcestershire~885/2136
+116730~Woodrow First School~B98~7UZ~p~Redditch~Community school~3~9~Worcestershire~885/2137
+116731~Ashfield Park Primary School~HR9~5AU~p~Ross-on-Wye~Community school~2~11~Herefordshire~884/2138
+116734~Shobdon Primary School~HR6~9LX~p~Leominster~Community school~5~11~Herefordshire~884/2146
+116743~Walford Nursery & Primary School~HR9~5SA~p~Ross-on-Wye~Community school~5~11~Herefordshire~884/2155
+116746~Weobley Primary School~HR4~8ST~p~Weobley~Community school~2~11~Herefordshire~884/2158
+116748~Withington Primary School~HR1~3QE~p~Hereford~Community school~3~11~Herefordshire~884/2160
+116763~Meadow Green Primary School~B47~6EQ~p~Birmingham~Community school~3~11~Worcestershire~885/2188
+116765~Moons Moat First School~B98~9HR~p~Redditch~Community school~3~9~Worcestershire~885/2192
+116768~Beaconside Primary and Nursery School~B45~9DX~p~Birmingham~Community school~3~11~Worcestershire~885/2197
+116769~Pitmaston Primary School~WR2~4ZF~p~Worcester~Community school~4~11~Worcestershire~885/2200
+116773~Lickey Hills Primary School and Nursery~B45~8EU~p~Birmingham~Community school~3~11~Worcestershire~885/2901
+116778~Westacre Middle School~WR9~0AA~p~Droitwich~Community school~9~12~Worcestershire~885/2916
+116780~Abberley Parochial VC Primary School~WR6~6AA~p~Abberley~Voluntary controlled school~4~11~Worcestershire~885/3000
+116781~Bayton CofE Primary School~DY14~9LG~p~Near Kidderminster~Voluntary controlled school~3~11~Worcestershire~885/3001
+116782~Belbroughton CofE Primary School~DY9~9TF~p~Stourbridge~Voluntary controlled school~4~11~Worcestershire~885/3002
+116784~Blakedown CofE Primary School~DY10~3JN~p~Kidderminster~Voluntary controlled school~4~11~Worcestershire~885/3005
+116785~Bosbury CofE Primary School~HR8~1PX~p~Ledbury~Voluntary controlled school~4~11~Herefordshire~884/3006
+116793~Claines CofE Primary School~WR3~7RW~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3019
+116794~Cleeve Prior CofE (Controlled) Primary School~WR11~8LG~p~Evesham~Voluntary controlled school~5~11~Worcestershire~885/3020
+116795~Clehonger CofE Primary School~HR2~9SN~p~Hereford~Voluntary controlled school~5~11~Herefordshire~884/3021
+116796~Clent Parochial Primary School~DY9~9QP~p~Clent~Voluntary controlled school~4~11~Worcestershire~885/3022
+116797~Colwall CofE Primary School and Nursery~WR13~6EQ~p~Malvern~Voluntary controlled school~5~11~Herefordshire~884/3023
+116799~St Mary's CofE Primary School~HR4~7DW~p~Hereford~Voluntary controlled school~5~11~Herefordshire~884/3026
+116800~Cropthorne-with-Charlton CofE First School~WR10~3NB~p~Pershore~Voluntary controlled school~4~10~Worcestershire~885/3027
+116802~Defford and Besford CofE Primary School~WR8~9BH~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3029
+116804~Eardisley CofE Primary School~HR3~6NS~p~Hereford~Voluntary controlled school~4~11~Herefordshire~884/3035
+116806~Eckington CofE First School~WR10~3AU~p~Pershore~Voluntary controlled school~4~10~Worcestershire~885/3038
+116807~Eldersfield Lawn CofE Primary School~GL19~4LZ~p~GLOUCESTER~Voluntary controlled school~4~11~Worcestershire~885/3039
+116808~Elmley Castle CofE First School~WR10~3HS~p~Pershore~Voluntary controlled school~4~10~Worcestershire~885/3040
+116810~St Richard's CofE First School~WR11~1DU~p~Evesham~Voluntary controlled school~4~10~Worcestershire~885/3042
+116811~St Andrew's CofE School and Nursery~WR11~2QN~p~Evesham~Voluntary controlled school~2~10~Worcestershire~885/3043
+116814~Gorsley Goffs Primary School~HR9~7SE~p~Ross-on-Wye~Voluntary controlled school~4~11~Herefordshire~884/3047
+116815~Grimley and Holt CofE Primary School~WR2~6LU~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3048
+116816~Hanbury CofE First School~B60~4BS~p~Bromsgrove~Voluntary controlled school~3~9~Worcestershire~885/3049
+116819~Harvington CofE First School~WR11~8NQ~p~Evesham~Voluntary controlled school~3~10~Worcestershire~885/3053
+116821~Himbleton CofE Primary School and Nursery~WR9~7LE~p~Droitwich~Voluntary controlled school~3~11~Worcestershire~885/3056
+116822~Hindlip CofE First School~WR3~8RJ~p~Worcester~Voluntary controlled school~4~9~Worcestershire~885/3057
+116828~Little Dewchurch CofE Primary School~HR2~6PN~p~Hereford~Voluntary controlled school~2~11~Herefordshire~884/3071
+116830~Malvern Wyche CofE Primary School~WR14~4ET~p~Malvern~Voluntary controlled school~4~11~Worcestershire~885/3074
+116833~Much Birch CofE Primary School~HR2~8HL~p~Hereford~Voluntary controlled school~4~11~Herefordshire~884/3079
+116836~Orleton CofE Primary School~SY8~4HQ~p~Ludlow~Voluntary controlled school~5~11~Herefordshire~884/3083
+116837~Overbury CofE First School~GL20~7NT~p~Tewkesbury~Voluntary controlled school~4~10~Worcestershire~885/3084
+116838~Pendock CofE Primary School~GL19~3PW~p~Gloucester~Voluntary controlled school~3~11~Worcestershire~885/3085
+116846~Romsley St Kenelm's CofE Primary School~B62~0LF~p~Halesowen~Voluntary controlled school~4~11~Worcestershire~885/3097
+116848~Sedgeberrow CofE First School~WR11~7UF~p~Evesham~Voluntary controlled school~3~10~Worcestershire~885/3099
+116851~Tibberton CofE First School~WR9~7NL~p~Worcester~Voluntary controlled school~4~9~Worcestershire~885/3105
+116853~Upton-Upon-Severn CofE Primary and Pre School~WR8~0LD~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3107
+116854~Upton Snodsbury CofE Primary School~WR7~4NH~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3108
+116856~Whittington CofE Primary School~WR5~2QZ~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3110
+116858~St Barnabas CofE Primary School~WR3~8NZ~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3114
+116859~Red Hill CofE Primary School~WR5~2HX~p~Worcester~Voluntary controlled school~4~11~Worcestershire~885/3116
+116864~Astley CofE Primary School~DY13~0RH~p~Stourport-on-Severn~Voluntary aided school~4~11~Worcestershire~885/3300
+116865~St Andrew's CofE First School~B45~8NG~p~Birmingham~Voluntary aided school~5~9~Worcestershire~885/3302
+116867~Brampton Abbotts CofE Primary School~HR9~7FX~p~Ross-on-Wye~Voluntary aided school~5~11~Herefordshire~884/3305
+116868~Bredon Hancock's Endowed CofE First School~GL20~7LA~p~Tewkesbury~Voluntary aided school~4~10~Worcestershire~885/3306
+116869~Bridstow CofE Primary School~HR9~6PZ~p~Ross-on-Wye~Voluntary aided school~3~11~Herefordshire~884/3307
+116870~Broadwas CofE Aided Primary School~WR6~5NE~p~Worcester~Voluntary aided school~4~11~Worcestershire~885/3308
+116874~Cradley CofE Primary School~WR13~5NG~p~Malvern~Voluntary aided school~4~11~Herefordshire~884/3315
+116879~Fladbury CofE Primary School and Preschool~WR10~2QB~p~Pershore~Voluntary aided school~3~11~Worcestershire~885/3324
+116880~St Mary's CofE Primary School~HR1~4PG~p~Hereford~Voluntary aided school~2~11~Herefordshire~884/3325
+116882~Hallow CofE Primary School~WR2~6LD~p~Worcester~Voluntary aided school~4~11~Worcestershire~885/3329
+116883~Our Lady's RC Primary School~HR2~7RN~p~Hereford~Voluntary aided school~4~11~Herefordshire~884/3330
+116884~St Francis Xavier's Primary School~HR1~1DT~p~Hereford~Voluntary aided school~4~11~Herefordshire~884/3331
+116890~Kimbolton St James CofE Primary School~HR6~0HQ~p~Leominster~Voluntary aided school~4~11~Herefordshire~884/3341
+116891~Kingsland CofE School~HR6~9QN~p~Leominster~Voluntary aided school~5~11~Herefordshire~884/3342
+116892~Lea CofE Primary School~HR9~7JY~p~Ross-on-Wye~Voluntary aided school~2~11~Herefordshire~884/3347
+116893~Leintwardine Endowed CE Primary School~SY7~0LL~p~Craven Arms~Voluntary aided school~4~11~Herefordshire~884/3348
+116894~Ivington CofE Primary and Pre-School~HR6~0JH~p~Leominster~Voluntary aided school~4~11~Herefordshire~884/3349
+116895~Lindridge St Lawrence CE Primary School~WR15~8JQ~p~Tenbury Wells~Voluntary aided school~2~11~Worcestershire~885/3350
+116901~St Joseph's Catholic Primary School Malvern~WR14~1PF~p~Malvern~Voluntary aided school~4~11~Worcestershire~885/3358
+116902~Malvern Wells CofE Primary School~WR14~4HF~p~Malvern Wells~Voluntary aided school~4~11~Worcestershire~885/3359
+116903~St James' CofE Primary School~WR14~4BB~p~Malvern~Voluntary aided school~4~11~Worcestershire~885/3360
+116905~Ombersley Endowed First School~WR9~0DR~p~Ombersley~Voluntary aided school~4~9~Worcestershire~885/3365
+116907~Pencombe CofE Primary School~HR7~4SH~p~Bromyard~Voluntary aided school~2~11~Herefordshire~884/3367
+116908~Holy Redeemer Catholic Primary School~WR10~1EB~p~Pershore~Voluntary aided school~2~11~Worcestershire~885/3368
+116911~St Joseph's RC Primary School and Nursery~HR9~5AW~p~Ross-on-Wye~Voluntary aided school~2~11~Herefordshire~884/3372
+116916~Sytchampton Endowed Primary School~DY13~9SX~p~Stourport-on-Severn~Voluntary aided school~3~11~Worcestershire~885/3381
+116917~Tardebigge CofE First School~B60~3AH~p~Bromsgrove~Voluntary aided school~4~9~Worcestershire~885/3382
+116918~Weston-under-Penyard CofE Primary School~HR9~7PA~p~Ross-on-Wye~Voluntary aided school~2~11~Herefordshire~884/3384
+116919~Whitchurch CofE Primary School~HR9~6DA~p~Ross-on-Wye~Voluntary aided school~2~11~Herefordshire~884/3385
+116923~St George's CofE Primary School Worcester~WR1~1RD~p~Worcester~Voluntary aided school~4~11~Worcestershire~885/3389
+116936~Aylestone School~HR1~1HY~s~Hereford~Community school~11~16~Herefordshire~884/4015
+116941~Earl Mortimer College~HR6~8JJ~s~Leominster~Community school~11~16~Herefordshire~884/4027
+116952~Weobley High School~HR4~8ST~s~Hereford~Community school~11~16~Herefordshire~884/4045
+116957~Aston Fields Middle School~B60~2ET~s~Bromsgrove~Community school~9~13~Worcestershire~885/4401
+116959~Parkside Middle School~B61~0AH~s~Bromsgrove~Community school~9~13~Worcestershire~885/4403
+116960~Blackminster Middle School~WR11~8TG~s~Evesham~Community school~10~13~Worcestershire~885/4408
+116984~St Egwin's CofE Middle School~WR11~4JU~s~Evesham~Voluntary controlled school~10~13~Worcestershire~885/4576
+116991~The Bishop of Hereford's Bluecoat School~HR1~1UU~s~Hereford~Voluntary aided school~11~16~Herefordshire~884/4600
+116992~St Mary's RC High School~HR1~4DR~s~Hereford~Voluntary aided school~11~16~Herefordshire~884/4601
+116999~Blessed Edward Oldcorne Catholic College~WR5~2XD~s~Worcester~Voluntary aided school~11~16~Worcestershire~885/5402

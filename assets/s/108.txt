@@ -1,0 +1,289 @@
+108000~Pool-in-Wharfedale Church of England Voluntary Controlled Primary School~LS21~1LG~p~Otley~Voluntary controlled school~4~11~Leeds~383/3051
+108001~Burley St Matthias Church of England Voluntary Controlled Primary School~LS4~2HY~p~Leeds~Voluntary controlled school~4~11~Leeds~383/3052
+108002~Middleton St Mary's Church of England Voluntary Controlled Primary School~LS10~3SW~p~Leeds~Voluntary controlled school~2~11~Leeds~383/3053
+108003~Bramley St Peter's Church of England Primary School~LS13~3NE~p~Leeds~Voluntary aided school~3~11~Leeds~383/3054
+108005~St Bartholomew's CofE Voluntary Controlled Primary School~LS12~1SF~p~Leeds~Voluntary controlled school~3~11~Leeds~383/3056
+108009~Hawksworth Church of England Primary School~LS20~8NX~p~Leeds~Voluntary aided school~4~11~Leeds~383/3351
+108010~Lady Elizabeth Hastings' CofE VA Primary School, Thorp Arch~LS23~7AQ~p~Wetherby~Voluntary aided school~4~11~Leeds~383/3356
+108011~Collingham Lady Elizabeth Hastings Church of England Voluntary Aided Primary School~LS22~5BS~p~Wetherby~Voluntary aided school~5~11~Leeds~383/3357
+108012~St Edward's Catholic Primary School, Boston Spa~LS23~6DX~p~Wetherby~Voluntary aided school~4~11~Leeds~383/3358
+108016~St Francis Catholic Primary School, Morley~LS27~9LX~p~Leeds~Voluntary aided school~3~11~Leeds~383/3362
+108018~Rothwell St Mary's RC Primary School~LS26~0BJ~p~Leeds~Voluntary aided school~4~11~Leeds~383/3364
+108020~St Joseph's Catholic Primary School, Wetherby~LS22~6PR~p~Wetherby~Voluntary aided school~3~11~Leeds~383/3366
+108021~St Anthony's Catholic Primary School, Beeston~LS11~7JS~p~Leeds~Voluntary aided school~4~11~Leeds~383/3367
+108024~Corpus Christi Catholic Primary School~LS9~0HA~p~Leeds~Voluntary aided school~4~11~Leeds~383/3370
+108026~Holy Family Catholic Primary School~LS12~2LH~p~Leeds~Voluntary aided school~3~11~Leeds~383/3372
+108028~St Joseph's Catholic Primary School, Hunslet~LS10~2AD~p~Leeds~Voluntary aided school~4~11~Leeds~383/3374
+108029~St Nicholas Catholic Primary School~LS9~6QY~p~Leeds~Voluntary aided school~4~11~Leeds~383/3375
+108030~Our Lady of Good Counsel Catholic Primary School~LS14~1EP~p~Leeds~Voluntary aided school~3~11~Leeds~383/3376
+108033~St Philip's Catholic Primary School~LS10~3SL~p~Leeds~Voluntary aided school~3~11~Leeds~383/3379
+108036~St Patrick Catholic Primary School~LS9~7QL~p~Leeds~Voluntary aided school~5~11~Leeds~383/3382
+108039~St Theresa's Catholic Primary School~LS15~8RQ~p~Leeds~Voluntary aided school~3~11~Leeds~383/3385
+108041~Adel St John the Baptist Church of England Primary School~LS16~8EX~p~Leeds~Voluntary aided school~4~11~Leeds~383/3902
+108042~Cookridge Holy Trinity Church of England Primary School~LS16~7EZ~p~Leeds~Voluntary aided school~4~11~Leeds~383/3903
+108043~Kirkstall St Stephen's Church of England (VA) Primary School~LS5~3JD~p~Leeds~Voluntary aided school~4~11~Leeds~383/3904
+108046~Meanwood Church of England Primary School~LS6~4LD~p~Leeds~Voluntary aided school~4~11~Leeds~383/3907
+108048~All Saint's Richmond Hill Church of England Primary School~LS9~9AD~p~Leeds~Voluntary aided school~2~11~Leeds~383/3909
+108051~Whinmoor St Paul's Church of England Primary School~LS14~1EG~p~Leeds~Voluntary aided school~3~11~Leeds~383/3912
+108052~Beeston Hill St Luke's Church of England Primary School~LS11~8ND~p~Leeds~Voluntary aided school~3~11~Leeds~383/3913
+108054~Brodetsky Primary School~LS17~7TN~p~Leeds~Voluntary aided school~2~11~Leeds~383/3915
+108055~Lawnswood School~LS16~5AG~s~Leeds~Community school~11~18~Leeds~383/4006
+108057~Allerton High School~LS17~7AG~s~Leeds~Community school~11~18~Leeds~383/4032
+108058~Allerton Grange School~LS17~6SF~s~Leeds~Community school~11~18~Leeds~383/4040
+108059~Carr Manor Community School~LS17~5DJ~b~Leeds~Foundation school~2~19~Leeds~383/4041
+108075~Ralph Thoresby School~LS16~7RX~s~Leeds~Foundation school~11~18~Leeds~383/4062
+108076~Roundhay School~LS8~1ND~b~Leeds~Community school~4~18~Leeds~383/4063
+108079~Pudsey Grammar School~LS28~7ND~s~Pudsey~Foundation school~11~18~Leeds~383/4102
+108085~Guiseley School~LS20~8DT~s~Leeds~Foundation school~11~18~Leeds~383/4108
+108088~Wetherby High School~LS22~6JS~s~Wetherby~Foundation school~11~16~Leeds~383/4111
+108095~Cardinal Heenan Catholic High School~LS6~4QE~s~Leeds~Voluntary aided school~11~16~Leeds~383/4751
+108097~Mount St Mary's Catholic High School~LS9~8LA~s~Leeds~Voluntary aided school~11~16~Leeds~383/4753
+108100~Lady Elizabeth Hastings CofE Primary School~WF10~2BD~p~Castleford~Voluntary aided school~3~11~Leeds~383/5200
+108119~John Jamieson School~LS8~2PW~X~Leeds~Community special school~2~19~Leeds~383/7015
+108123~Broomfield South SILC~LS10~3JP~X~Leeds~Community special school~2~19~Leeds~383/7062
+108133~West Oaks School~LS6~2ST~X~Leeds~Community special school~2~19~Leeds~383/7072
+108134~Harewood Centre Nursery School~WF8~2ER~n~Pontefract~Local authority nursery school~2~4~Wakefield~384/1002
+108137~Crigglestone Nursery School~WF4~3EB~n~Wakefield~Local authority nursery school~2~4~Wakefield~384/1005
+108141~Crofton Junior School~WF4~1HJ~p~Wakefield~Community school~7~11~Wakefield~384/2039
+108148~Martin Frobisher Infant School~WF6~2NU~p~Normanton~Community school~3~7~Wakefield~384/2054
+108152~Ossett Flushdyke Junior and Infant School~WF5~9AN~p~Ossett~Foundation school~3~11~Wakefield~384/2060
+108158~Sitlington Netherton Junior and Infant School~WF4~4HQ~p~Wakefield~Community school~3~11~Wakefield~384/2070
+108164~Newton Hill Community School~WF1~2HR~p~Wakefield~Community school~3~11~Wakefield~384/2079
+108167~West Bretton Junior and Infant School~WF4~4LB~p~Wakefield~Community school~3~11~Wakefield~384/2084
+108171~Dimple Well Infant School and Nursery~WF5~8LB~p~Ossett~Foundation school~3~7~Wakefield~384/2091
+108195~Streethouse Junior, Infant and Nursery School~WF7~6DJ~p~Pontefract~Community school~2~11~Wakefield~384/2128
+108200~Featherstone Purston Infant School~WF7~5HF~p~Pontefract~Community school~3~7~Wakefield~384/2133
+108206~Featherstone North Featherstone Junior and Infant School~WF7~6LW~p~Pontefract~Community school~3~11~Wakefield~384/2150
+108210~Wakefield Pinders Primary (JIN) School~WF1~3SQ~p~Wakefield~Community school~3~11~Wakefield~384/2154
+108211~Crigglestone Mackie Hill Junior and Infant School~WF4~3HW~p~Wakefield~Community school~3~11~Wakefield~384/2155
+108212~Crigglestone Dane Royd Junior and Infant School~WF4~3LZ~p~Wakefield~Community school~3~11~Wakefield~384/2156
+108215~The Mount Junior Infant & Nursery School~WF2~8QW~p~Wakefield~Community school~3~11~Wakefield~384/2159
+108216~Wakefield Flanshaw Junior and Infant School~WF2~0AS~p~Wakefield~Community school~3~11~Wakefield~384/2160
+108218~Hendal Primary School~WF2~7QW~p~Wakefield~Community school~3~11~Wakefield~384/2162
+108236~Castleford Wheldon Infant School and Nursery~WF10~1HF~p~Castleford~Community school~3~7~Wakefield~384/2180
+108246~Ossett Southdale Church of England Voluntary Controlled Junior School~WF5~8BA~p~Ossett~Voluntary controlled school~7~11~Wakefield~384/3010
+108247~Stanley St Peters Church of England Voluntary Controlled Primary School~WF3~4HS~p~Wakefield~Voluntary controlled school~3~11~Wakefield~384/3015
+108249~Featherstone Purston St Thomas Church of England Voluntary Controlled Junior School~WF7~5BG~p~Pontefract~Voluntary controlled school~7~11~Wakefield~384/3018
+108252~Methodist Voluntary Controlled Junior, Infant and Nursery School: With Communication Resource~WF2~7RU~p~Wakefield~Voluntary controlled school~3~11~Wakefield~384/3021
+108253~Alverthorpe St Paul's CofE (VA) School 3-11yrs~WF2~0BT~p~Wakefield~Voluntary aided school~3~11~Wakefield~384/3301
+108255~Wakefield St Johns Church of England Voluntary Aided Junior and Infant School~WF1~3JP~p~Wakefield~Voluntary aided school~4~11~Wakefield~384/3305
+108259~Normanton All Saints CofE Infant School~WF6~1NR~p~Normanton~Voluntary aided school~3~7~Wakefield~384/3318
+108260~Ossett Holy Trinity CofE VA Primary School~WF5~9DG~p~Ossett~Voluntary aided school~3~11~Wakefield~384/3319
+108269~Wakefield St Marys Church of England Voluntary Aided Primary School~WF1~4PE~p~Wakefield~Voluntary aided school~2~11~Wakefield~384/3338
+108270~Sandal Castle VA Community Primary School~WF2~6AS~p~Wakefield~Voluntary aided school~4~11~Wakefield~384/3339
+108271~Kettlethorpe High School~WF2~7EL~s~Wakefield~Community school~11~16~Wakefield~384/4006
+108311~Highfield School~WF5~9BS~X~Ossett~Foundation special school~11~19~Wakefield~384/7002
+108320~Bensham Grove Nursery School~NE8~2XD~n~Gateshead~Local authority nursery school~0~5~Gateshead~390/1000
+108321~Carr Hill Community Primary School~NE9~5NB~p~Gateshead~Community school~3~11~Gateshead~390/2008
+108323~Kelvin Grove Community Primary School~NE8~4UN~p~Gateshead~Community school~3~11~Gateshead~390/2012
+108326~South Street Community Primary School~NE8~4BB~p~Gateshead~Community school~3~11~Gateshead~390/2036
+108327~Bede Community Primary School~NE10~0DJ~p~Gateshead~Community school~4~11~Gateshead~390/2039
+108330~Larkspur Community Primary School~NE9~6SS~p~Gateshead~Community school~2~11~Gateshead~390/2051
+108333~Ravensworth Terrace Primary School~DH3~1AY~p~Chester le Street~Community school~4~11~Gateshead~390/2056
+108336~Portobello Primary School~DH3~2LY~p~Chester le Street~Community school~3~11~Gateshead~390/2162
+108337~Birtley East Community Primary School~DH3~1QQ~p~Birtley~Community school~3~11~Gateshead~390/2163
+108338~Dunston Hill Community Primary School~NE11~9NX~p~Gateshead~Community school~3~11~Gateshead~390/2164
+108339~Emmaville Primary School~NE40~4ND~p~Ryton~Community school~2~11~Gateshead~390/2167
+108340~High Spen Primary School~NE39~2BQ~p~Rowlands Gill~Community school~2~11~Gateshead~390/2168
+108342~Swalwell Primary School~NE16~3HZ~p~Newcastle-upon-Tyne~Community school~3~11~Gateshead~390/2172
+108346~West Lane Primary School~NE21~6PH~p~Blaydon-on-Tyne~Community school~3~11~Gateshead~390/2177
+108348~Greenside Primary School~NE40~4AX~p~Ryton~Community school~3~11~Gateshead~390/2181
+108349~Blaydon West Primary School~NE21~4PY~p~Blaydon-on-Tyne~Community school~3~11~Gateshead~390/2182
+108350~Front Street Community Primary School~NE16~4AY~p~Newcastle-upon-Tyne~Community school~3~11~Gateshead~390/2184
+108351~Highfield Community Primary School~NE39~2JE~p~Rowlands Gill~Community school~3~11~Gateshead~390/2186
+108352~Ryton Community Infant School~NE40~3AF~p~Ryton~Community school~2~7~Gateshead~390/2188
+108355~Ryton Junior School~NE40~3AF~p~Ryton~Community school~7~11~Gateshead~390/2193
+108356~Washingwell Community Primary School~NE16~4RB~p~Newcastle-upon-Tyne~Community school~3~11~Gateshead~390/2194
+108357~Bill Quay Primary School~NE10~0UN~p~Gateshead~Community school~2~11~Gateshead~390/2197
+108358~Falla Park Community Primary School~NE10~9HP~p~Gateshead~Community school~2~11~Gateshead~390/2198
+108359~Brandling Primary School~NE10~0JB~p~Gateshead~Community school~2~11~Gateshead~390/2200
+108360~Lingey House Primary School~NE10~8DN~p~Gateshead~Community school~3~11~Gateshead~390/2205
+108361~The Drive Community Primary School~NE10~0PY~p~Gateshead~Community school~2~11~Gateshead~390/2213
+108362~White Mere Community Primary School~NE10~8BA~p~Gateshead~Community school~3~11~Gateshead~390/2214
+108363~Clover Hill Community Primary School~NE16~5SJ~p~Newcastle-upon-Tyne~Community school~4~11~Gateshead~390/2216
+108366~Crookhill Community Primary School~NE40~3ES~p~Ryton~Community school~4~11~Gateshead~390/2219
+108368~Brighton Avenue Primary School~NE8~1XS~p~Gateshead~Community school~3~11~Gateshead~390/2221
+108369~Lobley Hill Primary School~NE11~0AT~p~Gateshead~Community school~3~11~Gateshead~390/2222
+108371~Wardley Primary School~NE10~8TX~p~Gateshead~Community school~3~11~Gateshead~390/2224
+108372~Glynwood Community Primary School~NE9~5SY~p~Gateshead~Community school~3~11~Gateshead~390/2225
+108373~Barley Mow Primary School~DH3~2DJ~p~Chester le Street~Community school~3~11~Gateshead~390/2226
+108374~Windy Nook Primary School~NE10~9BD~p~Gateshead~Community school~3~11~Gateshead~390/2227
+108376~Roman Road Primary School~NE10~8SA~p~Gateshead~Community school~3~11~Gateshead~390/2229
+108378~Fellside Community Primary School~NE16~5AY~p~Newcastle-upon-Tyne~Community school~3~11~Gateshead~390/2231
+108379~Fell Dyke Community Primary School~NE9~7AA~p~Gateshead~Community school~3~11~Gateshead~390/2232
+108380~Caedmon Community Primary School~NE8~4LH~p~Gateshead~Community school~3~11~Gateshead~390/2233
+108381~Whickham Parochial Church of England Primary School~NE16~5QW~p~Newcastle-upon-Tyne~Voluntary controlled school~4~11~Gateshead~390/3001
+108391~St Joseph's Roman Catholic Voluntary Aided Primary School, Highfield~NE39~2JE~p~Rowlands Gill~Voluntary aided school~4~11~Gateshead~390/3327
+108410~Kingsmeadow Community School~NE11~9NX~s~Gateshead~Community school~11~18~Gateshead~390/4041
+108426~Furrowfield School~NE10~9RZ~X~Gateshead~Community special school~11~16~Gateshead~390/7006
+108427~Ashfield Nursery School~NE4~6JR~n~Newcastle-upon-Tyne~Local authority nursery school~2~4~Newcastle upon Tyne~391/1000
+108430~Newburn Manor Nursery School~NE15~8PY~n~Newcastle-upon-Tyne~Local authority nursery school~2~5~Newcastle upon Tyne~391/1004
+108431~Monkchester Road Nursery School~NE6~2LJ~n~Newcastle-upon-Tyne~Local authority nursery school~2~5~Newcastle upon Tyne~391/1005
+108437~Dinnington First School~NE13~7JY~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2000
+108438~Archibald First School~NE3~1EB~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2001
+108439~South Gosforth First School~NE3~1YF~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2002
+108440~Regent Farm First School~NE3~3PE~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2003
+108442~Gosforth Park First School~NE3~5JQ~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2005
+108443~Havannah First School~NE13~9FR~p~Newcastle-upon-Tyne~Foundation school~4~9~Newcastle upon Tyne~391/2006
+108444~Grange First School~NE3~2NP~p~Newcastle-upon-Tyne~Foundation school~3~9~Newcastle upon Tyne~391/2009
+108456~Lemington Riverside Primary School~NE15~8RR~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2030
+108458~Byker Primary School~NE6~2AT~p~Newcastle-upon-Tyne~Community school~2~11~Newcastle upon Tyne~391/2032
+108459~Benton Park Primary School~NE7~7SS~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2050
+108460~Hawthorn Primary School~NE4~6SB~p~Newcastle upon Tyne~Foundation school~4~11~Newcastle upon Tyne~391/2080
+108461~Canning Street Primary School~NE4~8PA~p~Newcastle-upon-Tyne~Foundation school~2~11~Newcastle upon Tyne~391/2090
+108463~Chillingham Road Primary School~NE6~5XX~p~Newcastle-upon-Tyne~Foundation school~2~11~Newcastle upon Tyne~391/2100
+108465~Cragside Primary School~NE7~7EL~p~Newcastle-upon-Tyne~Foundation school~4~11~Newcastle upon Tyne~391/2170
+108466~Bridgewater Primary School~NE15~6NL~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2210
+108468~Broadwood Primary School~NE15~7TB~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2225
+108475~Ravenswood Primary School~NE6~5TU~p~Newcastle upon Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2670
+108476~St Johns Primary School~NE4~8HE~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2720
+108487~Wingrove Primary School~NE4~9HN~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2960
+108491~Hotspur Primary School~NE6~5PA~p~Newcastle-upon-Tyne~Foundation school~3~11~Newcastle upon Tyne~391/2998
+108492~Moorside Primary School~NE4~5AW~p~Newcastle-upon-Tyne~Foundation school~2~11~Newcastle upon Tyne~391/2999
+108493~Christ Church CofE Primary School~NE2~1XA~p~Newcastle upon Tyne~Voluntary aided school~3~11~Newcastle upon Tyne~391/3321
+108495~Archbishop Runcie CofE First School~NE3~1XD~p~Newcastle-upon-Tyne~Voluntary aided school~3~9~Newcastle upon Tyne~391/3471
+108502~St Paul's CofE Primary School~NE4~7JU~p~Newcastle-upon-Tyne~Voluntary aided school~3~11~Newcastle upon Tyne~391/3485
+108519~Gosforth Central Middle School~NE3~1UN~s~Newcastle-upon-Tyne~Foundation school~9~13~Newcastle upon Tyne~391/4190
+108521~Gosforth East Middle School~NE3~5JT~s~Newcastle-upon-Tyne~Foundation school~9~13~Newcastle upon Tyne~391/4305
+108563~Sir James Knott Memorial Nursery School~NE30~4AG~n~North Shields~Local authority nursery school~2~4~North Tyneside~392/1001
+108565~Moorbridge~NE27~0HJ~A~Newcastle-upon-Tyne~Pupil referral unit~11~16~North Tyneside~392/1100
+108569~Cullercoats Primary School~NE30~4PB~p~North Shields~Community school~3~11~North Tyneside~392/2000
+108571~Waterville Primary School~NE29~6SL~p~North Shields~Community school~3~11~North Tyneside~392/2004
+108572~Percy Main Primary School~NE29~6JA~p~North Shields~Community school~2~11~North Tyneside~392/2008
+108573~King Edward Primary School~NE30~2BD~p~North Tyneside~Foundation school~3~11~North Tyneside~392/2013
+108575~Riverside Primary School~NE29~6DQ~p~North Shields~Community school~3~11~North Tyneside~392/2021
+108576~Monkhouse Primary School~NE30~3SH~p~North Shields~Foundation school~5~11~North Tyneside~392/2022
+108578~Preston Grange Primary School~NE29~9QL~p~North Shields~Foundation school~3~11~North Tyneside~392/2026
+108579~Shiremoor Primary School~NE27~0PW~p~Newcastle-upon-Tyne~Community school~3~11~North Tyneside~392/2031
+108580~Backworth Park Primary School~NE27~0FZ~p~Newcastle-upon-Tyne~Community school~3~11~North Tyneside~392/2032
+108581~Holystone Primary School~NE27~0DA~p~Newcastle-upon-Tyne~Community school~2~11~North Tyneside~392/2036
+108583~Rockcliffe First School~NE26~2NR~p~Whitley Bay~Foundation school~3~9~North Tyneside~392/2041
+108584~Appletree Gardens First School~NE25~8XS~p~Whitley Bay~Foundation school~2~9~North Tyneside~392/2042
+108585~Southridge First School~NE25~9UD~p~Whitley Bay~Community school~3~9~North Tyneside~392/2046
+108586~Amberley Primary School~NE12~6SQ~p~Newcastle-upon-Tyne~Foundation school~3~11~North Tyneside~392/2048
+108587~Bailey Green Primary School~NE12~6QL~p~Killingworth~Community school~0~11~North Tyneside~392/2054
+108588~South Wellfield First School~NE25~9QL~p~Whitley Bay~Community school~3~9~North Tyneside~392/2055
+108589~Marine Park First School~NE26~1LT~p~Whitley Bay~Community school~3~9~North Tyneside~392/2058
+108590~Coquet Park First School~NE26~1TQ~p~Whitley Bay~Community school~3~9~North Tyneside~392/2059
+108591~Langley First School~NE25~9DL~p~Whitley Bay~Community school~3~9~North Tyneside~392/2060
+108594~Wallsend Jubilee Primary School~NE28~9HA~p~Wallsend~Foundation school~3~11~North Tyneside~392/2065
+108596~Richardson Dees Primary School~NE28~7RT~p~Wallsend~Foundation school~3~11~North Tyneside~392/2069
+108599~Redesdale Primary School~NE28~8TS~p~Wallsend~Foundation school~3~11~North Tyneside~392/2072
+108600~Whitley Lodge First School~NE26~3HW~p~Whitley Bay~Community school~3~9~North Tyneside~392/2074
+108602~Collingwood Primary School~NE29~7JQ~p~North Shields~Community school~3~11~North Tyneside~392/2076
+108603~Balliol Primary School~NE12~8QP~p~Newcastle-upon-Tyne~Foundation school~3~11~North Tyneside~392/2077
+108604~Benton Dene Primary School~NE12~8FD~p~Newcastle-upon-Tyne~Foundation school~3~11~North Tyneside~392/2078
+108605~Forest Hall Primary School~NE12~9AP~p~Newcastle-upon-Tyne~Foundation school~3~11~North Tyneside~392/2079
+108607~New York Primary School~NE29~8DP~p~North Shields~Community school~2~11~North Tyneside~392/2081
+108609~Greenfields Community Primary School~NE13~6NB~p~Newcastle-upon-Tyne~Foundation school~1~11~North Tyneside~392/2083
+108610~Hazlewood Community Primary School~NE13~6JJ~p~Newcastle-upon-Tyne~Foundation school~3~11~North Tyneside~392/2084
+108611~Fordley Primary School~NE23~7AL~p~Cramlington~Foundation school~2~11~North Tyneside~392/2085
+108612~Burradon Community Primary School~NE23~7NG~p~Cramlington~Foundation school~2~11~North Tyneside~392/2086
+108614~Christ Church CofE Primary School~NE30~2AD~p~North Shields~Voluntary aided school~3~11~North Tyneside~392/3301
+108615~St Bartholomew's Church of England Primary School (Aided)~NE12~8FA~p~Newcastle-upon-Tyne~Voluntary aided school~3~11~North Tyneside~392/3302
+108627~Marden High School~NE30~3RZ~s~North Shields~Foundation school~11~16~North Tyneside~392/4006
+108628~Norham High School~NE29~7BU~s~North Shields~Foundation school~11~16~North Tyneside~392/4008
+108635~Marden Bridge Middle School~NE25~8RW~s~Whitley Bay~Foundation school~9~13~North Tyneside~392/4025
+108636~Valley Gardens Middle School~NE25~9AQ~s~Whitley Bay~Foundation school~9~13~North Tyneside~392/4026
+108637~Monkseaton Coastal School~NE25~8JW~s~Whitley Bay~Foundation school~9~13~North Tyneside~392/4027
+108638~Whitley Bay High School~NE25~9AS~s~Whitley Bay~Foundation school~13~18~North Tyneside~392/4029
+108639~George Stephenson High School~NE12~6SA~s~Newcastle-upon-Tyne~Foundation school~11~18~North Tyneside~392/4030
+108640~Burnside College~NE28~7LQ~s~Wallsend~Foundation school~11~18~North Tyneside~392/4032
+108645~Longbenton High School~NE12~8ER~s~Newcastle-upon-Tyne~Foundation school~11~18~North Tyneside~392/4039
+108649~Wellfield Middle School~NE25~9QW~s~Whitley Bay~Foundation school~9~13~North Tyneside~392/5400
+108652~Woodlawn School~NE25~9DL~X~Whitley Bay~Foundation special school~2~18~North Tyneside~392/7001
+108653~Southlands School~NE30~2QR~X~North Shields~Foundation special school~11~16~North Tyneside~392/7002
+108655~Benton Dene School~NE12~8FD~x~Newcastle upon Tyne~Foundation special school~4~11~North Tyneside~392/7004
+108661~Clervaux Nursery School~NE32~5UP~n~Jarrow~Local authority nursery school~2~5~South Tyneside~393/1010
+108663~Helen Gibson Nursery School~NE36~0DL~n~East Boldon~Local authority nursery school~2~4~South Tyneside~393/1016
+108665~Boldon Nursery School~NE35~9DG~n~Boldon Colliery~Local authority nursery school~2~5~South Tyneside~393/1018
+108666~Alternative Education Service - The Beacon Centre~NE34~0QA~A~South Shields~Pupil referral unit~4~16~South Tyneside~393/1100
+108668~Hadrian Primary School~NE33~2BB~p~South Shields~Community school~3~11~South Tyneside~393/2000
+108672~Laygate Community School~NE33~4JJ~p~South Shields~Community school~3~11~South Tyneside~393/2015
+108673~Mortimer Primary School~NE34~0RW~p~South Shields~Community school~3~11~South Tyneside~393/2017
+108676~Stanhope Primary School~NE33~4SZ~p~South Shields~Community school~5~11~South Tyneside~393/2023
+108678~Biddick Hall Junior School~NE34~9SP~p~South Shields~Community school~7~11~South Tyneside~393/2028
+108682~Biddick Hall Infants' School~NE34~9JD~p~South Shields~Community school~3~7~South Tyneside~393/2033
+108686~Hedworth Lane Primary School~NE35~9JB~p~Boldon Colliery~Community school~4~11~South Tyneside~393/2040
+108687~Marsden Primary School~SR6~7HJ~p~Sunderland~Community school~3~11~South Tyneside~393/2042
+108688~East Boldon Infants' School~NE36~0SW~p~East Boldon~Community school~5~7~South Tyneside~393/2043
+108692~East Boldon Junior School~NE36~0DL~p~Tyne & Wear~Community school~7~11~South Tyneside~393/2050
+108693~Bede Burn Primary School~NE32~5NJ~p~Jarrow~Community school~4~11~South Tyneside~393/2055
+108694~Valley View Primary School~NE32~5QY~p~Jarrow~Community school~3~11~South Tyneside~393/2056
+108698~Simonside Primary School~NE32~4AU~p~Jarrow~Community school~4~11~South Tyneside~393/2073
+108699~Hedworthfield Primary School~NE32~4QF~p~Jarrow~Community school~3~11~South Tyneside~393/2075
+108700~Lord Blyton Primary School~NE34~9BN~p~South Shields~Community school~2~11~South Tyneside~393/2076
+108701~West Boldon Primary School~NE36~0HX~p~Boldon~Community school~3~11~South Tyneside~393/2080
+108704~Toner Avenue Primary School~NE31~2LJ~p~Hebburn~Community school~3~11~South Tyneside~393/2083
+108711~St Oswald's CofE Aided Primary School~NE31~1HT~p~Hebburn~Voluntary aided school~5~11~South Tyneside~393/3006
+108727~Mortimer Community College~NE33~4UG~s~South Shields~Community school~11~16~South Tyneside~393/4006
+108730~Boldon School~NE35~9DZ~s~Boldon Colliery~Community school~11~16~South Tyneside~393/4019
+108731~Hebburn Comprehensive School~NE31~2QU~s~Hebburn~Community school~11~16~South Tyneside~393/4026
+108738~Bamburgh School~NE34~7TD~X~South Shields~Community special school~3~16~South Tyneside~393/7000
+108741~Epinay Business and Enterprise School~NE34~8BT~X~South Shields~Foundation special school~4~18~South Tyneside~393/7004
+108746~Houghton Le Spring Nursery School~DH5~8AE~n~Houghton le Spring~Local authority nursery school~3~5~Sunderland~394/1003
+108748~Hylton Red House Nursery School~SR5~5QL~n~Sunderland~Local authority nursery school~3~5~Sunderland~394/1006
+108749~Usworth Colliery Nursery School~NE37~3BL~n~Washington~Local authority nursery school~2~4~Sunderland~394/1007
+108750~Hetton Lyons Nursery School~DH5~0AH~n~Houghton Le Spring~Local authority nursery school~1~4~Sunderland~394/1008
+108751~Oxclose Nursery School~NE38~0LA~n~Washington~Local authority nursery school~2~4~Sunderland~394/1009
+108752~Mill Hill Nursery School~SR3~2PJ~n~Sunderland~Local authority nursery school~2~5~Sunderland~394/1011
+108753~Pennywell Early Years Centre~SR4~9AX~n~Sunderland~Local authority nursery school~2~5~Sunderland~394/1012
+108755~Barnes Junior School~SR4~7QF~p~Sunderland~Community school~7~11~Sunderland~394/2002
+108757~Broadway Junior School~SR4~8NW~p~Sunderland~Community school~7~11~Sunderland~394/2004
+108758~Grangetown Primary School~SR2~8PX~p~Sunderland~Community school~2~11~Sunderland~394/2010
+108763~Fulwell Junior School~SR6~9EE~p~Sunderland~Community school~7~11~Sunderland~394/2019
+108765~Grange Park Primary School~SR5~1EA~p~Sunderland~Community school~3~11~Sunderland~394/2021
+108766~Grindon Infant School~SR4~9QN~p~Sunderland~Community school~2~7~Sunderland~394/2026
+108769~Southwick Community Primary School~SR5~2JX~p~Southwick~Community school~2~11~Sunderland~394/2035
+108772~Hudson Road Primary School~SR1~2AH~p~Sunderland~Community school~3~11~Sunderland~394/2042
+108783~Willow Wood Community Primary School~SR5~5AU~p~Sunderland~Community school~3~11~Sunderland~394/2088
+108784~Mill Hill Primary School~SR3~2PJ~p~Sunderland~Community school~5~11~Sunderland~394/2089
+108786~Seaburn Dene Primary School~SR6~8LG~p~Sunderland~Community school~3~11~Sunderland~394/2092
+108787~Ryhope Junior School~SR2~0RT~p~Sunderland~Community school~7~11~Sunderland~394/2093
+108792~Castletown Primary School~SR5~3EQ~p~Sunderland~Community school~3~11~Sunderland~394/2099
+108794~East Rainton Primary School~DH5~9RA~p~Houghton le Spring~Community school~3~11~Sunderland~394/2104
+108795~Easington Lane Primary School~DH5~0JT~p~Houghton le Spring~Community school~2~11~Sunderland~394/2105
+108799~Usworth Colliery Primary School~NE37~3BL~p~Washington~Community school~4~11~Sunderland~394/2115
+108803~Hetton Primary School~DH5~9ND~p~Houghton le Spring~Community school~2~11~Sunderland~394/2126
+108816~Biddick Primary School~NE38~7HQ~p~Washington~Community school~3~11~Sunderland~394/2153
+108817~Lambton Primary School~NE38~0PL~p~Washington~Community school~3~11~Sunderland~394/2157
+108818~Rickleton Primary School~NE38~9EZ~p~Washington~Community school~3~11~Sunderland~394/2158
+108819~Richard Avenue Primary School~SR4~7LQ~p~Sunderland~Community school~3~11~Sunderland~394/2159
+108822~Marlborough Primary School~NE37~3BG~p~Washington~Community school~2~11~Sunderland~394/2167
+108826~Shiney Row Primary School~DH4~4QP~p~Houghton le Spring~Community school~3~11~Sunderland~394/2171
+108828~Silver Birch Primary School~SR3~4BB~p~Sunderland~Community school~2~11~Sunderland~394/2174
+108830~Bernard Gilpin Primary School~DH5~8DA~p~Houghton le Spring~Community school~5~11~Sunderland~394/2176
+108832~Hylton Castle Primary School~SR5~3RE~p~Sunderland~Community school~3~11~Sunderland~394/2178
+108833~Blackfell Primary School~NE37~1HA~p~Washington~Community school~3~11~Sunderland~394/2179
+108835~Barmston Village Primary School~NE38~8JA~p~Washington~Community school~2~11~Sunderland~394/2181
+108836~St Paul's CofE Primary School~SR2~0LW~p~Sunderland~Voluntary controlled school~3~11~Sunderland~394/3005
+108837~St Benet's Roman Catholic Voluntary Aided Primary School~SR6~9QU~p~Sunderland~Voluntary aided school~3~11~Sunderland~394/3301
+108843~St Anne's Roman Catholic Voluntary Aided Primary School~SR4~9AA~p~Sunderland~Voluntary aided school~3~11~Sunderland~394/3315
+108882~Sunningdale School~SR3~2PP~x~Sunderland~Community special school~2~11~Sunderland~394/7016
+108892~Wandsworth Hospital and Home Tuition Service~SW17~0YG~A~London~Pupil referral unit~5~18~Wandsworth~212/1103
+108893~St Philips Marsh Nursery School and Barton Hill Childrens Centre/Cashmore Early Years Centre~BS2~0SU~n~Bristol~Local authority nursery school~2~5~Bristol~801/1002
+108894~Filton Avenue Nursery School~BS7~0DL~n~Bristol~Local authority nursery school~2~4~Bristol~801/1003
+108895~Little Hayes Nursery School~BS16~2LL~n~Bristol~Local authority nursery school~2~5~Bristol~801/1004
+108896~Ilminster Avenue Nursery School~BS4~1BX~n~Bristol~Local authority nursery school~2~4~Bristol~801/1005
+108898~Rosemary Nursery School and Children's Centre~BS2~0DT~n~Bristol~Local authority nursery school~2~5~Bristol~801/1007
+108900~Speedwell Nursery School~BS5~7SY~n~Bristol~Local authority nursery school~2~5~Bristol~801/1009
+108901~St Pauls Nursery School & Children's Centre~BS2~9JF~n~Bristol~Local authority nursery school~3~5~Bristol~801/1010
+108902~St Werburghs Park Nursery School~BS2~9UX~n~Bristol~Local authority nursery school~2~4~Bristol~801/1011
+108904~Redcliffe Childrens Centre and Maintained Nursery School~BS1~6RR~n~Bristol~Local authority nursery school~2~5~Bristol~801/1014
+108905~The Limes Nursery School~BS5~9AT~n~Bristol~Local authority nursery school~2~5~Bristol~801/1015
+108906~Hartcliffe Nursery School and Children's Centre~BS13~0JW~n~Bristol~Local authority nursery school~2~4~Bristol~801/1016
+108910~Brunel Field Primary School~BS7~9JT~p~Bristol~Community school~4~11~Bristol~801/2001
+108911~Ashley Down Primary School~BS7~9PD~p~Bristol~Community school~4~11~Bristol~801/2003
+108919~Broomhill Junior School~BS4~4NZ~p~Bristol~Community school~7~11~Bristol~801/2018
+108920~Chester Park Junior School~BS16~3NX~p~Bristol~Community school~7~11~Bristol~801/2020
+108921~Chester Park Infant School~BS16~3QG~p~Bristol~Community school~4~7~Bristol~801/2021
+108931~Glenfrome Primary School~BS5~6TY~p~Bristol~Community school~4~11~Bristol~801/2037
+108956~St Anne's Infant School~BS4~3QJ~p~Bristol~Foundation school~3~7~Bristol~801/2069
+108960~Sefton Park Infant School~BS7~9BJ~p~Bristol~Community school~3~7~Bristol~801/2073
+108961~Sefton Park Junior School~BS7~9BJ~p~Bristol~Community school~7~11~Bristol~801/2074
+108964~Southville Primary School~BS3~1EB~p~Bristol~Community school~3~11~Bristol~801/2079
+108966~Summerhill Infant School~BS5~7LE~p~Bristol~Community school~5~7~Bristol~801/2081
+108970~Upper Horfield Primary School~BS7~0PU~p~Bristol~Community school~2~11~Bristol~801/2086
+108975~Holymead Primary School~BS4~4LE~p~Bristol~Community school~4~11~Bristol~801/2098
+108980~Brentry Primary School~BS10~6RG~p~Bristol~Community school~4~11~Bristol~801/2109
+108983~Broomhill Infant & Nursery School~BS4~4UY~p~Bristol~Foundation school~3~7~Bristol~801/2115

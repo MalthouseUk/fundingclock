@@ -1,0 +1,412 @@
+117049~Rigby Hall Day Special School~B60~2EP~X~Bromsgrove~Community special school~4~19~Worcestershire~885/7001
+117055~Westfield School~HR6~8NZ~X~Leominster~Community special school~2~19~Herefordshire~884/7007
+117065~Weston Way Nursery School~SG7~6HD~n~Baldock~Local authority nursery school~2~5~Hertfordshire~919/1000
+117066~Arlesdene Nursery School and Pre-School~EN8~9DW~n~Waltham Cross~Local authority nursery school~2~5~Hertfordshire~919/1002
+117067~Greenfield Nursery School~EN8~8DH~n~Waltham Cross~Local authority nursery school~2~4~Hertfordshire~919/1003
+117068~Batford Nursery School~AL5~5BQ~n~Harpenden~Local authority nursery school~3~5~Hertfordshire~919/1006
+117069~Birchwood Nursery School~AL10~0PD~n~Hatfield~Local authority nursery school~2~5~Hertfordshire~919/1008
+117070~Heath Lane Nursery School~HP1~1TT~n~Hemel Hempstead~Local authority nursery school~3~5~Hertfordshire~919/1009
+117071~York Road Nursery School~SG5~1XA~n~Hitchin~Local authority nursery school~2~5~Hertfordshire~919/1010
+117072~Rye Park Nursery School~EN11~0LN~n~Hoddesden~Local authority nursery school~2~5~Hertfordshire~919/1011
+117076~Kingswood Nursery School~WD25~0DX~n~Watford~Local authority nursery school~2~5~Hertfordshire~919/1016
+117077~Oxhey Nursery School~WD19~4RL~n~Watford~Local authority nursery school~2~5~Hertfordshire~919/1017
+117078~Tenterfield Nursery School~AL6~9JF~n~Welwyn~Local authority nursery school~2~5~Hertfordshire~919/1018
+117079~Ludwick Nursery School~AL7~3RP~n~Welwyn Garden City~Local authority nursery school~2~5~Hertfordshire~919/1019
+117080~Peartree Way Nursery School~SG2~9EA~n~Stevenage~Local authority nursery school~2~5~Hertfordshire~919/1022
+117083~Abbots Langley School~WD5~0BQ~p~Abbots Langley~Community school~3~11~Hertfordshire~919/2000
+117084~Ashwell Primary School~SG7~5QL~p~Baldock~Community school~3~11~Hertfordshire~919/2002
+117087~Jenyns First School and Nursery~SG11~2QJ~p~Ware~Community school~3~9~Hertfordshire~919/2011
+117088~Bushey Heath Primary School~WD23~1SP~p~Bushey~Community school~3~11~Hertfordshire~919/2012
+117089~Highwood Primary School~WD23~2AW~p~Bushey~Community school~3~11~Hertfordshire~919/2013
+117090~Merry Hill Infant School and Nursery~WD23~1ST~p~Bushey~Community school~3~7~Hertfordshire~919/2014
+117091~Holdbrook Primary School and Nursery~EN8~7QG~p~Waltham Cross~Community school~3~11~Hertfordshire~919/2016
+117092~Four Swannes Primary School~EN8~7HH~p~Waltham Cross~Community school~3~11~Hertfordshire~919/2017
+117093~Chorleywood Primary School~WD3~5HR~p~Rickmansworth~Community school~4~11~Hertfordshire~919/2019
+117096~Shepherd Primary~WD3~8JJ~p~Rickmansworth~Community school~3~11~Hertfordshire~919/2022
+117097~Hobletts Manor Junior School~HP2~5JS~p~Hemel Hempstead~Community school~7~11~Hertfordshire~919/2023
+117098~The Russell School~WD3~5RR~p~Rickmansworth~Community school~3~11~Hertfordshire~919/2025
+117099~Cowley Hill School~WD6~5DP~p~Borehamwood~Community school~3~11~Hertfordshire~919/2030
+117100~Flamstead Village School~AL3~8DL~p~St. Albans~Community school~3~11~Hertfordshire~919/2031
+117101~Gaddesden Row JMI School~HP2~6HG~p~Hemel Hempstead~Community school~4~11~Hertfordshire~919/2032
+117102~Sauncey Wood Primary School~AL5~5HL~p~Harpenden~Community school~4~11~Hertfordshire~919/2033
+117103~Manland Primary School~AL5~4QW~p~Harpenden~Community school~4~11~Hertfordshire~919/2034
+117105~Green Lanes Primary School~AL10~9JY~p~Hatfield~Community school~5~11~Hertfordshire~919/2039
+117106~George Street Primary School~HP2~5HJ~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2040
+117107~Boxmoor Primary School~HP1~1PF~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2041
+117108~Two Waters Primary School~HP3~0AU~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2044
+117109~Tudor Primary School~HP3~9ER~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2045
+117110~South Hill Primary School~HP1~1TT~p~Hemel Hempstead~Community school~5~11~Hertfordshire~919/2047
+117111~Abel Smith School~SG13~8AE~p~Hertford~Community school~3~11~Hertfordshire~919/2050
+117113~Highbury Infant School and Nursery~SG4~9AG~p~Hitchin~Community school~3~7~Hertfordshire~919/2055
+117114~Strathmore Infant and Nursery School~SG5~1XR~p~Hitchin~Community school~3~7~Hertfordshire~919/2056
+117115~Highover Primary School~SG4~0JP~p~Hitchin~Community school~4~11~Hertfordshire~919/2057
+117117~Hunsdon Junior Mixed and Infant School~SG12~8NT~p~Ware~Community school~4~11~Hertfordshire~919/2061
+117118~Kimpton Primary School~SG4~8RB~p~Hitchin~Community school~3~11~Hertfordshire~919/2062
+117119~Breachwood Green Junior Mixed and Infant School~SG4~8NP~p~Hitchin~Community school~4~11~Hertfordshire~919/2064
+117120~Knebworth Primary and Nursery School~SG3~6AA~p~Knebworth~Community school~3~11~Hertfordshire~919/2066
+117123~Hillshott Infant School and Nursery~SG6~1QE~p~Letchworth~Community school~3~7~Hertfordshire~919/2069
+117125~Hertford Heath Primary and Nursery School~SG13~7QW~p~Hertford~Community school~3~11~Hertfordshire~919/2072
+117126~Little Hadham Primary School~SG11~2DX~p~Ware~Community school~3~11~Hertfordshire~919/2073
+117127~Markyate Village School and Nursery~AL3~8PT~p~St Albans~Community school~4~11~Hertfordshire~919/2074
+117128~Pirton School~SG5~3PS~p~Hitchin~Community school~4~11~Hertfordshire~919/2077
+117129~Reed First School~SG8~8AB~p~Royston~Community school~3~9~Hertfordshire~919/2078
+117130~Yorke Mead Primary School~WD3~3PX~p~Rickmansworth~Community school~3~11~Hertfordshire~919/2079
+117131~Harvey Road Primary School~WD3~3BN~p~Rickmansworth~Community school~3~11~Hertfordshire~919/2082
+117132~Little Green Junior School~WD3~3NJ~p~Rickmansworth~Community school~7~11~Hertfordshire~919/2083
+117133~Malvern Way Infant and Nursery School~WD3~3QQ~p~Rickmansworth~Community school~2~7~Hertfordshire~919/2084
+117134~Tannery Drift First School~SG8~5DE~p~Royston~Community school~3~9~Hertfordshire~919/2085
+117135~Bernards Heath Infant and Nursery School~AL1~4AP~p~St Albans~Community school~3~7~Hertfordshire~919/2090
+117136~Camp Primary and Nursery School~AL1~5PG~p~St Albans~Community school~3~11~Hertfordshire~919/2091
+117140~St Peter's School~AL1~1HL~p~St Albans~Community school~3~11~Hertfordshire~919/2096
+117141~Aboyne Lodge Junior Mixed and Infant School~AL3~5NL~p~St Albans~Community school~4~11~Hertfordshire~919/2098
+117143~Bernards Heath Junior School~AL3~5HP~p~St Albans~Community school~7~11~Hertfordshire~919/2100
+117144~St Paul's Walden Primary School~SG4~8HX~p~Hitchin~Community school~4~11~Hertfordshire~919/2101
+117146~London Colney Primary & Nursery School~AL2~1JG~p~St Albans~Community school~3~11~Hertfordshire~919/2103
+117147~Sandon Junior Mixed and Infant School~SG9~0QS~p~Nr Buntingford~Community school~4~11~Hertfordshire~919/2105
+117148~Sandridge School~AL4~9EB~p~St Albans~Community school~4~11~Hertfordshire~919/2106
+117149~Fawbert and Barnard Infants' School~CM21~9AT~p~Sawbridgeworth~Community school~3~7~Hertfordshire~919/2107
+117150~Shenley Primary School~WD7~9DX~p~Radlett~Community school~3~11~Hertfordshire~919/2108
+117151~Letchmore Infants' and Nursery School~SG1~3PS~p~Stevenage~Community school~3~7~Hertfordshire~919/2109
+117153~Therfield First School~SG8~9PP~p~Royston~Community school~4~9~Hertfordshire~919/2111
+117154~Walkern Primary School~SG2~7NS~p~Stevenage~Community school~4~11~Hertfordshire~919/2114
+117156~Central Primary School~WD17~2LX~p~Watford~Community school~3~11~Hertfordshire~919/2116
+117157~Bushey and Oxhey Infant School~WD23~2QH~p~Bushey~Community school~5~7~Hertfordshire~919/2117
+117158~Chater Junior School~WD18~0WN~p~Watford~Community school~7~11~Hertfordshire~919/2120
+117159~Chater Infant School~WD18~7RD~p~Watford~Community school~3~7~Hertfordshire~919/2122
+117160~Field Junior School~WD18~0AZ~p~Watford~Community school~7~11~Hertfordshire~919/2123
+117161~Watford Field School (Infant & Nursery)~WD18~0WF~p~Watford~Community school~3~7~Hertfordshire~919/2124
+117162~Parkgate Junior School~WD24~7DN~p~Watford~Community school~7~11~Hertfordshire~919/2125
+117163~Parkgate Infants' and Nursery School~WD24~7RL~p~Watford~Community school~3~7~Hertfordshire~919/2126
+117166~St Meryl School~WD19~5BT~p~Watford~Community school~3~11~Hertfordshire~919/2131
+117167~Cassiobury Junior School~WD17~3PD~p~Watford~Community school~7~11~Hertfordshire~919/2132
+117168~Kingsway Junior School~WD25~0JH~p~Watford~Community school~7~11~Hertfordshire~919/2133
+117171~Watton-at-Stone Primary and Nursery School~SG14~3SG~p~Hertford~Community school~2~11~Hertfordshire~919/2139
+117174~Templewood Primary School~AL8~7SD~p~Welwyn Garden City~Community school~3~11~Hertfordshire~919/2142
+117175~Holwell Primary School~AL7~3RP~p~Welwyn Garden City~Community school~5~11~Hertfordshire~919/2143
+117176~Widford School~SG12~8RE~p~Widford Herts~Community school~4~11~Hertfordshire~919/2145
+117177~Wymondley Junior Mixed and Infant School~SG4~7HN~p~Hitchin~Community school~4~11~Hertfordshire~919/2146
+117178~Tanners Wood Junior Mixed and Infant School~WD5~0LG~p~Abbots Langley~Community school~3~11~Hertfordshire~919/2147
+117180~Hurst Drive Primary School~EN8~8DH~p~Waltham Cross~Community school~4~11~Hertfordshire~919/2151
+117181~Woodlands Primary School~WD6~5JF~p~Borehamwood~Community school~3~11~Hertfordshire~919/2153
+117182~Summerswood Primary School~WD6~2DW~p~Borehamwood~Community school~3~11~Hertfordshire~919/2154
+117183~Kenilworth Primary School~WD6~1QL~p~Borehamwood~Community school~3~11~Hertfordshire~919/2155
+117186~Icknield Infant and Nursery School~SG6~4UN~p~Letchworth Garden City~Community school~3~7~Hertfordshire~919/2165
+117187~Bowmansgreen Primary School~AL2~1PH~p~St Albans~Community school~4~11~Hertfordshire~919/2166
+117188~Margaret Wix Primary School~AL3~6EL~p~St Albans~Community school~3~11~Hertfordshire~919/2168
+117189~Broom Barns Primary School~SG1~1UE~p~Stevenage~Foundation school~4~11~Hertfordshire~919/2169
+117193~Greenfields Primary School~WD19~6QH~p~Watford~Community school~3~11~Hertfordshire~919/2177
+117194~Woodhall Primary School~WD19~6QX~p~Watford~Community school~3~11~Hertfordshire~919/2178
+117195~Saffron Green Primary School~WD6~2PP~p~Borehamwood~Community school~3~11~Hertfordshire~919/2181
+117197~Hobletts Manor Infants' School~HP2~5JS~p~Hemel Hempstead~Community school~3~7~Hertfordshire~919/2184
+117200~Bedwell Primary School~SG1~1NJ~p~Stevenage~Community school~4~11~Hertfordshire~919/2188
+117206~Peartree Spring Primary School~SG2~9GG~p~Stevenage~Foundation school~4~11~Hertfordshire~919/2198
+117211~Roundwood Primary School~AL5~3AD~p~Harpenden~Community school~3~11~Hertfordshire~919/2203
+117214~Chambersbury Primary School~HP3~8JH~p~Hemel Hempstead~Foundation school~4~11~Hertfordshire~919/2210
+117217~Windermere Primary School~AL1~5QP~p~St. Albans~Community school~4~11~Hertfordshire~919/2219
+117218~Anstey First School~SG9~0BY~p~Buntingford~Community school~2~9~Hertfordshire~919/2223
+117219~Monksmead School~WD6~1HL~p~Borehamwood~Community school~4~11~Hertfordshire~919/2224
+117220~Howe Dell Primary School~AL10~9AH~p~Hatfield~Community school~3~11~Hertfordshire~919/2225
+117221~Almond Hill Junior School~SG1~3RP~p~Stevenage~Community school~7~11~Hertfordshire~919/2226
+117222~Oakwood Primary School~AL4~0XA~p~St Albans~Community school~4~11~Hertfordshire~919/2227
+117223~Northfields Infants and Nursery School~SG6~4PT~p~Letchworth Garden City~Community school~3~7~Hertfordshire~919/2228
+117224~Purwell Primary School~SG4~0PU~p~Hitchin~Community school~3~11~Hertfordshire~919/2229
+117227~Harwood Hill Junior Mixed Infant and Nursery School~AL8~7AG~p~Welwyn Garden City~Community school~3~11~Hertfordshire~919/2237
+117230~Thorley Hill Primary School~CM23~3NH~p~Bishop's Stortford~Community school~3~11~Hertfordshire~919/2242
+117231~Micklem Primary School~HP1~2QH~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2243
+117233~Brookland Junior School~EN8~0RX~p~Waltham Cross~Community school~7~11~Hertfordshire~919/2250
+117234~The Reddings Primary School~HP3~8DX~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2251
+117235~How Wood Primary and Nursery School~AL2~2HU~p~St Albans~Community school~3~11~Hertfordshire~919/2252
+117236~Redbourn Primary School~AL3~7EX~p~St Albans~Community school~3~11~Hertfordshire~919/2253
+117242~Bushey Manor Junior School~WD23~2QL~p~Bushey~Community school~7~11~Hertfordshire~919/2261
+117243~Goffs Oak Primary & Nursery School~EN7~5NS~p~Waltham Cross~Community school~3~11~Hertfordshire~919/2263
+117245~Eastbury Farm Primary School~HA6~3DG~p~Northwood~Community school~3~11~Hertfordshire~919/2266
+117249~Gade Valley Primary School~HP1~3DT~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2274
+117250~Cunningham Hill Junior School~AL1~5QJ~p~St Albans~Community school~7~11~Hertfordshire~919/2280
+117252~Homerswood Primary and Nursery School~AL8~7RF~p~Welwyn Garden City~Community school~3~11~Hertfordshire~919/2283
+117253~Whitehill Junior School~SG4~9HT~p~Hitchin~Community school~7~11~Hertfordshire~919/2287
+117254~Westfield Primary School~HP4~3PJ~p~Berkhamsted~Community school~3~11~Hertfordshire~919/2288
+117255~Downfield Primary School~EN8~8SS~p~Waltham Cross~Community school~2~11~Hertfordshire~919/2289
+117256~Pixies Hill Primary School~HP1~2BY~p~Hemel Hempstead~Community school~4~11~Hertfordshire~919/2293
+117258~The Grove Junior School~AL5~1QB~p~Harpenden~Community school~7~11~Hertfordshire~919/2299
+117259~Pixmore Junior School~SG6~1RS~p~Letchworth~Community school~7~11~Hertfordshire~919/2300
+117260~Swing Gate Infant School and Nursery~HP4~2LJ~p~Berkhamsted~Community school~3~7~Hertfordshire~919/2301
+117261~Oaklands Primary School~AL6~0PX~p~Welwyn~Community school~4~11~Hertfordshire~919/2302
+117263~Hollybush Primary School~SG14~2DF~p~Hertford~Community school~3~11~Hertfordshire~919/2304
+117266~Maple Cross Junior Mixed Infant and Nursery School~WD3~9SS~p~Rickmansworth~Community school~4~11~Hertfordshire~919/2308
+117269~Moss Bury Primary School and Nursery~SG1~5PA~p~Stevenage~Community school~3~11~Hertfordshire~919/2312
+117270~High Leigh Primary School~EN11~8GF~p~Hoddesdon~Community school~3~11~Hertfordshire~919/2314
+117271~Priors Wood Primary School~SG12~7HZ~p~Ware~Community school~3~11~Hertfordshire~919/2316
+117272~Brookland Infant and Nursery School~EN8~0RX~p~Waltham Cross~Community school~3~7~Hertfordshire~919/2317
+117274~Goldfield Infants' and Nursery School~HP23~4EE~p~Tring~Community school~3~7~Hertfordshire~919/2322
+117276~Greenway Primary and Nursery School~HP4~3NH~p~Berkhamsted~Community school~3~11~Hertfordshire~919/2326
+117277~Thorn Grove Primary School~CM23~5LD~p~Bishop's Stortford~Community school~3~11~Hertfordshire~919/2327
+117278~Icknield Walk First School~SG8~7EZ~p~Royston~Community school~3~9~Hertfordshire~919/2331
+117279~Cunningham Hill Infant School~AL1~5QJ~p~St Albans~Community school~5~7~Hertfordshire~919/2332
+117280~Reedings Junior School~CM21~9DD~p~Sawbridgeworth~Community school~7~11~Hertfordshire~919/2333
+117281~The Grove Infant and Nursery School~AL5~1QD~p~Harpenden~Community school~3~7~Hertfordshire~919/2336
+117283~Kings Langley Primary School~WD4~8DQ~p~Kings Langley~Community school~3~11~Hertfordshire~919/2338
+117289~Arnett Hills Junior Mixed and Infant School~WD3~4BT~p~Rickmansworth~Community school~4~11~Hertfordshire~919/2348
+117292~Trotts Hill Primary and Nursery School~SG1~5JD~p~Stevenage~Community school~4~11~Hertfordshire~919/2353
+117293~Cassiobury Infant and Nursery School~WD17~3PE~p~Watford~Community school~3~7~Hertfordshire~919/2354
+117294~Panshanger Primary School~AL7~1QY~p~Welwyn Garden City~Community school~3~11~Hertfordshire~919/2356
+117296~Bournehall Primary School~WD23~3AX~p~Bushey~Community school~4~11~Hertfordshire~919/2360
+117298~Maple Primary School~AL1~3SW~p~St Albans~Community school~4~11~Hertfordshire~919/2364
+117303~Newberries Primary School~WD7~7EL~p~Radlett~Community school~4~11~Hertfordshire~919/2378
+117304~Rickmansworth Park Junior Mixed and Infant School~WD3~1HU~p~Rickmansworth~Community school~5~11~Hertfordshire~919/2379
+117305~Mandeville Primary School~CM21~0BL~p~Sawbridgeworth~Community school~3~11~Hertfordshire~919/2380
+117306~Giles Junior School~SG1~4JQ~p~Stevenage~Community school~7~11~Hertfordshire~919/2381
+117309~Millfield First and Nursery School~SG9~9DT~p~Buntingford~Community school~3~9~Hertfordshire~919/2386
+117310~Hillmead Primary School~CM23~4PW~p~Bishop's Stortford~Community school~3~11~Hertfordshire~919/2387
+117311~Nascot Wood Junior School~WD17~4YS~p~Watford~Community school~7~11~Hertfordshire~919/2389
+117313~The Ryde School~AL9~5DR~p~Hatfield~Community school~4~11~Hertfordshire~919/2391
+117314~William Ransom Primary School~SG4~9QB~p~Hitchin~Community school~4~11~Hertfordshire~919/2392
+117315~Prae Wood Primary School~AL3~4HZ~p~St Albans~Community school~3~11~Hertfordshire~919/2393
+117316~The Giles Infant and Nursery School~SG1~4JQ~p~Stevenage~Community school~3~7~Hertfordshire~919/2394
+117317~Kingsway Infants' School~WD25~0ES~p~Watford~Community school~5~7~Hertfordshire~919/2395
+117319~Kingshill Infant School~SG12~0RL~p~Ware~Community school~3~7~Hertfordshire~919/2397
+117322~Woolenwick Junior School~SG1~2NU~p~Stevenage~Community school~7~11~Hertfordshire~919/2405
+117323~Woolenwick Infant and Nursery School~SG1~2NU~p~Stevenage~Community school~3~7~Hertfordshire~919/2406
+117324~Leavesden JMI School~WD25~7QZ~p~Watford~Community school~3~11~Hertfordshire~919/2407
+117326~Longlands Primary School and Nursery~EN10~6AG~p~Broxbourne~Community school~3~11~Hertfordshire~919/2411
+117327~The Lea Primary School and Nursery~AL5~4LE~p~Harpenden~Community school~3~11~Hertfordshire~919/2412
+117328~Wheatcroft Primary School~SG13~7HQ~p~Hertford~Community school~3~11~Hertfordshire~919/2414
+117329~Mary Exton Primary School~SG4~0QA~p~Hitchin~Community school~5~11~Hertfordshire~919/2415
+117330~Lordship Farm Primary School~SG6~3UF~p~Letchworth Garden City~Community school~3~11~Hertfordshire~919/2416
+117331~Studlands Rise First School~SG8~9HB~p~Royston~Community school~3~9~Hertfordshire~919/2417
+117333~Lime Walk Primary School~HP3~9LN~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2422
+117334~Fairfields Primary School and Nursery~EN7~6JG~p~Waltham Cross~Community school~3~11~Hertfordshire~919/2424
+117335~Aycliffe Drive Primary School~HP2~6LJ~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2426
+117336~Holtsmere End Junior School~HP2~7JZ~p~Hemel Hempstead~Community school~7~11~Hertfordshire~919/2427
+117337~Samuel Lucas Primary School~SG5~2JQ~p~Hitchin~Community school~4~11~Hertfordshire~919/2428
+117340~Coates Way JMI and Nursery School~WD25~9NW~p~Watford~Community school~3~11~Hertfordshire~919/2433
+117342~High Beeches Primary School~AL5~5SD~p~Harpenden~Community school~5~11~Hertfordshire~919/2437
+117345~Stonehill School~SG6~4SZ~p~Letchworth Garden City~Community school~3~11~Hertfordshire~919/2442
+117349~Brockswood Primary School~HP2~7QH~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2448
+117353~Sheredes Primary School~EN11~8LL~p~Hoddesdon~Community school~3~11~Hertfordshire~919/2452
+117358~Wood End School~AL5~3EF~p~Harpenden~Community school~4~11~Hertfordshire~919/2457
+117361~Bengeo Primary School~SG14~3DX~p~Hertford~Community school~3~11~Hertfordshire~919/2462
+117363~Morgans Primary School & Nursery~SG13~8DR~p~Hertford~Community school~3~11~Hertfordshire~919/2464
+117364~The Leys Primary and Nursery School~SG1~4QZ~p~Stevenage~Community school~3~11~Hertfordshire~919/2465
+117365~Belswains Primary School~HP3~9QJ~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2466
+117366~Bonneygrove Primary School~EN7~5ED~p~Waltham Cross~Community school~3~11~Hertfordshire~919/2467
+117367~Burleigh Primary School~EN8~9DP~p~Waltham Cross~Community school~4~11~Hertfordshire~919/2468
+117368~Hobbs Hill Wood Primary School~HP3~8ER~p~Hemel Hempstead~Community school~3~11~Hertfordshire~919/2469
+117369~Cranborne Primary School~EN6~2BA~p~Potters Bar~Foundation school~3~11~Hertfordshire~919/2980
+117370~Ladbrooke Junior Mixed and Infant School~EN6~1QB~p~Potters Bar~Community school~3~11~Hertfordshire~919/2982
+117371~Oakmere Primary School~EN6~5NP~p~Potters Bar~Community school~3~11~Hertfordshire~919/2985
+117374~Nascot Wood Infant and Nursery School~WD17~4YT~p~Watford~Community school~3~7~Hertfordshire~919/2991
+117376~Hartsfield Junior Mixed and Infant School~SG7~6PB~p~Baldock~Community school~4~11~Hertfordshire~919/2994
+117377~Holtsmere End Infant and Nursery School~HP2~7JZ~p~Hemel Hempstead~Community school~3~7~Hertfordshire~919/2995
+117378~Commonswood Primary & Nursery School~AL7~4RU~p~WELWYN GARDEN CITY~Community school~4~11~Hertfordshire~919/2996
+117379~Millbrook School~EN8~9BX~p~Waltham Cross~Community school~4~11~Hertfordshire~919/2997
+117382~Aldbury Church of England Primary and Nursery School~HP23~5RT~p~Tring~Voluntary controlled school~3~11~Hertfordshire~919/3000
+117384~St Mary's Infants' School~SG7~6HY~p~Baldock~Voluntary controlled school~4~7~Hertfordshire~919/3004
+117385~St Mary's Junior Mixed School~SG7~6HY~p~Baldock~Voluntary controlled school~7~11~Hertfordshire~919/3005
+117386~Barley (VA) Church of England First School~SG8~8JW~p~Royston~Voluntary aided school~3~9~Hertfordshire~919/3006
+117387~Bayford Church of England Voluntary Controlled Primary School~SG13~8PX~p~Hertford~Voluntary controlled school~3~11~Hertfordshire~919/3007
+117389~Benington Church of England Primary School~SG2~7LP~p~Stevenage~Voluntary controlled school~4~11~Hertfordshire~919/3009
+117390~Layston Church of England First School~SG9~9EU~p~Buntingford~Voluntary controlled school~5~9~Hertfordshire~919/3011
+117391~Ashfield Junior School~WD23~1SR~p~Bushey~Voluntary controlled school~7~11~Hertfordshire~919/3012
+117392~Codicote Church of England Primary School~SG4~8YL~p~Hitchin~Voluntary controlled school~3~11~Hertfordshire~919/3013
+117393~Essendon CofE (VC) Primary School~AL9~6HD~p~Essendon~Voluntary controlled school~3~11~Hertfordshire~919/3015
+117394~Furneux Pelham Church of England School~SG9~0LH~p~Furneux Pelham~Voluntary controlled school~3~11~Hertfordshire~919/3016
+117395~Graveley Primary School~SG4~7LJ~p~Hitchin~Voluntary controlled school~4~11~Hertfordshire~919/3018
+117396~Ponsbourne St Mary's Church of England Primary School~SG13~8RA~p~Hertford~Voluntary controlled school~3~11~Hertfordshire~919/3020
+117397~Hertford St Andrew CofE Primary School~SG14~2EP~p~Hertford~Voluntary controlled school~3~11~Hertfordshire~919/3025
+117398~High Wych Church of England Primary School~CM21~0JB~p~Sawbridgeworth~Voluntary controlled school~3~11~Hertfordshire~919/3026
+117400~Wormley CofE Primary School~EN10~6QA~p~Broxbourne~Voluntary controlled school~3~11~Hertfordshire~919/3029
+117401~Ickleford Primary School~SG5~3TG~p~Hitchin~Voluntary controlled school~4~11~Hertfordshire~919/3030
+117402~Little Munden Church of England Voluntary Controlled Primary School~SG12~0NR~p~Ware~Voluntary controlled school~3~11~Hertfordshire~919/3032
+117403~Preston Primary School~SG4~7UJ~p~Hitchin~Voluntary controlled school~4~11~Hertfordshire~919/3034
+117405~Spellbrook CofE Primary School~CM23~4BA~p~Bishop's Stortford~Voluntary controlled school~3~11~Hertfordshire~919/3038
+117406~Roger De Clare First CofE School~SG11~1TF~p~Ware~Voluntary controlled school~3~9~Hertfordshire~919/3039
+117407~St Andrew's Church of England Voluntary Controlled Primary School~SG12~8BZ~p~Ware~Voluntary controlled school~3~11~Hertfordshire~919/3040
+117408~Thundridge Church of England Primary School~SG12~0SY~p~Herts~Voluntary controlled school~3~11~Hertfordshire~919/3041
+117409~St Mary's Voluntary Controlled Church of England Junior School~SG12~0RL~p~Ware~Voluntary controlled school~7~11~Hertfordshire~919/3042
+117410~St Catherine's Church of England Primary School~SG12~0AW~p~Ware~Voluntary controlled school~3~11~Hertfordshire~919/3043
+117413~Weston Primary & Nursery School~SG4~7AG~p~Hitchin~Voluntary controlled school~3~11~Hertfordshire~919/3047
+117414~Potten End CofE Primary School~HP4~2QY~p~Berkhamsted~Voluntary controlled school~3~11~Hertfordshire~919/3049
+117415~Dewhurst St Mary CofE Primary School~EN8~9ND~p~Waltham Cross~Voluntary controlled school~3~11~Hertfordshire~919/3053
+117416~Leverstock Green Church of England Primary School~HP2~4SA~p~Hemel Hempstead~Voluntary controlled school~3~11~Hertfordshire~919/3054
+117417~St Paul's Church of England Primary School, Langleybury~WD4~8RJ~p~Kings Langley~Voluntary aided school~3~11~Hertfordshire~919/3301
+117418~Nash Mills Church of England Primary School~HP3~9XB~p~Hemel Hempstead~Voluntary aided school~3~11~Hertfordshire~919/3302
+117420~Ardeley St Lawrence Church of England Voluntary Aided Primary School~SG2~7AJ~p~Stevenage~Voluntary aided school~3~11~Hertfordshire~919/3306
+117421~Aston St Mary's Church of England Aided Primary School~SG2~7HA~p~Stevenage~Voluntary aided school~4~11~Hertfordshire~919/3307
+117422~Barkway VA Church of England First School~SG8~8EF~p~Barkway~Voluntary aided school~4~9~Hertfordshire~919/3308
+117423~Victoria Church of England Infant and Nursery School~HP4~3HA~p~Berkhamsted~Voluntary aided school~3~7~Hertfordshire~919/3314
+117424~St Mary's CofE Primary School, Northchurch~HP4~3QZ~p~Berkhamsted~Voluntary aided school~3~11~Hertfordshire~919/3315
+117426~St Michael's Church of England Primary School~CM23~3SN~p~Bishop's Stortford~Voluntary aided school~3~11~Hertfordshire~919/3319
+117428~Holy Trinity Church of England Primary School~EN8~8LU~p~Waltham Cross~Voluntary aided school~4~11~Hertfordshire~919/3326
+117430~All Saints Church of England Voluntary Aided Primary School, Datchworth~SG3~6RE~p~~Voluntary aided school~4~11~Hertfordshire~919/3329
+117432~St John the Baptist Voluntary Aided Church of England Primary School~SG12~9SE~p~Ware~Voluntary aided school~4~11~Hertfordshire~919/3334
+117433~Great Gaddesden Church of England Primary School~HP1~3BT~p~Hemel Hempstead~Voluntary aided school~3~11~Hertfordshire~919/3335
+117434~St Nicholas CofE VA Primary School~AL5~2TP~p~Harpenden~Voluntary aided school~4~11~Hertfordshire~919/3336
+117435~St John's Voluntary Aided Church of England Primary School, Lemsford~AL8~7TR~p~Welwyn Garden City~Voluntary aided school~4~11~Hertfordshire~919/3339
+117437~Broxbourne CofE Primary School~EN10~7AY~p~Broxbourne~Voluntary aided school~3~11~Hertfordshire~919/3344
+117439~Hormead Church of England (VA) First School~SG9~0NR~p~Buntingford~Voluntary aided school~2~9~Hertfordshire~919/3347
+117440~St Ippolyts Church of England Aided Primary School~SG4~7PB~p~Hitchin~Voluntary aided school~4~11~Hertfordshire~919/3348
+117441~St Paul's Church of England Voluntary Aided Primary School, Chipperfield~WD4~9BS~p~Kings Langley~Voluntary aided school~3~11~Hertfordshire~919/3349
+117442~Norton St Nicholas CofE (VA) Primary School~SG6~1AG~p~Letchworth Garden City~Voluntary aided school~3~11~Hertfordshire~919/3350
+117443~Little Gaddesden Church of England Voluntary Aided Primary School~HP4~1NX~p~Berkhamsted~Voluntary aided school~3~11~Hertfordshire~919/3352
+117444~St Andrew's CE Primary School and Nursery~SG10~6DL~p~Much Hadham~Voluntary aided school~3~11~Hertfordshire~919/3353
+117445~Offley Endowed Primary School and Nursery~SG5~3AT~p~Hitchin~Voluntary aided school~3~11~Hertfordshire~919/3357
+117446~Cockernhoe Endowed CofE Primary School~LU2~8PY~p~Luton~Voluntary aided school~3~11~Hertfordshire~919/3358
+117448~St Peter's Church of England Voluntary Aided Primary School~WD3~8HD~p~Rickmansworth~Voluntary aided school~2~11~Hertfordshire~919/3360
+117449~The Abbey Church of England Voluntary Aided Primary School, St Albans~AL1~1DQ~p~St Albans~Voluntary aided school~4~11~Hertfordshire~919/3361
+117451~St Michael's Church of England Voluntary Aided Primary School, St Albans~AL3~4SJ~p~St Albans~Voluntary aided school~5~11~Hertfordshire~919/3363
+117452~Park Street Church of England Voluntary Aided Primary School~AL2~2LX~p~St Albans~Voluntary aided school~3~11~Hertfordshire~919/3364
+117453~Puller Memorial, Church of England, Voluntary Aided Primary School~SG11~1AZ~p~Ware~Voluntary aided school~3~11~Hertfordshire~919/3366
+117455~Stapleford Primary School~SG14~3NB~p~Hertford~Voluntary aided school~3~11~Hertfordshire~919/3368
+117456~St Nicholas CofE (VA) Primary School and Nursery~SG2~0PZ~p~Stevenage~Voluntary aided school~3~11~Hertfordshire~919/3369
+117457~Tewin Cowper Church of England Voluntary Aided Primary School~AL6~0JU~p~Welwyn~Voluntary aided school~4~11~Hertfordshire~919/3370
+117458~Bishop Wood Church of England Junior School, Tring~HP23~5AU~p~Tring~Voluntary aided school~7~11~Hertfordshire~919/3371
+117459~Long Marston VA Church of England Primary and Nursery School~HP23~4QS~p~Tring~Voluntary aided school~3~11~Hertfordshire~919/3373
+117460~St John's CofE Primary School~AL6~0BX~p~Welwyn~Voluntary aided school~3~11~Hertfordshire~919/3376
+117461~St Michael's Woolmer Green CofE VA Primary School~SG3~6JP~p~Woolmer Green~Voluntary aided school~4~11~Hertfordshire~919/3378
+117462~St Helen's Church of England Primary School~AL4~8AN~p~St Albans~Voluntary aided school~4~11~Hertfordshire~919/3379
+117463~St Bartholomew's Church of England Voluntary Aided Primary School, Wigginton~HP23~6EP~p~Tring~Voluntary aided school~3~11~Hertfordshire~919/3380
+117464~Our Lady Catholic Primary School~AL7~3TF~p~Welwyn Garden City~Voluntary aided school~4~11~Hertfordshire~919/3382
+117465~St Joseph Catholic Primary School~WD19~7DW~p~Watford~Voluntary aided school~3~11~Hertfordshire~919/3383
+117466~St Teresa Catholic Primary School~WD6~5HL~p~Borehamwood~Voluntary aided school~3~11~Hertfordshire~919/3384
+117467~St Andrew's Church of England Voluntary Aided Primary School, Hitchin~SG4~9RD~p~Hitchin~Voluntary aided school~4~11~Hertfordshire~919/3385
+117469~St Philip Howard Catholic Primary School~AL10~8NN~p~Hatfield~Voluntary aided school~3~11~Hertfordshire~919/3388
+117470~St Adrian Roman Catholic Primary School~AL1~2PB~p~St Albans~Voluntary aided school~3~11~Hertfordshire~919/3389
+117472~All Saints Church of England Primary School and Nursery, Bishop's Stortford~CM23~5BE~p~Bishop's Stortford~Voluntary aided school~3~11~Hertfordshire~919/3393
+117473~Christ Church CofE (VA) Primary School and Nursery~SG12~7BT~p~Ware~Voluntary aided school~3~11~Hertfordshire~919/3394
+117488~Sacred Heart Catholic Primary School and Nursery~WD23~1SU~p~Bushey~Voluntary aided school~3~11~Hertfordshire~919/3415
+117490~Welwyn St Mary's Church of England Voluntary Aided Primary School~AL6~9DJ~p~Welwyn~Voluntary aided school~4~11~Hertfordshire~919/3419
+117495~St Anthony's Catholic Primary School~WD18~6BW~p~Watford~Voluntary aided school~3~11~Hertfordshire~919/3428
+117497~St Mary's Church of England VA Primary School, Welham Green~AL9~7NE~p~Hatfield~Voluntary aided school~4~11~Hertfordshire~919/3976
+117499~The Priory School, Hitchin~SG5~2UR~s~Hitchin~Foundation school~11~18~Hertfordshire~919/4000
+117504~Fearnhill School~SG6~4BA~s~Letchworth~Foundation school~11~18~Hertfordshire~919/4010
+117518~Barnwell School~SG2~9SW~s~Stevenage~Foundation school~11~18~Hertfordshire~919/4066
+117530~The Nobel School~SG2~0HS~s~Stevenage~Foundation school~11~18~Hertfordshire~919/4104
+117534~Marriotts School~SG2~8UT~s~Stevenage~Community school~11~18~Hertfordshire~919/4116
+117541~Bridgewater Primary School~HP4~1ES~p~Berkhamsted~Community school~3~11~Hertfordshire~919/4144
+117552~The Astley Cooper School~HP2~7HL~s~Hemel Hempstead~Foundation school~11~18~Hertfordshire~919/4499
+117554~Edwinstree Church of England Middle School~SG9~9AW~s~Buntingford~Voluntary controlled school~9~13~Hertfordshire~919/4506
+117555~Townsend Church of England School~AL3~6DR~s~St Albans~Voluntary aided school~11~18~Hertfordshire~919/4606
+117559~The Thomas Coram Church of England School~HP4~2RP~p~Berkhamsted~Voluntary aided school~7~11~Hertfordshire~919/4627
+117562~Parkside Community Primary School~WD6~4EP~p~Borehamwood~Foundation school~2~11~Hertfordshire~919/5202
+117563~Hertingfordbury Cowper Primary School~SG14~2LR~p~Hertford~Voluntary aided school~3~11~Hertfordshire~919/5203
+117564~St Giles' CofE Primary School~EN6~3PE~p~Potters Bar~Voluntary aided school~4~11~Hertfordshire~919/5204
+117565~Cuffley School~EN6~4HN~p~Potters Bar~Foundation school~3~11~Hertfordshire~919/5205
+117567~Little Heath Primary School~EN6~1JW~p~Potters Bar~Foundation school~3~11~Hertfordshire~919/5207
+117569~Northaw Church of England Primary School~EN6~4PB~p~~Voluntary aided school~3~11~Hertfordshire~919/5209
+117570~Brookmans Park Primary School~AL9~7QY~p~Hatfield~Foundation school~4~11~Hertfordshire~919/5210
+117577~The Bishop's Stortford High School~CM23~4SH~s~Bishop's Stortford~Foundation school~11~18~Hertfordshire~919/5405
+117578~Ashlyns School~HP4~3AH~s~Berkhamsted~Foundation school~11~18~Hertfordshire~919/5406
+117667~Garston Manor School~WD25~7HR~X~Watford~Community special school~11~16~Hertfordshire~919/7008
+117669~The Valley School~SG2~9BN~X~Stevenage~Community special school~11~16~Hertfordshire~919/7010
+117670~Colnbrook School~WD19~7UY~x~Watford~Community special school~4~11~Hertfordshire~919/7011
+117671~St Luke's School~AL3~7ET~X~St Albans~Foundation special school~7~16~Hertfordshire~919/7012
+117672~The Collett School~HP1~1TQ~X~Hemel Hempstead~Community special school~4~16~Hertfordshire~919/7013
+117674~Batchwood School~AL3~5RP~X~St Albans~Community special school~11~16~Hertfordshire~919/7016
+117676~Middleton School~SG12~9PD~x~Ware~Community special school~4~11~Hertfordshire~919/7019
+117679~Lonsdale School~SG2~8UT~X~Stevenage~Community special school~3~18~Hertfordshire~919/7022
+117680~Lakeside School~AL8~6YN~X~Welwyn Garden City~Community special school~2~19~Hertfordshire~919/7023
+117681~Breakspeare School~WD5~0BU~X~Abbots Langley~Community special school~3~19~Hertfordshire~919/7024
+117682~Woodfield School~HP3~8RL~X~Hemel Hempstead~Community special school~3~19~Hertfordshire~919/7025
+117683~Watling View School~AL1~2NU~X~St Albans~Community special school~2~19~Hertfordshire~919/7026
+117684~Amwell View School~SG12~8EH~X~Ware~Community special school~2~19~Hertfordshire~919/7028
+117685~Heathlands School~AL3~5AY~X~St Albans~Community special school~3~18~Hertfordshire~919/7032
+117686~Falconer School~WD23~3AT~X~Bushey~Community special school~11~16~Hertfordshire~919/7033
+117690~Greenside School~SG2~9XS~X~Stevenage~Community special school~2~19~Hertfordshire~919/7042
+117691~Meadow Wood School~WD23~4NN~x~Bushey~Community special school~3~11~Hertfordshire~919/7043
+117695~Bridlington Nursery School~YO16~7BS~n~Bridlington~Local authority nursery school~2~5~East Riding of Yorkshire~811/1003
+117697~Great Coates Village Nursery School~DN37~9NN~n~Grimsby~Local authority nursery school~3~4~North East Lincolnshire~812/1007
+117698~Beverley Manor Nursery School~HU17~7BT~n~Beverley~Local authority nursery school~2~5~East Riding of Yorkshire~811/1010
+117699~Hornsea Nursery School~HU18~1DA~n~Hornsea~Local authority nursery school~2~4~East Riding of Yorkshire~811/1011
+117700~Scartho Nursery School~DN33~2EW~n~Grimsby~Local authority nursery school~3~5~North East Lincolnshire~812/1012
+117726~Althorpe and Keadby Primary School~DN17~3BN~p~Scunthorpe~Community school~2~11~North Lincolnshire~813/2101
+117727~Bottesford Junior School~DN16~3PB~p~Scunthorpe~Community school~7~11~North Lincolnshire~813/2105
+117728~Brigg Primary School~DN20~8AR~p~Brigg~Community school~3~11~North Lincolnshire~813/2106
+117733~Queen Mary Avenue Infant School~DN35~7SY~p~Cleethorpes~Community school~3~7~North East Lincolnshire~812/2113
+117736~East Halton Primary School~DN40~3PJ~p~Immingham~Community school~3~11~North Lincolnshire~813/2116
+117737~Goxhill Primary School~DN19~7JR~p~Barrow-upon-Humber~Community school~2~11~North Lincolnshire~813/2118
+117740~Luddington & Garthorpe Primary~DN17~4QP~p~Scunthorpe~Community school~3~11~North Lincolnshire~813/2122
+117741~Messingham Primary School~DN17~3TN~p~Scunthorpe~Community school~5~11~North Lincolnshire~813/2123
+117743~Killingholme Primary School~DN40~3HX~p~~Community school~3~11~North Lincolnshire~813/2125
+117747~Bushfield Road Infant School~DN16~1NA~p~Scunthorpe~Community school~3~7~North Lincolnshire~813/2130
+117748~Frodingham Infant School~DN16~1ST~p~Scunthorpe~Community school~3~7~North Lincolnshire~813/2133
+117752~South Ferriby Primary School~DN18~6HU~p~Barton-upon-Humber~Community school~5~11~North Lincolnshire~813/2138
+117753~Winteringham Primary School~DN15~9NL~p~Scunthorpe~Community school~4~11~North Lincolnshire~813/2140
+117756~Priory Lane Community School~DN17~1HE~p~Scunthorpe~Community school~3~11~North Lincolnshire~813/2143
+117768~Enderby Road Infant School~DN17~2TD~p~Scunthorpe~Community school~3~7~North Lincolnshire~813/2155
+117771~Leys Farm Junior School~DN17~2PB~p~Scunthorpe~Community school~7~11~North Lincolnshire~813/2159
+117780~Bottesford Infant School~DN16~3PB~p~Scunthorpe~Community school~5~7~North Lincolnshire~813/2173
+117781~Berkeley Primary School~DN15~8AH~p~Scunthorpe~Community school~3~11~North Lincolnshire~813/2174
+117787~Winterton Junior School~DN15~9QG~p~Scunthorpe~Community school~7~11~North Lincolnshire~813/2180
+117811~Holme Valley Primary School~DN16~3SL~p~Scunthorpe~Community school~4~11~North Lincolnshire~813/2567
+117812~Bowmandale Primary School~DN18~5EE~p~Barton-upon-Humber~Community school~4~11~North Lincolnshire~813/2568
+117823~Aldbrough Primary School~HU11~4RR~p~Hull~Community school~3~11~East Riding of Yorkshire~811/2700
+117824~Barmby-on-the-Marsh Primary School~DN14~7HQ~p~Goole~Community school~4~11~East Riding of Yorkshire~811/2701
+117825~Bempton Primary School~YO15~1JA~p~Bridlington~Community school~3~11~East Riding of Yorkshire~811/2702
+117830~Boynton Primary School~YO16~4XQ~p~Bridlington~Community school~3~11~East Riding of Yorkshire~811/2707
+117831~Brandesburton Primary School~YO25~8RG~p~Driffield~Community school~3~11~East Riding of Yorkshire~811/2708
+117832~Burlington Junior School~YO16~7AQ~p~Bridlington~Community school~7~11~East Riding of Yorkshire~811/2709
+117833~Burlington Infant School~YO16~7AQ~p~Bridlington~Community school~4~7~East Riding of Yorkshire~811/2710
+117838~Burstwick Community Primary School~HU12~9EA~p~Hull~Community school~3~11~East Riding of Yorkshire~811/2715
+117839~Burton Pidsea Primary School~HU12~9AU~p~Hull~Community school~3~11~East Riding of Yorkshire~811/2718
+117840~Driffield Junior School~YO25~5HN~p~Driffield~Community school~7~11~East Riding of Yorkshire~811/2719
+117841~Eastrington Primary School~DN14~7QE~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2720
+117842~Brough Primary School~HU15~1AE~p~Brough~Community school~4~11~East Riding of Yorkshire~811/2721
+117852~Holme-upon-Spalding Moor Primary School~YO43~4HL~p~York~Community school~3~11~East Riding of Yorkshire~811/2732
+117853~Hornsea Community Primary School~HU18~1PB~p~Hornsea~Community school~4~11~East Riding of Yorkshire~811/2733
+117855~Hutton Cranswick Community Primary School~YO25~9PD~p~Driffield~Community school~4~11~East Riding of Yorkshire~811/2735
+117858~Nafferton Primary School~YO25~4LJ~p~Driffield~Community school~4~11~East Riding of Yorkshire~811/2738
+117859~Newbald Primary School~YO43~4SQ~p~York~Community school~3~11~East Riding of Yorkshire~811/2739
+117860~Newport Primary School~HU15~2PP~p~Brough~Community school~4~11~East Riding of Yorkshire~811/2740
+117861~North Frodingham Primary School~YO25~8LA~p~Driffield~Community school~2~11~East Riding of Yorkshire~811/2741
+117862~Paull Primary School~HU12~8AW~p~Hull~Community school~3~11~East Riding of Yorkshire~811/2742
+117864~Preston Primary School~HU12~8UY~p~Hull~Community school~4~11~East Riding of Yorkshire~811/2744
+117866~Walkington Primary School~HU17~8SB~p~Beverley~Community school~4~11~East Riding of Yorkshire~811/2747
+117867~Wawne Primary School~HU7~5XT~p~Hull~Community school~3~11~East Riding of Yorkshire~811/2748
+117868~Welton Primary School~HU15~1TJ~p~Brough~Community school~4~11~East Riding of Yorkshire~811/2749
+117872~Leconfield Primary School~HU17~7NP~p~Beverley~Community school~3~11~East Riding of Yorkshire~811/2754
+117875~Bacon Garth Primary School~HU16~5BP~p~Cottingham~Community school~3~11~East Riding of Yorkshire~811/2757
+117878~Bubwith Community Primary School~YO8~6LW~p~Nr Selby~Community school~4~11~East Riding of Yorkshire~811/2761
+117881~Kirk Ella St Andrew's Community Primary School~HU10~7QL~p~Hull~Community school~4~11~East Riding of Yorkshire~811/2765
+117882~Skipsea Primary School~YO25~8ST~p~Driffield~Community school~3~11~East Riding of Yorkshire~811/2766
+117883~Westfield Primary School~HU16~5PE~p~Cottingham~Community school~3~11~East Riding of Yorkshire~811/2768
+117885~Springhead Primary School~HU10~6TW~p~Hull~Community school~4~11~East Riding of Yorkshire~811/2770
+117888~Acre Heads Primary School~HU4~7ST~p~Hull~Community school~4~11~East Riding of Yorkshire~811/2777
+117889~Molescroft Primary School~HU17~7HF~p~Beverley~Community school~4~11~East Riding of Yorkshire~811/2778
+117891~Elloughton Primary School~HU15~1HN~p~Brough~Community school~3~11~East Riding of Yorkshire~811/2780
+117892~Rawcliffe Primary School~DN14~8RG~p~Goole~Community school~4~11~East Riding of Yorkshire~811/2789
+117893~Rawcliffe Bridge Primary School~DN14~8NH~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2790
+117894~Snaith Primary School~DN14~9RD~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2796
+117909~New Pasture Lane Primary School~YO16~7NR~p~Bridlington~Community school~2~11~East Riding of Yorkshire~811/2879
+117911~Inmans Primary School~HU12~8NL~p~Hull~Community school~4~11~East Riding of Yorkshire~811/2881
+117912~Market Weighton Infant School~YO43~3EY~p~Market Weighton~Community school~3~7~East Riding of Yorkshire~811/2882
+117916~Northfield Infant School~YO25~5YN~p~Driffield~Community school~4~7~East Riding of Yorkshire~811/2889
+117926~Western Primary School~DN34~5RS~p~Grimsby~Community school~3~11~North East Lincolnshire~812/2899
+117934~Crosby Primary School~DN15~6AS~p~Scunthorpe~Community school~3~11~North Lincolnshire~813/2907
+117935~Parkside Primary School~DN14~6RQ~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2908
+117936~Kingsway Primary School~DN14~5HQ~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2909
+117937~Marshlands Primary School~DN14~5UE~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2910
+117939~Reedness Primary School~DN14~8HG~p~Reedness, Goole~Community school~3~11~East Riding of Yorkshire~811/2912
+117941~Boothferry Primary School~DN14~6TL~p~Goole~Community school~3~11~East Riding of Yorkshire~811/2914
+117942~Swinefleet Primary School~DN14~8BX~p~Goole~Community school~2~11~East Riding of Yorkshire~811/2915
+117967~Castledyke Primary School~DN18~5AW~p~Barton-upon-Humber~Community school~4~11~North Lincolnshire~813/2940
+117969~Beeford Church of England Voluntary Controlled Primary School~YO25~8AY~p~Driffield~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3011
+117970~Beswick and Watton CofE (VC) School~YO25~9AR~p~Driffield~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3012
+117972~Bishop Wilton Church of England Voluntary Controlled Primary School~YO42~1SP~p~York~Voluntary controlled school~2~11~East Riding of Yorkshire~811/3017
+117973~Burton Agnes Church of England Voluntary Controlled Primary School~YO25~4NE~p~Driffield~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3018
+117974~Driffield Church of England Voluntary Controlled Infant School~YO25~6RS~p~Driffield~Voluntary controlled school~4~7~East Riding of Yorkshire~811/3019
+117976~Flamborough CofE (VC) Primary School~YO15~1LW~p~Bridlington~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3021
+117977~Garton-on-the-Wolds Church of England Voluntary Controlled Primary School~YO25~3EX~p~Driffield~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3022
+117980~Kilham Church of England Voluntary Controlled School~YO25~4SR~p~Driffield~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3026
+117981~Leven Church of England Voluntary Controlled Primary School~HU17~5NX~p~Beverley~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3027
+117982~Mount Pleasant Church of England Voluntary Controlled Junior School~YO43~3BY~p~York~Voluntary controlled school~7~11~East Riding of Yorkshire~811/3029
+117983~Middleton-on-the-Wolds Church of England Voluntary Controlled Primary School~YO25~9UQ~p~Driffield~Voluntary controlled school~2~11~East Riding of Yorkshire~811/3030
+117985~North Ferriby Church of England Voluntary Controlled Primary School~HU14~3BZ~p~North Ferriby~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3032
+117987~Pocklington Church of England Voluntary Controlled Infant School~YO42~2HE~p~York~Voluntary controlled school~3~7~East Riding of Yorkshire~811/3034
+117989~Roos Church of England Voluntary Controlled Primary School~HU12~0HB~p~Hull~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3036
+117990~Little Weighton Rowley Church of England Voluntary Controlled Primary School~HU20~3XE~p~Cottingham~Voluntary controlled school~2~11~East Riding of Yorkshire~811/3037
+117992~Skidby Church of England Voluntary Controlled Primary School~HU16~5TX~p~Cottingham~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3039
+117993~Skirlaugh Church of England Voluntary Controlled Primary School~HU11~5EB~p~Hull~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3040
+117995~Tickton Church of England Voluntary Controlled Primary School~HU17~9RZ~p~Beverley~Voluntary controlled school~4~11~East Riding of Yorkshire~811/3042
+117996~Warter Church of England Primary School~YO42~1XR~p~York~Foundation school~3~11~East Riding of Yorkshire~811/5203
+117997~Wetwang Church of England Voluntary Controlled Primary School~YO25~9XT~p~York~Voluntary controlled school~2~11~East Riding of Yorkshire~811/3044
+117999~Woodmansey Church of England Voluntary Controlled Primary School~HU17~0TH~p~Beverley~Voluntary controlled school~3~11~East Riding of Yorkshire~811/3046
