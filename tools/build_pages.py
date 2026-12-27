@@ -74,6 +74,13 @@ with sync_playwright() as p:
         if g.title() != ti.replace("\\'", "'"): bad.append(f'{i}: wrong title {g.title()}')
         if len(body) < 1500: bad.append(f'{i}: page looks empty')
         page(i, ti, de, body); g.context.close()
+    # Calendars people subscribe to: calendar/<who>-<postcode area>.ics
+    g = b.new_page(); g.goto(f'http://127.0.0.1:{srv.server_port}/deadlines/'); g.wait_for_timeout(250); feeds = g.evaluate('fcFeeds()')
+    if len(feeds) < 700: bad.append(f'only {len(feeds)} calendars')
+    C = R / 'calendar'; C.mkdir(exist_ok=True)
+    for k, x in feeds.items():
+        if not x.startswith('BEGIN:VCALENDAR') or re.search(r'undefined|NaN|Invalid', x): bad.append(f'calendar {k} is broken')
+        (C / f'{k}.ics').write_bytes(x.encode())
     b.close()
 srv.shutdown()
 # One small file per school and club, so a link pasted into WhatsApp or Facebook shows its name. It sends people on to the real page.

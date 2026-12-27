@@ -63,6 +63,15 @@ with sync_playwright() as p:
         need('£' in g.inner_text('#hb-s6'), 'shared link: no housing money'); g.goto(B + '/prepare/'); g.wait_for_timeout(200); need('116702' in g.locator('#q-org').input_value(), 'part 1 not filled in')
         g.goto(B + '/secondary-school/?school=136803'); g.wait_for_timeout(500); need(g.locator('#hb-bk').is_visible(), 'link replaced a saved school'); g.click('#hb-bk'); g.wait_for_timeout(200); need('PTA at Ledbury' in g.inner_text('#hb-t'), 'could not go back to own school')
         c.close()
+    # calendars people subscribe to: every one readable, and the button builds an address that exists
+    cal = list((R / 'calendar').glob('*.ics')); need(len(cal) > 700, 'calendars missing')
+    for f in cal:
+        x = f.read_bytes().decode(); u = re.findall(r'^UID:(.*)', x, re.M)
+        need(x.startswith('BEGIN:VCALENDAR\r\n') and x.endswith('END:VCALENDAR\r\n') and len(u) > 3, f'{f.name}: not a working calendar'); need(len(u) == len(set(u)), f'{f.name}: same date twice'); need(all(len(l.encode()) <= 75 for l in x.split('\r\n')), f'{f.name}: line too long')
+    x = (R / 'calendar/pta-hr.ics').read_bytes().decode().replace('\r\n ', ''); need('Wiltshire' not in x and 'Lincolnshire' not in x, 'Hereford calendar shows other areas')
+    c = b.new_context(viewport={'width': 390, 'height': 900}, permissions=['clipboard-read', 'clipboard-write']); g = c.new_page(); g.on('pageerror', lambda e: bad.append('page error: ' + str(e))); g.goto(B + '/deadlines/'); g.wait_for_timeout(200)
+    g.fill('#csp', 'nonsense'); g.click('#csc'); need('Check the postcode' in g.inner_text('#csm'), 'calendar: bad postcode accepted')
+    g.fill('#csp', 'hr8 2be'); g.select_option('#csw', 'pta'); g.click('#csc'); g.wait_for_timeout(100); u = g.evaluate('navigator.clipboard.readText()'); need(u == 'https://fundingclock.com/calendar/pta-hr.ics', 'calendar link was ' + u); c.close()
     b.close()
 srv.shutdown()
 print('FAILED\n' + '\n'.join(dict.fromkeys(bad)) if bad else 'ALL CHECKS PASSED'); sys.exit(bool(bad))
