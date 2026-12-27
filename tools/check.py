@@ -51,6 +51,9 @@ with sync_playwright() as p:
         # a typed-in club: its link carries the name, and nonsense names are dropped
         for nm, want in (('Ledbury+FC+Youth', 'Ledbury FC Youth'), ('Call+07700900123', 'Your sports club')):
             c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(f'{B}/sports-club/?postcode=HR8#name={nm}'); g.wait_for_timeout(500); need(g.inner_text('#hb-t') == want, f'typed-in link {nm}: ' + g.inner_text('#hb-t')); c.close()
+        # a football club never sees rowing-only grants
+        c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(B + '/sports-club/?postcode=HR8#name=Ledbury+FC+Youth'); g.wait_for_timeout(500); need(g.input_value('#hb-sp') == 'football', 'sport not read from the name'); need('Rowing Foundation' not in g.inner_text('main'), 'football club shown rowing grants')
+        g.select_option('#hb-sp', 'any'); g.wait_for_timeout(200); need('Rowing Foundation' in g.inner_text('main'), 'every sport: rowing missing'); c.close()
         # short links: the name is in the preview, and each one lands on the right page
         for f, q, name, to in (('116702', '', 'Ledbury Primary School', '/primary-school/?school=116702'), ('116702', '?pta', 'Ledbury Primary School', '/pta/?school=116702&as=pta'), ('136803', '', 'John Masefield', '/secondary-school/?school=136803')):
             need(name in (R / f's/{f}.html').read_text(), f'short link {f}: no name'); c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.goto(f'{B}/s/{f}.html{q}'); g.wait_for_timeout(500); need(g.url == B + to and name in g.inner_text('#hb-t'), f'short link {f}{q} went to {g.url}'); c.close()

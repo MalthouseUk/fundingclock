@@ -81,7 +81,7 @@ srv.shutdown()
 D = R / 's'; shutil.rmtree(D, ignore_errors=True); D.mkdir()
 def stub(f, name, where, to, pta=''):
     n = esc(name); ti = f'Grants for {n}'; de = f'Open grants and closing dates for {n}{esc(where)}. Free, from Funding Clock, an independent guide.'
-    go = f"location.replace(/pta/.test(location.search)?'{pta}':'{to}')" if pta else f"location.replace('{to}')"
+    go = f"location.replace(/pta/.test(location.search)?'{pta}':'{to}')" if pta else f"location.replace('{to}'+(/^\\?sport=[a-z]+$/.test(location.search)?'&'+location.search.slice(1):''))"
     (D / f'{f}.html').write_text(f'<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>{ti} | Funding Clock</title><meta name="description" content="{de}"><meta property="og:type" content="website"><meta property="og:site_name" content="Funding Clock"><meta property="og:url" content="{S}s/{f}"><meta property="og:title" content="{ti}"><meta property="og:description" content="{de}"><meta property="og:image" content="{S}share.png"><meta name="twitter:card" content="summary_large_image"><script>{go}</script></head><body><p><a href="{to}">{ti}</a></p></body></html>', encoding='utf-8')
 SEC = set('sbcXA'); n = 0
 for l in facts.split('\n'):
