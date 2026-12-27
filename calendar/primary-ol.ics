@@ -100,6 +100,30 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270210-close-rtm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Restore the Music
+DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
+ d Newcastle. First form\, by 5pm. Check the date with the funder. https:
+ //restorethemusicuk.com/apply
+URL:https://restorethemusicuk.com/apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-start-rtm-20270210@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Start: Restore the Music
+DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
+ d Newcastle. Closes 10 February 2027. Start-by date is Funding Clock’s
+  estimate. https://restorethemusicuk.com/apply
+URL:https://restorethemusicuk.com/apply
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -109,6 +133,18 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-step-rtm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Next stage due: Restore the Music
+DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
+ d Newcastle. Full application\, by 5pm. Only if you’re invited. Check 
+ the date with the funder. https://restorethemusicuk.com/apply
+URL:https://restorethemusicuk.com/apply
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-btgen@fundingclock.com

@@ -8,6 +8,28 @@ NAME:Funding dates for primary schools (SY)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261229-close-gosee@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Go and See: arts trips\, Wales
+DESCRIPTION:By noon. Check the date with the funder. https://arts.wales/f
+ unding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-start-gosee-20261229@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Start: Go and See: arts trips\, Wales
+DESCRIPTION:Closes 29 December 2026. Start-by date is Funding Clock’s e
+ stimate. https://arts.wales/funding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -100,6 +122,28 @@ DESCRIPTION:Closes 12 January 2027. Start-by date is Funding Clock’s es
 URL:https://arts.wales/funding/creative-learning/go-and-see
 END:VEVENT
 BEGIN:VEVENT
+UID:20270126-close-gosee@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Go and See: arts trips\, Wales
+DESCRIPTION:By noon. Check the date with the funder. https://arts.wales/f
+ unding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-start-gosee-20270126@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Start: Go and See: arts trips\, Wales
+DESCRIPTION:Closes 26 January 2027. Start-by date is Funding Clock’s es
+ timate. https://arts.wales/funding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -147,6 +191,28 @@ DESCRIPTION:Only where Severn Trent supplies the water. Closes 31 January
  co.uk/about-us/severn-trent-community-fund/new-project-funding/
 URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
  oject-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209-close-gosee@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Go and See: arts trips\, Wales
+DESCRIPTION:By noon. Check the date with the funder. https://arts.wales/f
+ unding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-start-gosee-20270209@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Start: Go and See: arts trips\, Wales
+DESCRIPTION:Closes 9 February 2027. Start-by date is Funding Clock’s es
+ timate. https://arts.wales/funding/creative-learning/go-and-see
+URL:https://arts.wales/funding/creative-learning/go-and-see
 END:VEVENT
 BEGIN:VEVENT
 UID:20270223-close-gosee@fundingclock.com
