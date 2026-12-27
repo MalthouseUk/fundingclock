@@ -119,6 +119,7 @@ h2+.meh{margin-top:14px!important}.pls p{margin:0 0 6px;font-size:14px;color:var
 #hb-set{margin:22px 0 30px;padding:18px;border-left:5px solid #0057a8;background:#edf3f8}#hb-set[hidden],#hb-set [hidden],#fme [hidden]{display:none!important}#hb-set h2{border:0;margin:0 0 6px;padding:0}#hb-sv .act{margin:8px 0 20px}#hb-set .mres,#hb-set .mres li{background:#fff}#myl{margin-top:20px}#myl h3{margin:0 0 6px}#mex{margin-top:12px}#mecard:not([hidden])+#mefind{margin-top:24px;padding-top:18px;border-top:1px solid var(--rule)}input:not([type=checkbox]):not([type=radio]):focus-visible,textarea:focus-visible{outline:3px solid #0057a8;outline-offset:-1px;border-color:#0057a8}
 .spw{margin:14px 0 16px;max-width:420px}.spw .hint{margin:6px 0 0}
 .gv h2,.dsec h2{padding-bottom:8px!important}
+.jr{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;cursor:pointer;margin:0 0 10px}.jr input{width:22px;height:22px;margin:0;flex:none;accent-color:#0057a8}
 .sorth{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between;padding-bottom:6px;margin-bottom:8px}.sorth h2{border:0!important;margin:0!important;padding:0!important}#hb-sw{width:min(100%,290px)}#hb-sw select{margin-bottom:0}#hb-sn:empty,#fsn:empty{display:none}#hb-w h2,#hb-w+section h2{padding-bottom:8px}
 
 input:not([type=checkbox]):not([type=radio]),textarea{border-radius:4px}input:not([type=checkbox]):not([type=radio]){min-height:50px}.qw input{min-height:0!important}
