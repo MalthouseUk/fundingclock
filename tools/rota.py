@@ -20,7 +20,7 @@ def get(l, k):
     return next((x for x in m.groups() if x is not None), '') if m else ''
 F = []
 for l in s.split('\n'):
-    if re.match(r'''\{(?:id:'|"id": ")\w+''', l) and get(l, 'n') and get(l, 'at'):
+    if re.match(r'''\{(?:id:'|"id": ?")\w+''', l) and get(l, 'n') and get(l, 'at'):
         at, who, pa = get(l, 'at'), get(l, 'who'), set(re.findall(r"[A-Z]{1,2}", get(l, 'pa')))
         shut = get(l, 'st') == 'Closed'
         d = (6 if shut or at == 'W' else (3 if pa & MID else 4) if pa and 'E' in at else
