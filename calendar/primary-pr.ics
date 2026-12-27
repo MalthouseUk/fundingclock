@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Funding Clock//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Funding dates for primary schools (PR)
+NAME:Funding dates for primary schools (PR)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:20261231-close-ford@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Ford Britain Trust: large grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-close-btgen@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Baily Thomas Charitable Fund: general grants
+DESCRIPTION:For grants over £5\,000. Check the date with the funder. htt
+ ps://www.bailythomas.org.uk/
+URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-do-publish-your-school-s-inclusion-strategy@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Due: Publish your school’s inclusion strategy
+DESCRIPTION:State mainstream schools that get the Inclusive Mainstream Fu
+ nd must publish it. Check the date with the funder. https://www.gov.uk/g
+ overnment/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-
+ mainstream-fund-for-schools-conditions-of-grant-2026-to-2027
+URL:https://www.gov.uk/government/publications/inclusive-mainstream-fund-
+ 2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2
+ 026-to-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-open-tgm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Opens: TheGivingMachine: £250 community grants
+DESCRIPTION:Winners are drawn at random. Check the date with the funder. 
+ https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-open-crest@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Opens: CREST Awards: Engage funding
+DESCRIPTION:Check the date with the funder. https://www.crestawards.org/e
+ ngage/funding/
+URL:https://www.crestawards.org/engage/funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-open-ltl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Local School Nature Grants
+DESCRIPTION:Check the date with the funder. https://ltl.org.uk/local-scho
+ ol-nature-grants/
+URL:https://ltl.org.uk/local-school-nature-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-close-tgm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Closes: TheGivingMachine: £250 community grants
+DESCRIPTION:Winners are drawn at random. Check the date with the funder. 
+ https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-start-tgm-20270131@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Start: TheGivingMachine: £250 community grants
+DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
+ timate. https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-open-fordsm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Ford Britain Trust: small grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-btgen@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Baily Thomas Charitable Fund: general grants
+DESCRIPTION:For grants over £5\,000. Check the date with the funder. htt
+ ps://www.bailythomas.org.uk/
+URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-btgen-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: Baily Thomas Charitable Fund: general grants
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.bailythomas.org.uk/
+URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-close-ltl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Local School Nature Grants
+DESCRIPTION:Check the date with the funder. https://ltl.org.uk/local-scho
+ ol-nature-grants/
+URL:https://ltl.org.uk/local-school-nature-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-start-ltl-20270402@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:Start: Local School Nature Grants
+DESCRIPTION:Closes 2 April 2027. Start-by date is Funding Clock’s estim
+ ate. https://ltl.org.uk/local-school-nature-grants/
+URL:https://ltl.org.uk/local-school-nature-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-close-fordsm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Ford Britain Trust: small grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-start-fordsm-20270430@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:Start: Ford Britain Trust: small grants
+DESCRIPTION:Closes 30 April 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-open-ford@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Ford Britain Trust: large grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-close-ford@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Ford Britain Trust: large grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-start-ford-20270630@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+TRANSP:TRANSPARENT
+SUMMARY:Start: Ford Britain Trust: large grants
+DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
+ ate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-close-btgen@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Baily Thomas Charitable Fund: general grants
+DESCRIPTION:For grants over £5\,000. Check the date with the funder. htt
+ ps://www.bailythomas.org.uk/
+URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270720-start-btgen-20270831@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+TRANSP:TRANSPARENT
+SUMMARY:Start: Baily Thomas Charitable Fund: general grants
+DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
+ imate. https://www.bailythomas.org.uk/
+URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-open-fordsm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Ford Britain Trust: small grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-close-fordsm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Ford Britain Trust: small grants
+DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
+ ence-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20271017-start-fordsm-20271031@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+TRANSP:TRANSPARENT
+SUMMARY:Start: Ford Britain Trust: small grants
+DESCRIPTION:Closes 31 October 2027. Start-by date is Funding Clock’s es
+ timate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+END:VCALENDAR
