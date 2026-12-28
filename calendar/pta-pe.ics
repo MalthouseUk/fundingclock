@@ -56,6 +56,16 @@ DESCRIPTION:For grants over £5\,000. Check the date with the funder. htt
 URL:https://www.bailythomas.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270101-open-mfg@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Benefact: Movement for Good
+DESCRIPTION:Check the date with the funder. https://movementforgood.com/
+URL:https://movementforgood.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270101-open-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101

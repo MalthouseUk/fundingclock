@@ -150,6 +150,28 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270201-close-roman@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Roman Society: Grants for Schools
+DESCRIPTION:Check the date with the funder. https://www.romansociety.org/
+ Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-start-roman-20270201@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Start: Roman Society: Grants for Schools
+DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
+ timate. https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
 UID:20270211-close-natpk@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
@@ -187,6 +209,39 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-close-hsmith@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Henry Smith Foundation: holiday grants
+DESCRIPTION:For trips up to 30 April. It may close early. Check the date 
+ with the funder. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270218-start-hsmith-20270318@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+TRANSP:TRANSPARENT
+SUMMARY:Start: Henry Smith Foundation: holiday grants
+DESCRIPTION:Closes 18 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-open-hsmith@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Henry Smith Foundation: holiday grants
+DESCRIPTION:For trips from May to September. Check the date with the fund
+ er. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-btgen@fundingclock.com
@@ -266,6 +321,28 @@ DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270601-close-roman@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Roman Society: Grants for Schools
+DESCRIPTION:Check the date with the funder. https://www.romansociety.org/
+ Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
+UID:20270518-start-roman-20270601@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Start: Roman Society: Grants for Schools
+DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
+ te. https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
 UID:20270630-close-cgtr@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
@@ -312,6 +389,40 @@ SUMMARY:Start: Ford Britain Trust: large grants
 DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
  ate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270819-close-hsmith@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Henry Smith Foundation: holiday grants
+DESCRIPTION:For trips from May to September. It may close early. Check th
+ e date with the funder. https://henrysmith.foundation/grants/holiday-gra
+ nts/
+URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270722-start-hsmith-20270819@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+TRANSP:TRANSPARENT
+SUMMARY:Start: Henry Smith Foundation: holiday grants
+DESCRIPTION:Closes 19 August 2027. Start-by date is Funding Clock’s est
+ imate. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-open-hsmith@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Henry Smith Foundation: holiday grants
+DESCRIPTION:For trips from October to December. Check the date with the f
+ under. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270831-close-btgen@fundingclock.com
@@ -367,5 +478,50 @@ SUMMARY:Start: Ford Britain Trust: small grants
 DESCRIPTION:Closes 31 October 2027. Start-by date is Funding Clock’s es
  timate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20271101-close-roman@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Roman Society: Grants for Schools
+DESCRIPTION:Check the date with the funder. https://www.romansociety.org/
+ Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-start-roman-20271101@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+TRANSP:TRANSPARENT
+SUMMARY:Start: Roman Society: Grants for Schools
+DESCRIPTION:Closes 1 November 2027. Start-by date is Funding Clock’s es
+ timate. https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+URL:https://www.romansociety.org/Grants-Prizes/Grants-for-Schools
+END:VEVENT
+BEGIN:VEVENT
+UID:20271119-close-hsmith@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Henry Smith Foundation: holiday grants
+DESCRIPTION:For trips from October to December. It may close early. Check
+  the date with the funder. https://henrysmith.foundation/grants/holiday-
+ grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271022-start-hsmith-20271119@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+TRANSP:TRANSPARENT
+SUMMARY:Start: Henry Smith Foundation: holiday grants
+DESCRIPTION:Closes 19 November 2027. Start-by date is Funding Clock’s e
+ stimate. https://henrysmith.foundation/grants/holiday-grants/
+URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 END:VCALENDAR
