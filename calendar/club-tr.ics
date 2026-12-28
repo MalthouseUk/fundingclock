@@ -118,6 +118,29 @@ DESCRIPTION:Only near a SUEZ site. Check the date with the funder. https:
 URL:https://grantscape.org.uk/fund/suez-communities-fund-england/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270221-close-swwbf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:Closes: South West Water: Better Futures Fund
+DESCRIPTION:Only where South West Water supplies the water. Check the dat
+ e with the funder. https://app.actionfunder.org/fund/849
+URL:https://app.actionfunder.org/fund/849
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-start-swwbf-20270221@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Start: South West Water: Better Futures Fund
+DESCRIPTION:Only where South West Water supplies the water. Closes 21 Feb
+ ruary 2027. Start-by date is Funding Clock’s estimate. https://app.act
+ ionfunder.org/fund/849
+URL:https://app.actionfunder.org/fund/849
+END:VEVENT
+BEGIN:VEVENT
 UID:20270224-close-fcc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -142,6 +165,28 @@ DESCRIPTION:Only near an FCC waste site. Closes 24 February 2027. Start-b
  rg.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270225-close-nfct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Norman Family Charitable Trust
+DESCRIPTION:By midday. The date isn’t final. Check the date with the fu
+ nder. https://nfct.org/
+URL:https://nfct.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-start-nfct-20270225@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:Start: Norman Family Charitable Trust
+DESCRIPTION:Closes 25 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://nfct.org/
+URL:https://nfct.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-open-veolia@fundingclock.com

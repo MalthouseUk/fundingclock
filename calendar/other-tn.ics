@@ -180,6 +180,28 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-clasa-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -234,6 +256,53 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-seach@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sea-Changers: marine conservation grants
+DESCRIPTION:Main grants. Check the date with the funder. https://www.sea-
+ changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-start-seach-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sea-Changers: marine conservation grants
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.sea-changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-daiwa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Daiwa Foundation Small Grants
+DESCRIPTION:Check the date with the funder. https://dajf.org.uk/daiwa-fou
+ ndation-small-grants-and-awards/daiwa-foundation-small-grants
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/daiwa-fo
+ undation-small-grants
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-start-daiwa-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Start: Daiwa Foundation Small Grants
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/daiwa
+ -foundation-small-grants
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/daiwa-fo
+ undation-small-grants
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-southm@fundingclock.com
@@ -432,6 +501,28 @@ DESCRIPTION:Only within 10 miles of an Enovert site. Closes 28 May 2027.
  novert-community-trust/funding/apply-for-funding/
 URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-start-clasa-20270601@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
+ te. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270602-close-fcc@fundingclock.com
@@ -639,6 +730,28 @@ DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
 URL:https://www.bailythomas.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270901-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-start-clasa-20270901@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 September 2027. Start-by date is Funding Clock’s e
+ stimate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270901-close-fcc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -686,6 +799,53 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-close-seach@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sea-Changers: marine conservation grants
+DESCRIPTION:Main grants. Check the date with the funder. https://www.sea-
+ changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-start-seach-20270930@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sea-Changers: marine conservation grants
+DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
+ estimate. https://www.sea-changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-close-daiwa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Daiwa Foundation Small Grants
+DESCRIPTION:Check the date with the funder. https://dajf.org.uk/daiwa-fou
+ ndation-small-grants-and-awards/daiwa-foundation-small-grants
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/daiwa-fo
+ undation-small-grants
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-start-daiwa-20270930@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Start: Daiwa Foundation Small Grants
+DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
+ estimate. https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/d
+ aiwa-foundation-small-grants
+URL:https://dajf.org.uk/daiwa-foundation-small-grants-and-awards/daiwa-fo
+ undation-small-grants
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-southm@fundingclock.com
@@ -810,6 +970,28 @@ DESCRIPTION:Closes 22 November 2027. Start-by date is Funding Clock’s e
  stimate. https://www.youthmusic.org.uk/funding/i-need-funding/trailblaze
  r-fund
 URL:https://www.youthmusic.org.uk/funding/i-need-funding/trailblazer-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-start-clasa-20271201@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 December 2027. Start-by date is Funding Clock’s es
+ timate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
 END:VEVENT
 BEGIN:VEVENT
 UID:20271201-close-fcc@fundingclock.com

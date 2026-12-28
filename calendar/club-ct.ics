@@ -41,6 +41,28 @@ DESCRIPTION:By 5pm. Adult sport only. Check the date with the funder. htt
 URL:https://cash4clubs.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270107-close-gibbt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Gibbons Trusts\, Devon
+DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
+ sts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-start-gibbt-20270107@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Gibbons Trusts\, Devon
+DESCRIPTION:Closes 7 January 2027. Start-by date is Funding Clock’s est
+ imate. https://gibbonstrusts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270107-close-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -192,6 +214,28 @@ DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270302-close-gibbt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Gibbons Trusts\, Devon
+DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
+ sts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-start-gibbt-20270302@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Gibbons Trusts\, Devon
+DESCRIPTION:Closes 2 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://gibbonstrusts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270303-open-fcc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -252,6 +296,28 @@ SUMMARY:Start: Veolia Environmental Trust: Community Grants
 DESCRIPTION:Only near a Veolia site. Closes 1 April 2027. Start-by date i
  s Funding Clock’s estimate. https://www.veoliatrust.org/when-to-apply/
 URL:https://www.veoliatrust.org/when-to-apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270430-close-gibbt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Gibbons Trusts\, Devon
+DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
+ sts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-start-gibbt-20270430@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Gibbons Trusts\, Devon
+DESCRIPTION:Closes 30 April 2027. Start-by date is Funding Clock’s esti
+ mate. https://gibbonstrusts.org.uk/
+URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270430-close-fordsm@fundingclock.com
@@ -407,6 +473,28 @@ DESCRIPTION:Only near a Veolia site. Closes 25 June 2027. Start-by date i
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270630-close-gibbt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Gibbons Trusts\, Devon
+DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
+ sts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-start-gibbt-20270630@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Gibbons Trusts\, Devon
+DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
+ ate. https://gibbonstrusts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270630-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
@@ -438,6 +526,28 @@ SUMMARY:Opens: Veolia Environmental Trust: Community Grants
 DESCRIPTION:Only near a Veolia site. Check the date with the funder. http
  s://www.veoliatrust.org/when-to-apply/
 URL:https://www.veoliatrust.org/when-to-apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-close-gibbt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Gibbons Trusts\, Devon
+DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
+ sts.org.uk/
+URL:https://gibbonstrusts.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-start-gibbt-20270831@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Gibbons Trusts\, Devon
+DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
+ imate. https://gibbonstrusts.org.uk/
+URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270901-close-fcc@fundingclock.com

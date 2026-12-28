@@ -56,6 +56,17 @@ DESCRIPTION:Winners are drawn at random. Check the date with the funder.
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270104-open-regr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Opens: RE Grants: the Jerusalem Trust
+DESCRIPTION:Its new notice is due this week. Primary money goes quickly. 
+ Check the date with the funder. https://www.regrants.org.uk/
+URL:https://www.regrants.org.uk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270105-open-crest@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270105
@@ -242,6 +253,28 @@ URL:https://www.rhs.org.uk/education-learning/school-gardening/national-e
  ducation-nature-park/grants/faqs
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-clasa-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -311,6 +344,28 @@ URL:https://www.wolfson.org.uk/funding/funding-for-places/funding-for-sec
  ondary-schools-sixth-form-colleges/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270331-close-seach@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sea-Changers: marine conservation grants
+DESCRIPTION:Main grants. Check the date with the funder. https://www.sea-
+ changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-start-seach-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sea-Changers: marine conservation grants
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.sea-changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
 UID:20270331-close-btgen@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -331,6 +386,23 @@ SUMMARY:Start: Baily Thomas Charitable Fund: general grants
 DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
  mate. https://www.bailythomas.org.uk/
 URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-do-order-your-school-s-free-books@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Due: Order your school’s free books
+DESCRIPTION:State secondary schools don’t need to apply. Look for the B
+ rowns Books login sent from September 2026. Anything not spent is lost. 
+ Check the date with the funder. https://www.gov.uk/government/publicatio
+ ns/funding-for-books-and-reading-materials-for-secondary-schools/funding
+ -for-books-and-reading-materials-for-secondary-schools-guidance-for-scho
+ ols
+URL:https://www.gov.uk/government/publications/funding-for-books-and-read
+ ing-materials-for-secondary-schools/funding-for-books-and-reading-materi
+ als-for-secondary-schools-guidance-for-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:20270402-close-ltl@fundingclock.com
@@ -412,6 +484,28 @@ DESCRIPTION:Closes 1 May 2027. Start-by date is Funding Clock’s estimat
  ondary-schools-sixth-form-colleges/
 URL:https://www.wolfson.org.uk/funding/funding-for-places/funding-for-sec
  ondary-schools-sixth-form-colleges/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-start-clasa-20270601@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
+ te. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270601-close-roman@fundingclock.com
@@ -514,6 +608,28 @@ DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
 URL:https://www.bailythomas.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270901-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-start-clasa-20270901@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 September 2027. Start-by date is Funding Clock’s e
+ stimate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270901-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270901
@@ -523,6 +639,28 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-close-seach@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sea-Changers: marine conservation grants
+DESCRIPTION:Main grants. Check the date with the funder. https://www.sea-
+ changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-start-seach-20270930@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sea-Changers: marine conservation grants
+DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
+ estimate. https://www.sea-changers.org.uk/how-to-apply
+URL:https://www.sea-changers.org.uk/how-to-apply
 END:VEVENT
 BEGIN:VEVENT
 UID:20271031-close-fordsm@fundingclock.com
@@ -590,5 +728,27 @@ SUMMARY:Start: Henry Smith Foundation: holiday grants
 DESCRIPTION:Closes 19 November 2027. Start-by date is Funding Clock’s e
  stimate. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-close-clasa@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Classical Association grants
+DESCRIPTION:Check the date with the funder. https://classicalassociation.
+ org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-start-clasa-20271201@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+TRANSP:TRANSPARENT
+SUMMARY:Start: Classical Association grants
+DESCRIPTION:Closes 1 December 2027. Start-by date is Funding Clock’s es
+ timate. https://classicalassociation.org/grants-getting-started/
+URL:https://classicalassociation.org/grants-getting-started/
 END:VEVENT
 END:VCALENDAR
