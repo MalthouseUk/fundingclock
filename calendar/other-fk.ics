@@ -41,6 +41,65 @@ DESCRIPTION:Winners are drawn at random. Check the date with the funder.
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270105-close-stirl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Stirling Council Community Grants
+DESCRIPTION:By noon. Check the date with the funder. https://www.stirling
+ .gov.uk/community-life-and-leisure/community-funding-development-and-sup
+ port/support-for-communities/community-grants-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-start-stirl-20270105@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Start: Stirling Council Community Grants
+DESCRIPTION:Closes 5 January 2027. Start-by date is Funding Clock’s est
+ imate. https://www.stirling.gov.uk/community-life-and-leisure/community-
+ funding-development-and-support/support-for-communities/community-grants
+ -and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-close-clack@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Clackmannanshire Transformation Space: youth projects
+DESCRIPTION:By midnight. Check the date with the funder. https://www.foun
+ dationscotland.org.uk/apply-for-funding/funding-available/clackmannanshi
+ re-transformation-space-safe-spaces-and-positive-activities-for-young-pe
+ ople/
+URL:https://www.foundationscotland.org.uk/apply-for-funding/funding-avail
+ able/clackmannanshire-transformation-space-safe-spaces-and-positive-acti
+ vities-for-young-people/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-start-clack-20270125@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Start: Clackmannanshire Transformation Space: youth projects
+DESCRIPTION:Closes 25 January 2027. Start-by date is Funding Clock’s es
+ timate. https://www.foundationscotland.org.uk/apply-for-funding/funding-
+ available/clackmannanshire-transformation-space-safe-spaces-and-positive
+ -activities-for-young-people/
+URL:https://www.foundationscotland.org.uk/apply-for-funding/funding-avail
+ able/clackmannanshire-transformation-space-safe-spaces-and-positive-acti
+ vities-for-young-people/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -61,6 +120,35 @@ SUMMARY:Start: TheGivingMachine: £250 community grants
 DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
  timate. https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-close-stirl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Stirling Council Community Grants
+DESCRIPTION:By noon. Check the date with the funder. https://www.stirling
+ .gov.uk/community-life-and-leisure/community-funding-development-and-sup
+ port/support-for-communities/community-grants-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-start-stirl-20270202@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Start: Stirling Council Community Grants
+DESCRIPTION:Closes 2 February 2027. Start-by date is Funding Clock’s es
+ timate. https://www.stirling.gov.uk/community-life-and-leisure/community
+ -funding-development-and-support/support-for-communities/community-grant
+ s-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-close-screw@fundingclock.com

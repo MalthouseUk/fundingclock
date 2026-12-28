@@ -41,6 +41,35 @@ DESCRIPTION:By 5pm. Adult sport only. Check the date with the funder. htt
 URL:https://cash4clubs.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270105-close-stirl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Stirling Council Community Grants
+DESCRIPTION:By noon. Check the date with the funder. https://www.stirling
+ .gov.uk/community-life-and-leisure/community-funding-development-and-sup
+ port/support-for-communities/community-grants-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-start-stirl-20270105@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Start: Stirling Council Community Grants
+DESCRIPTION:Closes 5 January 2027. Start-by date is Funding Clock’s est
+ imate. https://www.stirling.gov.uk/community-life-and-leisure/community-
+ funding-development-and-support/support-for-communities/community-grants
+ -and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -83,6 +112,35 @@ SUMMARY:Start: Rowing Foundation equipment grants
 DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
  timate. https://fundingforall.org.uk/funds/the-rowing-foundation/
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-close-stirl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Stirling Council Community Grants
+DESCRIPTION:By noon. Check the date with the funder. https://www.stirling
+ .gov.uk/community-life-and-leisure/community-funding-development-and-sup
+ port/support-for-communities/community-grants-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-start-stirl-20270202@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Start: Stirling Council Community Grants
+DESCRIPTION:Closes 2 February 2027. Start-by date is Funding Clock’s es
+ timate. https://www.stirling.gov.uk/community-life-and-leisure/community
+ -funding-development-and-support/support-for-communities/community-grant
+ s-and-funding/
+URL:https://www.stirling.gov.uk/community-life-and-leisure/community-fund
+ ing-development-and-support/support-for-communities/community-grants-and
+ -funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
