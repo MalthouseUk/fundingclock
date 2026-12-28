@@ -51,6 +51,43 @@ DESCRIPTION:Winners are drawn at random. Check the date with the funder.
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270106-open-fodc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Fermanagh and Omagh Council Grant Aid
+DESCRIPTION:Check the date with the funder. https://www.fermanaghomagh.co
+ m/services/sponsorship-grants-bursaries/grant-aid/
+URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
+ grant-aid/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-close-crigh@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Crighshane and Churchill Wind Farm Fund
+DESCRIPTION:Only for groups within 6km of the Crighshane or Churchill win
+ d farm entrances. By 1pm. Check the date with the funder. https://commun
+ ityfoundationni.org/grants/crighshane-and-churchill-community-benefit-fu
+ nds/
+URL:https://communityfoundationni.org/grants/crighshane-and-churchill-com
+ munity-benefit-funds/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-close-belsg@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Belfast City Council small grants
+DESCRIPTION:By noon. Belfast only. Check the date with the funder. https:
+ //grants.belfastcity.gov.uk/
+URL:https://grants.belfastcity.gov.uk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270108-close-belsend@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -85,6 +122,19 @@ DESCRIPTION:Closes 26 January 2027. Start-by date is Funding Clock’s es
  -criteria-application-notes/
 URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-close-belpit@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Belfast Partner Pitch Enhancement Fund
+DESCRIPTION:Only if you own a playing pitch in Belfast. By 2pm. Belfast o
+ nly. Check the date with the funder. https://www.belfastcity.gov.uk/Comm
+ unity/Projects-and-support/Grants-and-funding
+URL:https://www.belfastcity.gov.uk/Community/Projects-and-support/Grants-
+ and-funding
 END:VEVENT
 BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
@@ -131,6 +181,31 @@ DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270205-close-ccgfest@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Causeway Coast and Glens Community Festival Fund
+DESCRIPTION:Check the date with the funder. https://causewaycoastandglens
+ .gov.uk/grantsandfunding/open-grant-programmes
+URL:https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant-prog
+ rammes
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-start-ccgfest-20270205@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Start: Causeway Coast and Glens Community Festival Fund
+DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
+ timate. https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant
+ -programmes
+URL:https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant-prog
+ rammes
+END:VEVENT
+BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -173,6 +248,31 @@ SUMMARY:Start: Screwfix Foundation
 DESCRIPTION:Closes 10 February 2027. Start-by date is Funding Clock’s e
  stimate. https://supportingcommunities.org/funding-news-1
 URL:https://supportingcommunities.org/funding-news-1
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-close-fodc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Fermanagh and Omagh Council Grant Aid
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.fermanagh
+ omagh.com/services/sponsorship-grants-bursaries/grant-aid/
+URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
+ grant-aid/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203-start-fodc-20270217@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Start: Fermanagh and Omagh Council Grant Aid
+DESCRIPTION:Closes 17 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://www.fermanaghomagh.com/services/sponsorship-grants-burs
+ aries/grant-aid/
+URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
+ grant-aid/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270301-close-clasa@fundingclock.com
