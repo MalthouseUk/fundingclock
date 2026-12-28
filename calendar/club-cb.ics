@@ -8,6 +8,32 @@ NAME:Funding dates for sports clubs (CB)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261231-close-cgtr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
+ nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
+ each/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-start-cgtr-20261231@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Closes 31 December 2026. S
+ tart-by date is Funding Clock’s estimate. https://cambridgeshiregarden
+ strust.org.uk/about-us/grants-and-outreach/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -405,6 +431,32 @@ SUMMARY:Start: Veolia Environmental Trust: Community Grants
 DESCRIPTION:Only near a Veolia site. Closes 25 June 2027. Start-by date i
  s Funding Clock’s estimate. https://www.veoliatrust.org/when-to-apply/
 URL:https://www.veoliatrust.org/when-to-apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-close-cgtr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
+ nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
+ each/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-start-cgtr-20270630@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Closes 30 June 2027. Start
+ -by date is Funding Clock’s estimate. https://cambridgeshiregardenstru
+ st.org.uk/about-us/grants-and-outreach/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270630-close-ford@fundingclock.com

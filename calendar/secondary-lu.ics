@@ -137,6 +137,34 @@ URL:https://www.centralbedfordshire.gov.uk/news/2026/central-bedfordshire
  -council-launches-major-new-sports-facilities-grant-fund
 END:VEVENT
 BEGIN:VEVENT
+UID:20270211-close-natpk@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:Closes: National Education Nature Park grant
+DESCRIPTION:Only for the 757 settings on the government’s list. By midd
+ ay. It may close sooner. Check the date with the funder. https://www.rhs
+ .org.uk/education-learning/school-gardening/national-education-nature-pa
+ rk/grants/faqs
+URL:https://www.rhs.org.uk/education-learning/school-gardening/national-e
+ ducation-nature-park/grants/faqs
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-start-natpk-20270211@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Start: National Education Nature Park grant
+DESCRIPTION:Only for the 757 settings on the government’s list. Closes 
+ 11 February 2027. Start-by date is Funding Clock’s estimate. https://w
+ ww.rhs.org.uk/education-learning/school-gardening/national-education-nat
+ ure-park/grants/faqs
+URL:https://www.rhs.org.uk/education-learning/school-gardening/national-e
+ ducation-nature-park/grants/faqs
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301

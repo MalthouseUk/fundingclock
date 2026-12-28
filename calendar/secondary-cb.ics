@@ -8,6 +8,32 @@ NAME:Funding dates for secondary schools (CB)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261231-close-cgtr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
+ nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
+ each/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-start-cgtr-20261231@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Closes 31 December 2026. S
+ tart-by date is Funding Clock’s estimate. https://cambridgeshiregarden
+ strust.org.uk/about-us/grants-and-outreach/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -78,6 +104,30 @@ DESCRIPTION:Check the date with the funder. https://ltl.org.uk/local-scho
 URL:https://ltl.org.uk/local-school-nature-grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270131-close-egtr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Essex Gardens Trust School Grants
+DESCRIPTION:Only for state schools in Essex. Check it’s running this ye
+ ar. Check the date with the funder. https://www.essexgardenstrust.org.uk
+ /school-grants
+URL:https://www.essexgardenstrust.org.uk/school-grants
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-start-egtr-20270131@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Start: Essex Gardens Trust School Grants
+DESCRIPTION:Only for state schools in Essex. Closes 31 January 2027. Star
+ t-by date is Funding Clock’s estimate. https://www.essexgardenstrust.o
+ rg.uk/school-grants
+URL:https://www.essexgardenstrust.org.uk/school-grants
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -120,6 +170,34 @@ SUMMARY:Start: Rowing Foundation equipment grants
 DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
  timate. https://fundingforall.org.uk/funds/the-rowing-foundation/
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-close-natpk@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:Closes: National Education Nature Park grant
+DESCRIPTION:Only for the 757 settings on the government’s list. By midd
+ ay. It may close sooner. Check the date with the funder. https://www.rhs
+ .org.uk/education-learning/school-gardening/national-education-nature-pa
+ rk/grants/faqs
+URL:https://www.rhs.org.uk/education-learning/school-gardening/national-e
+ ducation-nature-park/grants/faqs
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-start-natpk-20270211@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Start: National Education Nature Park grant
+DESCRIPTION:Only for the 757 settings on the government’s list. Closes 
+ 11 February 2027. Start-by date is Funding Clock’s estimate. https://w
+ ww.rhs.org.uk/education-learning/school-gardening/national-education-nat
+ ure-park/grants/faqs
+URL:https://www.rhs.org.uk/education-learning/school-gardening/national-e
+ ducation-nature-park/grants/faqs
 END:VEVENT
 BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
@@ -247,6 +325,32 @@ DESCRIPTION:Closes 1 May 2027. Start-by date is Funding Clock’s estimat
  ondary-schools-sixth-form-colleges/
 URL:https://www.wolfson.org.uk/funding/funding-for-places/funding-for-sec
  ondary-schools-sixth-form-colleges/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-close-cgtr@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
+ nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
+ each/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-start-cgtr-20270630@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
+DESCRIPTION:Only for gardens and green spaces. Closes 30 June 2027. Start
+ -by date is Funding Clock’s estimate. https://cambridgeshiregardenstru
+ st.org.uk/about-us/grants-and-outreach/
+URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
+ h/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270630-close-ford@fundingclock.com
