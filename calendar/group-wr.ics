@@ -85,6 +85,29 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270122-close-mhhub@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Malvern Hills: Community Hubs for Wellbeing
+DESCRIPTION:By midnight. Check the date with the funder. https://www.malv
+ ernhills.gov.uk/community/communities-wellbeing-fund
+URL:https://www.malvernhills.gov.uk/community/communities-wellbeing-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-start-mhhub-20270122@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Start: Malvern Hills: Community Hubs for Wellbeing
+DESCRIPTION:Closes 22 January 2027. Start-by date is Funding Clock’s es
+ timate. https://www.malvernhills.gov.uk/community/communities-wellbeing-
+ fund
+URL:https://www.malvernhills.gov.uk/community/communities-wellbeing-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -406,6 +429,32 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-close-mhward@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Malvern Hills: ward member budgets
+DESCRIPTION:Your councillor sends the form. Check the date with the funde
+ r. https://www.malvernhills.gov.uk/about-your-council/councillor-informa
+ tion/ward-budget-scheme
+URL:https://www.malvernhills.gov.uk/about-your-council/councillor-informa
+ tion/ward-budget-scheme
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-start-mhward-20270322@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:Start: Malvern Hills: ward member budgets
+DESCRIPTION:Closes 22 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.malvernhills.gov.uk/about-your-council/councillor-info
+ rmation/ward-budget-scheme
+URL:https://www.malvernhills.gov.uk/about-your-council/councillor-informa
+ tion/ward-budget-scheme
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com
