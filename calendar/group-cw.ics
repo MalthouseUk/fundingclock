@@ -73,6 +73,31 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270126-close-dmtt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dan Maskell Tennis Trust
+DESCRIPTION:Check the date with the funder. https://www.danmaskelltennist
+ rust.org.uk/apply-for-a-grant/grant-criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-start-dmtt-20270126@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Start: Dan Maskell Tennis Trust
+DESCRIPTION:Closes 26 January 2027. Start-by date is Funding Clock’s es
+ timate. https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant
+ -criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -115,6 +140,28 @@ SUMMARY:Start: Rowing Foundation equipment grants
 DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
  timate. https://fundingforall.org.uk/funds/the-rowing-foundation/
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-close-rsc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.rsc.org/f
+ unding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-start-rsc-20270205@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Start: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
+ timate. https://www.rsc.org/funding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
 END:VEVENT
 BEGIN:VEVENT
 UID:20270210-close-suez@fundingclock.com
@@ -479,6 +526,31 @@ DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270502-close-dmtt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dan Maskell Tennis Trust
+DESCRIPTION:Check the date with the funder. https://www.danmaskelltennist
+ rust.org.uk/apply-for-a-grant/grant-criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-start-dmtt-20270502@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Start: Dan Maskell Tennis Trust
+DESCRIPTION:Closes 2 May 2027. Start-by date is Funding Clock’s estimat
+ e. https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270505-close-suez@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270505
@@ -585,6 +657,28 @@ DESCRIPTION:Only near an FCC waste site. Closes 2 June 2027. Start-by dat
  /funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-close-rsc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.rsc.org/f
+ unding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270507-start-rsc-20270604@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:Start: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:Closes 4 June 2027. Start-by date is Funding Clock’s estima
+ te. https://www.rsc.org/funding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
 END:VEVENT
 BEGIN:VEVENT
 UID:20270604-close-warb@fundingclock.com
@@ -697,6 +791,31 @@ DESCRIPTION:Closes 19 July 2027. Start-by date is Funding Clock’s estim
  ate. https://www.youthmusic.org.uk/funding/i-need-funding/trailblazer-fu
  nd
 URL:https://www.youthmusic.org.uk/funding/i-need-funding/trailblazer-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270801-close-dmtt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dan Maskell Tennis Trust
+DESCRIPTION:Check the date with the funder. https://www.danmaskelltennist
+ rust.org.uk/apply-for-a-grant/grant-criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-start-dmtt-20270801@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:Start: Dan Maskell Tennis Trust
+DESCRIPTION:Closes 1 August 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-c
+ riteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270819-close-hsmith@fundingclock.com
@@ -907,6 +1026,28 @@ DESCRIPTION:Only near a Veolia site. Closes 30 September 2027. Start-by d
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20271001-close-rsc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.rsc.org/f
+ unding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-start-rsc-20271001@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+TRANSP:TRANSPARENT
+SUMMARY:Start: Royal Society of Chemistry Outreach Fund
+DESCRIPTION:Closes 1 October 2027. Start-by date is Funding Clock’s est
+ imate. https://www.rsc.org/funding-and-support/funding/outreach-fund
+URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20271025-open-ymt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271025
@@ -938,6 +1079,31 @@ SUMMARY:Start: Ford Britain Trust: small grants
 DESCRIPTION:Closes 31 October 2027. Start-by date is Funding Clock’s es
  timate. https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20271108-close-dmtt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dan Maskell Tennis Trust
+DESCRIPTION:Check the date with the funder. https://www.danmaskelltennist
+ rust.org.uk/apply-for-a-grant/grant-criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-start-dmtt-20271108@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+TRANSP:TRANSPARENT
+SUMMARY:Start: Dan Maskell Tennis Trust
+DESCRIPTION:Closes 8 November 2027. Start-by date is Funding Clock’s es
+ timate. https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant
+ -criteria-application-notes/
+URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
+ eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
 UID:20271119-close-hsmith@fundingclock.com
