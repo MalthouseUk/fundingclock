@@ -1,5 +1,5 @@
 """Checks the built site before it goes live. Usage: python3 tools/check.py  (run tools/build_pages.py first)"""
-import functools, http.server, pathlib, re, sys, threading
+import functools, http.server, json, pathlib, re, sys, threading
 from playwright.sync_api import sync_playwright
 R = pathlib.Path(__file__).resolve().parent.parent
 class H(http.server.SimpleHTTPRequestHandler):
@@ -18,6 +18,10 @@ with sync_playwright() as p:
     for u in PAGES:  # what a search engine reads without running the script
         off.goto(B + u); t = off.inner_text('main'); titles.add(off.title())
         need(len(t) > 300, f'{u}: almost no text without the script'); need(off.locator('h1').count() == 1, f'{u}: needs exactly one main heading')
+        need(off.get_attribute('link[rel=canonical]', 'href') == 'https://fundingclock.com' + u, f'{u}: wrong official address'); need(off.get_attribute('meta[name=description]', 'content'), f'{u}: no description'); need(off.locator('meta[name=robots]').count() == 0, f'{u}: hidden from search engines')
+        need(json.loads(off.text_content('script[type="application/ld+json"]'))['@graph'], f'{u}: no facts for search engines')
+        if u in ('/primary-school/', '/secondary-school/', '/pta/', '/sports-club/', '/club/', '/community/'):
+            need(off.locator('#hb-op li a').count() >= 10, f'{u}: grants missing without the script'); need(off.inner_text('h1').startswith('Grants for'), f'{u}: wrong heading')
     need(len(titles) == len(PAGES), 'two pages share a title')
     for w in (390, 1300):
         c = b.new_context(viewport={'width': w, 'height': 900}); g = c.new_page(); g.on('pageerror', lambda e: bad.append('page error: ' + str(e)))

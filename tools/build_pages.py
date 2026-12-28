@@ -40,7 +40,24 @@ before = before.replace('</head>', f'<link rel="stylesheet" href="/assets/site.c
 assert 'site.js' in before
 esc = lambda x: x.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
 
+# The page's visible words, used to tell search engines when a page really changed
+words = lambda h: ' '.join(re.sub(r'<[^>]+>', ' ', h[h.index('<main>'):h.index('</main>')]).split())
+where = lambda i: (R if i == 'home' else R / i) / 'index.html'
+was = {i: words(where(i).read_text(encoding='utf-8')) for i in IDS if where(i).exists()}
+sm = R / 'sitemap.xml'; dated = dict(re.findall(r'<loc>(.*?)</loc><lastmod>(.*?)</lastmod>', sm.read_text())) if sm.exists() else {}
+GUIDES = ['new-kit', 'claim-section-106', 'lottery', 'pta-ready']
+
+def facts_for_search(i, title, desc, u):  # tells search engines what the page is and where it sits
+    name = title.split(' | ')[0]; org = {'@type': 'Organization', 'name': 'Funding Clock', 'url': S}
+    if i == 'home': g = [{'@type': 'WebSite', 'name': 'Funding Clock', 'url': S, 'description': desc, 'inLanguage': 'en-GB', 'publisher': org}]
+    else:
+        trail = [('Home', S)] + ([('Guides', S + 'guides/')] if i in GUIDES else []) + [(name, u)]
+        g = [{'@type': 'WebPage', 'name': name, 'url': u, 'description': desc, 'inLanguage': 'en-GB', 'publisher': org},
+             {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n, 'name': a, 'item': b} for n, (a, b) in enumerate(trail, 1)]}]
+    return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n'
+
 def page(i, title, desc, body):
+    title, desc = title.replace("\\'", "'"), desc.replace("\\'", "'")
     u = S + ('' if i == 'home' else i + '/')
     h = link(before)
     h = re.sub(r'<title>.*?</title>', lambda m: f'<title>{esc(title)}</title>', h, count=1, flags=re.S)
@@ -50,6 +67,7 @@ def page(i, title, desc, body):
     if i != 'home':
         h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + esc(title), h, count=1)
         h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m[1] + esc(desc), h, count=1)
+    h = h.replace('</head>', facts_for_search(i, title, desc, u) + '</head>', 1)
     d = R if i == 'home' else R / i
     d.mkdir(exist_ok=True); (d / 'index.html').write_text(h + body + link(after), encoding='utf-8')
 
@@ -104,6 +122,9 @@ for l in clubs.split('\n'):
         seen.add(g); stub('c-' + g, c, f' in the {o} area', f'/sports-club/?club={g}'); n += 1
 if n < 20000: bad.append(f'only {n} share links')
 today = datetime.date.today().isoformat()
-(R / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{S}{"" if i == "home" else i + "/"}</loc><lastmod>{today}</lastmod></url>\n' for i in IDS if i != 'privacy') + '</urlset>\n')
+def changed(i):
+    u = S + ('' if i == 'home' else i + '/')
+    return dated[u] if u in dated and was.get(i) == words(where(i).read_text(encoding='utf-8')) else today
+sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{S}{"" if i == "home" else i + "/"}</loc><lastmod>{changed(i)}</lastmod></url>\n' for i in IDS if i != 'privacy') + '</urlset>\n')
 (R / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /tools/\n\nSitemap: {S}sitemap.xml\n')
 print(('FAILED\n' + '\n'.join(bad)) if bad else f'BUILT {len(IDS)} pages'); sys.exit(bool(bad))
