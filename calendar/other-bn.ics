@@ -260,6 +260,28 @@ DESCRIPTION:For trips from May to September. Check the date with the fund
 URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270331-close-southm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Southover Manor Trust
+DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
+ rg.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-start-southm-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Start: Southover Manor Trust
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://southovermanortrust.org.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270331-close-cobank@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -688,6 +710,28 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-close-southm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Southover Manor Trust
+DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
+ rg.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-start-southm-20270930@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Start: Southover Manor Trust
+DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
+ estimate. https://southovermanortrust.org.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-veolia@fundingclock.com

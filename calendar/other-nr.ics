@@ -8,6 +8,28 @@ NAME:Funding dates for clubs (NR)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261231-close-nee@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England
+DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
+ grants/916
+URL:https://www.grantradar.co.uk/grants/916
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-start-nee-20261231@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Start: NextEnergy Solar Impact Fund\, East of England
+DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
+ stimate. https://www.grantradar.co.uk/grants/916
+URL:https://www.grantradar.co.uk/grants/916
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -239,6 +261,30 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-close-snell@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
+ te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
+ a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-snell-20270303@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 3 Mar
+ ch 2027. Start-by date is Funding Clock’s estimate. https://www.rcsnel
+ lingcharitabletrust.org/apply-for-a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:20270303-open-fcc@fundingclock.com
@@ -482,6 +528,30 @@ DESCRIPTION:Only within 10 miles of an Enovert site. Closes 28 May 2027.
  novert-community-trust/funding/apply-for-funding/
 URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-close-snell@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+TRANSP:TRANSPARENT
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
+ te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
+ a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-start-snell-20270602@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+TRANSP:TRANSPARENT
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 2 Jun
+ e 2027. Start-by date is Funding Clock’s estimate. https://www.rcsnell
+ ingcharitabletrust.org/apply-for-a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:20270602-close-fcc@fundingclock.com
@@ -760,6 +830,30 @@ URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
 END:VEVENT
 BEGIN:VEVENT
+UID:20270908-close-snell@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+TRANSP:TRANSPARENT
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
+ te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
+ a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-start-snell-20270908@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+TRANSP:TRANSPARENT
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 8 Sep
+ tember 2027. Start-by date is Funding Clock’s estimate. https://www.rc
+ snellingcharitabletrust.org/apply-for-a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
+END:VEVENT
+BEGIN:VEVENT
 UID:20270930-close-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270930
@@ -860,6 +954,30 @@ DESCRIPTION:Closes 22 November 2027. Start-by date is Funding Clock’s e
  stimate. https://www.youthmusic.org.uk/funding/i-need-funding/trailblaze
  r-fund
 URL:https://www.youthmusic.org.uk/funding/i-need-funding/trailblazer-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-close-snell@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
+ te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
+ a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117-start-snell-20271201@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+TRANSP:TRANSPARENT
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 1 Dec
+ ember 2027. Start-by date is Funding Clock’s estimate. https://www.rcs
+ nellingcharitabletrust.org/apply-for-a-grant
+URL:https://www.rcsnellingcharitabletrust.org/apply-for-a-grant
 END:VEVENT
 BEGIN:VEVENT
 UID:20271201-close-fcc@fundingclock.com

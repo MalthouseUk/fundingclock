@@ -8,6 +8,28 @@ NAME:Funding dates for community groups (WD)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261231-close-nee@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England
+DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
+ grants/916
+URL:https://www.grantradar.co.uk/grants/916
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-start-nee-20261231@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Start: NextEnergy Solar Impact Fund\, East of England
+DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
+ stimate. https://www.grantradar.co.uk/grants/916
+URL:https://www.grantradar.co.uk/grants/916
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231

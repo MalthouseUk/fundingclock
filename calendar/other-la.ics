@@ -180,6 +180,30 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-sjfish@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sir John Fisher Foundation
+DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
+ rness and the South Lakes. Check the date with the funder. https://sirjo
+ hnfisherfoundation.org.uk/our-funding/
+URL:https://sirjohnfisherfoundation.org.uk/our-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-start-sjfish-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sir John Fisher Foundation
+DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
+ rness and the South Lakes. Closes 1 March 2027. Start-by date is Funding
+  Clock’s estimate. https://sirjohnfisherfoundation.org.uk/our-funding/
+URL:https://sirjohnfisherfoundation.org.uk/our-funding/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -615,6 +639,31 @@ SUMMARY:Start: Baily Thomas Charitable Fund: general grants
 DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
  imate. https://www.bailythomas.org.uk/
 URL:https://www.bailythomas.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-close-sjfish@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Sir John Fisher Foundation
+DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
+ rness and the South Lakes. Check the date with the funder. https://sirjo
+ hnfisherfoundation.org.uk/our-funding/
+URL:https://sirjohnfisherfoundation.org.uk/our-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-start-sjfish-20270901@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+TRANSP:TRANSPARENT
+SUMMARY:Start: Sir John Fisher Foundation
+DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
+ rness and the South Lakes. Closes 1 September 2027. Start-by date is Fun
+ ding Clock’s estimate. https://sirjohnfisherfoundation.org.uk/our-fund
+ ing/
+URL:https://sirjohnfisherfoundation.org.uk/our-funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270901-close-fcc@fundingclock.com

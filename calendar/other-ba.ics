@@ -8,6 +8,31 @@ NAME:Funding dates for clubs (BA)
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:20261231-close-nesw@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West
+DESCRIPTION:Check the date with the funder. https://www.devon.gov.uk/fund
+ ingnews/fund/nextenergy-solar-impact-fund/
+URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
+ d/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-start-nesw-20261231@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Start: NextEnergy Solar Impact Fund\, South West
+DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
+ stimate. https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impa
+ ct-fund/
+URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
+ d/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231

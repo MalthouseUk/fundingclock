@@ -122,6 +122,18 @@ DESCRIPTION:Closes 12 January 2027. Start-by date is Funding Clock’s es
 URL:https://arts.wales/funding/creative-learning/go-and-see
 END:VEVENT
 BEGIN:VEVENT
+UID:20270113-close-lshine@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Closes: SHINE: Let Teachers SHINE
+DESCRIPTION:Only for ideas that help disadvantaged pupils in the North of
+  England. Check the date with the funder. https://shinetrust.org.uk/what
+ -we-do/let-teachers-shine/
+URL:https://shinetrust.org.uk/what-we-do/let-teachers-shine/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-gosee@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126

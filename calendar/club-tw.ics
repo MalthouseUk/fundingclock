@@ -193,6 +193,28 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-pptf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Prince Philip Trust Fund
+DESCRIPTION:Check the date with the funder. https://theprincephiliptrustf
+ und.org/how-to-apply-for-funding/
+URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-pptf-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Prince Philip Trust Fund
+DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -522,6 +544,28 @@ DESCRIPTION:Only near a Veolia site. Closes 30 September 2027. Start-by d
  ate is Funding Clock’s estimate. https://www.veoliatrust.org/when-to-a
  pply/
 URL:https://www.veoliatrust.org/when-to-apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-close-pptf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Prince Philip Trust Fund
+DESCRIPTION:Check the date with the funder. https://theprincephiliptrustf
+ und.org/how-to-apply-for-funding/
+URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-start-pptf-20271001@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Prince Philip Trust Fund
+DESCRIPTION:Closes 1 October 2027. Start-by date is Funding Clock’s est
+ imate. https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20271031-close-fordsm@fundingclock.com

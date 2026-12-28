@@ -78,6 +78,18 @@ DESCRIPTION:Check the date with the funder. https://ltl.org.uk/local-scho
 URL:https://ltl.org.uk/local-school-nature-grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270113-close-lshine@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Closes: SHINE: Let Teachers SHINE
+DESCRIPTION:Only for ideas that help disadvantaged pupils in the North of
+  England. Check the date with the funder. https://shinetrust.org.uk/what
+ -we-do/let-teachers-shine/
+URL:https://shinetrust.org.uk/what-we-do/let-teachers-shine/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -214,6 +226,28 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-southm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Southover Manor Trust
+DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
+ rg.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-start-southm-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Start: Southover Manor Trust
+DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://southovermanortrust.org.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-btgen@fundingclock.com
@@ -402,6 +436,28 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-close-southm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Southover Manor Trust
+DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
+ rg.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270902-start-southm-20270930@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+TRANSP:TRANSPARENT
+SUMMARY:Start: Southover Manor Trust
+DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
+ estimate. https://southovermanortrust.org.uk/eligibility/
+URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
 UID:20271031-close-fordsm@fundingclock.com
