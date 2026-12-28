@@ -180,6 +180,30 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-sdscf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: South Downs: Sustainable Communities Fund
+DESCRIPTION:Only for projects in the South Downs National Park. Send an e
+ nquiry form first. Check the date with the funder. https://southdownstru
+ st.org.uk/the-sustainable-communities-fund/
+URL:https://southdownstrust.org.uk/the-sustainable-communities-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-sdscf-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: South Downs: Sustainable Communities Fund
+DESCRIPTION:Only for projects in the South Downs National Park. Closes 1 
+ March 2027. Start-by date is Funding Clock’s estimate. https://southdo
+ wnstrust.org.uk/the-sustainable-communities-fund/
+URL:https://southdownstrust.org.uk/the-sustainable-communities-fund/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301

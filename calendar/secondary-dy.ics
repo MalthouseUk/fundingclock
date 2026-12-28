@@ -171,6 +171,28 @@ DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270203-close-umusf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Universal Music UK Sound Foundation: schools
+DESCRIPTION:By 10am. Check the date with the funder. https://www.umuksoun
+ dfoundation.com/umuksf-school-awards/
+URL:https://www.umuksoundfoundation.com/umuksf-school-awards/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-start-umusf-20270203@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Start: Universal Music UK Sound Foundation: schools
+DESCRIPTION:Closes 3 February 2027. Start-by date is Funding Clock’s es
+ timate. https://www.umuksoundfoundation.com/umuksf-school-awards/
+URL:https://www.umuksoundfoundation.com/umuksf-school-awards/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270211-close-natpk@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
