@@ -19,17 +19,6 @@ DESCRIPTION:By noon. Check the date with the funder. https://arts.wales/f
 URL:https://arts.wales/funding/creative-learning/go-and-see
 END:VEVENT
 BEGIN:VEVENT
-UID:20261215-start-gosee-20261229@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-TRANSP:TRANSPARENT
-SUMMARY:Start: Go and See: arts trips\, Wales
-DESCRIPTION:Closes 29 December 2026. Start-by date is Funding Clock’s e
- stimate. https://arts.wales/funding/creative-learning/go-and-see
-URL:https://arts.wales/funding/creative-learning/go-and-see
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
