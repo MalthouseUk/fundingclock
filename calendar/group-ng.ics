@@ -51,6 +51,32 @@ DESCRIPTION:Winners are drawn at random. Check the date with the funder.
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270104-close-emacf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Closes: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
+ th the funder. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-start-emacf-20270104@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Start: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Closes 4 January 
+ 2027. Start-by date is Funding Clock’s estimate. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270107-close-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -167,6 +193,19 @@ DESCRIPTION:Only where Severn Trent supplies the water. Closes 31 January
  co.uk/about-us/severn-trent-community-fund/new-project-funding/
 URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
  oject-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-open-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Boots Charitable Trust
+DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
+ ronmental-social-governance/what-we-do/caring-for-healthier-communities/
+ boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270201-close-row2@fundingclock.com
@@ -386,6 +425,32 @@ URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
  oject-funding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Boots Charitable Trust
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
+ com/environmental-social-governance/what-we-do/caring-for-healthier-comm
+ unities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-bootct-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: Boots Charitable Trust
+DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://www.boots-uk.com/environmental-social-governance/what-we-do
+ /caring-for-healthier-communities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-close-clasa@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -485,6 +550,30 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-npbsfn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
+ l. Check the date with the funder. https://npowerbusinesssolutions.com/f
+ oundation
+URL:https://npowerbusinesssolutions.com/foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-npbsfn-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
+ 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
+ olutions.com/foundation
+URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com
@@ -606,6 +695,32 @@ DESCRIPTION:Only near a Veolia site. Closes 1 April 2027. Start-by date i
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270405-close-emacf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:Closes: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
+ th the funder. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-start-emacf-20270405@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:Start: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Closes 5 April 20
+ 27. Start-by date is Funding Clock’s estimate. https://www.eastmidland
+ sairport.com/community/supporting-the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270412-open-warb@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270412
@@ -673,6 +788,19 @@ DESCRIPTION:Closes 2 May 2027. Start-by date is Funding Clock’s estimat
  eria-application-notes/
 URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-open-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Boots Charitable Trust
+DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
+ ronmental-social-governance/what-we-do/caring-for-healthier-communities/
+ boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270505-close-suez@fundingclock.com
@@ -755,6 +883,32 @@ DESCRIPTION:Only within 10 miles of an Enovert site. Closes 28 May 2027.
  novert-community-trust/funding/apply-for-funding/
 URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-close-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Boots Charitable Trust
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
+ com/environmental-social-governance/what-we-do/caring-for-healthier-comm
+ unities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-start-bootct-20270601@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Start: Boots Charitable Trust
+DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
+ te. https://www.boots-uk.com/environmental-social-governance/what-we-do/
+ caring-for-healthier-communities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270601-close-clasa@fundingclock.com
@@ -984,6 +1138,32 @@ DESCRIPTION:Closes 1 August 2027. Start-by date is Funding Clock’s esti
  riteria-application-notes/
 URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-close-emacf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+TRANSP:TRANSPARENT
+SUMMARY:Closes: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
+ th the funder. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270719-start-emacf-20270802@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+TRANSP:TRANSPARENT
+SUMMARY:Start: East Midlands Airport Community Fund
+DESCRIPTION:Only for groups near East Midlands Airport. Closes 2 August 2
+ 027. Start-by date is Funding Clock’s estimate. https://www.eastmidlan
+ dsairport.com/community/supporting-the-local-community/
+URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
+ mmunity/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270819-close-hsmith@fundingclock.com

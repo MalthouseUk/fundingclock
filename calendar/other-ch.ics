@@ -30,6 +30,30 @@ DESCRIPTION:For grants over £5\,000. Check the date with the funder. htt
 URL:https://www.bailythomas.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270101-close-toyoct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Toyota Manufacturing UK Charitable Trust
+DESCRIPTION:Only for charities near Toyota’s plants at Burnaston and De
+ eside. Check the date with the funder. https://www.toyotauk.com/the-toyo
+ ta-charitable-trust/community-grants
+URL:https://www.toyotauk.com/the-toyota-charitable-trust/community-grants
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-start-toyoct-20270101@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Start: Toyota Manufacturing UK Charitable Trust
+DESCRIPTION:Only for charities near Toyota’s plants at Burnaston and De
+ eside. Closes 1 January 2027. Start-by date is Funding Clock’s estimat
+ e. https://www.toyotauk.com/the-toyota-charitable-trust/community-grants
+URL:https://www.toyotauk.com/the-toyota-charitable-trust/community-grants
+END:VEVENT
+BEGIN:VEVENT
 UID:20270101-open-mfg@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -398,8 +422,8 @@ DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
 SUMMARY:Closes: Burbo Bank Extension Community Fund
 DESCRIPTION:Only along the coast of Wirral\, Sefton\, Flintshire and Denb
- ighshire. Date from another listing. Check the date with the funder. htt
- ps://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
+ ighshire. Check the date with the funder. https://grantscape.org.uk/fund
+ /burbo-bank-extension-community-fund/
 URL:https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
 END:VEVENT
 BEGIN:VEVENT

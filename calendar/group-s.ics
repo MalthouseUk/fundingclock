@@ -156,6 +156,19 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270201-open-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Boots Charitable Trust
+DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
+ ronmental-social-governance/what-we-do/caring-for-healthier-communities/
+ boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270201-close-row2@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -346,6 +359,32 @@ URL:https://www.hinchilla.com/funder-directory/the-samuel-gardner-memoria
  l-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270301-close-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Boots Charitable Trust
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
+ com/environmental-social-governance/what-we-do/caring-for-healthier-comm
+ unities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-start-bootct-20270301@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Start: Boots Charitable Trust
+DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://www.boots-uk.com/environmental-social-governance/what-we-do
+ /caring-for-healthier-communities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-close-clasa@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -445,6 +484,30 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-npbsfn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
+ l. Check the date with the funder. https://npowerbusinesssolutions.com/f
+ oundation
+URL:https://npowerbusinesssolutions.com/foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-npbsfn-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
+ 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
+ olutions.com/foundation
+URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com
@@ -635,6 +698,19 @@ URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270504-open-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Boots Charitable Trust
+DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
+ ronmental-social-governance/what-we-do/caring-for-healthier-communities/
+ boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270505-close-suez@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270505
@@ -715,6 +791,32 @@ DESCRIPTION:Only within 10 miles of an Enovert site. Closes 28 May 2027.
  novert-community-trust/funding/apply-for-funding/
 URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-close-bootct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Boots Charitable Trust
+DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
+ com/environmental-social-governance/what-we-do/caring-for-healthier-comm
+ unities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-start-bootct-20270601@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:Start: Boots Charitable Trust
+DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
+ te. https://www.boots-uk.com/environmental-social-governance/what-we-do/
+ caring-for-healthier-communities/boots-charitable-trust/
+URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
+ aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270601-close-clasa@fundingclock.com

@@ -148,6 +148,33 @@ URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
  -issue-41b
 END:VEVENT
 BEGIN:VEVENT
+UID:20270203-close-eccfor@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Closes: East Coast Community Fund
+DESCRIPTION:Only on the coast of Yorkshire and Lincolnshire. Check the da
+ te with the funder. https://grantscape.org.uk/fund/eastcoastcommunityfun
+ d/east-coast-community-fund-full-criteria/
+URL:https://grantscape.org.uk/fund/eastcoastcommunityfund/east-coast-comm
+ unity-fund-full-criteria/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-start-eccfor-20270203@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Start: East Coast Community Fund
+DESCRIPTION:Only on the coast of Yorkshire and Lincolnshire. Closes 3 Feb
+ ruary 2027. Start-by date is Funding Clock’s estimate. https://grantsc
+ ape.org.uk/fund/eastcoastcommunityfund/east-coast-community-fund-full-cr
+ iteria/
+URL:https://grantscape.org.uk/fund/eastcoastcommunityfund/east-coast-comm
+ unity-fund-full-criteria/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -415,6 +442,30 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-npbsfn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
+ l. Check the date with the funder. https://npowerbusinesssolutions.com/f
+ oundation
+URL:https://npowerbusinesssolutions.com/foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-npbsfn-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
+ 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
+ olutions.com/foundation
+URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com

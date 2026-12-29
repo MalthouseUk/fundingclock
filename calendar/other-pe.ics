@@ -157,6 +157,33 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270203-close-eccfor@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Closes: East Coast Community Fund
+DESCRIPTION:Only on the coast of Yorkshire and Lincolnshire. Check the da
+ te with the funder. https://grantscape.org.uk/fund/eastcoastcommunityfun
+ d/east-coast-community-fund-full-criteria/
+URL:https://grantscape.org.uk/fund/eastcoastcommunityfund/east-coast-comm
+ unity-fund-full-criteria/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-start-eccfor-20270203@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Start: East Coast Community Fund
+DESCRIPTION:Only on the coast of Yorkshire and Lincolnshire. Closes 3 Feb
+ ruary 2027. Start-by date is Funding Clock’s estimate. https://grantsc
+ ape.org.uk/fund/eastcoastcommunityfund/east-coast-community-fund-full-cr
+ iteria/
+URL:https://grantscape.org.uk/fund/eastcoastcommunityfund/east-coast-comm
+ unity-fund-full-criteria/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -384,6 +411,30 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-close-mickgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Mick George Community Fund
+DESCRIPTION:Only near Mick George waste and landfill sites. Check the dat
+ e with the funder. https://grantscape.org.uk/fund/mick-george-community-
+ fund/
+URL:https://grantscape.org.uk/fund/mick-george-community-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-start-mickgf-20270303@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Start: Mick George Community Fund
+DESCRIPTION:Only near Mick George waste and landfill sites. Closes 3 Marc
+ h 2027. Start-by date is Funding Clock’s estimate. https://grantscape.
+ org.uk/fund/mick-george-community-fund/
+URL:https://grantscape.org.uk/fund/mick-george-community-fund/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270303-open-fcc@fundingclock.com

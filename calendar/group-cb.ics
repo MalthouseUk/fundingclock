@@ -99,6 +99,19 @@ DESCRIPTION:Winners are drawn at random. Check the date with the funder.
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270104-open-stancf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Stansted Airport Community Fund
+DESCRIPTION:Only within about 10 miles of Stansted Airport. Check the dat
+ e with the funder. https://magcommunityfunds.smapply.org/prog/2026-27_lo
+ ndon_stansted_airport_community_award_up_to_5000/
+URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
+ rport_community_award_up_to_5000/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270107-close-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -243,6 +256,33 @@ SUMMARY:Start: Screwfix Foundation
 DESCRIPTION:Closes 10 February 2027. Start-by date is Funding Clock’s e
  stimate. https://www.screwfix.com/help/screwfixfoundation
 URL:https://www.screwfix.com/help/screwfixfoundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-close-stancf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Stansted Airport Community Fund
+DESCRIPTION:Only within about 10 miles of Stansted Airport. By 5pm. Check
+  the date with the funder. https://magcommunityfunds.smapply.org/prog/20
+ 26-27_london_stansted_airport_community_award_up_to_5000/
+URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
+ rport_community_award_up_to_5000/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-start-stancf-20270212@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:Start: Stansted Airport Community Fund
+DESCRIPTION:Only within about 10 miles of Stansted Airport. Closes 12 Feb
+ ruary 2027. Start-by date is Funding Clock’s estimate. https://magcomm
+ unityfunds.smapply.org/prog/2026-27_london_stansted_airport_community_aw
+ ard_up_to_5000/
+URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
+ rport_community_award_up_to_5000/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270212-close-essxci@fundingclock.com
@@ -413,6 +453,30 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-close-mickgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Mick George Community Fund
+DESCRIPTION:Only near Mick George waste and landfill sites. Check the dat
+ e with the funder. https://grantscape.org.uk/fund/mick-george-community-
+ fund/
+URL:https://grantscape.org.uk/fund/mick-george-community-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-start-mickgf-20270303@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Start: Mick George Community Fund
+DESCRIPTION:Only near Mick George waste and landfill sites. Closes 3 Marc
+ h 2027. Start-by date is Funding Clock’s estimate. https://grantscape.
+ org.uk/fund/mick-george-community-fund/
+URL:https://grantscape.org.uk/fund/mick-george-community-fund/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270303-open-fcc@fundingclock.com

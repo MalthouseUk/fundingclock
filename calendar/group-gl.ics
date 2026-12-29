@@ -654,6 +654,30 @@ DESCRIPTION:For trips from May to September. Check the date with the fund
 URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270331-close-npbsfn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
+ l. Check the date with the funder. https://npowerbusinesssolutions.com/f
+ oundation
+URL:https://npowerbusinesssolutions.com/foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-npbsfn-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: npower Business Solutions Foundation
+DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
+ 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
+ olutions.com/foundation
+URL:https://npowerbusinesssolutions.com/foundation
+END:VEVENT
+BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331

@@ -62,6 +62,18 @@ DESCRIPTION:Only near a Veolia site. By noon. Check the date with the fun
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270108-close-walnex@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Walney Extension Community Fund
+DESCRIPTION:Only on the coast of Cumbria and Lancashire. Check the date w
+ ith the funder. https://grantscape.org.uk/fund/walney-extension-communit
+ y-fund/
+URL:https://grantscape.org.uk/fund/walney-extension-community-fund/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270115-close-lancwf@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -806,6 +818,30 @@ SUMMARY:Opens: Youth Music Trailblazer Fund
 DESCRIPTION:Check the date with the funder. https://www.youthmusic.org.uk
  /funding/i-need-funding/trailblazer-fund
 URL:https://www.youthmusic.org.uk/funding/i-need-funding/trailblazer-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270623-close-walnex@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Walney Extension Community Fund
+DESCRIPTION:Only on the coast of Cumbria and Lancashire. Check the date w
+ ith the funder. https://grantscape.org.uk/fund/walney-extension-communit
+ y-fund/
+URL:https://grantscape.org.uk/fund/walney-extension-community-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270512-start-walnex-20270623@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+TRANSP:TRANSPARENT
+SUMMARY:Start: Walney Extension Community Fund
+DESCRIPTION:Only on the coast of Cumbria and Lancashire. Closes 23 June 2
+ 027. Start-by date is Funding Clock’s estimate. https://grantscape.org
+ .uk/fund/walney-extension-community-fund/
+URL:https://grantscape.org.uk/fund/walney-extension-community-fund/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270625-close-veolia@fundingclock.com
