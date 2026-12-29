@@ -126,6 +126,30 @@ URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270131-close-srsch@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Scottish Rugby: State School Rugby Fund
+DESCRIPTION:Only for a rugby club and a state school applying together. C
+ heck the date with the funder. https://scottishrugby.org/growth-particip
+ ation-fund
+URL:https://scottishrugby.org/growth-participation-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-start-srsch-20270131@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Start: Scottish Rugby: State School Rugby Fund
+DESCRIPTION:Only for a rugby club and a state school applying together. C
+ loses 31 January 2027. Start-by date is Funding Clock’s estimate. http
+ s://scottishrugby.org/growth-participation-fund
+URL:https://scottishrugby.org/growth-participation-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
