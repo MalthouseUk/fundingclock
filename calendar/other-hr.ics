@@ -62,6 +62,19 @@ DESCRIPTION:Only near a Veolia site. By noon. Check the date with the fun
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270110-close-hfdhaf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Herefordshire holiday activities and food grant
+DESCRIPTION:By midnight. Herefordshire only. Check the date with the fund
+ er. https://www.herefordshire.gov.uk/directories/grants/herefordshire-ho
+ liday-activities-and-food-haf-programme-grant-for-providers/
+URL:https://www.herefordshire.gov.uk/directories/grants/herefordshire-hol
+ iday-activities-and-food-haf-programme-grant-for-providers/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126
