@@ -109,6 +109,33 @@ URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270129-close-nnhwb@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:Closes: North Norfolk Health and Wellbeing Fund
+DESCRIPTION:Only in North Norfolk district. By noon. Check the date with 
+ the funder. https://www.norfolkfoundation.com/funding-support/grants/gro
+ ups/north-norfolk-health-and-wellbeing-partnership-fund/
+URL:https://www.norfolkfoundation.com/funding-support/grants/groups/north
+ -norfolk-health-and-wellbeing-partnership-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-start-nnhwb-20270129@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Start: North Norfolk Health and Wellbeing Fund
+DESCRIPTION:Only in North Norfolk district. Closes 29 January 2027. Start
+ -by date is Funding Clock’s estimate. https://www.norfolkfoundation.co
+ m/funding-support/grants/groups/north-norfolk-health-and-wellbeing-partn
+ ership-fund/
+URL:https://www.norfolkfoundation.com/funding-support/grants/groups/north
+ -norfolk-health-and-wellbeing-partnership-fund/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -416,6 +443,32 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270311-close-breckl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Breckland Council Communities Grants
+DESCRIPTION:Only in Breckland district. By 5pm. Check the date with the f
+ under. https://norfolkfoundation.com/funding-support/grants/groups/breck
+ land-council-match-funding
+URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
+ -council-match-funding
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-start-breckl-20270311@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:Start: Breckland Council Communities Grants
+DESCRIPTION:Only in Breckland district. Closes 11 March 2027. Start-by da
+ te is Funding Clock’s estimate. https://norfolkfoundation.com/funding-
+ support/grants/groups/breckland-council-match-funding
+URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
+ -council-match-funding
 END:VEVENT
 BEGIN:VEVENT
 UID:20270315-close-mgf@fundingclock.com

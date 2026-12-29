@@ -351,6 +351,32 @@ DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270311-close-breckl@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Breckland Council Communities Grants
+DESCRIPTION:Only in Breckland district. By 5pm. Check the date with the f
+ under. https://norfolkfoundation.com/funding-support/grants/groups/breck
+ land-council-match-funding
+URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
+ -council-match-funding
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-start-breckl-20270311@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:Start: Breckland Council Communities Grants
+DESCRIPTION:Only in Breckland district. Closes 11 March 2027. Start-by da
+ te is Funding Clock’s estimate. https://norfolkfoundation.com/funding-
+ support/grants/groups/breckland-council-match-funding
+URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
+ -council-match-funding
+END:VEVENT
+BEGIN:VEVENT
 UID:20270318-close-hsmith@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270318

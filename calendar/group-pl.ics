@@ -120,6 +120,28 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270120-close-carewp@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Carew Pole Fund\, Cornwall
+DESCRIPTION:Check the date with the funder. https://cornwallcommunityfoun
+ dation.com/grants/carew-pole/
+URL:https://cornwallcommunityfoundation.com/grants/carew-pole/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-start-carewp-20270120@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Start: Carew Pole Fund\, Cornwall
+DESCRIPTION:Closes 20 January 2027. Start-by date is Funding Clock’s es
+ timate. https://cornwallcommunityfoundation.com/grants/carew-pole/
+URL:https://cornwallcommunityfoundation.com/grants/carew-pole/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -242,6 +264,31 @@ SUMMARY:Start: Screwfix Foundation
 DESCRIPTION:Closes 10 February 2027. Start-by date is Funding Clock’s e
  stimate. https://www.screwfix.com/help/screwfixfoundation
 URL:https://www.screwfix.com/help/screwfixfoundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270212-close-corncc@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Cornwall Councillor Community Chest
+DESCRIPTION:Check the date with the funder. https://www.cornwall.gov.uk/p
+ eople-and-communities/cornwall-council-community-chest
+URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
+ ommunity-chest
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-start-corncc-20270212@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Start: Cornwall Councillor Community Chest
+DESCRIPTION:Closes 12 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://www.cornwall.gov.uk/people-and-communities/cornwall-cou
+ ncil-community-chest
+URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
+ ommunity-chest
 END:VEVENT
 BEGIN:VEVENT
 UID:20270221-close-swwbf@fundingclock.com

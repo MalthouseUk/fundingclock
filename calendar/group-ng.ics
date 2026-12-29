@@ -98,6 +98,28 @@ URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270131-close-jnderb@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Closes: J N Derbyshire Trust
+DESCRIPTION:Check the date with the funder. https://www.forevernotts.com/
+ grants/apply-for-grants/
+URL:https://www.forevernotts.com/grants/apply-for-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-start-jnderb-20270131@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Start: J N Derbyshire Trust
+DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
+ timate. https://www.forevernotts.com/grants/apply-for-grants/
+URL:https://www.forevernotts.com/grants/apply-for-grants/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -1007,6 +1029,28 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from October to December. Check the date with the f
  under. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-close-jnderb@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:Closes: J N Derbyshire Trust
+DESCRIPTION:Check the date with the funder. https://www.forevernotts.com/
+ grants/apply-for-grants/
+URL:https://www.forevernotts.com/grants/apply-for-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270803-start-jnderb-20270831@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+TRANSP:TRANSPARENT
+SUMMARY:Start: J N Derbyshire Trust
+DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
+ imate. https://www.forevernotts.com/grants/apply-for-grants/
+URL:https://www.forevernotts.com/grants/apply-for-grants/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270831-close-sgardn@fundingclock.com

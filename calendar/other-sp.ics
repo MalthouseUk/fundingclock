@@ -87,6 +87,17 @@ DESCRIPTION:Only near a Veolia site. By noon. Check the date with the fun
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270111-close-dorsnf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dorset Neighbourhood Fund
+DESCRIPTION:By midday. Check the date with the funder. https://www.dorset
+ communityfoundation.org/funds/neighbourhood-fund/
+URL:https://www.dorsetcommunityfoundation.org/funds/neighbourhood-fund/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270117-close-wscg@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117

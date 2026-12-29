@@ -73,6 +73,19 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270111-close-mercash@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Merseyside Community Cashback Fund
+DESCRIPTION:By 5pm. Check the date with the funder. https://eyeonsouthpor
+ t.co.uk/community/community-groups-can-apply-for-up-to-5-000-from-mersey
+ side-fund
+URL:https://eyeonsouthport.co.uk/community/community-groups-can-apply-for
+ -up-to-5-000-from-merseyside-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -140,6 +153,31 @@ SUMMARY:Start: Rowing Foundation equipment grants
 DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
  timate. https://fundingforall.org.uk/funds/the-rowing-foundation/
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205-close-gmgran@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Greater Manchester Grants
+DESCRIPTION:By 4pm. Check the date with the funder. https://smallcharityg
+ rants.substack.com/p/small-charity-grants-weekly-issue-41b
+URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
+ -issue-41b
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-start-gmgran-20270205@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Start: Greater Manchester Grants
+DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
+ timate. https://smallcharitygrants.substack.com/p/small-charity-grants-w
+ eekly-issue-41b
+URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
+ -issue-41b
 END:VEVENT
 BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com

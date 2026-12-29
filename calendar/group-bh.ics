@@ -98,6 +98,17 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270111-close-dorsnf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Dorset Neighbourhood Fund
+DESCRIPTION:By midday. Check the date with the funder. https://www.dorset
+ communityfoundation.org/funds/neighbourhood-fund/
+URL:https://www.dorsetcommunityfoundation.org/funds/neighbourhood-fund/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126

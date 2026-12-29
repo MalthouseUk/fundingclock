@@ -73,6 +73,42 @@ DESCRIPTION:Check the date with the funder. https://www.britishrowing.org
 URL:https://www.britishrowing.org/changing-lives-together-fund/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270111-close-mercash@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Merseyside Community Cashback Fund
+DESCRIPTION:By 5pm. Check the date with the funder. https://eyeonsouthpor
+ t.co.uk/community/community-groups-can-apply-for-up-to-5-000-from-mersey
+ side-fund
+URL:https://eyeonsouthport.co.uk/community/community-groups-can-apply-for
+ -up-to-5-000-from-merseyside-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-close-lancwf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Lancashire Women’s Fund
+DESCRIPTION:Only for projects that help women in Lancashire. Check the da
+ te with the funder. https://lancsfoundation.org.uk/our-grants
+URL:https://lancsfoundation.org.uk/our-grants
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-start-lancwf-20270115@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Start: Lancashire Women’s Fund
+DESCRIPTION:Only for projects that help women in Lancashire. Closes 15 Ja
+ nuary 2027. Start-by date is Funding Clock’s estimate. https://lancsfo
+ undation.org.uk/our-grants
+URL:https://lancsfoundation.org.uk/our-grants
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -409,6 +445,30 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from May to September. Check the date with the fund
  er. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331-close-burbob@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Burbo Bank Extension Community Fund
+DESCRIPTION:Only along the coast of Wirral\, Sefton\, Flintshire and Denb
+ ighshire. Date from another listing. Check the date with the funder. htt
+ ps://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
+URL:https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-start-burbob-20270331@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:Start: Burbo Bank Extension Community Fund
+DESCRIPTION:Only along the coast of Wirral\, Sefton\, Flintshire and Denb
+ ighshire. Closes 31 March 2027. Start-by date is Funding Clock’s estim
+ ate. https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
+URL:https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com

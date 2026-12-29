@@ -123,6 +123,31 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270201-close-willfam@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Williams Family Fund
+DESCRIPTION:By noon. Check the date with the funder. https://smallcharity
+ grants.substack.com/p/small-charity-grants-weekly-issue-41b
+URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
+ -issue-41b
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-start-willfam-20270201@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Start: Williams Family Fund
+DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
+ timate. https://smallcharitygrants.substack.com/p/small-charity-grants-w
+ eekly-issue-41b
+URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
+ -issue-41b
+END:VEVENT
+BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205

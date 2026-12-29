@@ -178,6 +178,28 @@ DESCRIPTION:Closes 10 February 2027. Start-by date is Funding Clock’s e
 URL:https://www.screwfix.com/help/screwfixfoundation
 END:VEVENT
 BEGIN:VEVENT
+UID:20270215-close-mayopp@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Closes: North East Mayor’s Opportunity Fund
+DESCRIPTION:Date from another listing. Check the date with the funder. ht
+ tps://www.northeast-ca.gov.uk/mayors-opportunity-fund
+URL:https://www.northeast-ca.gov.uk/mayors-opportunity-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-start-mayopp-20270215@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Start: North East Mayor’s Opportunity Fund
+DESCRIPTION:Closes 15 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://www.northeast-ca.gov.uk/mayors-opportunity-fund
+URL:https://www.northeast-ca.gov.uk/mayors-opportunity-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270224-close-fcc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270224
