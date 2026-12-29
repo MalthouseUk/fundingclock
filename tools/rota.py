@@ -28,19 +28,26 @@ for l in s.split('\n'):
              2 if 'E' in at else 5)
         F.append(dict(id=get(l, 'id'), n=get(l, 'n'), u=get(l, 'u'), src=get(l, 'src'), st=get(l, 'st'), d=d))
 ids = {f['id'] for f in F}
-soon = {}
-for d, k, i in re.findall(r"\['(\d{4}-\d\d-\d\d)','(open|close|step)','(\w+)'", s):
-    n = (D.date.fromisoformat(d) - today).days
-    if i in ids and -7 <= n <= 14: soon.setdefault(i, f'{k} {d}')
-old = lambda f: ck.get(f['id'], D.date(2026, 12, 27))
-line = lambda f: f"  {f['id']} | {f['n']} | {f['st']} | last checked {old(f)} | {'funder page' if f['src'] == '1' else 'from another listing'} | {f['u']}"
+MAX = 34  # funds a night: 90 searches and page fetches, up to 15 of them for new funds, and most funds take two
+ev = [(D.date.fromisoformat(d), k, i) for d, k, i in re.findall(r"\['(\d{4}-\d\d-\d\d)','(open|close|step)','(\w+)'", s) if i in ids]
+def plan(today, ck):
+    """Today's list: funds with a date near, then today's group, then any that have waited longest. Never more than MAX."""
+    age = lambda f: (today - ck.get(f['id'], D.date(2026, 12, 27))).days
+    soon, near = {}, {}
+    for d, k, i in sorted(ev):
+        n = (d - today).days
+        if -7 <= n <= 14 and (i not in near or abs(n) < near[i]): soon[i], near[i] = f'{k} {d}', abs(n)
+    due = lambda f: f['id'] in soon and age(f) >= (3 if near[f['id']] <= 3 else 7)
+    a = sorted([f for f in F if due(f)], key=lambda f: (near[f['id']], -age(f)))[:MAX]
+    b = sorted([f for f in F if f['d'] == today.weekday() and age(f) >= 2 and f not in a], key=lambda f: (-age(f), f['src'] == '1'))[:MAX - len(a)]
+    late = sorted([f for f in F if age(f) >= 10 and f not in a + b], key=lambda f: -age(f))[:MAX - len(a) - len(b)]
+    return a, b, late, soon
+line = lambda f: f"  {f['id']} | {f['n']} | {f['st']} | last checked {ck.get(f['id'], D.date(2026, 12, 27))} | {'funder page' if f['src'] == '1' else 'from another listing'} | {f['u']}"
 if __name__ == '__main__':
-    wd = today.weekday()
-    a = [f for f in F if f['id'] in soon and (today - old(f)).days >= 3]
-    b = sorted([f for f in F if f['d'] == wd and f not in a], key=lambda f: (old(f), f['src'] == '1'))
-    late = sorted([f for f in F if (today - old(f)).days > 21 and f not in a + b], key=old)
-    print(f"{today:%A %d %B %Y}. {len(F)} funds in all.")
+    a, b, late, soon = plan(today, ck)
+    wait = sum((today - ck.get(f['id'], D.date(2026, 12, 27))).days > 21 for f in F)
+    print(f"{today:%A %d %B %Y}. {len(F)} funds in all. {len(a + b + late)} to check today. {wait} not checked for over 21 days.")
     print(f"\n1. DATES NEAR ({len(a)})"); [print(line(f) + ' | ' + soon[f['id']]) for f in a]
-    print(f"\n2. TODAY'S GROUP: {DAYS[wd]} ({len(b)})"); [print(line(f)) for f in b]
-    print(f"\n3. NOT CHECKED FOR OVER 21 DAYS ({len(late)})"); [print(line(f)) for f in late]
+    print(f"\n2. TODAY'S GROUP, LONGEST WAIT FIRST: {DAYS[today.weekday()]} ({len(b)})"); [print(line(f)) for f in b]
+    print(f"\n3. CATCHING UP: OTHER FUNDS THAT HAVE WAITED LONGEST ({len(late)})"); [print(line(f)) for f in late]
     print(f"\n4. REGION TO SEARCH FOR NEW FUNDS: {REG[today.toordinal() % len(REG)]}")
