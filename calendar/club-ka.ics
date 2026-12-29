@@ -156,6 +156,28 @@ DESCRIPTION:Closes 1 February 2027. Start-by date is Funding Clock’s es
 URL:https://fundingforall.org.uk/funds/the-rowing-foundation/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270205-close-weirct@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Closes: The Weir Charitable Trust
+DESCRIPTION:Another listing says 26 February. Check the date with the fun
+ der. https://funding.scot/funds/a0Rb0000000Ng9ZEAS?page=16
+URL:https://funding.scot/funds/a0Rb0000000Ng9ZEAS?page=16
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-start-weirct-20270205@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Start: The Weir Charitable Trust
+DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
+ timate. https://funding.scot/funds/a0Rb0000000Ng9ZEAS?page=16
+URL:https://funding.scot/funds/a0Rb0000000Ng9ZEAS?page=16
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301

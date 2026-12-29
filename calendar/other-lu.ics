@@ -275,6 +275,56 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270227-close-karlof@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Boris Karloff Charitable Foundation
+DESCRIPTION:Check the date with the funder. https://www.hinchilla.com/fun
+ der-directory/the-boris-karloff-charitable-foundation
+URL:https://www.hinchilla.com/funder-directory/the-boris-karloff-charitab
+ le-foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270213-start-karlof-20270227@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:Start: Boris Karloff Charitable Foundation
+DESCRIPTION:Closes 27 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://www.hinchilla.com/funder-directory/the-boris-karloff-ch
+ aritable-foundation
+URL:https://www.hinchilla.com/funder-directory/the-boris-karloff-charitab
+ le-foundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-close-sgardn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Samuel Gardner Memorial Trust
+DESCRIPTION:Check the date with the funder. https://www.hinchilla.com/fun
+ der-directory/the-samuel-gardner-memorial-trust
+URL:https://www.hinchilla.com/funder-directory/the-samuel-gardner-memoria
+ l-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-start-sgardn-20270228@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:Start: Samuel Gardner Memorial Trust
+DESCRIPTION:Closes 28 February 2027. Start-by date is Funding Clock’s e
+ stimate. https://www.hinchilla.com/funder-directory/the-samuel-gardner-m
+ emorial-trust
+URL:https://www.hinchilla.com/funder-directory/the-samuel-gardner-memoria
+ l-trust
+END:VEVENT
+BEGIN:VEVENT
 UID:20270301-close-clasa@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -918,6 +968,31 @@ SUMMARY:Opens: Henry Smith Foundation: holiday grants
 DESCRIPTION:For trips from October to December. Check the date with the f
  under. https://henrysmith.foundation/grants/holiday-grants/
 URL:https://henrysmith.foundation/grants/holiday-grants/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-close-sgardn@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Samuel Gardner Memorial Trust
+DESCRIPTION:Check the date with the funder. https://www.hinchilla.com/fun
+ der-directory/the-samuel-gardner-memorial-trust
+URL:https://www.hinchilla.com/funder-directory/the-samuel-gardner-memoria
+ l-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-start-sgardn-20270831@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+TRANSP:TRANSPARENT
+SUMMARY:Start: Samuel Gardner Memorial Trust
+DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
+ imate. https://www.hinchilla.com/funder-directory/the-samuel-gardner-mem
+ orial-trust
+URL:https://www.hinchilla.com/funder-directory/the-samuel-gardner-memoria
+ l-trust
 END:VEVENT
 BEGIN:VEVENT
 UID:20270831-close-btgen@fundingclock.com
