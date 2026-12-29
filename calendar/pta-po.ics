@@ -106,6 +106,29 @@ DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270315-close-mgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Check the date with the funder. https://www.matthewgoodfounda
+ tion.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-start-mgf-20270315@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Start: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Closes 15 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good
+ /
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270331-close-southm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -231,6 +254,28 @@ SUMMARY:Start: Royal Society of Chemistry Outreach Fund
 DESCRIPTION:Closes 4 June 2027. Start-by date is Funding Clock’s estima
  te. https://www.rsc.org/funding-and-support/funding/outreach-fund
 URL:https://www.rsc.org/funding-and-support/funding/outreach-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-close-mgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Check the date with the funder. https://www.matthewgoodfounda
+ tion.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270518-start-mgf-20270615@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Start: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Closes 15 June 2027. Start-by date is Funding Clock’s estim
+ ate. https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270630-close-ford@fundingclock.com

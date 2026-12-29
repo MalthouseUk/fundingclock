@@ -181,9 +181,9 @@ DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 TRANSP:TRANSPARENT
 SUMMARY:Closes: Screwfix Foundation
-DESCRIPTION:Check the date with the funder. https://supportingcommunities
- .org/funding-news-1
-URL:https://supportingcommunities.org/funding-news-1
+DESCRIPTION:Check the date with the funder. https://www.screwfix.com/help
+ /screwfixfoundation
+URL:https://www.screwfix.com/help/screwfixfoundation
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-start-screw-20270210@fundingclock.com
@@ -193,8 +193,8 @@ DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
 SUMMARY:Start: Screwfix Foundation
 DESCRIPTION:Closes 10 February 2027. Start-by date is Funding Clock’s e
- stimate. https://supportingcommunities.org/funding-news-1
-URL:https://supportingcommunities.org/funding-news-1
+ stimate. https://www.screwfix.com/help/screwfixfoundation
+URL:https://www.screwfix.com/help/screwfixfoundation
 END:VEVENT
 BEGIN:VEVENT
 UID:20270224-close-fcc@fundingclock.com
@@ -327,6 +327,29 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270315-close-mgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Check the date with the funder. https://www.matthewgoodfounda
+ tion.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270215-start-mgf-20270315@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Start: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Closes 15 March 2027. Start-by date is Funding Clock’s esti
+ mate. https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good
+ /
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270318-close-hsmith@fundingclock.com
@@ -595,6 +618,28 @@ DESCRIPTION:Only near a SUEZ site. Closes 5 May 2027. Start-by date is Fu
 URL:https://grantscape.org.uk/fund/suez-communities-fund-england/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270510-close-screw@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Screwfix Foundation
+DESCRIPTION:Check the date with the funder. https://www.screwfix.com/help
+ /screwfixfoundation
+URL:https://www.screwfix.com/help/screwfixfoundation
+END:VEVENT
+BEGIN:VEVENT
+UID:20270412-start-screw-20270510@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:Start: Screwfix Foundation
+DESCRIPTION:Closes 10 May 2027. Start-by date is Funding Clock’s estima
+ te. https://www.screwfix.com/help/screwfixfoundation
+URL:https://www.screwfix.com/help/screwfixfoundation
+END:VEVENT
+BEGIN:VEVENT
 UID:20270520-open-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270520
@@ -734,6 +779,28 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-close-mgf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Check the date with the funder. https://www.matthewgoodfounda
+ tion.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270518-start-mgf-20270615@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+TRANSP:TRANSPARENT
+SUMMARY:Start: Matthew Good Foundation: Grants for Good
+DESCRIPTION:Closes 15 June 2027. Start-by date is Funding Clock’s estim
+ ate. https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
+URL:https://www.matthewgoodfoundation.org/amplify-fund-grants-for-good/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270621-open-ymt@fundingclock.com
