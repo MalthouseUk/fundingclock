@@ -181,19 +181,6 @@ URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-start-fcc-20270224@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Start: FCC Community Action Fund
-DESCRIPTION:Only near an FCC waste site. Closes 24 February 2027. Start-b
- y date is Funding Clock’s estimate. https://fcccommunitiesfoundation.o
- rg.uk/funds/fcc-community-action-fund
-URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
- nd
-END:VEVENT
-BEGIN:VEVENT
 UID:20270225-open-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270225

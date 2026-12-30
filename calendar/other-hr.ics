@@ -217,20 +217,6 @@ URL:https://fcccommunitiesfoundation.org.uk/funds/severn-waste-services-c
  ommunity-action-fund
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-start-sws-20270224@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Start: Severn Waste Services Community Action Fund
-DESCRIPTION:Only within 10 miles of its sites at Leominster\, Pershore or
-  Hartlebury. Closes 24 February 2027. Start-by date is Funding Clock’s
-  estimate. https://fcccommunitiesfoundation.org.uk/funds/severn-waste-se
- rvices-community-action-fund
-URL:https://fcccommunitiesfoundation.org.uk/funds/severn-waste-services-c
- ommunity-action-fund
-END:VEVENT
-BEGIN:VEVENT
 UID:20270224-close-fcc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -240,19 +226,6 @@ SUMMARY:Closes: FCC Community Action Fund
 DESCRIPTION:Only near an FCC waste site. By 5pm. Check the date with the 
  funder. https://fcccommunitiesfoundation.org.uk/funds/fcc-community-acti
  on-fund
-URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
- nd
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-start-fcc-20270224@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Start: FCC Community Action Fund
-DESCRIPTION:Only near an FCC waste site. Closes 24 February 2027. Start-b
- y date is Funding Clock’s estimate. https://fcccommunitiesfoundation.o
- rg.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
 END:VEVENT

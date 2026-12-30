@@ -64,20 +64,6 @@ URL:https://www.foundationscotland.org.uk/apply-for-funding/funding-avail
  able/clashindarroch/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261216-start-clash-20270113@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Start: Clashindarroch Wind Farm Community Fund
-DESCRIPTION:Only in Huntly\, Strathbogie\, Tap o’Noth and the Cabrach. 
- Closes 13 January 2027. Start-by date is Funding Clock’s estimate. htt
- ps://www.foundationscotland.org.uk/apply-for-funding/funding-available/c
- lashindarroch/
-URL:https://www.foundationscotland.org.uk/apply-for-funding/funding-avail
- able/clashindarroch/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126
