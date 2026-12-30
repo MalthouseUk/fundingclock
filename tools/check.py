@@ -67,6 +67,16 @@ with sync_playwright() as p:
         need('£' in g.inner_text('#hb-s6'), 'shared link: no housing money'); g.goto(B + '/prepare/'); g.wait_for_timeout(200); need('116702' in g.locator('#q-org').input_value(), 'part 1 not filled in')
         g.goto(B + '/secondary-school/?school=136803'); g.wait_for_timeout(500); need(g.locator('#hb-bk').is_visible(), 'link replaced a saved school'); g.click('#hb-bk'); g.wait_for_timeout(200); need('PTA at Ledbury' in g.inner_text('#hb-t'), 'could not go back to own school')
         c.close()
+    # email sign-up: nothing comes from EmailOctopus or Google until the button is pressed, and a blocked form says so
+    for ok in (True, False):
+        c = b.new_context(viewport={'width': 390, 'height': 900}); g = c.new_page(); seen = []; g.on('pageerror', lambda e: bad.append('page error: ' + str(e)))
+        fake = "const s=document.querySelector('script[data-form]'),d=document.createElement('div');d.innerHTML='<form><input type=email aria-label=Email></form>';s.parentNode.insertBefore(d,s.nextSibling);s.remove()"
+        g.route(re.compile(r'^https://'), lambda r: (seen.append(r.request.url), r.fulfill(content_type='text/javascript', body=fake) if ok and 'eocampaign1.com' in r.request.url else r.abort()))
+        g.goto(B + '/pta/'); g.wait_for_timeout(300); need(not seen, 'email form loads before anyone asks for it'); g.click('#ml-b'); g.wait_for_timeout(600)
+        need(any('eocampaign1.com' in u for u in seen), 'email form was not asked for')
+        if ok: need(g.locator('#ml-f form').is_visible() and not g.locator('#ml-b').is_visible(), 'email form did not appear')
+        else: need('didn’t load' in g.inner_text('#ml-s') and g.locator('#ml-b').is_enabled(), 'no message when the email form is blocked')
+        g.goto(B + '/primary-school/'); g.wait_for_timeout(150); need(not g.locator('#hb-ml').is_visible(), 'email box on the wrong page'); c.close()
     # calendars people subscribe to: every one readable, and the button builds an address that exists
     cal = list((R / 'calendar').glob('*.ics')); need(len(cal) > 700, 'calendars missing')
     for f in cal:
