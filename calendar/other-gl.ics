@@ -20,19 +20,6 @@ URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-start-nesw-20261231@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:Start: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
- stimate. https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impa
- ct-fund/
-URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
- d/
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -133,17 +120,30 @@ URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-start-gloshs-20270114@fundingclock.com
+UID:20270120-close-kemsol@fundingclock.com
 DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
-SUMMARY:Start: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Closes 14 January 2027. Start-by date is Funding Clock’s es
- timate. https://gloucestershirecf.org.uk/grant/high-sheriff-of-glouceste
- rshire-grants-programme/
-URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
- e-grants-programme/
+SUMMARY:Closes: Kemble Solar Farm Community Benefit Fund
+DESCRIPTION:Only in Kemble and Ewen\, or Crudwell. By midnight. Check the
+  date with the funder. https://grantscape.org.uk/fund/kemble-solar-farm-
+ community-benefit-fund/
+URL:https://grantscape.org.uk/fund/kemble-solar-farm-community-benefit-fu
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-start-kemsol-20270120@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Start: Kemble Solar Farm Community Benefit Fund
+DESCRIPTION:Only in Kemble and Ewen\, or Crudwell. Closes 20 January 2027
+ . Start-by date is Funding Clock’s estimate. https://grantscape.org.uk
+ /fund/kemble-solar-farm-community-benefit-fund/
+URL:https://grantscape.org.uk/fund/kemble-solar-farm-community-benefit-fu
+ nd/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
@@ -785,6 +785,17 @@ DESCRIPTION:Check the date with the funder. https://www.warburtons.co.uk/
 URL:https://www.warburtons.co.uk/goodstuff/financial-giving/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270415-open-megawt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Megawatt Community Energy Fund
+DESCRIPTION:Check the date with the funder. https://quartetcf.org.uk/gran
+ ts/megawatt-community-energy-fund-grant/
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270430-close-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270430
@@ -1032,6 +1043,29 @@ DESCRIPTION:Only near an FCC waste site. Closes 2 June 2027. Start-by dat
  /funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270603-close-megawt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Megawatt Community Energy Fund
+DESCRIPTION:By 1pm. Check the date with the funder. https://quartetcf.org
+ .uk/grants/megawatt-community-energy-fund-grant/
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-start-megawt-20270603@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+TRANSP:TRANSPARENT
+SUMMARY:Start: Megawatt Community Energy Fund
+DESCRIPTION:Closes 3 June 2027. Start-by date is Funding Clock’s estima
+ te. https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant
+ /
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270604-close-rsc@fundingclock.com

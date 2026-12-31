@@ -20,19 +20,6 @@ URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-start-nesw-20261231@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:Start: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
- stimate. https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impa
- ct-fund/
-URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
- d/
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-close-ford@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -621,6 +608,42 @@ DESCRIPTION:Check the date with the funder. https://www.warburtons.co.uk/
 URL:https://www.warburtons.co.uk/goodstuff/financial-giving/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270414-close-oakesf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Oake Sunshine Fund
+DESCRIPTION:Only in Oake parish. Check the date with the funder. https://
+ www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fund/
+URL:https://www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fu
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317-start-oakesf-20270414@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:Start: Oake Sunshine Fund
+DESCRIPTION:Only in Oake parish. Closes 14 April 2027. Start-by date is F
+ unding Clock’s estimate. https://www.somersetcf.org.uk/grants-funding/
+ details/oake-sunshine-fund/
+URL:https://www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fu
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-open-megawt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Megawatt Community Energy Fund
+DESCRIPTION:Check the date with the funder. https://quartetcf.org.uk/gran
+ ts/megawatt-community-energy-fund-grant/
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270419-close-hpcs@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -783,6 +806,30 @@ DESCRIPTION:Only near a Veolia site. Check the date with the funder. http
 URL:https://www.veoliatrust.org/when-to-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270528-close-hpcact@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Hinkley Point C Community Fund: Active Spaces
+DESCRIPTION:Only for community-run places affected by Hinkley Point C. By
+  5pm. Check the date with the funder. https://www.somersetcf.org.uk/gran
+ ts-funding/details/active-spaces/
+URL:https://www.somersetcf.org.uk/grants-funding/details/active-spaces/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-start-hpcact-20270528@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:Start: Hinkley Point C Community Fund: Active Spaces
+DESCRIPTION:Only for community-run places affected by Hinkley Point C. Cl
+ oses 28 May 2027. Start-by date is Funding Clock’s estimate. https://w
+ ww.somersetcf.org.uk/grants-funding/details/active-spaces/
+URL:https://www.somersetcf.org.uk/grants-funding/details/active-spaces/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270528-close-enov@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270528
@@ -855,6 +902,29 @@ DESCRIPTION:Only near an FCC waste site. Closes 2 June 2027. Start-by dat
  /funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270603-close-megawt@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Megawatt Community Energy Fund
+DESCRIPTION:By 1pm. Check the date with the funder. https://quartetcf.org
+ .uk/grants/megawatt-community-energy-fund-grant/
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-start-megawt-20270603@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+TRANSP:TRANSPARENT
+SUMMARY:Start: Megawatt Community Energy Fund
+DESCRIPTION:Closes 3 June 2027. Start-by date is Funding Clock’s estima
+ te. https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant
+ /
+URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270604-close-rsc@fundingclock.com

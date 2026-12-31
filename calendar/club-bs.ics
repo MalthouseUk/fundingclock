@@ -87,19 +87,6 @@ URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-start-gloshs-20270114@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:Start: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Closes 14 January 2027. Start-by date is Funding Clock’s es
- timate. https://gloucestershirecf.org.uk/grant/high-sheriff-of-glouceste
- rshire-grants-programme/
-URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
- e-grants-programme/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270126-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270126

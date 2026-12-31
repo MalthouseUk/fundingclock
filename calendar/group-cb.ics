@@ -19,17 +19,6 @@ DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
 URL:https://www.grantradar.co.uk/grants/916
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-start-nee-20261231@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:Start: NextEnergy Solar Impact Fund\, East of England
-DESCRIPTION:Closes 31 December 2026. Start-by date is Funding Clock’s e
- stimate. https://www.grantradar.co.uk/grants/916
-URL:https://www.grantradar.co.uk/grants/916
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-close-cgtr@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -39,19 +28,6 @@ SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
 DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
  nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
  each/
-URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
- h/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261217-start-cgtr-20261231@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-TRANSP:TRANSPARENT
-SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Closes 31 December 2026. S
- tart-by date is Funding Clock’s estimate. https://cambridgeshiregarden
- strust.org.uk/about-us/grants-and-outreach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT
