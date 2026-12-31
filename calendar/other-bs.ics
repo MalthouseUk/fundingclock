@@ -609,6 +609,18 @@ DESCRIPTION:Check the date with the funder. https://quartetcf.org.uk/gran
 URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270429-open-gloshs@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+TRANSP:TRANSPARENT
+SUMMARY:Opens: High Sheriff of Gloucestershire Grants
+DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
+ .uk/grant/high-sheriff-of-gloucestershire-grants-programme/
+URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
+ e-grants-programme/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270430-close-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270430
@@ -1210,6 +1222,17 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270909-open-glosfm@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+TRANSP:TRANSPARENT
+SUMMARY:Opens: Gloucestershire Freemasons Grant Programme
+DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
+ .uk/grant/freemasons-grant/
+URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-seach@fundingclock.com

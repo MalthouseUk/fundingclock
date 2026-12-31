@@ -129,9 +129,8 @@ DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:Closes: Severn Trent Community Fund: new projects
 DESCRIPTION:Only where Severn Trent supplies the water. For grants of mor
- e than £20\,000. Date from another listing. Check the date with the fun
- der. https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-
- project-funding/
+ e than £20\,000. Check the date with the funder. https://www.stwater.co
+ .uk/about-us/severn-trent-community-fund/new-project-funding/
 URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
  oject-funding/
 END:VEVENT
@@ -239,9 +238,8 @@ DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
 SUMMARY:Closes: Severn Trent Community Fund: new projects
 DESCRIPTION:Only where Severn Trent supplies the water. For grants of £2
- \,000 to £20\,000. Date from another listing. Check the date with the f
- under. https://www.stwater.co.uk/about-us/severn-trent-community-fund/ne
- w-project-funding/
+ \,000 to £20\,000. Check the date with the funder. https://www.stwater.
+ co.uk/about-us/severn-trent-community-fund/new-project-funding/
 URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
  oject-funding/
 END:VEVENT
@@ -581,6 +579,32 @@ URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270801-close-stw@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Severn Trent Community Fund: new projects
+DESCRIPTION:Only where Severn Trent supplies the water. For grants of mor
+ e than £20\,000. Check the date with the funder. https://www.stwater.co
+ .uk/about-us/severn-trent-community-fund/new-project-funding/
+URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
+ oject-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270620-start-stw-20270801@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:Start: Severn Trent Community Fund: new projects
+DESCRIPTION:Only where Severn Trent supplies the water. Closes 1 August 2
+ 027. Start-by date is Funding Clock’s estimate. https://www.stwater.co
+ .uk/about-us/severn-trent-community-fund/new-project-funding/
+URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
+ oject-funding/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270819-open-veolia@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270819
@@ -639,6 +663,32 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270905-close-stw@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Severn Trent Community Fund: new projects
+DESCRIPTION:Only where Severn Trent supplies the water. For grants of £2
+ \,000 to £20\,000. Check the date with the funder. https://www.stwater.
+ co.uk/about-us/severn-trent-community-fund/new-project-funding/
+URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
+ oject-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270725-start-stw-20270905@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:Start: Severn Trent Community Fund: new projects
+DESCRIPTION:Only where Severn Trent supplies the water. Closes 5 Septembe
+ r 2027. Start-by date is Funding Clock’s estimate. https://www.stwater
+ .co.uk/about-us/severn-trent-community-fund/new-project-funding/
+URL:https://www.stwater.co.uk/about-us/severn-trent-community-fund/new-pr
+ oject-funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-veolia@fundingclock.com
