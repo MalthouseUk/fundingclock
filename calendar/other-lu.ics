@@ -111,19 +111,6 @@ URL:https://www.centralbedfordshire.gov.uk/news/2026/ps450000-available-c
  ommunity-projects-across-central-bedfordshire
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-start-cbcr-20270129@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Start: Central Bedfordshire Community Resilience Small Grants
-DESCRIPTION:Closes 29 January 2027. Start-by date is Funding Clock’s es
- timate. https://www.centralbedfordshire.gov.uk/news/2026/ps450000-availa
- ble-community-projects-across-central-bedfordshire
-URL:https://www.centralbedfordshire.gov.uk/news/2026/ps450000-available-c
- ommunity-projects-across-central-bedfordshire
-END:VEVENT
-BEGIN:VEVENT
 UID:20270131-close-tgm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -234,19 +221,6 @@ SUMMARY:Closes: Enovert Community Trust
 DESCRIPTION:Only within 10 miles of an Enovert site. Check the date with 
  the funder. https://www.enovert.co.uk/enovert-community-trust/funding/ap
  ply-for-funding/
-URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
- unding/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218-start-enov-20270226@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Start: Enovert Community Trust
-DESCRIPTION:Only within 10 miles of an Enovert site. Closes 26 February 2
- 027. Start-by date is Funding Clock’s estimate. https://www.enovert.co
- .uk/enovert-community-trust/funding/apply-for-funding/
 URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT

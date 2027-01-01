@@ -272,19 +272,6 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-start-enov-20270226@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Start: Enovert Community Trust
-DESCRIPTION:Only within 10 miles of an Enovert site. Closes 26 February 2
- 027. Start-by date is Funding Clock’s estimate. https://www.enovert.co
- .uk/enovert-community-trust/funding/apply-for-funding/
-URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
- unding/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270227-close-karlof@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270227

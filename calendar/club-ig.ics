@@ -48,8 +48,8 @@ DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
 SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
 DESCRIPTION:Only for projects in a London borough. For full applications.
-  Date from another listing. Check the date with the funder. https://www.
- londonmarathonfoundation.org/active-spaces-fund
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -216,19 +216,6 @@ URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
  unding/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261218-start-enov-20270226@fundingclock.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Start: Enovert Community Trust
-DESCRIPTION:Only within 10 miles of an Enovert site. Closes 26 February 2
- 027. Start-by date is Funding Clock’s estimate. https://www.enovert.co
- .uk/enovert-community-trust/funding/apply-for-funding/
-URL:https://www.enovert.co.uk/enovert-community-trust/funding/apply-for-f
- unding/
-END:VEVENT
-BEGIN:VEVENT
 UID:20270301-open-fordsm@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -250,6 +237,30 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270324-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-start-lmf-20270324@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 24 March 2027. 
+ Start-by date is Funding Clock’s estimate. https://www.londonmarathonf
+ oundation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
 UID:20270331-close-cobank@fundingclock.com
@@ -502,6 +513,30 @@ DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270707-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-start-lmf-20270707@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 7 July 2027. St
+ art-by date is Funding Clock’s estimate. https://www.londonmarathonfou
+ ndation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270801-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -585,6 +620,30 @@ DESCRIPTION:Only near an FCC waste site. Check the date with the funder.
  https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fund
 URL:https://fcccommunitiesfoundation.org.uk/funds/fcc-community-action-fu
  nd
+END:VEVENT
+BEGIN:VEVENT
+UID:20270922-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-start-lmf-20270922@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 22 September 20
+ 27. Start-by date is Funding Clock’s estimate. https://www.londonmarat
+ honfoundation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-veolia@fundingclock.com

@@ -85,8 +85,8 @@ DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
 SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
 DESCRIPTION:Only for projects in a London borough. For full applications.
-  Date from another listing. Check the date with the funder. https://www.
- londonmarathonfoundation.org/active-spaces-fund
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -344,6 +344,30 @@ DESCRIPTION:For trips from May to September. Check the date with the fund
 URL:https://henrysmith.foundation/grants/holiday-grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270324-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-start-lmf-20270324@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 24 March 2027. 
+ Start-by date is Funding Clock’s estimate. https://www.londonmarathonf
+ oundation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270331-close-seach@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
@@ -556,6 +580,30 @@ DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
 END:VEVENT
 BEGIN:VEVENT
+UID:20270707-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-start-lmf-20270707@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 7 July 2027. St
+ art-by date is Funding Clock’s estimate. https://www.londonmarathonfou
+ ndation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
 UID:20270801-close-dmtt@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -668,6 +716,30 @@ SUMMARY:Opens: Ford Britain Trust: small grants
 DESCRIPTION:Check the date with the funder. https://www.ford.co.uk/experi
  ence-ford/news/ford-britain-trust
 URL:https://www.ford.co.uk/experience-ford/news/ford-britain-trust
+END:VEVENT
+BEGIN:VEVENT
+UID:20270922-close-lmf@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+TRANSP:TRANSPARENT
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. For full applications.
+  Check the date with the funder. https://www.londonmarathonfoundation.or
+ g/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-start-lmf-20270922@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
+DESCRIPTION:Only for projects in a London borough. Closes 22 September 20
+ 27. Start-by date is Funding Clock’s estimate. https://www.londonmarat
+ honfoundation.org/active-spaces-fund
+URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
 UID:20270930-close-seach@fundingclock.com
