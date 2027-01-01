@@ -325,6 +325,29 @@ URL:https://www.hinchilla.com/funder-directory/the-boris-karloff-charitab
  le-foundation
 END:VEVENT
 BEGIN:VEVENT
+UID:20270228-close-progpw@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Progress Power Community Benefit Fund
+DESCRIPTION:Only in five parishes around Eye\, Suffolk. Check the date wi
+ th the funder. https://midsuffolk.gov.uk/community-funding
+URL:https://midsuffolk.gov.uk/community-funding
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-start-progpw-20270228@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Start: Progress Power Community Benefit Fund
+DESCRIPTION:Only in five parishes around Eye\, Suffolk. Closes 28 Februar
+ y 2027. Start-by date is Funding Clock’s estimate. https://midsuffolk.
+ gov.uk/community-funding
+URL:https://midsuffolk.gov.uk/community-funding
+END:VEVENT
+BEGIN:VEVENT
 UID:20270228-close-sgardn@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270228

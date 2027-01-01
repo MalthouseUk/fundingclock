@@ -98,6 +98,30 @@ DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
 URL:https://www.thegivingmachine.co.uk/solutions/for-causes/grants/
 END:VEVENT
 BEGIN:VEVENT
+UID:20270203-close-pencym@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Pen y Cymoedd Wind Farm: Micro Fund
+DESCRIPTION:Only in the upper Neath\, Afan\, Rhondda and Cynon valleys. C
+ heck the date with the funder. https://www.penycymoeddcic.cymru/apply-fo
+ r-funding/
+URL:https://www.penycymoeddcic.cymru/apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-start-pencym-20270203@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Start: Pen y Cymoedd Wind Farm: Micro Fund
+DESCRIPTION:Only in the upper Neath\, Afan\, Rhondda and Cynon valleys. C
+ loses 3 February 2027. Start-by date is Funding Clock’s estimate. http
+ s://www.penycymoeddcic.cymru/apply-for-funding/
+URL:https://www.penycymoeddcic.cymru/apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
 UID:20270205-close-rsc@fundingclock.com
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -602,6 +626,30 @@ DESCRIPTION:Closes 1 August 2027. Start-by date is Funding Clock’s esti
  riteria-application-notes/
 URL:https://www.danmaskelltennistrust.org.uk/apply-for-a-grant/grant-crit
  eria-application-notes/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-close-pencym@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+TRANSP:TRANSPARENT
+SUMMARY:Closes: Pen y Cymoedd Wind Farm: Micro Fund
+DESCRIPTION:Only in the upper Neath\, Afan\, Rhondda and Cynon valleys. C
+ heck the date with the funder. https://www.penycymoeddcic.cymru/apply-fo
+ r-funding/
+URL:https://www.penycymoeddcic.cymru/apply-for-funding/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270707-start-pencym-20270804@fundingclock.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+TRANSP:TRANSPARENT
+SUMMARY:Start: Pen y Cymoedd Wind Farm: Micro Fund
+DESCRIPTION:Only in the upper Neath\, Afan\, Rhondda and Cynon valleys. C
+ loses 4 August 2027. Start-by date is Funding Clock’s estimate. https:
+ //www.penycymoeddcic.cymru/apply-for-funding/
+URL:https://www.penycymoeddcic.cymru/apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT
 UID:20270819-close-hsmith@fundingclock.com
