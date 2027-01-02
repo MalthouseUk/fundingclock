@@ -260,9 +260,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
-SUMMARY:Closes: J&O Lloyd Fund\, East Staffordshire
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/jolloydfund/
+SUMMARY:Closes: J&O Lloyd Fund\, East Staffordshire (some areas only)
+DESCRIPTION:Area: East Staffordshire. Check the date with the funder. htt
+ ps://staffordshire.foundation/grants/staffordshire-organisations/jolloyd
+ fund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/j
  olloydfund/
 END:VEVENT
@@ -272,10 +273,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
-SUMMARY:Start: J&O Lloyd Fund\, East Staffordshire
-DESCRIPTION:Closes 15 March 2027. Start-by date is Funding Clock’s esti
- mate. https://staffordshire.foundation/grants/staffordshire-organisation
- s/jolloydfund/
+SUMMARY:Start: J&O Lloyd Fund\, East Staffordshire (some areas only)
+DESCRIPTION:Area: East Staffordshire. Closes 15 March 2027. Start-by date
+  is Funding Clock’s estimate. https://staffordshire.foundation/grants/
+ staffordshire-organisations/jolloydfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/j
  olloydfund/
 END:VEVENT
@@ -285,10 +286,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -297,10 +298,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT

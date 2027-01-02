@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England
-DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
- grants/916
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England (some area
+ s only)
+DESCRIPTION:Area: East of England. Check the date with the funder. https:
+ //www.grantradar.co.uk/grants/916
 URL:https://www.grantradar.co.uk/grants/916
 END:VEVENT
 BEGIN:VEVENT
@@ -89,9 +90,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Mid Suffolk Community Development Grants
-DESCRIPTION:Only in Mid Suffolk district. Check the date with the funder.
-  https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-1
+SUMMARY:Closes: Mid Suffolk Community Development Grants (some areas only
+ )
+DESCRIPTION:Area: Mid Suffolk. Only in Mid Suffolk district. Check the da
+ te with the funder. https://www.midsuffolk.gov.uk/w/mid-suffolk-district
+ -council-funding-1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -225,11 +228,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Dudgeon Community STEM in Schools Fund
-DESCRIPTION:Only for schools in Breckland\, Great Yarmouth and North Norf
- olk. By noon. This is for the expression of interest. Check the date wit
- h the funder. https://www.norfolkfoundation.com/funding-support/grants/g
- roups/dudgeon-community-fund/
+SUMMARY:Closes: Dudgeon Community STEM in Schools Fund (some areas only)
+DESCRIPTION:Area: Breckland\, Great Yarmouth and North Norfolk. Only for 
+ schools in Breckland\, Great Yarmouth and North Norfolk. By noon. This i
+ s for the expression of interest. Check the date with the funder. https:
+ //www.norfolkfoundation.com/funding-support/grants/groups/dudgeon-commun
+ ity-fund/
 URL:https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
  on-community-fund/
 END:VEVENT
@@ -239,11 +243,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Start: Dudgeon Community STEM in Schools Fund
-DESCRIPTION:Only for schools in Breckland\, Great Yarmouth and North Norf
- olk. Closes 11 February 2027. Start-by date is Funding Clock’s estimat
- e. https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
- on-community-fund/
+SUMMARY:Start: Dudgeon Community STEM in Schools Fund (some areas only)
+DESCRIPTION:Area: Breckland\, Great Yarmouth and North Norfolk. Only for 
+ schools in Breckland\, Great Yarmouth and North Norfolk. Closes 11 Febru
+ ary 2027. Start-by date is Funding Clock’s estimate. https://www.norfo
+ lkfoundation.com/funding-support/grants/groups/dudgeon-community-fund/
 URL:https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
  on-community-fund/
 END:VEVENT
@@ -253,10 +257,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Gateway 14 Community Benefit Fund
-DESCRIPTION:Only within five miles of Gateway 14 in Stowmarket. Check the
-  date with the funder. https://www.midsuffolk.gov.uk/w/mid-suffolk-distr
- ict-council-funding-1
+SUMMARY:Closes: Gateway 14 Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Within five miles of Gateway 14\, Stowmarket. Only with
+ in five miles of Gateway 14 in Stowmarket. Check the date with the funde
+ r. https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
+ 1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -266,10 +271,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
-SUMMARY:Start: Gateway 14 Community Benefit Fund
-DESCRIPTION:Only within five miles of Gateway 14 in Stowmarket. Closes 21
-  February 2027. Start-by date is Funding Clock’s estimate. https://www
- .midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-1
+SUMMARY:Start: Gateway 14 Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Within five miles of Gateway 14\, Stowmarket. Only with
+ in five miles of Gateway 14 in Stowmarket. Closes 21 February 2027. Star
+ t-by date is Funding Clock’s estimate. https://www.midsuffolk.gov.uk/w
+ /mid-suffolk-district-council-funding-1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -363,9 +369,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Progress Power Community Benefit Fund
-DESCRIPTION:Only in five parishes around Eye\, Suffolk. Check the date wi
- th the funder. https://midsuffolk.gov.uk/community-funding
+SUMMARY:Closes: Progress Power Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Eye\, Mellis\, Thrandeston\, Yaxley\, Brome and Oakley.
+  Only in five parishes around Eye\, Suffolk. Check the date with the fun
+ der. https://midsuffolk.gov.uk/community-funding
 URL:https://midsuffolk.gov.uk/community-funding
 END:VEVENT
 BEGIN:VEVENT
@@ -374,10 +381,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
-SUMMARY:Start: Progress Power Community Benefit Fund
-DESCRIPTION:Only in five parishes around Eye\, Suffolk. Closes 28 Februar
- y 2027. Start-by date is Funding Clock’s estimate. https://midsuffolk.
- gov.uk/community-funding
+SUMMARY:Start: Progress Power Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Eye\, Mellis\, Thrandeston\, Yaxley\, Brome and Oakley.
+  Only in five parishes around Eye\, Suffolk. Closes 28 February 2027. St
+ art-by date is Funding Clock’s estimate. https://midsuffolk.gov.uk/com
+ munity-funding
 URL:https://midsuffolk.gov.uk/community-funding
 END:VEVENT
 BEGIN:VEVENT
@@ -444,7 +452,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
-SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
  te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
  a-grant
@@ -456,7 +464,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 3 Mar
  ch 2027. Start-by date is Funding Clock’s estimate. https://www.rcsnel
  lingcharitabletrust.org/apply-for-a-grant
@@ -480,10 +488,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Breckland Council Communities Grants
-DESCRIPTION:Only in Breckland district. By 5pm. Check the date with the f
- under. https://norfolkfoundation.com/funding-support/grants/groups/breck
- land-council-match-funding
+SUMMARY:Closes: Breckland Council Communities Grants (some areas only)
+DESCRIPTION:Area: Breckland\, Norfolk. Only in Breckland district. By 5pm
+ . Check the date with the funder. https://norfolkfoundation.com/funding-
+ support/grants/groups/breckland-council-match-funding
 URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
  -council-match-funding
 END:VEVENT
@@ -493,10 +501,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
-SUMMARY:Start: Breckland Council Communities Grants
-DESCRIPTION:Only in Breckland district. Closes 11 March 2027. Start-by da
- te is Funding Clock’s estimate. https://norfolkfoundation.com/funding-
- support/grants/groups/breckland-council-match-funding
+SUMMARY:Start: Breckland Council Communities Grants (some areas only)
+DESCRIPTION:Area: Breckland\, Norfolk. Only in Breckland district. Closes
+  11 March 2027. Start-by date is Funding Clock’s estimate. https://nor
+ folkfoundation.com/funding-support/grants/groups/breckland-council-match
+ -funding
 URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
  -council-match-funding
 END:VEVENT
@@ -876,7 +885,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 TRANSP:TRANSPARENT
-SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
  te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
  a-grant
@@ -888,7 +897,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 TRANSP:TRANSPARENT
-SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 2 Jun
  e 2027. Start-by date is Funding Clock’s estimate. https://www.rcsnell
  ingcharitabletrust.org/apply-for-a-grant
@@ -1292,7 +1301,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 TRANSP:TRANSPARENT
-SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
  te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
  a-grant
@@ -1304,7 +1313,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 TRANSP:TRANSPARENT
-SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 8 Sep
  tember 2027. Start-by date is Funding Clock’s estimate. https://www.rc
  snellingcharitabletrust.org/apply-for-a-grant
@@ -1534,7 +1543,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 TRANSP:TRANSPARENT
-SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Closes: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Check the da
  te with the funder. https://www.rcsnellingcharitabletrust.org/apply-for-
  a-grant
@@ -1546,7 +1555,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 TRANSP:TRANSPARENT
-SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk
+SUMMARY:Start: RC Snelling Charitable Trust\, Norfolk (some areas only)
 DESCRIPTION:Only within 30 miles of Blofield\, near Norwich. Closes 1 Dec
  ember 2027. Start-by date is Funding Clock’s estimate. https://www.rcs
  nellingcharitabletrust.org/apply-for-a-grant

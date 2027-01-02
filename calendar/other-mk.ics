@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England
-DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
- grants/916
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England (some area
+ s only)
+DESCRIPTION:Area: East of England. Check the date with the funder. https:
+ //www.grantradar.co.uk/grants/916
 URL:https://www.grantradar.co.uk/grants/916
 END:VEVENT
 BEGIN:VEVENT
@@ -103,10 +104,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Central Bedfordshire Community Resilience Small Grants
-DESCRIPTION:By 10am. Check the date with the funder. https://www.centralb
- edfordshire.gov.uk/news/2026/ps450000-available-community-projects-acros
- s-central-bedfordshire
+SUMMARY:Closes: Central Bedfordshire Community Resilience Small Grants (s
+ ome areas only)
+DESCRIPTION:Area: Central Bedfordshire. By 10am. Check the date with the 
+ funder. https://www.centralbedfordshire.gov.uk/news/2026/ps450000-availa
+ ble-community-projects-across-central-bedfordshire
 URL:https://www.centralbedfordshire.gov.uk/news/2026/ps450000-available-c
  ommunity-projects-across-central-bedfordshire
 END:VEVENT

@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Check the date with the funder. https://www.devon.gov.uk/fund
- ingnews/fund/nextenergy-solar-impact-fund/
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West (some areas onl
+ y)
+DESCRIPTION:Area: South West England. Check the date with the funder. htt
+ ps://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fund/
 URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
@@ -68,9 +69,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Stronger Communities Fund\, Somerset
-DESCRIPTION:By 5pm. Check the date with the funder. https://www.somersetc
- f.org.uk/grants-funding/details/stronger-communities-fund/
+SUMMARY:Closes: Stronger Communities Fund\, Somerset (some areas only)
+DESCRIPTION:Area: Somerset. By 5pm. Check the date with the funder. https
+ ://www.somersetcf.org.uk/grants-funding/details/stronger-communities-fun
+ d/
 URL:https://www.somersetcf.org.uk/grants-funding/details/stronger-communi
  ties-fund/
 END:VEVENT
@@ -113,9 +115,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
-SUMMARY:Closes: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/high-sheriff-of-gloucestershire-grants-programme/
+SUMMARY:Closes: High Sheriff of Gloucestershire Grants (some areas only)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/high-sheriff-
+ of-gloucestershire-grants-programme/
 URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
@@ -194,9 +197,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/freemasons-grant/
+SUMMARY:Opens: Gloucestershire Freemasons Grant Programme (some areas onl
+ y)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/freemasons-gr
+ ant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -392,9 +397,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/freemasons-grant/
+SUMMARY:Closes: Gloucestershire Freemasons Grant Programme (some areas on
+ ly)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/freemasons-gr
+ ant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -403,9 +410,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
-SUMMARY:Start: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Closes 4 March 2027. Start-by date is Funding Clock’s estim
- ate. https://gloucestershirecf.org.uk/grant/freemasons-grant/
+SUMMARY:Start: Gloucestershire Freemasons Grant Programme (some areas onl
+ y)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Closes 4 Mar
+ ch 2027. Start-by date is Funding Clock’s estimate. https://gloucester
+ shirecf.org.uk/grant/freemasons-grant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -623,9 +632,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Megawatt Community Energy Fund
-DESCRIPTION:Check the date with the funder. https://quartetcf.org.uk/gran
- ts/megawatt-community-energy-fund-grant/
+SUMMARY:Opens: Megawatt Community Energy Fund (some areas only)
+DESCRIPTION:Area: Bristol\, North Somerset\, South Gloucestershire and th
+ e Sedgemoor area. Check the date with the funder. https://quartetcf.org.
+ uk/grants/megawatt-community-energy-fund-grant/
 URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -634,9 +644,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 TRANSP:TRANSPARENT
-SUMMARY:Opens: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/high-sheriff-of-gloucestershire-grants-programme/
+SUMMARY:Opens: High Sheriff of Gloucestershire Grants (some areas only)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/high-sheriff-
+ of-gloucestershire-grants-programme/
 URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
@@ -760,9 +771,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 TRANSP:TRANSPARENT
-SUMMARY:Closes: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/high-sheriff-of-gloucestershire-grants-programme/
+SUMMARY:Closes: High Sheriff of Gloucestershire Grants (some areas only)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/high-sheriff-
+ of-gloucestershire-grants-programme/
 URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
@@ -772,10 +784,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 TRANSP:TRANSPARENT
-SUMMARY:Start: High Sheriff of Gloucestershire Grants
-DESCRIPTION:Closes 27 May 2027. Start-by date is Funding Clock’s estima
- te. https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershi
- re-grants-programme/
+SUMMARY:Start: High Sheriff of Gloucestershire Grants (some areas only)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Closes 27 Ma
+ y 2027. Start-by date is Funding Clock’s estimate. https://gloucesters
+ hirecf.org.uk/grant/high-sheriff-of-gloucestershire-grants-programme/
 URL:https://gloucestershirecf.org.uk/grant/high-sheriff-of-gloucestershir
  e-grants-programme/
 END:VEVENT
@@ -882,9 +894,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Megawatt Community Energy Fund
-DESCRIPTION:By 1pm. Check the date with the funder. https://quartetcf.org
- .uk/grants/megawatt-community-energy-fund-grant/
+SUMMARY:Closes: Megawatt Community Energy Fund (some areas only)
+DESCRIPTION:Area: Bristol\, North Somerset\, South Gloucestershire and th
+ e Sedgemoor area. By 1pm. Check the date with the funder. https://quarte
+ tcf.org.uk/grants/megawatt-community-energy-fund-grant/
 URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -893,10 +906,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 TRANSP:TRANSPARENT
-SUMMARY:Start: Megawatt Community Energy Fund
-DESCRIPTION:Closes 3 June 2027. Start-by date is Funding Clock’s estima
- te. https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant
- /
+SUMMARY:Start: Megawatt Community Energy Fund (some areas only)
+DESCRIPTION:Area: Bristol\, North Somerset\, South Gloucestershire and th
+ e Sedgemoor area. Closes 3 June 2027. Start-by date is Funding Clock’s
+  estimate. https://quartetcf.org.uk/grants/megawatt-community-energy-fun
+ d-grant/
 URL:https://quartetcf.org.uk/grants/megawatt-community-energy-fund-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -1249,9 +1263,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/freemasons-grant/
+SUMMARY:Opens: Gloucestershire Freemasons Grant Programme (some areas onl
+ y)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/freemasons-gr
+ ant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -1352,9 +1368,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Check the date with the funder. https://gloucestershirecf.org
- .uk/grant/freemasons-grant/
+SUMMARY:Closes: Gloucestershire Freemasons Grant Programme (some areas on
+ ly)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Check the da
+ te with the funder. https://gloucestershirecf.org.uk/grant/freemasons-gr
+ ant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT
@@ -1363,9 +1381,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 TRANSP:TRANSPARENT
-SUMMARY:Start: Gloucestershire Freemasons Grant Programme
-DESCRIPTION:Closes 14 October 2027. Start-by date is Funding Clock’s es
- timate. https://gloucestershirecf.org.uk/grant/freemasons-grant/
+SUMMARY:Start: Gloucestershire Freemasons Grant Programme (some areas onl
+ y)
+DESCRIPTION:Area: Gloucestershire and South Gloucestershire. Closes 14 Oc
+ tober 2027. Start-by date is Funding Clock’s estimate. https://glouces
+ tershirecf.org.uk/grant/freemasons-grant/
 URL:https://gloucestershirecf.org.uk/grant/freemasons-grant/
 END:VEVENT
 BEGIN:VEVENT

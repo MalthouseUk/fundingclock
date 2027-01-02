@@ -13,10 +13,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
- nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
- each/
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants (some areas onl
+ y)
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Check the date with the funder. https://cambridgeshiregarde
+ nstrust.org.uk/about-us/grants-and-outreach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT
@@ -132,10 +133,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Essex Gardens Trust School Grants
-DESCRIPTION:Only for state schools in Essex. Check it’s running this ye
- ar. Check the date with the funder. https://www.essexgardenstrust.org.uk
- /school-grants
+SUMMARY:Closes: Essex Gardens Trust School Grants (some areas only)
+DESCRIPTION:Area: Essex. Only for state schools in Essex. Check it’s ru
+ nning this year. Check the date with the funder. https://www.essexgarden
+ strust.org.uk/school-grants
 URL:https://www.essexgardenstrust.org.uk/school-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -144,10 +145,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:Start: Essex Gardens Trust School Grants
-DESCRIPTION:Only for state schools in Essex. Closes 31 January 2027. Star
- t-by date is Funding Clock’s estimate. https://www.essexgardenstrust.o
- rg.uk/school-grants
+SUMMARY:Start: Essex Gardens Trust School Grants (some areas only)
+DESCRIPTION:Area: Essex. Only for state schools in Essex. Closes 31 Janua
+ ry 2027. Start-by date is Funding Clock’s estimate. https://www.essexg
+ ardenstrust.org.uk/school-grants
 URL:https://www.essexgardenstrust.org.uk/school-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -606,10 +607,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
- nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
- each/
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants (some areas onl
+ y)
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Check the date with the funder. https://cambridgeshiregarde
+ nstrust.org.uk/about-us/grants-and-outreach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT
@@ -619,10 +621,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 TRANSP:TRANSPARENT
-SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Closes 30 June 2027. Start
- -by date is Funding Clock’s estimate. https://cambridgeshiregardenstru
- st.org.uk/about-us/grants-and-outreach/
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants (some areas only
+ )
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Closes 30 June 2027. Start-by date is Funding Clock’s est
+ imate. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-out
+ reach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT

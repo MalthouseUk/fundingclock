@@ -428,9 +428,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Southover Manor Trust
-DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
- rg.uk/eligibility/
+SUMMARY:Closes: Southover Manor Trust (some areas only)
+DESCRIPTION:Area: East Sussex\, West Sussex\, and Brighton and Hove. Chec
+ k the date with the funder. https://southovermanortrust.org.uk/eligibili
+ ty/
 URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
@@ -439,9 +440,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
-SUMMARY:Start: Southover Manor Trust
-DESCRIPTION:Closes 31 March 2027. Start-by date is Funding Clock’s esti
- mate. https://southovermanortrust.org.uk/eligibility/
+SUMMARY:Start: Southover Manor Trust (some areas only)
+DESCRIPTION:Area: East Sussex\, West Sussex\, and Brighton and Hove. Clos
+ es 31 March 2027. Start-by date is Funding Clock’s estimate. https://s
+ outhovermanortrust.org.uk/eligibility/
 URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
@@ -1112,9 +1114,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Southover Manor Trust
-DESCRIPTION:Check the date with the funder. https://southovermanortrust.o
- rg.uk/eligibility/
+SUMMARY:Closes: Southover Manor Trust (some areas only)
+DESCRIPTION:Area: East Sussex\, West Sussex\, and Brighton and Hove. Chec
+ k the date with the funder. https://southovermanortrust.org.uk/eligibili
+ ty/
 URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT
@@ -1123,9 +1126,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 TRANSP:TRANSPARENT
-SUMMARY:Start: Southover Manor Trust
-DESCRIPTION:Closes 30 September 2027. Start-by date is Funding Clock’s 
- estimate. https://southovermanortrust.org.uk/eligibility/
+SUMMARY:Start: Southover Manor Trust (some areas only)
+DESCRIPTION:Area: East Sussex\, West Sussex\, and Brighton and Hove. Clos
+ es 30 September 2027. Start-by date is Funding Clock’s estimate. https
+ ://southovermanortrust.org.uk/eligibility/
 URL:https://southovermanortrust.org.uk/eligibility/
 END:VEVENT
 BEGIN:VEVENT

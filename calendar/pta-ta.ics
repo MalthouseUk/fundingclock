@@ -56,9 +56,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Stronger Communities Fund\, Somerset
-DESCRIPTION:By 5pm. Check the date with the funder. https://www.somersetc
- f.org.uk/grants-funding/details/stronger-communities-fund/
+SUMMARY:Closes: Stronger Communities Fund\, Somerset (some areas only)
+DESCRIPTION:Area: Somerset. By 5pm. Check the date with the funder. https
+ ://www.somersetcf.org.uk/grants-funding/details/stronger-communities-fun
+ d/
 URL:https://www.somersetcf.org.uk/grants-funding/details/stronger-communi
  ties-fund/
 END:VEVENT
@@ -196,9 +197,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Oake Sunshine Fund
-DESCRIPTION:Only in Oake parish. Check the date with the funder. https://
- www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fund/
+SUMMARY:Closes: Oake Sunshine Fund (some areas only)
+DESCRIPTION:Area: Oake parish\, near Taunton. Only in Oake parish. Check 
+ the date with the funder. https://www.somersetcf.org.uk/grants-funding/d
+ etails/oake-sunshine-fund/
 URL:https://www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fu
  nd/
 END:VEVENT
@@ -208,10 +210,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
-SUMMARY:Start: Oake Sunshine Fund
-DESCRIPTION:Only in Oake parish. Closes 14 April 2027. Start-by date is F
- unding Clock’s estimate. https://www.somersetcf.org.uk/grants-funding/
- details/oake-sunshine-fund/
+SUMMARY:Start: Oake Sunshine Fund (some areas only)
+DESCRIPTION:Area: Oake parish\, near Taunton. Only in Oake parish. Closes
+  14 April 2027. Start-by date is Funding Clock’s estimate. https://www
+ .somersetcf.org.uk/grants-funding/details/oake-sunshine-fund/
 URL:https://www.somersetcf.org.uk/grants-funding/details/oake-sunshine-fu
  nd/
 END:VEVENT
@@ -221,10 +223,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Hinkley Point C Community Fund: small grants
-DESCRIPTION:Only for areas affected by Hinkley Point C. By 5pm. Check the
-  date with the funder. https://www.somersetcf.org.uk/grants-funding/deta
- ils/hpc-community-fund-small-grants/
+SUMMARY:Closes: Hinkley Point C Community Fund: small grants (some areas 
+ only)
+DESCRIPTION:Area: Bridgwater\, Burnham-on-Sea and nearby villages. Only f
+ or areas affected by Hinkley Point C. By 5pm. Check the date with the fu
+ nder. https://www.somersetcf.org.uk/grants-funding/details/hpc-community
+ -fund-small-grants/
 URL:https://www.somersetcf.org.uk/grants-funding/details/hpc-community-fu
  nd-small-grants/
 END:VEVENT
@@ -234,10 +238,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
-SUMMARY:Start: Hinkley Point C Community Fund: small grants
-DESCRIPTION:Only for areas affected by Hinkley Point C. Closes 19 April 2
- 027. Start-by date is Funding Clock’s estimate. https://www.somersetcf
- .org.uk/grants-funding/details/hpc-community-fund-small-grants/
+SUMMARY:Start: Hinkley Point C Community Fund: small grants (some areas o
+ nly)
+DESCRIPTION:Area: Bridgwater\, Burnham-on-Sea and nearby villages. Only f
+ or areas affected by Hinkley Point C. Closes 19 April 2027. Start-by dat
+ e is Funding Clock’s estimate. https://www.somersetcf.org.uk/grants-fu
+ nding/details/hpc-community-fund-small-grants/
 URL:https://www.somersetcf.org.uk/grants-funding/details/hpc-community-fu
  nd-small-grants/
 END:VEVENT

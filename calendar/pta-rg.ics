@@ -184,9 +184,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:For grants over £500. Check the date with the funder. https:
- //www.wiltshirewildlife.org/community-fund
+SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund (some
+  areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. For grants over £500. Check the
+  date with the funder. https://www.wiltshirewildlife.org/community-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -195,9 +196,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:Closes 5 April 2027. Start-by date is Funding Clock’s estim
- ate. https://www.wiltshirewildlife.org/community-fund
+SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund (some 
+ areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Closes 5 April 2027. Start-by da
+ te is Funding Clock’s estimate. https://www.wiltshirewildlife.org/comm
+ unity-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -360,9 +363,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271005
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:For grants over £500. Check the date with the funder. https:
- //www.wiltshirewildlife.org/community-fund
+SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund (some
+  areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. For grants over £500. Check the
+  date with the funder. https://www.wiltshirewildlife.org/community-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -371,9 +375,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:Closes 4 October 2027. Start-by date is Funding Clock’s est
- imate. https://www.wiltshirewildlife.org/community-fund
+SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund (some 
+ areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Closes 4 October 2027. Start-by 
+ date is Funding Clock’s estimate. https://www.wiltshirewildlife.org/co
+ mmunity-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT

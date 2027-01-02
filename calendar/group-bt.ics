@@ -56,9 +56,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Fermanagh and Omagh Council Grant Aid
-DESCRIPTION:Check the date with the funder. https://www.fermanaghomagh.co
- m/services/sponsorship-grants-bursaries/grant-aid/
+SUMMARY:Opens: Fermanagh and Omagh Council Grant Aid (some areas only)
+DESCRIPTION:Area: Fermanagh and Omagh. Check the date with the funder. ht
+ tps://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/grant
+ -aid/
 URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
  grant-aid/
 END:VEVENT
@@ -68,11 +69,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Crighshane and Churchill Wind Farm Fund
-DESCRIPTION:Only for groups within 6km of the Crighshane or Churchill win
- d farm entrances. By 1pm. Check the date with the funder. https://commun
- ityfoundationni.org/grants/crighshane-and-churchill-community-benefit-fu
- nds/
+SUMMARY:Closes: Crighshane and Churchill Wind Farm Fund (some areas only)
+DESCRIPTION:Area: Killeter\, west of Castlederg. Only for groups within 6
+ km of the Crighshane or Churchill wind farm entrances. By 1pm. Check the
+  date with the funder. https://communityfoundationni.org/grants/crighsha
+ ne-and-churchill-community-benefit-funds/
 URL:https://communityfoundationni.org/grants/crighshane-and-churchill-com
  munity-benefit-funds/
 END:VEVENT
@@ -82,9 +83,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Belfast City Council small grants
-DESCRIPTION:By noon. Belfast only. Check the date with the funder. https:
- //grants.belfastcity.gov.uk/
+SUMMARY:Closes: Belfast City Council small grants (some areas only)
+DESCRIPTION:Area: Belfast. By noon. Belfast only. Check the date with the
+  funder. https://grants.belfastcity.gov.uk/
 URL:https://grants.belfastcity.gov.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -93,9 +94,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Belfast summer scheme grant: additional needs
-DESCRIPTION:By noon. Belfast only. Check the date with the funder. https:
- //grants.belfastcity.gov.uk/
+SUMMARY:Closes: Belfast summer scheme grant: additional needs (some areas
+  only)
+DESCRIPTION:Area: Belfast. By noon. Belfast only. Check the date with the
+  funder. https://grants.belfastcity.gov.uk/
 URL:https://grants.belfastcity.gov.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -129,10 +131,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Belfast Partner Pitch Enhancement Fund
-DESCRIPTION:Only if you own a playing pitch in Belfast. By 2pm. Belfast o
- nly. Check the date with the funder. https://www.belfastcity.gov.uk/Comm
- unity/Projects-and-support/Grants-and-funding
+SUMMARY:Closes: Belfast Partner Pitch Enhancement Fund (some areas only)
+DESCRIPTION:Area: Belfast. Only if you own a playing pitch in Belfast. By
+  2pm. Belfast only. Check the date with the funder. https://www.belfastc
+ ity.gov.uk/Community/Projects-and-support/Grants-and-funding
 URL:https://www.belfastcity.gov.uk/Community/Projects-and-support/Grants-
  and-funding
 END:VEVENT
@@ -186,9 +188,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Causeway Coast and Glens Community Festival Fund
-DESCRIPTION:Check the date with the funder. https://causewaycoastandglens
- .gov.uk/grantsandfunding/open-grant-programmes
+SUMMARY:Closes: Causeway Coast and Glens Community Festival Fund (some ar
+ eas only)
+DESCRIPTION:Area: Causeway Coast and Glens. Check the date with the funde
+ r. https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant-prog
+ rammes
 URL:https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant-prog
  rammes
 END:VEVENT
@@ -198,10 +202,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 TRANSP:TRANSPARENT
-SUMMARY:Start: Causeway Coast and Glens Community Festival Fund
-DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
- timate. https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant
- -programmes
+SUMMARY:Start: Causeway Coast and Glens Community Festival Fund (some are
+ as only)
+DESCRIPTION:Area: Causeway Coast and Glens. Closes 5 February 2027. Start
+ -by date is Funding Clock’s estimate. https://causewaycoastandglens.go
+ v.uk/grantsandfunding/open-grant-programmes
 URL:https://causewaycoastandglens.gov.uk/grantsandfunding/open-grant-prog
  rammes
 END:VEVENT
@@ -255,9 +260,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Fermanagh and Omagh Council Grant Aid
-DESCRIPTION:By 5pm. Check the date with the funder. https://www.fermanagh
- omagh.com/services/sponsorship-grants-bursaries/grant-aid/
+SUMMARY:Closes: Fermanagh and Omagh Council Grant Aid (some areas only)
+DESCRIPTION:Area: Fermanagh and Omagh. By 5pm. Check the date with the fu
+ nder. https://www.fermanaghomagh.com/services/sponsorship-grants-bursari
+ es/grant-aid/
 URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
  grant-aid/
 END:VEVENT
@@ -267,10 +273,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
-SUMMARY:Start: Fermanagh and Omagh Council Grant Aid
-DESCRIPTION:Closes 17 February 2027. Start-by date is Funding Clock’s e
- stimate. https://www.fermanaghomagh.com/services/sponsorship-grants-burs
- aries/grant-aid/
+SUMMARY:Start: Fermanagh and Omagh Council Grant Aid (some areas only)
+DESCRIPTION:Area: Fermanagh and Omagh. Closes 17 February 2027. Start-by 
+ date is Funding Clock’s estimate. https://www.fermanaghomagh.com/servi
+ ces/sponsorship-grants-bursaries/grant-aid/
 URL:https://www.fermanaghomagh.com/services/sponsorship-grants-bursaries/
  grant-aid/
 END:VEVENT

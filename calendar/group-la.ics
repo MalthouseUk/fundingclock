@@ -90,9 +90,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Lancashire Women’s Fund
-DESCRIPTION:Only for projects that help women in Lancashire. Check the da
- te with the funder. https://lancsfoundation.org.uk/our-grants
+SUMMARY:Closes: Lancashire Women’s Fund (some areas only)
+DESCRIPTION:Area: Lancashire. Only for projects that help women in Lancas
+ hire. Check the date with the funder. https://lancsfoundation.org.uk/our
+ -grants
 URL:https://lancsfoundation.org.uk/our-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -334,7 +335,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Sir John Fisher Foundation
+SUMMARY:Closes: Sir John Fisher Foundation (some areas only)
 DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
  rness and the South Lakes. Check the date with the funder. https://sirjo
  hnfisherfoundation.org.uk/our-funding/
@@ -346,7 +347,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
-SUMMARY:Start: Sir John Fisher Foundation
+SUMMARY:Start: Sir John Fisher Foundation (some areas only)
 DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
  rness and the South Lakes. Closes 1 March 2027. Start-by date is Funding
   Clock’s estimate. https://sirjohnfisherfoundation.org.uk/our-funding/
@@ -1074,7 +1075,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Sir John Fisher Foundation
+SUMMARY:Closes: Sir John Fisher Foundation (some areas only)
 DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
  rness and the South Lakes. Check the date with the funder. https://sirjo
  hnfisherfoundation.org.uk/our-funding/
@@ -1086,7 +1087,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 TRANSP:TRANSPARENT
-SUMMARY:Start: Sir John Fisher Foundation
+SUMMARY:Start: Sir John Fisher Foundation (some areas only)
 DESCRIPTION:Only for charities and social enterprises around Barrow-in-Fu
  rness and the South Lakes. Closes 1 September 2027. Start-by date is Fun
  ding Clock’s estimate. https://sirjohnfisherfoundation.org.uk/our-fund

@@ -56,10 +56,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -323,9 +324,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Prince Philip Trust Fund
-DESCRIPTION:Check the date with the funder. https://theprincephiliptrustf
- und.org/how-to-apply-for-funding/
+SUMMARY:Closes: The Prince Philip Trust Fund (some areas only)
+DESCRIPTION:Area: Windsor and Maidenhead. Check the date with the funder.
+  https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT
@@ -334,9 +335,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Prince Philip Trust Fund
-DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
- ate. https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+SUMMARY:Start: The Prince Philip Trust Fund (some areas only)
+DESCRIPTION:Area: Windsor and Maidenhead. Closes 1 March 2027. Start-by d
+ ate is Funding Clock’s estimate. https://theprincephiliptrustfund.org/
+ how-to-apply-for-funding/
 URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT
@@ -424,10 +426,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -436,10 +439,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 24 March 2027. 
- Start-by date is Funding Clock’s estimate. https://www.londonmarathonf
- oundation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 24 March 2027. Start-by date is Funding Clock’s estimate. http
+ s://www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -899,10 +903,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -911,10 +916,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 7 July 2027. St
- art-by date is Funding Clock’s estimate. https://www.londonmarathonfou
- ndation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 7 July 2027. Start-by date is Funding Clock’s estimate. https:
+ //www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -1134,10 +1140,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -1146,10 +1153,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 22 September 20
- 27. Start-by date is Funding Clock’s estimate. https://www.londonmarat
- honfoundation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 22 September 2027. Start-by date is Funding Clock’s estimate. 
+ https://www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -1250,9 +1258,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Prince Philip Trust Fund
-DESCRIPTION:Check the date with the funder. https://theprincephiliptrustf
- und.org/how-to-apply-for-funding/
+SUMMARY:Closes: The Prince Philip Trust Fund (some areas only)
+DESCRIPTION:Area: Windsor and Maidenhead. Check the date with the funder.
+  https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT
@@ -1261,9 +1269,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Prince Philip Trust Fund
-DESCRIPTION:Closes 1 October 2027. Start-by date is Funding Clock’s est
- imate. https://theprincephiliptrustfund.org/how-to-apply-for-funding/
+SUMMARY:Start: The Prince Philip Trust Fund (some areas only)
+DESCRIPTION:Area: Windsor and Maidenhead. Closes 1 October 2027. Start-by
+  date is Funding Clock’s estimate. https://theprincephiliptrustfund.or
+ g/how-to-apply-for-funding/
 URL:https://theprincephiliptrustfund.org/how-to-apply-for-funding/
 END:VEVENT
 BEGIN:VEVENT

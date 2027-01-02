@@ -83,10 +83,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -131,10 +132,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Essex Gardens Trust School Grants
-DESCRIPTION:Only for state schools in Essex. Check it’s running this ye
- ar. Check the date with the funder. https://www.essexgardenstrust.org.uk
- /school-grants
+SUMMARY:Closes: Essex Gardens Trust School Grants (some areas only)
+DESCRIPTION:Area: Essex. Only for state schools in Essex. Check it’s ru
+ nning this year. Check the date with the funder. https://www.essexgarden
+ strust.org.uk/school-grants
 URL:https://www.essexgardenstrust.org.uk/school-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -143,10 +144,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:Start: Essex Gardens Trust School Grants
-DESCRIPTION:Only for state schools in Essex. Closes 31 January 2027. Star
- t-by date is Funding Clock’s estimate. https://www.essexgardenstrust.o
- rg.uk/school-grants
+SUMMARY:Start: Essex Gardens Trust School Grants (some areas only)
+DESCRIPTION:Area: Essex. Only for state schools in Essex. Closes 31 Janua
+ ry 2027. Start-by date is Funding Clock’s estimate. https://www.essexg
+ ardenstrust.org.uk/school-grants
 URL:https://www.essexgardenstrust.org.uk/school-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +266,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Restore the Music
+SUMMARY:Closes: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. First form\, by 5pm. Check the date with the funder. https:
  //restorethemusicuk.com/apply
@@ -277,7 +278,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
-SUMMARY:Start: Restore the Music
+SUMMARY:Start: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. Closes 10 February 2027. Start-by date is Funding Clock’s
   estimate. https://restorethemusicuk.com/apply
@@ -350,7 +351,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
-SUMMARY:Next stage due: Restore the Music
+SUMMARY:Next stage due: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. Full application\, by 5pm. Only if you’re invited. Check 
  the date with the funder. https://restorethemusicuk.com/apply
@@ -408,10 +409,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -420,10 +422,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 24 March 2027. 
- Start-by date is Funding Clock’s estimate. https://www.londonmarathonf
- oundation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 24 March 2027. Start-by date is Funding Clock’s estimate. http
+ s://www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -687,10 +690,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -699,10 +703,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 7 July 2027. St
- art-by date is Funding Clock’s estimate. https://www.londonmarathonfou
- ndation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 7 July 2027. Start-by date is Funding Clock’s estimate. https:
+ //www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -825,10 +830,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 TRANSP:TRANSPARENT
-SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. For full applications.
-  Check the date with the funder. https://www.londonmarathonfoundation.or
- g/active-spaces-fund
+SUMMARY:Closes: London Marathon Foundation: Active Spaces Fund (some area
+ s only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  For full applications. Check the date with the funder. https://www.lond
+ onmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -837,10 +843,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 TRANSP:TRANSPARENT
-SUMMARY:Start: London Marathon Foundation: Active Spaces Fund
-DESCRIPTION:Only for projects in a London borough. Closes 22 September 20
- 27. Start-by date is Funding Clock’s estimate. https://www.londonmarat
- honfoundation.org/active-spaces-fund
+SUMMARY:Start: London Marathon Foundation: Active Spaces Fund (some areas
+  only)
+DESCRIPTION:Area: London boroughs. Only for projects in a London borough.
+  Closes 22 September 2027. Start-by date is Funding Clock’s estimate. 
+ https://www.londonmarathonfoundation.org/active-spaces-fund
 URL:https://www.londonmarathonfoundation.org/active-spaces-fund
 END:VEVENT
 BEGIN:VEVENT

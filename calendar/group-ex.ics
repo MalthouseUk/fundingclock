@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Check the date with the funder. https://www.devon.gov.uk/fund
- ingnews/fund/nextenergy-solar-impact-fund/
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West (some areas onl
+ y)
+DESCRIPTION:Area: South West England. Check the date with the funder. htt
+ ps://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fund/
 URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
@@ -68,9 +69,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Gibbons Trusts\, Devon
-DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
- sts.org.uk/
+SUMMARY:Closes: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. By midday. Check the date w
+ ith the funder. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -79,9 +80,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Gibbons Trusts\, Devon
-DESCRIPTION:Closes 7 January 2027. Start-by date is Funding Clock’s est
- imate. https://gibbonstrusts.org.uk/
+SUMMARY:Start: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. Closes 7 January 2027. Star
+ t-by date is Funding Clock’s estimate. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -236,9 +237,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cornwall Councillor Community Chest
-DESCRIPTION:Check the date with the funder. https://www.cornwall.gov.uk/p
- eople-and-communities/cornwall-council-community-chest
+SUMMARY:Closes: Cornwall Councillor Community Chest (some areas only)
+DESCRIPTION:Area: Cornwall. Check the date with the funder. https://www.c
+ ornwall.gov.uk/people-and-communities/cornwall-council-community-chest
 URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
  ommunity-chest
 END:VEVENT
@@ -248,10 +249,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Start: Cornwall Councillor Community Chest
-DESCRIPTION:Closes 12 February 2027. Start-by date is Funding Clock’s e
- stimate. https://www.cornwall.gov.uk/people-and-communities/cornwall-cou
- ncil-community-chest
+SUMMARY:Start: Cornwall Councillor Community Chest (some areas only)
+DESCRIPTION:Area: Cornwall. Closes 12 February 2027. Start-by date is Fun
+ ding Clock’s estimate. https://www.cornwall.gov.uk/people-and-communit
+ ies/cornwall-council-community-chest
 URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
  ommunity-chest
 END:VEVENT
@@ -426,9 +427,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Gibbons Trusts\, Devon
-DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
- sts.org.uk/
+SUMMARY:Closes: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. By midday. Check the date w
+ ith the funder. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -437,9 +438,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Gibbons Trusts\, Devon
-DESCRIPTION:Closes 2 March 2027. Start-by date is Funding Clock’s estim
- ate. https://gibbonstrusts.org.uk/
+SUMMARY:Start: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. Closes 2 March 2027. Start-
+ by date is Funding Clock’s estimate. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -646,9 +647,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Gibbons Trusts\, Devon
-DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
- sts.org.uk/
+SUMMARY:Closes: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. By midday. Check the date w
+ ith the funder. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -657,9 +658,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Gibbons Trusts\, Devon
-DESCRIPTION:Closes 30 April 2027. Start-by date is Funding Clock’s esti
- mate. https://gibbonstrusts.org.uk/
+SUMMARY:Start: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. Closes 30 April 2027. Start
+ -by date is Funding Clock’s estimate. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -967,9 +968,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Gibbons Trusts\, Devon
-DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
- sts.org.uk/
+SUMMARY:Closes: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. By midday. Check the date w
+ ith the funder. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -978,9 +979,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Gibbons Trusts\, Devon
-DESCRIPTION:Closes 30 June 2027. Start-by date is Funding Clock’s estim
- ate. https://gibbonstrusts.org.uk/
+SUMMARY:Start: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. Closes 30 June 2027. Start-
+ by date is Funding Clock’s estimate. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -1129,9 +1130,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 TRANSP:TRANSPARENT
-SUMMARY:Closes: The Gibbons Trusts\, Devon
-DESCRIPTION:By midday. Check the date with the funder. https://gibbonstru
- sts.org.uk/
+SUMMARY:Closes: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. By midday. Check the date w
+ ith the funder. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT
@@ -1140,9 +1141,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 TRANSP:TRANSPARENT
-SUMMARY:Start: The Gibbons Trusts\, Devon
-DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
- imate. https://gibbonstrusts.org.uk/
+SUMMARY:Start: The Gibbons Trusts\, Devon (some areas only)
+DESCRIPTION:Area: Devon\, and Thanet in Kent. Closes 31 August 2027. Star
+ t-by date is Funding Clock’s estimate. https://gibbonstrusts.org.uk/
 URL:https://gibbonstrusts.org.uk/
 END:VEVENT
 BEGIN:VEVENT

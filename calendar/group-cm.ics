@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England
-DESCRIPTION:Check the date with the funder. https://www.grantradar.co.uk/
- grants/916
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, East of England (some area
+ s only)
+DESCRIPTION:Area: East of England. Check the date with the funder. https:
+ //www.grantradar.co.uk/grants/916
 URL:https://www.grantradar.co.uk/grants/916
 END:VEVENT
 BEGIN:VEVENT
@@ -67,10 +68,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Stansted Airport Community Fund
-DESCRIPTION:Only within about 10 miles of Stansted Airport. Check the dat
- e with the funder. https://magcommunityfunds.smapply.org/prog/2026-27_lo
- ndon_stansted_airport_community_award_up_to_5000/
+SUMMARY:Opens: Stansted Airport Community Fund (some areas only)
+DESCRIPTION:Area: Within about 10 miles of Stansted Airport. Only within 
+ about 10 miles of Stansted Airport. Check the date with the funder. http
+ s://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_airport_c
+ ommunity_award_up_to_5000/
 URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
  rport_community_award_up_to_5000/
 END:VEVENT
@@ -226,10 +228,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Stansted Airport Community Fund
-DESCRIPTION:Only within about 10 miles of Stansted Airport. By 5pm. Check
-  the date with the funder. https://magcommunityfunds.smapply.org/prog/20
- 26-27_london_stansted_airport_community_award_up_to_5000/
+SUMMARY:Closes: Stansted Airport Community Fund (some areas only)
+DESCRIPTION:Area: Within about 10 miles of Stansted Airport. Only within 
+ about 10 miles of Stansted Airport. By 5pm. Check the date with the fund
+ er. https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_a
+ irport_community_award_up_to_5000/
 URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
  rport_community_award_up_to_5000/
 END:VEVENT
@@ -239,11 +242,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
-SUMMARY:Start: Stansted Airport Community Fund
-DESCRIPTION:Only within about 10 miles of Stansted Airport. Closes 12 Feb
- ruary 2027. Start-by date is Funding Clock’s estimate. https://magcomm
- unityfunds.smapply.org/prog/2026-27_london_stansted_airport_community_aw
- ard_up_to_5000/
+SUMMARY:Start: Stansted Airport Community Fund (some areas only)
+DESCRIPTION:Area: Within about 10 miles of Stansted Airport. Only within 
+ about 10 miles of Stansted Airport. Closes 12 February 2027. Start-by da
+ te is Funding Clock’s estimate. https://magcommunityfunds.smapply.org/
+ prog/2026-27_london_stansted_airport_community_award_up_to_5000/
 URL:https://magcommunityfunds.smapply.org/prog/2026-27_london_stansted_ai
  rport_community_award_up_to_5000/
 END:VEVENT
@@ -253,10 +256,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Essex Community Initiatives Fund
-DESCRIPTION:Only in Essex\, not Southend or Thurrock. By 11.59pm. Check t
- he date with the funder. https://ealc.gov.uk/community-initiative-fund-c
- if/
+SUMMARY:Closes: Essex Community Initiatives Fund (some areas only)
+DESCRIPTION:Area: Essex\, but not Southend or Thurrock. Only in Essex\, n
+ ot Southend or Thurrock. By 11.59pm. Check the date with the funder. htt
+ ps://ealc.gov.uk/community-initiative-fund-cif/
 URL:https://ealc.gov.uk/community-initiative-fund-cif/
 END:VEVENT
 BEGIN:VEVENT
@@ -265,10 +268,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
-SUMMARY:Start: Essex Community Initiatives Fund
-DESCRIPTION:Only in Essex\, not Southend or Thurrock. Closes 12 February 
- 2027. Start-by date is Funding Clock’s estimate. https://ealc.gov.uk/c
- ommunity-initiative-fund-cif/
+SUMMARY:Start: Essex Community Initiatives Fund (some areas only)
+DESCRIPTION:Area: Essex\, but not Southend or Thurrock. Only in Essex\, n
+ ot Southend or Thurrock. Closes 12 February 2027. Start-by date is Fundi
+ ng Clock’s estimate. https://ealc.gov.uk/community-initiative-fund-cif
+ /
 URL:https://ealc.gov.uk/community-initiative-fund-cif/
 END:VEVENT
 BEGIN:VEVENT

@@ -56,10 +56,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -69,10 +69,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 4 January 
- 2027. Start-by date is Funding Clock’s estimate. https://www.eastmidla
- ndsairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 4 January 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -129,9 +130,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
-SUMMARY:Closes: J N Derbyshire Trust
-DESCRIPTION:Check the date with the funder. https://www.forevernotts.com/
- grants/apply-for-grants/
+SUMMARY:Closes: J N Derbyshire Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Check the date with the funder. https:
+ //www.forevernotts.com/grants/apply-for-grants/
 URL:https://www.forevernotts.com/grants/apply-for-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -140,9 +141,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
-SUMMARY:Start: J N Derbyshire Trust
-DESCRIPTION:Closes 31 January 2027. Start-by date is Funding Clock’s es
- timate. https://www.forevernotts.com/grants/apply-for-grants/
+SUMMARY:Start: J N Derbyshire Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Closes 31 January 2027. Start-by date 
+ is Funding Clock’s estimate. https://www.forevernotts.com/grants/apply
+ -for-grants/
 URL:https://www.forevernotts.com/grants/apply-for-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -199,10 +201,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Boots Charitable Trust
-DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
- ronmental-social-governance/what-we-do/caring-for-healthier-communities/
- boots-charitable-trust/
+SUMMARY:Opens: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Check the date with the funder. https:
+ //www.boots-uk.com/environmental-social-governance/what-we-do/caring-for
+ -healthier-communities/boots-charitable-trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -402,10 +404,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Boots Charitable Trust
-DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
- com/environmental-social-governance/what-we-do/caring-for-healthier-comm
- unities/boots-charitable-trust/
+SUMMARY:Closes: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. By 5pm. Check the date with the funder
+ . https://www.boots-uk.com/environmental-social-governance/what-we-do/ca
+ ring-for-healthier-communities/boots-charitable-trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -415,10 +417,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
-SUMMARY:Start: Boots Charitable Trust
-DESCRIPTION:Closes 1 March 2027. Start-by date is Funding Clock’s estim
- ate. https://www.boots-uk.com/environmental-social-governance/what-we-do
- /caring-for-healthier-communities/boots-charitable-trust/
+SUMMARY:Start: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Closes 1 March 2027. Start-by date is 
+ Funding Clock’s estimate. https://www.boots-uk.com/environmental-socia
+ l-governance/what-we-do/caring-for-healthier-communities/boots-charitabl
+ e-trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -529,10 +532,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -541,10 +544,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -672,10 +675,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -685,10 +688,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 5 April 20
- 27. Start-by date is Funding Clock’s estimate. https://www.eastmidland
- sairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 5 April 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -767,10 +771,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
-SUMMARY:Opens: Boots Charitable Trust
-DESCRIPTION:Check the date with the funder. https://www.boots-uk.com/envi
- ronmental-social-governance/what-we-do/caring-for-healthier-communities/
- boots-charitable-trust/
+SUMMARY:Opens: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Check the date with the funder. https:
+ //www.boots-uk.com/environmental-social-governance/what-we-do/caring-for
+ -healthier-communities/boots-charitable-trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -862,10 +866,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Boots Charitable Trust
-DESCRIPTION:By 5pm. Check the date with the funder. https://www.boots-uk.
- com/environmental-social-governance/what-we-do/caring-for-healthier-comm
- unities/boots-charitable-trust/
+SUMMARY:Closes: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. By 5pm. Check the date with the funder
+ . https://www.boots-uk.com/environmental-social-governance/what-we-do/ca
+ ring-for-healthier-communities/boots-charitable-trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -875,10 +879,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
-SUMMARY:Start: Boots Charitable Trust
-DESCRIPTION:Closes 1 June 2027. Start-by date is Funding Clock’s estima
- te. https://www.boots-uk.com/environmental-social-governance/what-we-do/
- caring-for-healthier-communities/boots-charitable-trust/
+SUMMARY:Start: Boots Charitable Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Closes 1 June 2027. Start-by date is F
+ unding Clock’s estimate. https://www.boots-uk.com/environmental-social
+ -governance/what-we-do/caring-for-healthier-communities/boots-charitable
+ -trust/
 URL:https://www.boots-uk.com/environmental-social-governance/what-we-do/c
  aring-for-healthier-communities/boots-charitable-trust/
 END:VEVENT
@@ -1143,10 +1148,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -1156,10 +1161,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 2 August 2
- 027. Start-by date is Funding Clock’s estimate. https://www.eastmidlan
- dsairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 2 August 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -1214,9 +1220,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 TRANSP:TRANSPARENT
-SUMMARY:Closes: J N Derbyshire Trust
-DESCRIPTION:Check the date with the funder. https://www.forevernotts.com/
- grants/apply-for-grants/
+SUMMARY:Closes: J N Derbyshire Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Check the date with the funder. https:
+ //www.forevernotts.com/grants/apply-for-grants/
 URL:https://www.forevernotts.com/grants/apply-for-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -1225,9 +1231,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 TRANSP:TRANSPARENT
-SUMMARY:Start: J N Derbyshire Trust
-DESCRIPTION:Closes 31 August 2027. Start-by date is Funding Clock’s est
- imate. https://www.forevernotts.com/grants/apply-for-grants/
+SUMMARY:Start: J N Derbyshire Trust (some areas only)
+DESCRIPTION:Area: Nottinghamshire. Closes 31 August 2027. Start-by date i
+ s Funding Clock’s estimate. https://www.forevernotts.com/grants/apply-
+ for-grants/
 URL:https://www.forevernotts.com/grants/apply-for-grants/
 END:VEVENT
 BEGIN:VEVENT

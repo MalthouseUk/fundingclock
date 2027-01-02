@@ -13,10 +13,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
- nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
- each/
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants (some areas onl
+ y)
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Check the date with the funder. https://cambridgeshiregarde
+ nstrust.org.uk/about-us/grants-and-outreach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT
@@ -270,11 +271,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Dudgeon Community STEM in Schools Fund
-DESCRIPTION:Only for schools in Breckland\, Great Yarmouth and North Norf
- olk. By noon. This is for the expression of interest. Check the date wit
- h the funder. https://www.norfolkfoundation.com/funding-support/grants/g
- roups/dudgeon-community-fund/
+SUMMARY:Closes: Dudgeon Community STEM in Schools Fund (some areas only)
+DESCRIPTION:Area: Breckland\, Great Yarmouth and North Norfolk. Only for 
+ schools in Breckland\, Great Yarmouth and North Norfolk. By noon. This i
+ s for the expression of interest. Check the date with the funder. https:
+ //www.norfolkfoundation.com/funding-support/grants/groups/dudgeon-commun
+ ity-fund/
 URL:https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
  on-community-fund/
 END:VEVENT
@@ -284,11 +286,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Start: Dudgeon Community STEM in Schools Fund
-DESCRIPTION:Only for schools in Breckland\, Great Yarmouth and North Norf
- olk. Closes 11 February 2027. Start-by date is Funding Clock’s estimat
- e. https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
- on-community-fund/
+SUMMARY:Start: Dudgeon Community STEM in Schools Fund (some areas only)
+DESCRIPTION:Area: Breckland\, Great Yarmouth and North Norfolk. Only for 
+ schools in Breckland\, Great Yarmouth and North Norfolk. Closes 11 Febru
+ ary 2027. Start-by date is Funding Clock’s estimate. https://www.norfo
+ lkfoundation.com/funding-support/grants/groups/dudgeon-community-fund/
 URL:https://www.norfolkfoundation.com/funding-support/grants/groups/dudge
  on-community-fund/
 END:VEVENT
@@ -331,10 +333,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Breckland Council Communities Grants
-DESCRIPTION:Only in Breckland district. By 5pm. Check the date with the f
- under. https://norfolkfoundation.com/funding-support/grants/groups/breck
- land-council-match-funding
+SUMMARY:Closes: Breckland Council Communities Grants (some areas only)
+DESCRIPTION:Area: Breckland\, Norfolk. Only in Breckland district. By 5pm
+ . Check the date with the funder. https://norfolkfoundation.com/funding-
+ support/grants/groups/breckland-council-match-funding
 URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
  -council-match-funding
 END:VEVENT
@@ -344,10 +346,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
-SUMMARY:Start: Breckland Council Communities Grants
-DESCRIPTION:Only in Breckland district. Closes 11 March 2027. Start-by da
- te is Funding Clock’s estimate. https://norfolkfoundation.com/funding-
- support/grants/groups/breckland-council-match-funding
+SUMMARY:Start: Breckland Council Communities Grants (some areas only)
+DESCRIPTION:Area: Breckland\, Norfolk. Only in Breckland district. Closes
+  11 March 2027. Start-by date is Funding Clock’s estimate. https://nor
+ folkfoundation.com/funding-support/grants/groups/breckland-council-match
+ -funding
 URL:https://norfolkfoundation.com/funding-support/grants/groups/breckland
  -council-match-funding
 END:VEVENT
@@ -636,10 +639,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Check the date with the fu
- nder. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outr
- each/
+SUMMARY:Closes: Cambridgeshire Gardens Trust Small Grants (some areas onl
+ y)
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Check the date with the funder. https://cambridgeshiregarde
+ nstrust.org.uk/about-us/grants-and-outreach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT
@@ -649,10 +653,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 TRANSP:TRANSPARENT
-SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants
-DESCRIPTION:Only for gardens and green spaces. Closes 30 June 2027. Start
- -by date is Funding Clock’s estimate. https://cambridgeshiregardenstru
- st.org.uk/about-us/grants-and-outreach/
+SUMMARY:Start: Cambridgeshire Gardens Trust Small Grants (some areas only
+ )
+DESCRIPTION:Area: Cambridgeshire and Peterborough. Only for gardens and g
+ reen spaces. Closes 30 June 2027. Start-by date is Funding Clock’s est
+ imate. https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-out
+ reach/
 URL:https://cambridgeshiregardenstrust.org.uk/about-us/grants-and-outreac
  h/
 END:VEVENT

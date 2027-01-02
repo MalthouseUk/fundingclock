@@ -90,10 +90,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Merseyside Community Cashback Fund
-DESCRIPTION:By 5pm. Check the date with the funder. https://eyeonsouthpor
- t.co.uk/community/community-groups-can-apply-for-up-to-5-000-from-mersey
- side-fund
+SUMMARY:Closes: Merseyside Community Cashback Fund (some areas only)
+DESCRIPTION:Area: Merseyside. By 5pm. Check the date with the funder. htt
+ ps://eyeonsouthport.co.uk/community/community-groups-can-apply-for-up-to
+ -5-000-from-merseyside-fund
 URL:https://eyeonsouthport.co.uk/community/community-groups-can-apply-for
  -up-to-5-000-from-merseyside-fund
 END:VEVENT
@@ -103,9 +103,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Lancashire Women’s Fund
-DESCRIPTION:Only for projects that help women in Lancashire. Check the da
- te with the funder. https://lancsfoundation.org.uk/our-grants
+SUMMARY:Closes: Lancashire Women’s Fund (some areas only)
+DESCRIPTION:Area: Lancashire. Only for projects that help women in Lancas
+ hire. Check the date with the funder. https://lancsfoundation.org.uk/our
+ -grants
 URL:https://lancsfoundation.org.uk/our-grants
 END:VEVENT
 BEGIN:VEVENT
@@ -426,10 +427,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Burbo Bank Extension Community Fund
-DESCRIPTION:Only along the coast of Wirral\, Sefton\, Flintshire and Denb
- ighshire. Check the date with the funder. https://grantscape.org.uk/fund
- /burbo-bank-extension-community-fund/
+SUMMARY:Closes: Burbo Bank Extension Community Fund (some areas only)
+DESCRIPTION:Area: The coasts of Wirral\, Sefton\, Flintshire and Denbighs
+ hire. Only along the coast of Wirral\, Sefton\, Flintshire and Denbighsh
+ ire. Check the date with the funder. https://grantscape.org.uk/fund/burb
+ o-bank-extension-community-fund/
 URL:https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
 END:VEVENT
 BEGIN:VEVENT
@@ -438,10 +440,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: Burbo Bank Extension Community Fund
-DESCRIPTION:Only along the coast of Wirral\, Sefton\, Flintshire and Denb
- ighshire. Closes 31 March 2027. Start-by date is Funding Clock’s estim
- ate. https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
+SUMMARY:Start: Burbo Bank Extension Community Fund (some areas only)
+DESCRIPTION:Area: The coasts of Wirral\, Sefton\, Flintshire and Denbighs
+ hire. Only along the coast of Wirral\, Sefton\, Flintshire and Denbighsh
+ ire. Closes 31 March 2027. Start-by date is Funding Clock’s estimate. 
+ https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
 URL:https://grantscape.org.uk/fund/burbo-bank-extension-community-fund/
 END:VEVENT
 BEGIN:VEVENT

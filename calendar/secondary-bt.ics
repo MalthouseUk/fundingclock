@@ -82,10 +82,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Belfast Partner Pitch Enhancement Fund
-DESCRIPTION:Only if you own a playing pitch in Belfast. By 2pm. Belfast o
- nly. Check the date with the funder. https://www.belfastcity.gov.uk/Comm
- unity/Projects-and-support/Grants-and-funding
+SUMMARY:Closes: Belfast Partner Pitch Enhancement Fund (some areas only)
+DESCRIPTION:Area: Belfast. Only if you own a playing pitch in Belfast. By
+  2pm. Belfast only. Check the date with the funder. https://www.belfastc
+ ity.gov.uk/Community/Projects-and-support/Grants-and-funding
 URL:https://www.belfastcity.gov.uk/Community/Projects-and-support/Grants-
  and-funding
 END:VEVENT

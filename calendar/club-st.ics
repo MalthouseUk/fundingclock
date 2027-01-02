@@ -68,9 +68,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
-SUMMARY:Closes: We Love the Moorlands
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/welovethemoorlands/
+SUMMARY:Closes: We Love the Moorlands (some areas only)
+DESCRIPTION:Area: Staffordshire Moorlands. Check the date with the funder
+ . https://staffordshire.foundation/grants/staffordshire-organisations/we
+ lovethemoorlands/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/w
  elovethemoorlands/
 END:VEVENT
@@ -80,10 +81,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
-SUMMARY:Start: We Love the Moorlands
-DESCRIPTION:Closes 19 January 2027. Start-by date is Funding Clock’s es
- timate. https://staffordshire.foundation/grants/staffordshire-organisati
- ons/welovethemoorlands/
+SUMMARY:Start: We Love the Moorlands (some areas only)
+DESCRIPTION:Area: Staffordshire Moorlands. Closes 19 January 2027. Start-
+ by date is Funding Clock’s estimate. https://staffordshire.foundation/
+ grants/staffordshire-organisations/welovethemoorlands/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/w
  elovethemoorlands/
 END:VEVENT
@@ -212,10 +213,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Stafford Borough Council Community Grants
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/stafford-borough-council-communit
- y-grants/
+SUMMARY:Closes: Stafford Borough Council Community Grants (some areas onl
+ y)
+DESCRIPTION:Area: Stafford Borough\, including Stone. Check the date with
+  the funder. https://staffordshire.foundation/grants/staffordshire-organ
+ isations/stafford-borough-council-community-grants/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/s
  tafford-borough-council-community-grants/
 END:VEVENT
@@ -225,10 +227,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 TRANSP:TRANSPARENT
-SUMMARY:Start: Stafford Borough Council Community Grants
-DESCRIPTION:Closes 25 February 2027. Start-by date is Funding Clock’s e
- stimate. https://staffordshire.foundation/grants/staffordshire-organisat
- ions/stafford-borough-council-community-grants/
+SUMMARY:Start: Stafford Borough Council Community Grants (some areas only
+ )
+DESCRIPTION:Area: Stafford Borough\, including Stone. Closes 25 February 
+ 2027. Start-by date is Funding Clock’s estimate. https://staffordshire
+ .foundation/grants/staffordshire-organisations/stafford-borough-council-
+ community-grants/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/s
  tafford-borough-council-community-grants/
 END:VEVENT
@@ -311,9 +315,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
-SUMMARY:Closes: J&O Lloyd Fund\, East Staffordshire
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/jolloydfund/
+SUMMARY:Closes: J&O Lloyd Fund\, East Staffordshire (some areas only)
+DESCRIPTION:Area: East Staffordshire. Check the date with the funder. htt
+ ps://staffordshire.foundation/grants/staffordshire-organisations/jolloyd
+ fund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/j
  olloydfund/
 END:VEVENT
@@ -323,10 +328,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
-SUMMARY:Start: J&O Lloyd Fund\, East Staffordshire
-DESCRIPTION:Closes 15 March 2027. Start-by date is Funding Clock’s esti
- mate. https://staffordshire.foundation/grants/staffordshire-organisation
- s/jolloydfund/
+SUMMARY:Start: J&O Lloyd Fund\, East Staffordshire (some areas only)
+DESCRIPTION:Area: East Staffordshire. Closes 15 March 2027. Start-by date
+  is Funding Clock’s estimate. https://staffordshire.foundation/grants/
+ staffordshire-organisations/jolloydfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/j
  olloydfund/
 END:VEVENT
@@ -336,10 +341,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -348,10 +353,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT

@@ -68,9 +68,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 TRANSP:TRANSPARENT
-SUMMARY:Closes: We Love the Moorlands
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/welovethemoorlands/
+SUMMARY:Closes: We Love the Moorlands (some areas only)
+DESCRIPTION:Area: Staffordshire Moorlands. Check the date with the funder
+ . https://staffordshire.foundation/grants/staffordshire-organisations/we
+ lovethemoorlands/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/w
  elovethemoorlands/
 END:VEVENT
@@ -80,10 +81,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
-SUMMARY:Start: We Love the Moorlands
-DESCRIPTION:Closes 19 January 2027. Start-by date is Funding Clock’s es
- timate. https://staffordshire.foundation/grants/staffordshire-organisati
- ons/welovethemoorlands/
+SUMMARY:Start: We Love the Moorlands (some areas only)
+DESCRIPTION:Area: Staffordshire Moorlands. Closes 19 January 2027. Start-
+ by date is Funding Clock’s estimate. https://staffordshire.foundation/
+ grants/staffordshire-organisations/welovethemoorlands/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/w
  elovethemoorlands/
 END:VEVENT
@@ -233,10 +234,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Check the d
- ate with the funder. https://www.manchesterairport.co.uk/community/worki
- ng-in-our-community/community-trust-fund/
+SUMMARY:Closes: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Check the date with the funder. https://www.manchest
+ erairport.co.uk/community/working-in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -246,11 +247,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
-SUMMARY:Start: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Closes 12 M
- arch 2027. Start-by date is Funding Clock’s estimate. https://www.manc
- hesterairport.co.uk/community/working-in-our-community/community-trust-f
- und/
+SUMMARY:Start: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Closes 12 March 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.manchesterairport.co.uk/community/working-in-
+ our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -260,10 +261,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -272,10 +273,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -490,10 +491,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Check the d
- ate with the funder. https://www.manchesterairport.co.uk/community/worki
- ng-in-our-community/community-trust-fund/
+SUMMARY:Closes: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Check the date with the funder. https://www.manchest
+ erairport.co.uk/community/working-in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -503,11 +504,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
-SUMMARY:Start: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Closes 12 J
- une 2027. Start-by date is Funding Clock’s estimate. https://www.manch
- esterairport.co.uk/community/working-in-our-community/community-trust-fu
- nd/
+SUMMARY:Start: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Closes 12 June 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.manchesterairport.co.uk/community/working-in-
+ our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -646,10 +647,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Check the d
- ate with the funder. https://www.manchesterairport.co.uk/community/worki
- ng-in-our-community/community-trust-fund/
+SUMMARY:Closes: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Check the date with the funder. https://www.manchest
+ erairport.co.uk/community/working-in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -659,11 +660,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
-SUMMARY:Start: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Closes 4 Se
- ptember 2027. Start-by date is Funding Clock’s estimate. https://www.m
- anchesterairport.co.uk/community/working-in-our-community/community-trus
- t-fund/
+SUMMARY:Start: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Closes 4 September 2027. Start-by date is Funding Cl
+ ock’s estimate. https://www.manchesterairport.co.uk/community/working-
+ in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -769,10 +770,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Check the d
- ate with the funder. https://www.manchesterairport.co.uk/community/worki
- ng-in-our-community/community-trust-fund/
+SUMMARY:Closes: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Check the date with the funder. https://www.manchest
+ erairport.co.uk/community/working-in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT
@@ -782,11 +783,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 TRANSP:TRANSPARENT
-SUMMARY:Start: Manchester Airport Community Trust Fund
-DESCRIPTION:Only within about 10 miles of Manchester Airport. Closes 10 D
- ecember 2027. Start-by date is Funding Clock’s estimate. https://www.m
- anchesterairport.co.uk/community/working-in-our-community/community-trus
- t-fund/
+SUMMARY:Start: Manchester Airport Community Trust Fund (some areas only)
+DESCRIPTION:Area: Near Manchester Airport. Only within about 10 miles of 
+ Manchester Airport. Closes 10 December 2027. Start-by date is Funding Cl
+ ock’s estimate. https://www.manchesterairport.co.uk/community/working-
+ in-our-community/community-trust-fund/
 URL:https://www.manchesterairport.co.uk/community/working-in-our-communit
  y/community-trust-fund/
 END:VEVENT

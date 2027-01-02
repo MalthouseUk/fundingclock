@@ -147,9 +147,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Greater Manchester Grants
-DESCRIPTION:By 4pm. Check the date with the funder. https://smallcharityg
- rants.substack.com/p/small-charity-grants-weekly-issue-41b
+SUMMARY:Closes: Greater Manchester Grants (some areas only)
+DESCRIPTION:Area: Greater Manchester. By 4pm. Check the date with the fun
+ der. https://smallcharitygrants.substack.com/p/small-charity-grants-week
+ ly-issue-41b
 URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
  -issue-41b
 END:VEVENT
@@ -159,10 +160,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
-SUMMARY:Start: Greater Manchester Grants
-DESCRIPTION:Closes 5 February 2027. Start-by date is Funding Clock’s es
- timate. https://smallcharitygrants.substack.com/p/small-charity-grants-w
- eekly-issue-41b
+SUMMARY:Start: Greater Manchester Grants (some areas only)
+DESCRIPTION:Area: Greater Manchester. Closes 5 February 2027. Start-by da
+ te is Funding Clock’s estimate. https://smallcharitygrants.substack.co
+ m/p/small-charity-grants-weekly-issue-41b
 URL:https://smallcharitygrants.substack.com/p/small-charity-grants-weekly
  -issue-41b
 END:VEVENT

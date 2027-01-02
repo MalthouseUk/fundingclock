@@ -56,10 +56,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -69,10 +69,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 4 January 
- 2027. Start-by date is Funding Clock’s estimate. https://www.eastmidla
- ndsairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 4 January 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -459,10 +460,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -471,10 +472,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -602,10 +603,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -615,10 +616,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 5 April 20
- 27. Start-by date is Funding Clock’s estimate. https://www.eastmidland
- sairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 5 April 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -1034,10 +1036,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 TRANSP:TRANSPARENT
-SUMMARY:Closes: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Check the date wi
- th the funder. https://www.eastmidlandsairport.com/community/supporting-
- the-local-community/
+SUMMARY:Closes: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Check the date with the funder. https://www.eastmidla
+ ndsairport.com/community/supporting-the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT
@@ -1047,10 +1049,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 TRANSP:TRANSPARENT
-SUMMARY:Start: East Midlands Airport Community Fund
-DESCRIPTION:Only for groups near East Midlands Airport. Closes 2 August 2
- 027. Start-by date is Funding Clock’s estimate. https://www.eastmidlan
- dsairport.com/community/supporting-the-local-community/
+SUMMARY:Start: East Midlands Airport Community Fund (some areas only)
+DESCRIPTION:Area: Around East Midlands Airport. Only for groups near East
+  Midlands Airport. Closes 2 August 2027. Start-by date is Funding Clock
+ ’s estimate. https://www.eastmidlandsairport.com/community/supporting-
+ the-local-community/
 URL:https://www.eastmidlandsairport.com/community/supporting-the-local-co
  mmunity/
 END:VEVENT

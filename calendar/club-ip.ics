@@ -68,9 +68,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Mid Suffolk Community Development Grants
-DESCRIPTION:Only in Mid Suffolk district. Check the date with the funder.
-  https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-1
+SUMMARY:Closes: Mid Suffolk Community Development Grants (some areas only
+ )
+DESCRIPTION:Area: Mid Suffolk. Only in Mid Suffolk district. Check the da
+ te with the funder. https://www.midsuffolk.gov.uk/w/mid-suffolk-district
+ -council-funding-1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -160,10 +162,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Gateway 14 Community Benefit Fund
-DESCRIPTION:Only within five miles of Gateway 14 in Stowmarket. Check the
-  date with the funder. https://www.midsuffolk.gov.uk/w/mid-suffolk-distr
- ict-council-funding-1
+SUMMARY:Closes: Gateway 14 Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Within five miles of Gateway 14\, Stowmarket. Only with
+ in five miles of Gateway 14 in Stowmarket. Check the date with the funde
+ r. https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
+ 1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -173,10 +176,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
-SUMMARY:Start: Gateway 14 Community Benefit Fund
-DESCRIPTION:Only within five miles of Gateway 14 in Stowmarket. Closes 21
-  February 2027. Start-by date is Funding Clock’s estimate. https://www
- .midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-1
+SUMMARY:Start: Gateway 14 Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Within five miles of Gateway 14\, Stowmarket. Only with
+ in five miles of Gateway 14 in Stowmarket. Closes 21 February 2027. Star
+ t-by date is Funding Clock’s estimate. https://www.midsuffolk.gov.uk/w
+ /mid-suffolk-district-council-funding-1
 URL:https://www.midsuffolk.gov.uk/w/mid-suffolk-district-council-funding-
  1
 END:VEVENT
@@ -245,9 +249,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Progress Power Community Benefit Fund
-DESCRIPTION:Only in five parishes around Eye\, Suffolk. Check the date wi
- th the funder. https://midsuffolk.gov.uk/community-funding
+SUMMARY:Closes: Progress Power Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Eye\, Mellis\, Thrandeston\, Yaxley\, Brome and Oakley.
+  Only in five parishes around Eye\, Suffolk. Check the date with the fun
+ der. https://midsuffolk.gov.uk/community-funding
 URL:https://midsuffolk.gov.uk/community-funding
 END:VEVENT
 BEGIN:VEVENT
@@ -256,10 +261,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
-SUMMARY:Start: Progress Power Community Benefit Fund
-DESCRIPTION:Only in five parishes around Eye\, Suffolk. Closes 28 Februar
- y 2027. Start-by date is Funding Clock’s estimate. https://midsuffolk.
- gov.uk/community-funding
+SUMMARY:Start: Progress Power Community Benefit Fund (some areas only)
+DESCRIPTION:Area: Eye\, Mellis\, Thrandeston\, Yaxley\, Brome and Oakley.
+  Only in five parishes around Eye\, Suffolk. Closes 28 February 2027. St
+ art-by date is Funding Clock’s estimate. https://midsuffolk.gov.uk/com
+ munity-funding
 URL:https://midsuffolk.gov.uk/community-funding
 END:VEVENT
 BEGIN:VEVENT

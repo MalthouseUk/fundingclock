@@ -56,10 +56,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Randal Charitable Foundation Fund\, Shropshire
-DESCRIPTION:Only for Shropshire groups with a turnover of £100\,000 or l
- ess. Check the date with the funder. https://www.shropshirecommunityfoun
- dation.org.uk/open-grants/randal-charitable-foundation-fund/
+SUMMARY:Closes: Randal Charitable Foundation Fund\, Shropshire (some area
+ s only)
+DESCRIPTION:Area: Shropshire and Telford & Wrekin. Only for Shropshire gr
+ oups with a turnover of £100\,000 or less. Check the date with the fund
+ er. https://www.shropshirecommunityfoundation.org.uk/open-grants/randal-
+ charitable-foundation-fund/
 URL:https://www.shropshirecommunityfoundation.org.uk/open-grants/randal-c
  haritable-foundation-fund/
 END:VEVENT
@@ -241,7 +243,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Shropshire Hills Conservation Fund
+SUMMARY:Closes: Shropshire Hills Conservation Fund (some areas only)
 DESCRIPTION:Only for projects that help the Shropshire Hills. Project ide
  as form. Check the date with the funder. https://www.shropshirehills-nl.
  org.uk/help-to-look-after/shropshire-hills-landscape-trust/conservation-
@@ -255,7 +257,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
-SUMMARY:Start: Shropshire Hills Conservation Fund
+SUMMARY:Start: Shropshire Hills Conservation Fund (some areas only)
 DESCRIPTION:Only for projects that help the Shropshire Hills. Closes 15 F
  ebruary 2027. Start-by date is Funding Clock’s estimate. https://www.s
  hropshirehills-nl.org.uk/help-to-look-after/shropshire-hills-landscape-t
@@ -269,9 +271,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
-SUMMARY:Closes: TopCashback Sustainability Fund
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/topcashbackfund/
+SUMMARY:Closes: TopCashback Sustainability Fund (some areas only)
+DESCRIPTION:Area: Staffordshire and Stoke-on-Trent. Check the date with t
+ he funder. https://staffordshire.foundation/grants/staffordshire-organis
+ ations/topcashbackfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/t
  opcashbackfund/
 END:VEVENT
@@ -281,10 +284,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Start: TopCashback Sustainability Fund
-DESCRIPTION:Closes 19 February 2027. Start-by date is Funding Clock’s e
- stimate. https://staffordshire.foundation/grants/staffordshire-organisat
- ions/topcashbackfund/
+SUMMARY:Start: TopCashback Sustainability Fund (some areas only)
+DESCRIPTION:Area: Staffordshire and Stoke-on-Trent. Closes 19 February 20
+ 27. Start-by date is Funding Clock’s estimate. https://staffordshire.f
+ oundation/grants/staffordshire-organisations/topcashbackfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/t
  opcashbackfund/
 END:VEVENT
@@ -452,7 +455,8 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
-SUMMARY:Next stage due: Shropshire Hills Conservation Fund
+SUMMARY:Next stage due: Shropshire Hills Conservation Fund (some areas on
+ ly)
 DESCRIPTION:Only for projects that help the Shropshire Hills. Full applic
  ation. Only if you’re invited. Check the date with the funder. https:/
  /www.shropshirehills-nl.org.uk/help-to-look-after/shropshire-hills-lands
@@ -522,10 +526,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -534,10 +538,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT

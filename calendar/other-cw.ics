@@ -169,9 +169,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
-SUMMARY:Closes: TopCashback Sustainability Fund
-DESCRIPTION:Check the date with the funder. https://staffordshire.foundat
- ion/grants/staffordshire-organisations/topcashbackfund/
+SUMMARY:Closes: TopCashback Sustainability Fund (some areas only)
+DESCRIPTION:Area: Staffordshire and Stoke-on-Trent. Check the date with t
+ he funder. https://staffordshire.foundation/grants/staffordshire-organis
+ ations/topcashbackfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/t
  opcashbackfund/
 END:VEVENT
@@ -181,10 +182,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Start: TopCashback Sustainability Fund
-DESCRIPTION:Closes 19 February 2027. Start-by date is Funding Clock’s e
- stimate. https://staffordshire.foundation/grants/staffordshire-organisat
- ions/topcashbackfund/
+SUMMARY:Start: TopCashback Sustainability Fund (some areas only)
+DESCRIPTION:Area: Staffordshire and Stoke-on-Trent. Closes 19 February 20
+ 27. Start-by date is Funding Clock’s estimate. https://staffordshire.f
+ oundation/grants/staffordshire-organisations/topcashbackfund/
 URL:https://staffordshire.foundation/grants/staffordshire-organisations/t
  opcashbackfund/
 END:VEVENT

@@ -241,7 +241,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Restore the Music
+SUMMARY:Closes: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. First form\, by 5pm. Check the date with the funder. https:
  //restorethemusicuk.com/apply
@@ -253,7 +253,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
-SUMMARY:Start: Restore the Music
+SUMMARY:Start: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. Closes 10 February 2027. Start-by date is Funding Clock’s
   estimate. https://restorethemusicuk.com/apply
@@ -326,7 +326,7 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
-SUMMARY:Next stage due: Restore the Music
+SUMMARY:Next stage due: Restore the Music (some areas only)
 DESCRIPTION:Only for state schools in London\, Birmingham\, Manchester an
  d Newcastle. Full application\, by 5pm. Only if you’re invited. Check 
  the date with the funder. https://restorethemusicuk.com/apply
@@ -384,10 +384,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
-SUMMARY:Closes: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. For the April pane
- l. Check the date with the funder. https://npowerbusinesssolutions.com/f
- oundation
+SUMMARY:Closes: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. For the April panel. Check the date with the f
+ under. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT
@@ -396,10 +396,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
-SUMMARY:Start: npower Business Solutions Foundation
-DESCRIPTION:Only within 50 miles of Solihull or Leeds. Closes 31 March 20
- 27. Start-by date is Funding Clock’s estimate. https://npowerbusinesss
- olutions.com/foundation
+SUMMARY:Start: npower Business Solutions Foundation (some areas only)
+DESCRIPTION:Area: Within 50 miles of Solihull or Leeds. Only within 50 mi
+ les of Solihull or Leeds. Closes 31 March 2027. Start-by date is Funding
+  Clock’s estimate. https://npowerbusinesssolutions.com/foundation
 URL:https://npowerbusinesssolutions.com/foundation
 END:VEVENT
 BEGIN:VEVENT

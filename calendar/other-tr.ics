@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Check the date with the funder. https://www.devon.gov.uk/fund
- ingnews/fund/nextenergy-solar-impact-fund/
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West (some areas onl
+ y)
+DESCRIPTION:Area: South West England. Check the date with the funder. htt
+ ps://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fund/
 URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
@@ -181,9 +182,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Cornwall Councillor Community Chest
-DESCRIPTION:Check the date with the funder. https://www.cornwall.gov.uk/p
- eople-and-communities/cornwall-council-community-chest
+SUMMARY:Closes: Cornwall Councillor Community Chest (some areas only)
+DESCRIPTION:Area: Cornwall. Check the date with the funder. https://www.c
+ ornwall.gov.uk/people-and-communities/cornwall-council-community-chest
 URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
  ommunity-chest
 END:VEVENT
@@ -193,10 +194,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 TRANSP:TRANSPARENT
-SUMMARY:Start: Cornwall Councillor Community Chest
-DESCRIPTION:Closes 12 February 2027. Start-by date is Funding Clock’s e
- stimate. https://www.cornwall.gov.uk/people-and-communities/cornwall-cou
- ncil-community-chest
+SUMMARY:Start: Cornwall Councillor Community Chest (some areas only)
+DESCRIPTION:Area: Cornwall. Closes 12 February 2027. Start-by date is Fun
+ ding Clock’s estimate. https://www.cornwall.gov.uk/people-and-communit
+ ies/cornwall-council-community-chest
 URL:https://www.cornwall.gov.uk/people-and-communities/cornwall-council-c
  ommunity-chest
 END:VEVENT

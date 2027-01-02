@@ -79,9 +79,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Lancashire Women’s Fund
-DESCRIPTION:Only for projects that help women in Lancashire. Check the da
- te with the funder. https://lancsfoundation.org.uk/our-grants
+SUMMARY:Closes: Lancashire Women’s Fund (some areas only)
+DESCRIPTION:Area: Lancashire. Only for projects that help women in Lancas
+ hire. Check the date with the funder. https://lancsfoundation.org.uk/our
+ -grants
 URL:https://lancsfoundation.org.uk/our-grants
 END:VEVENT
 BEGIN:VEVENT

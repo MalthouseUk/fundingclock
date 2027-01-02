@@ -13,9 +13,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
-SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West
-DESCRIPTION:Check the date with the funder. https://www.devon.gov.uk/fund
- ingnews/fund/nextenergy-solar-impact-fund/
+SUMMARY:Closes: NextEnergy Solar Impact Fund\, South West (some areas onl
+ y)
+DESCRIPTION:Area: South West England. Check the date with the funder. htt
+ ps://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fund/
 URL:https://www.devon.gov.uk/fundingnews/fund/nextenergy-solar-impact-fun
  d/
 END:VEVENT
@@ -90,9 +91,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Dorset Neighbourhood Fund
-DESCRIPTION:By midday. Check the date with the funder. https://www.dorset
- communityfoundation.org/funds/neighbourhood-fund/
+SUMMARY:Closes: Dorset Neighbourhood Fund (some areas only)
+DESCRIPTION:Area: Dorset. By midday. Check the date with the funder. http
+ s://www.dorsetcommunityfoundation.org/funds/neighbourhood-fund/
 URL:https://www.dorsetcommunityfoundation.org/funds/neighbourhood-fund/
 END:VEVENT
 BEGIN:VEVENT
@@ -101,10 +102,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. By 11am. Check the date with the funder. https://www.wscf
- .org.uk/grants-and-support/groups/community-grants/
+SUMMARY:Closes: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. By 11am. Check the date with
+  the funder. https://www.wscf.org.uk/grants-and-support/groups/community
+ -grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -113,11 +115,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. Closes 17 January 2027. Start-by date is Funding Clock’
- s estimate. https://www.wscf.org.uk/grants-and-support/groups/community-
- grants/
+SUMMARY:Start: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. Closes 17 January 2027. Star
+ t-by date is Funding Clock’s estimate. https://www.wscf.org.uk/grants-
+ and-support/groups/community-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -126,10 +128,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
-SUMMARY:Closes: High Sheriff Grants\, Wiltshire and Swindon
-DESCRIPTION:Only for projects that tackle crime\, in Wiltshire or Swindon
- . By noon. Check the date with the funder. https://www.wscf.org.uk/grant
- s-and-support/groups/high-sheriff-grants/
+SUMMARY:Closes: High Sheriff Grants\, Wiltshire and Swindon (some areas o
+ nly)
+DESCRIPTION:Area: Wiltshire and Swindon. Only for projects that tackle cr
+ ime\, in Wiltshire or Swindon. By noon. Check the date with the funder. 
+ https://www.wscf.org.uk/grants-and-support/groups/high-sheriff-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/high-sheriff-grants
  /
 END:VEVENT
@@ -139,10 +142,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
-SUMMARY:Start: High Sheriff Grants\, Wiltshire and Swindon
-DESCRIPTION:Only for projects that tackle crime\, in Wiltshire or Swindon
- . Closes 18 January 2027. Start-by date is Funding Clock’s estimate. h
- ttps://www.wscf.org.uk/grants-and-support/groups/high-sheriff-grants/
+SUMMARY:Start: High Sheriff Grants\, Wiltshire and Swindon (some areas on
+ ly)
+DESCRIPTION:Area: Wiltshire and Swindon. Only for projects that tackle cr
+ ime\, in Wiltshire or Swindon. Closes 18 January 2027. Start-by date is 
+ Funding Clock’s estimate. https://www.wscf.org.uk/grants-and-support/g
+ roups/high-sheriff-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/high-sheriff-grants
  /
 END:VEVENT
@@ -583,9 +588,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:For grants over £500. Check the date with the funder. https:
- //www.wiltshirewildlife.org/community-fund
+SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund (some
+  areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. For grants over £500. Check the
+  date with the funder. https://www.wiltshirewildlife.org/community-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -594,9 +600,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:Closes 5 April 2027. Start-by date is Funding Clock’s estim
- ate. https://www.wiltshirewildlife.org/community-fund
+SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund (some 
+ areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Closes 5 April 2027. Start-by da
+ te is Funding Clock’s estimate. https://www.wiltshirewildlife.org/comm
+ unity-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -616,10 +624,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. Check the date with the funder. https://www.wscf.org.uk/g
- rants-and-support/groups/community-grants/
+SUMMARY:Closes: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. Check the date with the fund
+ er. https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -628,11 +636,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. Closes 17 April 2027. Start-by date is Funding Clock’s 
- estimate. https://www.wscf.org.uk/grants-and-support/groups/community-gr
- ants/
+SUMMARY:Start: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. Closes 17 April 2027. Start-
+ by date is Funding Clock’s estimate. https://www.wscf.org.uk/grants-an
+ d-support/groups/community-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -962,10 +970,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. Check the date with the funder. https://www.wscf.org.uk/g
- rants-and-support/groups/community-grants/
+SUMMARY:Closes: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. Check the date with the fund
+ er. https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -974,11 +982,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire and Swindon Community Grants
-DESCRIPTION:Only where most people helped are on low incomes\, in Wiltshi
- re or Swindon. Closes 17 July 2027. Start-by date is Funding Clock’s e
- stimate. https://www.wscf.org.uk/grants-and-support/groups/community-gra
- nts/
+SUMMARY:Start: Wiltshire and Swindon Community Grants (some areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Only where most people helped ar
+ e on low incomes\, in Wiltshire or Swindon. Closes 17 July 2027. Start-b
+ y date is Funding Clock’s estimate. https://www.wscf.org.uk/grants-and
+ -support/groups/community-grants/
 URL:https://www.wscf.org.uk/grants-and-support/groups/community-grants/
 END:VEVENT
 BEGIN:VEVENT
@@ -1290,9 +1298,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271005
 TRANSP:TRANSPARENT
-SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:For grants over £500. Check the date with the funder. https:
- //www.wiltshirewildlife.org/community-fund
+SUMMARY:Closes: Wiltshire Wildlife Community Energy: Community Fund (some
+  areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. For grants over £500. Check the
+  date with the funder. https://www.wiltshirewildlife.org/community-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -1301,9 +1310,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 TRANSP:TRANSPARENT
-SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund
-DESCRIPTION:Closes 4 October 2027. Start-by date is Funding Clock’s est
- imate. https://www.wiltshirewildlife.org/community-fund
+SUMMARY:Start: Wiltshire Wildlife Community Energy: Community Fund (some 
+ areas only)
+DESCRIPTION:Area: Wiltshire and Swindon. Closes 4 October 2027. Start-by 
+ date is Funding Clock’s estimate. https://www.wiltshirewildlife.org/co
+ mmunity-fund
 URL:https://www.wiltshirewildlife.org/community-fund
 END:VEVENT
 BEGIN:VEVENT
